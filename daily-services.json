@@ -12,62 +12,13 @@
       "Gjilan"
     ],
     "dates": [
-      "2026-11-28",
       "2026-11-29",
       "2026-11-30",
       "2026-12-01",
-      "2026-12-02"
+      "2026-12-02",
+      "2026-12-03"
     ],
     "notices": [
-      {
-        "region": "Prishtinë",
-        "date": "2026-11-28",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
-      {
-        "region": "Pejë",
-        "date": "2026-11-28",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
-      {
-        "region": "Prizren",
-        "date": "2026-11-28",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
-      {
-        "region": "Ferizaj",
-        "date": "2026-11-28",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
-      {
-        "region": "Mitrovicë",
-        "date": "2026-11-28",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
-      {
-        "region": "Gjakovë",
-        "date": "2026-11-28",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
-      {
-        "region": "Gjilan",
-        "date": "2026-11-28",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
       {
         "region": "Prishtinë",
         "date": "2026-11-29",
@@ -311,16 +262,72 @@
         "text": "",
         "outages": [],
         "status": "none"
+      },
+      {
+        "region": "Prishtinë",
+        "date": "2026-12-03",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Pejë",
+        "date": "2026-12-03",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Prizren",
+        "date": "2026-12-03",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Ferizaj",
+        "date": "2026-12-03",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Mitrovicë",
+        "date": "2026-12-03",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Gjakovë",
+        "date": "2026-12-03",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Gjilan",
+        "date": "2026-12-03",
+        "text": "",
+        "outages": [],
+        "status": "none"
       }
     ],
     "status": "ok",
-    "collected_on": "2026-11-28",
-    "updated_at": "2026-11-28T21:32:48.131559+01:00",
-    "checked_at": "2026-11-28T21:32:48.131559+01:00"
+    "collected_on": "2026-11-29",
+    "updated_at": "2026-11-29T21:32:35.538927+01:00",
+    "checked_at": "2026-11-29T21:32:35.538927+01:00"
   },
   "weather": {
     "source_url": "https://www.meteokosova.com/",
     "forecasts": [
+      {
+        "title": "Parashikimi i motit për të dielën, 29.11.2026",
+        "date": "2026-11-29",
+        "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-dielen-29-11-2026/",
+        "published_at": "2026-11-28T21:49:05+00:00",
+        "excerpt": "Të dielën parashikohet mot i vranët dhe herë pas here me reshje bore, të cilat do të vazhdojnë deri në orët e mëngjesit, me intensitet të ndryshueshëm, por gradualisht në dobësim. Deri rreth mesditës, reshjet pritet të ndërpriten."
+      },
       {
         "title": "Parashikimi i motit për të shtunën, 28.11.2026",
         "date": "2026-11-28",
@@ -348,18 +355,11 @@
         "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-merkuren-25-11-2026/",
         "published_at": "2026-11-24T21:31:06+00:00",
         "excerpt": "Të mërkurën parashikohet mot me diell dhe vranësira të pakta të shtresave të larta në orët e mëngjesit, ndërsa si pasojë e kthjellimeve gjatë natës, do të ketë edhe acar. Në orët vijuese pritet vranësirat të dendësohen, duke sjellë reshje të reja, kryesisht në orët e vona të mbrëmjes."
-      },
-      {
-        "title": "Parashikimi i motit për të martën, 24.11.2026",
-        "date": "2026-11-24",
-        "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-marten-24-11-2026/",
-        "published_at": "2026-11-23T21:59:53+00:00",
-        "excerpt": "Të martën parashikohet mot me diell por i ftohtë. Mëngjesi do të jetë me acar."
       }
     ],
     "status": "ok",
-    "collected_on": "2026-11-28",
-    "updated_at": "2026-11-28T21:32:48.131559+01:00",
-    "checked_at": "2026-11-28T21:32:48.131559+01:00"
+    "collected_on": "2026-11-29",
+    "updated_at": "2026-11-29T21:32:35.538927+01:00",
+    "checked_at": "2026-11-29T21:32:35.538927+01:00"
   }
 }
