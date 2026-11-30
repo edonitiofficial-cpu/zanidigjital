@@ -1,5 +1,220 @@
 [
   {
+    "titulli": "Praktike për pronarët, e pakëndshme për macet - ku nuk është mirë të mbash një tualet për macet",
+    "permbajtja": "Shumë pronarë të maceve e vendosin kutinë në banjë ose në dhomën e larjes së rrobave, pasi u duket një zgjidhje praktike.\nDyshemeja pastrohet lehtë dhe kutia nuk bie në sy.\nMegjithatë, vendosja e saj pranë lavatriçes ose tharëses mund t’i shkaktojë stres maces dhe ta bëjë atë të kryejë nevojat në vende të tjera.\nFoto ilustruese\nZhurma dhe dridhjet\nLavatriçet dhe tharëset mund të jenë mjaft të zhurmshme, sidomos gjatë centrifugimit.\nNëse pajisja ndizet ndërkohë që macja është duke kryer nevojat, zhurma dhe dridhjet e papritura mund ta frikësojnë. Si pasojë, macja mund ta lidhë kutinë e rërës me një përvojë të pakëndshme dhe të fillojë ta shmangë atë.\nLagështia dhe aromat e forta\nNë banjë dhe në dhomën e larjes së rrobave zakonisht ka më shumë lagështi.\nNëse këto hapësira nuk ajrosen rregullisht, rëra mund të mos qëndrojë e thatë, ndërsa aromat e pakëndshme mund të zgjasin më shumë.\nMacet mund të shqetësohen edhe nga aromat e detergjentëve, zbutësve dhe produkteve të pastrimit, të cilat duhet të mbahen larg tyre për të shmangur rrezikun e irritimit ose helmimit.\nDyert e mbyllura dhe hapësira e ngushtë\nDyert e banjës shpesh mbyllen gjatë dushit ose për të zvogëluar zhurmën e lavatriçes. Megjithatë, macja duhet të ketë qasje të lirë në kutinë e saj në çdo kohë të ditës dhe të natës.\nProblem mund të jetë edhe vendosja e kutisë në një hapësirë të ngushtë mes lavatriçes dhe murit, ku macja mund të ndihet e pasigurt dhe pa mundësi për t'u larguar shpejt nëse trembet.\nKu është vendi më i përshtatshëm për kutinë e rërës?\nBanja mund të jetë një zgjedhje e mirë nëse është e qetë, ajroset mirë dhe macja ka gjithmonë qasje në të.\nNëse nuk keni hapësirë tjetër, vendoseni kutinë sa më larg lavatriçes dhe tharëses. Një kënd i qetë i korridorit ose një pjesë pak e frekuentuar e një dhome tjetër mund të jetë gjithashtu zgjidhje e përshtatshme.\nËshtë e rëndësishme që kutia të mos vendoset pranë enëve të ushqimit dhe ujit të maces.\nNëse macja papritur fillon t'i kryejë nevojat jashtë kutisë, mos supozoni menjëherë se problemi lidhet me vendndodhjen e saj.\nKjo sjellje mund të jetë edhe shenjë e problemeve shëndetësore, prandaj rekomandohet konsultimi me veterinerin. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Shumë pronarë të maceve e vendosin kutinë në banjë ose në dhomën e larjes së rrobave, pasi u duket një zgjidhje praktike."
+      },
+      {
+        "type": "paragraph",
+        "text": "Dyshemeja pastrohet lehtë dhe kutia nuk bie në sy."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, vendosja e saj pranë lavatriçes ose tharëses mund t’i shkaktojë stres maces dhe ta bëjë atë të kryejë nevojat në vende të tjera."
+      },
+      {
+        "type": "paragraph",
+        "text": "Foto ilustruese"
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/foto-ilustruese.png?id=68802938&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Zhurma dhe dridhjet"
+      },
+      {
+        "type": "paragraph",
+        "text": "Lavatriçet dhe tharëset mund të jenë mjaft të zhurmshme, sidomos gjatë centrifugimit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nëse pajisja ndizet ndërkohë që macja është duke kryer nevojat, zhurma dhe dridhjet e papritura mund ta frikësojnë. Si pasojë, macja mund ta lidhë kutinë e rërës me një përvojë të pakëndshme dhe të fillojë ta shmangë atë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Lagështia dhe aromat e forta"
+      },
+      {
+        "type": "paragraph",
+        "text": "Në banjë dhe në dhomën e larjes së rrobave zakonisht ka më shumë lagështi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nëse këto hapësira nuk ajrosen rregullisht, rëra mund të mos qëndrojë e thatë, ndërsa aromat e pakëndshme mund të zgjasin më shumë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Macet mund të shqetësohen edhe nga aromat e detergjentëve, zbutësve dhe produkteve të pastrimit, të cilat duhet të mbahen larg tyre për të shmangur rrezikun e irritimit ose helmimit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Dyert e mbyllura dhe hapësira e ngushtë"
+      },
+      {
+        "type": "paragraph",
+        "text": "Dyert e banjës shpesh mbyllen gjatë dushit ose për të zvogëluar zhurmën e lavatriçes. Megjithatë, macja duhet të ketë qasje të lirë në kutinë e saj në çdo kohë të ditës dhe të natës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Problem mund të jetë edhe vendosja e kutisë në një hapësirë të ngushtë mes lavatriçes dhe murit, ku macja mund të ndihet e pasigurt dhe pa mundësi për t'u larguar shpejt nëse trembet."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ku është vendi më i përshtatshëm për kutinë e rërës?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Banja mund të jetë një zgjedhje e mirë nëse është e qetë, ajroset mirë dhe macja ka gjithmonë qasje në të."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nëse nuk keni hapësirë tjetër, vendoseni kutinë sa më larg lavatriçes dhe tharëses. Një kënd i qetë i korridorit ose një pjesë pak e frekuentuar e një dhome tjetër mund të jetë gjithashtu zgjidhje e përshtatshme."
+      },
+      {
+        "type": "paragraph",
+        "text": "Është e rëndësishme që kutia të mos vendoset pranë enëve të ushqimit dhe ujit të maces."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nëse macja papritur fillon t'i kryejë nevojat jashtë kutisë, mos supozoni menjëherë se problemi lidhet me vendndodhjen e saj."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kjo sjellje mund të jetë edhe shenjë e problemeve shëndetësore, prandaj rekomandohet konsultimi me veterinerin. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Lajme",
+    "imazhi": "https://telegrafi.com/media-library/foto-ilustruese.png?id=68802941&width=980",
+    "koha": "30/11/2026 20:47",
+    "published_at": "2026-11-30T20:47:53.901562+01:00",
+    "source_published_at": "2026-11-30T19:37:40Z",
+    "link_origjinal": "https://telegrafi.com/praktike-per-pronaret-e-pakendshme-per-macet-ku-nuk-eshte-mire-te-mbash-nje-tualet-per-macet/",
+    "slug": "praktike-per-pronaret-e-pakendshme-per-macet-ku-nuk-eshte-mire-te-mbash-nje-tualet-per-macet",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/praktike-per-pronaret-e-pakendshme-per-macet-ku-nuk-eshte-mire-te-mbash-nje-tualet-per-macet/",
+        "titulli": "Praktike për pronarët, e pakëndshme për macet - ku nuk është mirë të mbash një tualet për macet"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Shqiptarët në Split të Kroacisë festuan Ditën e Flamurit",
+    "permbajtja": "Komuniteti shqiptar në Split shënoi 28 Nëntorin me një mbrëmje solemne që mblodhi shqiptarë të zonës, përfaqësues të Qytetit të Splitit dhe të Qarkut Split-Dalmaci, si dhe përfaqësues të pakicave të tjera kombëtare.\nFestën e organizuan së bashku Bashkësia e Shqiptarëve të Qarkut Split-Dalmaci, Këshilli i Pakicës Kombëtare Shqiptare i Qarkut Split-Dalmaci dhe Këshilli i Pakicës Kombëtare Shqiptare i Qytetit të Splitit.\nNë njoftimin e tyre, organizatorët e cilësuan pjesëmarrjen e gjerë si shprehje të lidhjes së shqiptarëve në Kroaci me rrënjët dhe traditat e tyre. Ata falënderuan të pranishmit dhe vlerësuan praninë e përfaqësuesve vendorë dhe të komuniteteve të tjera si shenjë respekti për festën kombëtare të shqiptarëve.",
+    "content_blocks": [],
+    "kategoria": "Lajme",
+    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/11/alb-3.png",
+    "koha": "30/11/2026 20:47",
+    "published_at": "2026-11-30T20:47:59.040745+01:00",
+    "source_published_at": "2026-11-30T19:44:42Z",
+    "link_origjinal": "https://indeksonline.net/shqiptaret-ne-split-te-kroacise-festuan-diten-e-flamurit/",
+    "slug": "shqiptaret-ne-split-te-kroacise-festuan-diten-e-flamurit",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://indeksonline.net/shqiptaret-ne-split-te-kroacise-festuan-diten-e-flamurit/",
+        "titulli": "Shqiptarët në Split të Kroacisë festuan Ditën e Flamurit"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "‘‘Trupi pritet të kthehet nesër’’, vdekja tragjike e Yllka Shatrit në Bullgari, reagimet nga familjarët, krerët e shtetit e trajneri",
+    "permbajtja": "Një ngjarje e rëndë ka ndodhur sot në Bullgari, ku si pasojë e një aksidenti tragjik ka vdekur në moshën 25-vjeçare, hendbollistja e Kombëtares së Kosovës, Yllka Shatri. Vdekja e kësaj të fundit ka tronditur tërë vendin, rast për të cilin pati shumë reagime.\nYllka Shatri, siç bën të ditur vetë Federata e Hendbollit të Kosovës, ka qenë pjesë e Kombëtares së Kosovës dhe një prej hendbollisteve të dalluara të gjeneratës së saj.\nFHK thekson se Shatri shquhej për përkushtimin, angazhimin dhe shpirtin luftarak, duke dhënë kontribut të çmuar në hendbollin kosovar.\nPër vdekjen e Shatrit, pati reagime të shumta, mes tyre edhe trajneri kosovar i hendbollit, Faruk Shala.\nShala ka shprehur një dhimbje të madhe me vdekjen e hendbollistes me të cilën ka punuar një kohë të gjatë.\n“O Yllka, kampionia e trajnerit… Dje më bëre krenar më shumë se kurrë, ndërsa sot ma theve zemrën copë-copë. Do të të kujtoj gjithmonë kështu, me buzëqeshjen tënde të bukur, me forcën dhe shpirtin luftarak që kishe. Për mua do të mbetesh gjithmonë kampione. Pusho në paqe, Yllka!”, shkroi trajneri Shala.\nTrajneri Shala, është prononcuar edhe për media, ku në një lidhje direkte për T7, në emisionin Kosova Live, ka zbuluar momentin prekës kur iu desh t’i njoftonte familjarët për lajmin e kobshëm të vdekjes së hershme të hendbollistes istogase.\nShala, për “Express” ka dhënë edhe detaje ku dhe si ka ndodhur aksidenti.\n“Aksidenti ka ndodhur në Lovech të Bullgarisë. Një pjesë e Kombëtares ka qenë duke udhëtuar me dy automjete, grupi ka qenë i vogël. Pjesa tjetër e vajzave janë kthy me aeroplanë në klubet e tyre në Evropë”, shpjegoi trajneri istogas.\nShala për T7, duke folur nga vendi i ngjarjes, ka thënë se atje ka ‘’shumë borë’’.\n“Siç po shihet, këtu ka shumë borë dhe duket se ka rrëshqitur vetura, me veturën që ka goditur anësoret mbrojtëse. Të tjerët që ishin në veturë kanë shpëtuar dhe fatkeqësisht Yllka Shatri ka ndërruar jetë”, tha ai në “Frontal\nPër rastin e rëndë kanë folur edhe familjarët e hendbollistës. Më saktë, ka qenë xhaxhai i saj, Fikret Shatri, i cili si i ftuar në lidhje direkte në emisionin “Frontal” në T7, ka bërë me dije se si i ishte kumtuar lajmi tragjik.\n“Po e prisnim me u kthy në shtëpi rreth orës 9, pasi pritej të nisej nga Prishtina në orën shtatë të mëngjesit, por që atëherë më lajmëroi Oltioni, dhe më njoftoi për aksidentin dhe vdekjen saj”, tha Shatri në “Frontal”.\nPër këtë rast tragjik ka reaguar edhe Federata Bullgare e Hendbollit. Këta të fundit kanë shprehur ngushëllime për familjen, bashkëlojtaret dhe gjithë komunitetin e hendbollit në Kosovë.\n“Me dhimbje të thellë dhe pikëllim të madh mësuam për humbjen tragjike të Yllka Shatrit, hendbollistes së Përfaqësueses së Kosovës, e cila ndërroi jetë vetëm në moshën 25-vjeçare”, thuhet në reagimin e federatës bullgare.\nEdhe kryeministri i Kosovës, Albin Kurti ka reaguar për vdekjen tragjike të hendbollistes, duke i shprehur ngushëllime familjes Shatri për humbjen e më të dashurës së tyre.\n‘’Tronditës dhe pikëllues lajmi për ndarjen tragjike nga jeta të hendbollistes sonë, Yllka Shatri, vajzës së talentuar, e cila me përkushtim dhe krenari përfaqësoi shtetin tonë. Në emrin tim dhe të Qeverisë së Republikës së Kosovës shpreh ngushëllimet më të sinqerta për familjen, bashkëlojtaret, miqtë, klubin e përfaqësuesen, si dhe gjithë komunitetin sportiv në vend’’, ka shkruar Kurti.\nNgushëllime familjes Shatri për humbjen e përfaqësueses kosovare i ka shprehur edhe ish-kryetari i Aleancës, Ramush Haradinaj përmes një postimi në rrjetet sociale.\n‘’Lajm i hidhur ndarja nga jeta e hendbollistes së Kosovës, Yllka Shatri. Në këto momente të rënda, familjes Shatri, miqve dhe gjithë komunitetit të hendbollit u shpreh ngushëllimet më të sinqerta. I përjetshëm qoftë kujtimi për të!’’, ka shkruar Haradinaj.\nEdhe i pari i Prishtinës, Përparim Rama ka shprehur ngushëllime familjes së hendbollistes të ndjerë, Yllka Shatri.\n‘’Më pikëlloi thellë lajmi për ndarjen nga jeta të sportistes Yllka Shatrit. Teksa e shihnim në fushë, me fanellën e Kosovës, mendja të shkon te familja e saj, te krenaria me të cilën e ka përcjellë në çdo ndeshje dhe te dhimbja që po përjeton sot. Familjes Shatri i shpreh ngushëllimet e mia nga zemra’’, ka shkruar Rama.\nReagim pati edhe nga tifozët e Kosovës, Dardanët, të cilët kanë shprehur ngushëllime për humbjen e hershme të përfaqësueses kosovare.\n‘’ Sporti kosovar humbi një nga vajzat e tij, Yllka Shatrin, hendbollisten e Kombëtares së Kosovës, e cila u nda tragjikisht nga jeta në moshën 25-vjeçare’’, thuhet mes tjerash në reagimin e Dardanëve.\nNdryshe, trajneri Shala në emisionin “Frontal” në T7, ka bërë me dije se trupi i pajetë i së ndjerës do të kthehet nesër në Kosovë.\n“Trupi i saj pritet të kthehet nesër, të tjerët që ishin në veturë kanë lëndime të lehta”, ka thënë ai për “Frontal”./GazetaExpress/",
+    "content_blocks": [],
+    "kategoria": "Sport",
+    "imazhi": "https://www.gazetaexpress.com/wp-content/uploads/2026/11/share_Screenshot_2026_11_30_105625_f59bf93ec5-1.webp",
+    "koha": "30/11/2026 20:48",
+    "published_at": "2026-11-30T20:48:05.968562+01:00",
+    "source_published_at": "2026-11-30T19:34:22Z",
+    "link_origjinal": "https://www.gazetaexpress.com/trupi-pritet-te-kthehet-neser-vdekja-tragjike-e-yllka-shatrit-ne-bullgari-reagimet-nga-familjaret-kreret-e-shtetit-e-trajneri/",
+    "slug": "trupi-pritet-te-kthehet-neser-vdekja-tragjike-e-yllka-shatrit-ne-bullgari-reagimet-nga-familjaret-kreret-e-shtetit-e-trajneri",
+    "eshte_balline": false,
+    "burime": [
+      {
+        "url": "https://www.gazetaexpress.com/trupi-pritet-te-kthehet-neser-vdekja-tragjike-e-yllka-shatrit-ne-bullgari-reagimet-nga-familjaret-kreret-e-shtetit-e-trajneri/",
+        "titulli": "‘‘Trupi pritet të kthehet nesër’’, vdekja tragjike e Yllka Shatrit në Bullgari, reagimet nga familjarët, krerët e shtetit e trajneri"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [],
+    "featured_rank": 5,
+    "selection_reasons": [
+      "Freskia: 39.61/40",
+      "Tema: Sport",
+      "Larmi burimesh dhe temash"
+    ]
+  },
+  {
+    "titulli": "Teatri dhe biblioteka e Tetovës shtyhen për në 2028-tën, paralajmërohen fonde të reja",
+    "permbajtja": "Teatri dhe biblioteka e Tetovës do të përfundojnë në vitin 2028, zotohet ministri i Kulturës, Sedat Sulejmani. Sipas tij, në buxhetin e vitit 2027 do të ndahen 200 milionë denarë, ndërsa më pas edhe mjete të tjera, duke bërë që shuma të arrijë në rreth 5 milionë euro, ndërsa në bazë të marrëveshjes së deritanishme ky objekt duhej të përfundonte në fund të vitit 2026.\n“Sot japim lajmin që kemi siguruar për vitin 2027, 200 milionë denarë për gjashtëmujorin e parë të 2027-ës, ndërsa për gjashtëmujorin e dytë do të sigurohen edhe 100 milionë denarë shtesë; pra, për 2027-ën do të ketë rreth pesë milionë euro për teatrin dhe bibliotekën e Tetovës. Shpresojmë, pra, që deri në fund të vitit 2028 do të përfundojë komplet punimi në këtë objekt”, deklaroi Sadat Sulejmani – ministër i Kulturës.\nNë pyetjen se si po punohet me hapësirat aktuale dhe me mungesë të leximores, drejtori i Bibliotekës së thotë se kanë siguruar hapësira të reja, ndërsa pranon se nuk ka leximore, por shpreson që objekti i ri të përfundohet sa më parë.\n“Nuk është pengesë pasi që ne kemi siguruar edhe diku 120 metra katrorë shtesë prej asaj që e kemi në disponim dhe besojmë, jemi shumë optimistë në kontakt me Ministrinë e Kulturës dhe ministrin, janë optimistë se në vitin që vjen do të ketë intensifikim në aspekt të punimeve dhe shpresojmë në një kohë shumë të afërt që kjo ëndërr e kamotshme të finalizohet dhe të përmbyllet dhe ne të dalim në objektin e ri”, u shpreh Binas Pajaziti – drejtor i Biblotekës./TV21/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Teatri dhe biblioteka e Tetovës do të përfundojnë në vitin 2028, zotohet ministri i Kulturës, Sedat Sulejmani. Sipas tij, në buxhetin e vitit 2027 do të ndahen 200 milionë denarë, ndërsa më pas edhe mjete të tjera, duke bërë që shuma të arrijë në rreth 5 milionë euro, ndërsa në bazë të marrëveshjes së deritanishme ky objekt duhej të përfundonte në fund të vitit 2026."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Sot japim lajmin që kemi siguruar për vitin 2027, 200 milionë denarë për gjashtëmujorin e parë të 2027-ës, ndërsa për gjashtëmujorin e dytë do të sigurohen edhe 100 milionë denarë shtesë; pra, për 2027-ën do të ketë rreth pesë milionë euro për teatrin dhe bibliotekën e Tetovës. Shpresojmë, pra, që deri në fund të vitit 2028 do të përfundojë komplet punimi në këtë objekt”, deklaroi Sadat Sulejmani – ministër i Kulturës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në pyetjen se si po punohet me hapësirat aktuale dhe me mungesë të leximores, drejtori i Bibliotekës së thotë se kanë siguruar hapësira të reja, ndërsa pranon se nuk ka leximore, por shpreson që objekti i ri të përfundohet sa më parë."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Nuk është pengesë pasi që ne kemi siguruar edhe diku 120 metra katrorë shtesë prej asaj që e kemi në disponim dhe besojmë, jemi shumë optimistë në kontakt me Ministrinë e Kulturës dhe ministrin, janë optimistë se në vitin që vjen do të ketë intensifikim në aspekt të punimeve dhe shpresojmë në një kohë shumë të afërt që kjo ëndërr e kamotshme të finalizohet dhe të përmbyllet dhe ne të dalim në objektin e ri”, u shpreh Binas Pajaziti – drejtor i Biblotekës./TV21/"
+      }
+    ],
+    "kategoria": "Lajme",
+    "imazhi": "https://telegrafi.com/media-library/image.png?id=68804040&width=980",
+    "koha": "30/11/2026 20:48",
+    "published_at": "2026-11-30T20:48:09.790292+01:00",
+    "source_published_at": "2026-11-30T19:33:18Z",
+    "link_origjinal": "https://telegrafi.com/teatri-dhe-biblioteka-e-tetoves-shtyhen-per-ne-2028-ten-paralajmerohen-fonde-te-reja/",
+    "slug": "teatri-dhe-biblioteka-e-tetoves-shtyhen-per-ne-2028-ten-paralajmerohen-fonde-te-reja",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/teatri-dhe-biblioteka-e-tetoves-shtyhen-per-ne-2028-ten-paralajmerohen-fonde-te-reja/",
+        "titulli": "Teatri dhe biblioteka e Tetovës shtyhen për në 2028-tën, paralajmërohen fonde të reja"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Dortmundi “godet” Arsenalin me një postim, Haaland nuk rri pa reaguar",
+    "permbajtja": "Topi me dorë i sulmuesit të Arsenalit, Viktor Gyökeres, vazhdon të ngjallë reagime, tani edhe mes dy ekipeve që u dëmtuan prej tij.\nBorussia Dortmund publikoi një postim në intstagram me momentin kur Gyökeres preku topin me dorë kundër tyre, ndërsa Erling Haaland, ish-sulmuesi i klubit gjerman, reagoi nën të. Në postim u shfaq mesazhi “We feel you, Erling” (“Të kuptojmë, Erling”).\nDortmundi barazoi 1-1 në Champions League me Arsenalin, dhe kishte kërkuar penallti për një top me dorë të Gyökeres pas një këndi.\nTrajneri Niko Kovac tha se VAR duhej ta kishte kontrolluar rastin. Ish-shefi i gjyqtarëve anglezë Keith Hackett vlerësoi se duhej dhënë penallti.\nPak ditë më vonë, historia u përsërit në Premier League. Manchester City u mohua një penallti në minutat shtesë të barazimit 2-2 në udhëtim te Arsenali, kur koka e Josko Gvardiolit goditi krahët e Gyökeres. Gjyqtari John Brooks nuk dha penallti dhe VAR e mbështeti vendimin.\nHaaland kishte postuar dy pamje të rasteve në Instagram Story. Nën postimin e Gvardiolit, ai shkroi me ironi se herën tjetër duhet ta godasë topin në portë, jo në duart e kundërshtarit. Në Snapchat shkroi se parapëlqen të mos flasë. City njoftoi se do t’ia dërgojë shqetësimet Pro Ref, organit që mbikëqyr gjyqtarët./IndeksOnline/",
+    "content_blocks": [],
+    "kategoria": "Sport",
+    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/11/r1753126_1296x729_16-9.jpg",
+    "koha": "30/11/2026 20:48",
+    "published_at": "2026-11-30T20:48:14.625205+01:00",
+    "source_published_at": "2026-11-30T19:44:11Z",
+    "link_origjinal": "https://indeksonline.net/dortmundi-godet-arsenalin-me-nje-postim-haaland-nuk-rri-pa-reaguar/",
+    "slug": "dortmundi-godet-arsenalin-me-nje-postim-haaland-nuk-rri-pa-reaguar",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://indeksonline.net/dortmundi-godet-arsenalin-me-nje-postim-haaland-nuk-rri-pa-reaguar/",
+        "titulli": "Dortmundi “godet” Arsenalin me një postim, Haaland nuk rri pa reaguar"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
     "titulli": "Kolo Muani gjobitet nga Juventusi dhe rrezikon të pezullohet deri në vitin 2027 në Serie A",
     "permbajtja": "Raportimet e së hënës në mbrëmje bëjnë të ditur se Juventusi ka vendosur ta gjobisë Randal Kolo Muanin pas kartonit të kuq që mori vetëm pesë minuta pas fillimit të ndeshjes, në humbjen e kushtueshme 3-0 ndaj Comos të shtunën.\nPër më tepër, sulmuesi rrezikon të pezullohet deri në vitin e ri.\nSipas raportimeve të disa mediave, përfshirë “TMW”, Juventusi do ta gjobisë Kolo Muanin për kartonin e kuq që mori gjatë humbjes 3-0 në udhëtim ndaj Comos.\nFrancezi e goditi Alex Vallen e Comos me pjesën e pasme të krahut, pas një përplasjeje të lehtë mes tyre, dhe u ndëshkua menjëherë me karton të kuq direkt. Gjithçka ndodhi vetëm pesë minuta pas fillimit të një ndeshjeje që përfundoi me humbjen 3-0 të Juventusit.\nKy rezultat e ka lënë Juventusin tetë pikë larg pozitës së katërt dhe 14 pikë prapa liderit të kampionatit, pas 13 ndeshjeve të zhvilluara.\nKolo Muani rrezikon gjithashtu të dënohet me tri ndeshje pezullim në Serie A për sjellje të dhunshme. Nëse i shqiptohet ky dënim, ai do t’i humbasë të gjitha ndeshjet e mbetura të Juventusit në kampionat gjatë këtij viti kalendarik: kundër Udineses të dielën, Monzas më 14 dhjetor dhe Romës më 19 dhjetor.\nNë rast se dënohet me tri ndeshje pezullim, Kolo Muani pritet të rikthehet në dispozicion të Juventusit më 3 janar, në ndeshjen kundër Bolognas, pas përfundimit të pushimit dimëror./GazetaExpress/",
     "content_blocks": [],
@@ -18,13 +233,7 @@
       }
     ],
     "source_count": 1,
-    "komunat": [],
-    "featured_rank": 5,
-    "selection_reasons": [
-      "Freskia: 39.74/40",
-      "Tema: Sport",
-      "Larmi burimesh dhe temash"
-    ]
+    "komunat": []
   },
   {
     "titulli": "Ndryshon ligji i agroturizmit, përfitojnë edhe bizneset që nuk ofrojnë shërbimin e akomodimit me fjetje",
@@ -313,7 +522,7 @@
     "komunat": [],
     "featured_rank": 2,
     "selection_reasons": [
-      "Freskia: 39.26/40",
+      "Freskia: 38.85/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shërbime publike: +18",
       "Tema: Shërbime publike",
@@ -595,7 +804,7 @@
     "komunat": [],
     "featured_rank": 4,
     "selection_reasons": [
-      "Freskia: 38.67/40",
+      "Freskia: 38.25/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Vendime publike: +10",
       "Tema: Vendime publike",
@@ -1073,7 +1282,7 @@
     },
     "featured_rank": 1,
     "selection_reasons": [
-      "Freskia: 37.54/40",
+      "Freskia: 37.13/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Arsim: +14",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -3904,7 +4113,7 @@
     "komunat": [],
     "featured_rank": 3,
     "selection_reasons": [
-      "Freskia: 31.85/40",
+      "Freskia: 31.44/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Siguri dhe emergjenca: +16",
       "Tema: Siguri dhe emergjenca",
@@ -253241,100 +253450,6 @@
       {
         "url": "https://telegrafi.com/me-11-nentor-vazhdon-gjykimi-per-sulmin-ne-iber-lepenc-caktohet-kryetari-i-ri-i-trupit-gjykues/",
         "titulli": "​Më 11 nëntor vazhdon gjykimi për sulmin në Ibër-Lepenc, caktohet kryetari i ri i trupit gjykues"
-      }
-    ],
-    "source_count": 1
-  },
-  {
-    "titulli": "Fiat planifikon rikthimin e Puntos",
-    "permbajtja": "Fiat po planifikon rikthimin e modelit të njohur Punto, me synimin për të rimarrë një pjesë të tregut ku aktualisht dominon Renault Clio.\nDrejtori ekzekutiv i Fiatit, Arnaud Belloni, ka deklaruar se marka duhet ta ketë sërish në ofertën e saj një model të tillë, duke theksuar se ndërprerja e prodhimit të Punto-s i krijoi Renault-it mundësinë për ta forcuar pozitën e Clio-s.\nSipas tij, largimi nga tregu i modeleve Fiat Punto dhe Ford Fiesta, si dhe mungesa e një gjenerate të re të Volkswagen Polo-s, i dhanë Renault Clio-s hapësirë të madhe për të dominuar segmentin, duke arritur sukses të konsiderueshëm në shitje.\nFiat dëshiron ta rikthejë Punto-n me motorë tradicionalë me djegie të brendshme dhe versione hibride, në vend që modeli të jetë vetëm elektrik.\nPër këtë qëllim, kompania mund të përdorë platformën CMP/eCMP të grupit Stellantis, e cila tashmë shfrytëzohet nga disa modele kompakte dhe SUV të markave të këtij grupi. Kjo do t'i mundësonte Fiatit zhvillimin e një modeli të ri pa pasur nevojë për investime të mëdha.\nPunto i parë u prezantua në vitin 1993 si pasardhës i modelit Uno. Gjenerata e dytë doli në vitin 1999, ndërsa në vitin 2005 u prezantua Grande Punto. Ky i fundit, me disa përditësime, qëndroi në treg deri në vitin 2018.\nBelloni ka bërë të ditur se rikthimi nuk do të ndodhë menjëherë, por modeli i ri Fiat Punto pritet të prezantohet brenda dy deri në tri vjetësh.",
-    "kategoria": "Ekonomi",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68610504&width=980",
-    "koha": "06/11/2026 17:17",
-    "link_origjinal": "https://telegrafi.com/fiat-planifikon-rikthimin-e-puntos/",
-    "slug": "fiat-planifikon-rikthimin-e-puntos",
-    "eshte_balline": true,
-    "komunat": [],
-    "burime": [
-      {
-        "url": "https://telegrafi.com/fiat-planifikon-rikthimin-e-puntos/",
-        "titulli": "Fiat planifikon rikthimin e Puntos"
-      }
-    ],
-    "source_count": 1
-  },
-  {
-    "titulli": "\"I dyshuari përfitoi mbi 400 mijë euro, kërkoi prona me vlerë 1 milion euro\", Prokuroria me aktakuzë për fajde ndaj një personi në Prizren",
-    "permbajtja": "Prokuroria Themelore në Prizren, Departamenti i Krimeve të Rënda, ka ngritur aktakuzë ndaj të pandehurit E.K., për shkak të veprave penale “Fajdeja“, dhe “Detyrimi“.\nSipas një njoftimi për media bëhet e ditur se, E.K., së bashku me të pandehurin A.K., akuzohet për veprën penale “Fajdeja“, të kryer në bashkëkryerje, nga neni 331, paragrafi 3, lidhur me paragrafin 1 dhe nenin 31 të Kodit Penal të Republikës së Kosovës (KPRK).\n\"Sipas aktakuzës, nga viti 2021 dhe në vazhdimësi, i pandehuri E.K., duke shfrytëzuar gjendjen e rëndë financiare të viktimës B.Ç., i ka dhënë këtij të fundit shuma të ndryshme parash, duke kontraktuar përfitime dukshëm jo proporcionale. Si rezultat i kësaj skeme fajdeje, vetëm në emër të kamatave nga viktima B.Ç., i njëjti merr mbi 400,000 (katërqind mijë) euro\", thuhet në njoftim.\nTutje thuhet se i pandehuri E.K., me qëllim të përfitimit të dobisë pasurore, përmes kanosjeve serioze dhe presionit, e ka detyruar viktimën B.Ç., që të paguajë kamatat dhe të mos e denoncojë rastin në polici, duke e kanosur me vrasjen e tij dhe të anëtarëve të familjes. Me këto veprime, viktimës i ka shkaktuar dëm pasuror, frikë, ankth dhe pasiguri për jetën e tij dhe të familjarëve.\n\"Në pamundësi për të përballuar dhe shlyer borxhin, në këtë marrëdhënie hyn edhe viktima e dytë B.B., i cili merr para nga të pandehurit për ta ndihmuar viktimën e parë në shlyerjen e borxhit. Të pandehurit E.K., dhe A.K., për shkak të grumbullimit të kamatave, nga viktima kërkojnë shumën prej 550,000 (pesëqind e pesëdhjetë mijë) euro. Në vijim të këtyre veprimeve, gjatë bisedës me viktimën, i pandehuri i kërkon këtij të fundit shumën prej 450,000 (katërqind e pesëdhjetë mijë) euro, duke i kërkuar që, në emër të kamatave, t’ia kalojë në pronësi lokalet afariste dhe shtëpinë, me vlerë rreth 1 (një) milion euro. Ashtu që, më datë 11.03.2026, së bashku me viktimën dhe nënën e tij, të shkojnë fillimisht në zyrën e përmbaruesit privat, për të vazhduar më pas me procedurat noteriale për kalimin e pronës, mirëpo, si rezultat i zbatimit të masave të veçanta hetimore, ndërhyn policia dhe i arreston të pandehurit\".\nLidhur me të njëjtin rast, Prokuroria ka zgjeruar hetimet edhe në drejtim të veprës penale “Pastrimi i parave”, ka ngrirë disa patundshmëri, si dhe ka propozuar konfiskimin e parave të gatshme, dy (2) automjeteve, akteve të ndryshme noteriale dhe provave të tjera materiale, të cilat ndërlidhen me veprat penale të lartcekura.\nProkurori i çështjes, me rastin e ngritjes së aktakuzës, i ka propozuar gjykatës që, pas mbajtjes së shqyrtimit gjyqësor dhe administrimit e vlerësimit të provave, të pandehurit e lartcekur të shpallen fajtorë dhe të dënohen sipas ligjit.",
-    "kategoria": "Lajme",
-    "imazhi": "https://telegrafi.com/media-library/foto-ilustrim.jpg?id=68613493&width=980",
-    "koha": "06/11/2026 17:17",
-    "link_origjinal": "https://telegrafi.com/i-dyshuari-perfitoi-mbi-400-mije-euro-kamata-kerkoi-prona-me-vlere-1-milion-euro-prokuroria-me-aktakuze-per-fajde-ndaj-nje-personi-ne-prizren/",
-    "slug": "i-dyshuari-perfitoi-mbi-400-mije-euro-kerkoi-prona-me-vlere-1-milion-euro-prokuroria-me-aktakuze-per-fajde-ndaj-nje-personi-ne-prizren",
-    "eshte_balline": true,
-    "komunat": [
-      "Prizren"
-    ],
-    "burime": [
-      {
-        "url": "https://telegrafi.com/i-dyshuari-perfitoi-mbi-400-mije-euro-kamata-kerkoi-prona-me-vlere-1-milion-euro-prokuroria-me-aktakuze-per-fajde-ndaj-nje-personi-ne-prizren/",
-        "titulli": "\"I dyshuari përfitoi mbi 400 mijë euro, kërkoi prona me vlerë 1 milion euro\", Prokuroria me aktakuzë për fajde ndaj një personi në Prizren"
-      }
-    ],
-    "source_count": 1
-  },
-  {
-    "titulli": "Tuchel shpall listën e Anglisë për Ligën e Kombeve, i bën thirrjen e parë një lojtari 'të pabesueshëm' dhe përjashton dy yje",
-    "permbajtja": "Përzgjedhësi Thomas Tuchel ka emëruar skuadrën e tij për ndeshjet e ardhshme të Ligës së Kombeve të Anglisë, duke u dhënë dy talenteve thirrjen e tyre të parë.\nPërpara ndeshjeve të tyre të fundit në Ligën e Kombeve kundër Kroacisë dhe Spanjës në pushimin ndërkombëtar të nëntorit, Tuchel ka zyrtarizuar skuadrën e Anglisë.\nNë prag të pushimit, shumë tifozë të Anglisë shpresonin për disa thirrje të mëdha nga trajneri i Tre Luanëve, dhe duket se ai i ka dëgjuar me dy lojtarë të rëndësishëm të lënë jashtë, ndërsa disa lojtarë të rinj emocionues janë thirrur për herë të parë në ekipin e parë.\nSiç pritej, lojtarë si Jordan Pickford, Declan Rice dhe fituesi i Topit të Artë, Harry Kane, janë përfshirë të gjithë në skuadrën e Ligës së Kombeve për ndeshjet e ardhshme.\nFor the final time in 2026… 🥁Your #ThreeLions squad for November camp! 🦁 🏴\n— England (@England) November 6, 2026\nMegjithatë, ajo që shumë nuk do ta kishin pritur është se ylli i Fulhamit, Josh King, është thirrur nga Tuchel.\n19-vjeçari ishte një nga katër lojtarët që udhëtuan me Anglinë në Kupën e Botës gjatë verës për një kamp përgatitor, me Tuchelin që madje pranoi se ishte afër përfshirjes në skuadrën e parë.\nDhe tani ai më në fund do të ketë shansin e tij pasi ka bërë përshtypje me kombëtaren, pas dy golave dhe një asistimi në nëntë paraqitje në Ligën Premier këtë sezon.\nJobe Bellingham, vëllai i vogël i Jude Bellingham, është thirrur gjithashtu për herë të parë në skuadrën kombëtare të Anglisë, pasi bëri përshtypje për Borussia Dortmund këtë sezon.\nYlli i Dortmundit zëvendëson Kobbie Mainnon, i cili është lënë jashtë për shkak të mungesës së minutave dhe formës së fundit të Manchester United.\nNdërkohë, si Cole Palmer ashtu edhe Phil Foden mbeten jashtë skuadrës së Anglisë nga Tuchel.\nSkuadra e plotë e Anglisë për Ligën e Kombeve\nPortierë: Jordan Pickford, Jason Steele, James Trafford;\nMbrojtës: Trent Alexander-Arnold, Djed Spence, Ben White, Ezri Konsa, Jarell Quansah, Jarrad Branthwaite, Marc Guehi, Lewis Hall;\nMesfushorë: Elliot Anderson, Jude Bellingham, Myles Lewis-Skelly, James Garner, Declan Rice, Josh King, Jobe Bellingham, Morgan Gibbs-White;\nSulmues: Rio Ngumoha, Dominic Calvert-Lewin, Harry Kane, Eberechi Eze, Anthony Gordon, Morgan Rogers;",
-    "kategoria": "Sport",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68613468&width=980",
-    "koha": "06/11/2026 17:01",
-    "link_origjinal": "https://telegrafi.com/tuchel-shpall-listen-e-anglise-per-ligen-e-kombeve-i-ben-thirrjen-e-pare-nje-lojtari-te-pabesueshem-dhe-perjashton-dy-yje/",
-    "slug": "tuchel-shpall-listen-e-anglise-per-ligen-e-kombeve-i-ben-thirrjen-e-pare-nje-lojtari-te-pabesueshem-dhe-perjashton-dy-yje",
-    "eshte_balline": true,
-    "komunat": [],
-    "burime": [
-      {
-        "url": "https://telegrafi.com/tuchel-shpall-listen-e-anglise-per-ligen-e-kombeve-i-ben-thirrjen-e-pare-nje-lojtari-te-pabesueshem-dhe-perjashton-dy-yje/",
-        "titulli": "Tuchel shpall listën e Anglisë për Ligën e Kombeve, i bën thirrjen e parë një lojtari 'të pabesueshëm' dhe përjashton dy yje"
-      }
-    ],
-    "source_count": 1
-  },
-  {
-    "titulli": "Rubio nuk do ta braktis administratën Trump",
-    "permbajtja": "Sekretari amerikan i Shtetit, Marco Rubio, ka hedhur poshtë raportimet se po planifikon të largohet nga administrata e presidentit Donald Trump, duke theksuar se synon të qëndrojë në detyrë deri në përfundim të mandatit aktual presidencial.\nRubio i ka mohuar pretendimet për një largim të mundshëm nga administrata, duke bërë të ditur se vazhdimi i punës në ekipin e 80-vjeçarit ka qenë gjithmonë pjesë e planeve të tij.\n“Ka qenë gjithmonë plani im që të qëndroj deri në fund të mandatit të Trumpit. Më pëlqen puna që po bëj”, deklaroi Rubio, duke hedhur poshtë spekulimet për të ardhmen e tij në administratën amerikane, raporton nyt.\nNdërkohë, ai ka refuzuar të komentojë mundësinë e kandidimit në zgjedhjet presidenciale të vitit 2028, një çështje që ka nxitur diskutime rreth së ardhmes politike të disa figurave brenda Partisë Republikane.\nI pyetur drejtpërdrejt nëse po e shqyrton mundësinë për të garuar për Shtëpinë e Bardhë, Rubio u tregua i prerë dhe tha se nuk dëshiron të diskutojë më për këtë temë.\n“Fjalë për fjalë, nuk do të flas më për vitin 2028”, u përgjigj ai.\nDeklaratat e kryediplomatit amerikan vijnë në një kohë kur vëmendja politike në SHBA po zhvendoset gradualisht edhe drejt garës së ardhshme presidenciale, ndonëse zgjedhjet e vitit 2028 janë ende larg.\nRubio, i cili më parë ka qenë kandidat për nominimin republikan në zgjedhjet presidenciale të vitit 2016, vazhdon të jetë një nga figurat e rëndësishme të administratës Trump.",
-    "kategoria": "Politikë",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68612169&width=980",
-    "koha": "06/11/2026 17:01",
-    "link_origjinal": "https://telegrafi.com/rubio-nuk-do-ta-braktis-administraten-trump/",
-    "slug": "rubio-nuk-do-ta-braktis-administraten-trump",
-    "eshte_balline": true,
-    "komunat": [],
-    "burime": [
-      {
-        "url": "https://telegrafi.com/rubio-nuk-do-ta-braktis-administraten-trump/",
-        "titulli": "Rubio nuk do ta braktis administratën Trump"
-      }
-    ],
-    "source_count": 1
-  },
-  {
-    "titulli": "Rënie e nivelit të ujit në 40 Burimet, Prizreni përballet me reduktime në furnizim",
-    "permbajtja": "Kompania Rajonale e Ujësjellësit (KRU) “Hidroregjioni Jugor” ka njoftuar se ka rënie të ndjeshme të nivelit të ujit në 40 Burimet, një nga burimet kryesore për furnizimin me ujë të pijshëm të qytetit të Prizrenit.\nPër shkak të zvogëlimit të kapaciteteve ujore, kompania ka bërë të ditur se është detyruar të aplikojë reduktime në furnizimin me ujë, me qëllim të menaxhimit të rezervave ekzistuese dhe sigurimit të një shpërndarjeje sa më të qëndrueshme për konsumatorët.\nNë këtë situatë, KRU “Hidroregjioni Jugor” u ka bërë apel qytetarëve që ujin e pijshëm ta shfrytëzojnë në mënyrë racionale dhe të shmangin përdorimin e tij për qëllime joesenciale.\nKompania ka njoftuar se ekipet e saj po e përcjellin vazhdimisht gjendjen e burimeve dhe situatën e furnizimit, ndërsa konsumatorët do të informohen me kohë për çdo ndryshim eventual.\nKRU “Hidroregjioni Jugor” ka kërkuar mirëkuptimin dhe bashkëpunimin e qytetarëve, duke theksuar se situata lidhet drejtpërdrejt me kapacitetet e kufizuara të burimeve ujore.",
-    "kategoria": "Lajme",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68613445&width=980",
-    "koha": "06/11/2026 17:02",
-    "link_origjinal": "https://telegrafi.com/renie-e-nivelit-te-ujit-ne-40-burimet-prizreni-perballet-me-reduktime-ne-furnizim/",
-    "slug": "renie-e-nivelit-te-ujit-ne-40-burimet-prizreni-perballet-me-reduktime-ne-furnizim",
-    "eshte_balline": true,
-    "komunat": [
-      "Prizren"
-    ],
-    "burime": [
-      {
-        "url": "https://telegrafi.com/renie-e-nivelit-te-ujit-ne-40-burimet-prizreni-perballet-me-reduktime-ne-furnizim/",
-        "titulli": "Rënie e nivelit të ujit në 40 Burimet, Prizreni përballet me reduktime në furnizim"
       }
     ],
     "source_count": 1
