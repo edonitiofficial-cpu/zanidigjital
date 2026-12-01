@@ -1,5 +1,191 @@
 [
   {
+    "titulli": "Qeveria kanadeze thotë se ishte cak i një sulmi kibernetik të mundësuar nga inteligjenca artificiale",
+    "permbajtja": "Qeveria e Kanadasë njoftoi të hënën se ka zbuluar aktivitet të paautorizuar në rrjetet e saj kompjuterike, për të cilin dyshohet se është kryer nga sulmues kibernetikë duke përdorur mjete të bazuara në inteligjencën artificiale (AI). Autoritetet paralajmëruan se disa uebfaqe dhe shërbime publike mund të jenë përkohësisht jashtë funksionit.\n“Gjatë javëve të fundit, Qeveria e Kanadasë ka zbuluar aktivitet të paautorizuar në rrjetet e saj, që duket se është rezultat i veprimeve të aktorëve keqdashës të kërcënimeve kibernetike, të cilët përdorin mjete të mundësuara nga inteligjenca artificiale”, thuhet në një deklaratë të Zyrës së Drejtorit Kryesor të Informacionit të Kanadasë.\nQeveria nuk bëri të ditur se kush qëndron pas sulmit, cilat institucione janë prekur apo nëse është vjedhur ndonjë informacion, transmeton Telegrafi.\n“Nëse qeveria konstaton se të dhënat e individëve ose organizatave janë prekur, departamenti përgjegjës do t’i njoftojë ata sa më shpejt të jetë e mundur”, thuhet më tej në deklaratë.\nNjoftimi vjen në një kohë kur edhe kryeministri britanik Andy Burnham zbuloi të hënën se mjete të inteligjencës artificiale ishin përdorur në një sulm që ndërpreu funksionimin e departamentit qeveritar përgjegjës për ndihmat sociale dhe pensionet, duke bërë që disa shërbime të dilnin jashtë funksionit javën e kaluar.\nBurnham paralajmëroi se modelet më të avancuara të inteligjencës artificiale po zhvillohen shumë më shpejt sesa ishte parashikuar. Ai u bëri thirrje vendeve të bashkëpunojnë për t’u përballur me rreziqet e mëdha që sjell kjo teknologji.\nNjë sulm i mbështetur nga inteligjenca artificiale ka shënjestruar së fundmi edhe Komisionin Evropian, duke nxjerrë në pah kërcënimin në rritje ndaj institucioneve publike. Sulmuesit po i përdorin këto teknologji për të identifikuar dhe shfrytëzuar më shpejt dobësitë e sistemeve të sigurisë.\nSulmi ndaj Komisionit Evropian u zbulua fillimisht më 22 tetor. Disa aplikacione u mbyllën përkohësisht, ndërsa shumica e tyre ishin rikthyer në funksion deri më 19 nëntor.\nCERT-EU, institucioni përgjegjës për mbikëqyrjen e sigurisë kibernetike të institucioneve të Bashkimit Evropian, ka paralajmëruar se mjetet e inteligjencës artificiale të disponueshme publikisht mund t’i bëjnë sulmet e automatizuara më të shpeshta, më të shpejta dhe më të suksesshme.\nMegjithatë, deklarata e qeverisë kanadeze nuk e lidhi aktivitetin e zbuluar me sulmet në Britani apo në institucionet evropiane.\nQendra Kanadeze për Sigurinë Kibernetike tha se sulmuesit po përdorin gjithnjë e më shumë mjete të automatizuara dhe të bazuara në inteligjencën artificiale për të koordinuar dhe përsëritur faza të ndryshme të sulmeve ndaj shumë objektivave.\n“Edhe pse shumë nga teknikat dhe dobësitë e shfrytëzuara janë të njohura, inteligjenca artificiale u mundëson sulmuesve t’i identifikojnë dhe t’i përdorin ato më shpejt, duke u lënë organizatave më pak kohë për t’u përgjigjur”, thuhet në deklaratën e qeverisë. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Qeveria e Kanadasë njoftoi të hënën se ka zbuluar aktivitet të paautorizuar në rrjetet e saj kompjuterike, për të cilin dyshohet se është kryer nga sulmues kibernetikë duke përdorur mjete të bazuara në inteligjencën artificiale (AI). Autoritetet paralajmëruan se disa uebfaqe dhe shërbime publike mund të jenë përkohësisht jashtë funksionit."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Gjatë javëve të fundit, Qeveria e Kanadasë ka zbuluar aktivitet të paautorizuar në rrjetet e saj, që duket se është rezultat i veprimeve të aktorëve keqdashës të kërcënimeve kibernetike, të cilët përdorin mjete të mundësuara nga inteligjenca artificiale”, thuhet në një deklaratë të Zyrës së Drejtorit Kryesor të Informacionit të Kanadasë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Qeveria nuk bëri të ditur se kush qëndron pas sulmit, cilat institucione janë prekur apo nëse është vjedhur ndonjë informacion, transmeton Telegrafi."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Nëse qeveria konstaton se të dhënat e individëve ose organizatave janë prekur, departamenti përgjegjës do t’i njoftojë ata sa më shpejt të jetë e mundur”, thuhet më tej në deklaratë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Njoftimi vjen në një kohë kur edhe kryeministri britanik Andy Burnham zbuloi të hënën se mjete të inteligjencës artificiale ishin përdorur në një sulm që ndërpreu funksionimin e departamentit qeveritar përgjegjës për ndihmat sociale dhe pensionet, duke bërë që disa shërbime të dilnin jashtë funksionit javën e kaluar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Burnham paralajmëroi se modelet më të avancuara të inteligjencës artificiale po zhvillohen shumë më shpejt sesa ishte parashikuar. Ai u bëri thirrje vendeve të bashkëpunojnë për t’u përballur me rreziqet e mëdha që sjell kjo teknologji."
+      },
+      {
+        "type": "paragraph",
+        "text": "Një sulm i mbështetur nga inteligjenca artificiale ka shënjestruar së fundmi edhe Komisionin Evropian, duke nxjerrë në pah kërcënimin në rritje ndaj institucioneve publike. Sulmuesit po i përdorin këto teknologji për të identifikuar dhe shfrytëzuar më shpejt dobësitë e sistemeve të sigurisë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sulmi ndaj Komisionit Evropian u zbulua fillimisht më 22 tetor. Disa aplikacione u mbyllën përkohësisht, ndërsa shumica e tyre ishin rikthyer në funksion deri më 19 nëntor."
+      },
+      {
+        "type": "paragraph",
+        "text": "CERT-EU, institucioni përgjegjës për mbikëqyrjen e sigurisë kibernetike të institucioneve të Bashkimit Evropian, ka paralajmëruar se mjetet e inteligjencës artificiale të disponueshme publikisht mund t’i bëjnë sulmet e automatizuara më të shpeshta, më të shpejta dhe më të suksesshme."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, deklarata e qeverisë kanadeze nuk e lidhi aktivitetin e zbuluar me sulmet në Britani apo në institucionet evropiane."
+      },
+      {
+        "type": "paragraph",
+        "text": "Qendra Kanadeze për Sigurinë Kibernetike tha se sulmuesit po përdorin gjithnjë e më shumë mjete të automatizuara dhe të bazuara në inteligjencën artificiale për të koordinuar dhe përsëritur faza të ndryshme të sulmeve ndaj shumë objektivave."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Edhe pse shumë nga teknikat dhe dobësitë e shfrytëzuara janë të njohura, inteligjenca artificiale u mundëson sulmuesve t’i identifikojnë dhe t’i përdorin ato më shpejt, duke u lënë organizatave më pak kohë për t’u përgjigjur”, thuhet në deklaratën e qeverisë. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Teknologji",
+    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68807065&width=980",
+    "koha": "01/12/2026 09:02",
+    "published_at": "2026-12-01T09:02:58.019177+01:00",
+    "source_published_at": "2026-12-01T07:54:58Z",
+    "link_origjinal": "https://telegrafi.com/qeveria-kanadeze-thote-se-ishte-cak-i-nje-sulmi-kibernetik-te-mundesuar-nga-inteligjenca-artificiale/",
+    "slug": "qeveria-kanadeze-thote-se-ishte-cak-i-nje-sulmi-kibernetik-te-mundesuar-nga-inteligjenca-artificiale",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/qeveria-kanadeze-thote-se-ishte-cak-i-nje-sulmi-kibernetik-te-mundesuar-nga-inteligjenca-artificiale/",
+        "titulli": "Qeveria kanadeze thotë se ishte cak i një sulmi kibernetik të mundësuar nga inteligjenca artificiale"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Eddie Hearn me kritika për duelin Kabayel – Hysa: Një nga meçet më të pabarabarta që kam parë ndonjëherë!",
+    "permbajtja": "Promotori i njohur britanik i boksit, Eddie Hearn, ka reaguar me kritika të ashpra ndaj duelit mes Agit Kabayel dhe Nelson Hysës, duke e cilësuar atë si një përballje tejet të pabarabartë për një titull botëror në kategorinë e peshave të rënda.\nHearn nuk i fshehu rezervat e tij për përzgjedhjen e Hysës si kundërshtar të Kabayel, duke vënë në pikëpyetje mundësinë që boksieri shqiptar të luftonte për një titull të tillë, shkruan Indeksonline\n“Çfarë përballjeje e tmerrshme dhe e pabarabartë për një titull botëror në peshat e rënda! Publiku në Gjermani ishte i mrekullueshëm, por nuk u shqetësua aspak për këtë”, u shpreh Hearn.\nAi zbuloi gjithashtu se Tyson Fury e kishte refuzuar më parë Nelson Hysën si kundërshtar për një duel përgatitor në muajin gusht.\n“Pa asnjë mungesë respekti ndaj Hysës, por nuk mund ta besoja që atij po i jepej një mundësi për titullin botëror në peshat e rënda”, deklaroi promotori britanik.\nHearn theksoi moshën 43-vjeçare të Hysës dhe faktin se, sipas tij, boksieri shqiptar nuk kishte mposhtur asnjë kundërshtar të renditur në ranglistat zyrtare.\n“Ishte një nga përballjet më të pabarabarta që kam parë ndonjëherë!”, përfundoi Hearn./Indeksonline/",
+    "content_blocks": [],
+    "kategoria": "Sport",
+    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/12/3333.jpg",
+    "koha": "01/12/2026 09:03",
+    "published_at": "2026-12-01T09:03:02.736576+01:00",
+    "source_published_at": "2026-12-01T08:00:39Z",
+    "link_origjinal": "https://indeksonline.net/eddie-hearn-me-kritika-per-duelin-kabayel-hysa-nje-nga-mecet-me-te-pabarabarta-qe-kam-pare-ndonjehere/",
+    "slug": "eddie-hearn-me-kritika-per-duelin-kabayel-hysa-nje-nga-mecet-me-te-pabarabarta-qe-kam-pare-ndonjehere",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://indeksonline.net/eddie-hearn-me-kritika-per-duelin-kabayel-hysa-nje-nga-mecet-me-te-pabarabarta-qe-kam-pare-ndonjehere/",
+        "titulli": "Eddie Hearn me kritika për duelin Kabayel – Hysa: Një nga meçet më të pabarabarta që kam parë ndonjëherë!"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [],
+    "featured_rank": 5,
+    "selection_reasons": [
+      "Freskia: 39.93/40",
+      "Në ballinën e burimit: +12",
+      "Tema: Sport",
+      "Larmi burimesh dhe temash"
+    ]
+  },
+  {
+    "titulli": "Gjendet pa shenja jete një person në Prishtinë, rasti po hetohet",
+    "permbajtja": "Një grua raportohet së është gjetur pa shenja jete në shtëpinë e saj.\nSipas raportit 24 orësh të Policisë së Kosovës bëhet e ditur se rasti ka ndodhur të hënën rreth orës 14:00, në Prishtinë.\nTutje bëhet e ditur se në vendin e ngjarjes përveç njësive policore ka dalë edhe ekipi mjekësor që e ka konstatuar vdekjen e viktimës.\n“Prishtinë / 30.11.2026 – 14:00. Raportohet se në shtëpinë e saj është gjetur pa shenja jete viktima femër kosovare. Në vendin e ngjarjes përveç njësive policore ka dalë edhe ekipi mjekësor që e ka konstatuar vdekjen e viktimës”, thuhet në raport.\nNdërkaq, siç thuhet në njoftim në konsultim me prokurorin trupi i pajetë është dërguar në IML për obduksion. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Një grua raportohet së është gjetur pa shenja jete në shtëpinë e saj."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas raportit 24 orësh të Policisë së Kosovës bëhet e ditur se rasti ka ndodhur të hënën rreth orës 14:00, në Prishtinë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Tutje bëhet e ditur se në vendin e ngjarjes përveç njësive policore ka dalë edhe ekipi mjekësor që e ka konstatuar vdekjen e viktimës."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Prishtinë / 30.11.2026 – 14:00. Raportohet se në shtëpinë e saj është gjetur pa shenja jete viktima femër kosovare. Në vendin e ngjarjes përveç njësive policore ka dalë edhe ekipi mjekësor që e ka konstatuar vdekjen e viktimës”, thuhet në raport."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndërkaq, siç thuhet në njoftim në konsultim me prokurorin trupi i pajetë është dërguar në IML për obduksion. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Lajme",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68807060&width=980",
+    "koha": "01/12/2026 09:03",
+    "published_at": "2026-12-01T09:03:06.994266+01:00",
+    "source_published_at": "2026-12-01T07:52:42Z",
+    "link_origjinal": "https://telegrafi.com/gjendet-pa-shenja-jete-nje-person-ne-prishtine-rasti-po-hetohet-2678579966/",
+    "slug": "gjendet-pa-shenja-jete-nje-person-ne-prishtine-rasti-po-hetohet-e0e59519",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/gjendet-pa-shenja-jete-nje-person-ne-prishtine-rasti-po-hetohet-2678579966/",
+        "titulli": "Gjendet pa shenja jete një person në Prishtinë, rasti po hetohet"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [
+      "Prishtinë"
+    ]
+  },
+  {
+    "titulli": "Arrestohet një person në Pejë, ngacmoi dhe kanosi disa herë një grua përmes telefonit",
+    "permbajtja": "Një person është arrestuar në Pejë, nën dyshimin për ngacmim dhe kanosje ndaj një gruaje.\nSipas raportit të Policisë, i dyshuari disa herë e kishte ngacmuar dhe kanosur përmes telefonit një grua kosovare.\nPas intervistimit, me vendim të prokurorit, i dyshuari është dërguar në mbajtje.\nRasti është iniciuar si “Ngacmim dhe kanosje”.\n“Pejë / 30.11.2026 – 12:34. Është arrestuar i dyshuari mashkull kosovar për shkak se i njëjti dyshohoet se disa herë e kishte ngacmuar dhe kanosur përmes telefonit ankuesen femer kosovare. I dyshuari pas intervistimit me vendim të prokurorit është dërguar në mbajtje”, thuhet në raportin e Policisë së Kosovës. /Indeksonline/",
+    "content_blocks": [],
+    "kategoria": "Lajme",
+    "imazhi": "https://indeksonline.net/wp-content/uploads/2023/05/telefoni-2.jpg",
+    "koha": "01/12/2026 09:03",
+    "published_at": "2026-12-01T09:03:11.609105+01:00",
+    "source_published_at": "2026-12-01T07:48:05Z",
+    "link_origjinal": "https://indeksonline.net/arrestohet-nje-person-ne-peje-ngacmoi-dhe-kanosi-disa-here-nje-grua-permes-telefonit/",
+    "slug": "arrestohet-nje-person-ne-peje-ngacmoi-dhe-kanosi-disa-here-nje-grua-permes-telefonit",
+    "eshte_balline": false,
+    "burime": [
+      {
+        "url": "https://indeksonline.net/arrestohet-nje-person-ne-peje-ngacmoi-dhe-kanosi-disa-here-nje-grua-permes-telefonit/",
+        "titulli": "Arrestohet një person në Pejë, ngacmoi dhe kanosi disa herë një grua përmes telefonit"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [
+      "Pejë"
+    ]
+  },
+  {
+    "titulli": "Tepricë nafte në tregun botëror, çmimet shënojnë rënie të fortë",
+    "permbajtja": "Çmimi i naftës bruto Brent është zhvendosur drejt nivelit të 92 dollarëve për fuçi këtë të hënë, ndërsa në muajin nëntor pritet të regjistrojë një rënie prej afro 20%. Kjo do të ishte rënia e parë mujore që prej muajit qershor, e nxitur kryesisht nga rritja e furnizimit në tregjet ndërkombëtare.\nRimëkëmbja e furnizimit global po kompenson tensionet e vazhdueshme gjeopolitike në Lindjen e Mesme, duke ushtruar presion mbi çmimet. Analistët parashikojnë se tregu i naftës mund të përballet me tepricë furnizimi edhe gjatë vitit të ardhshëm.\nAgjencia Ndërkombëtare e Energjisë (IEA) vlerëson se mbifurnizimi mund të nisë që në tremujorin aktual, ndërsa furnizimet nga Gjiri Persik po rikthehen në nivelet e para luftës.\nNjë tjetër faktor që po ndikon në rritjen e ofertës janë eksportet ruse të naftës bruto. Sipas të dhënave, eksportet e Rusisë kanë arritur mesatarisht 3.65 milionë fuçi në ditë, niveli më i lartë vjetor që prej nisjes së pushtimit në shkallë të plotë të Ukrainës.\nNdërkohë, zhvillimet gjeopolitike vijojnë të ndikojnë në ecurinë e tregut. Presidenti amerikan Donald Trump ka shtyrë planet për sulme ushtarake në shkallë të gjerë kundër Iranit, pas zgjedhjeve të mesit të mandatit në SHBA. Sipas raportimit, zhvillimet politike në Kongres kanë kufizuar gjithashtu mundësinë për ndërmarrjen e veprimeve të reja ushtarake nga Uashingtoni.\nMegjithatë, tensionet në rajon mbeten të pranishme. Përplasjet mes Arabisë Saudite dhe rebelëve Huthi, të mbështetur nga Teherani, vijojnë, ndërsa kërcënimet ndaj anijeve në Ngushticën e Hormuzit mbeten një faktor pasigurie për transportin e naftës.\nNë këtë situatë, tregu ndërkombëtar po përballet me dy tendenca të kundërta: rritja e furnizimit dhe pritjet për tepricë nafte po ushtrojnë presion për uljen e çmimeve, ndërsa tensionet gjeopolitike vazhdojnë të mbajnë të larta shqetësimet për sigurinë e furnizimit me energji.",
+    "content_blocks": [],
+    "kategoria": "Ekonomi",
+    "imazhi": "https://www.gazetaexpress.com/wp-content/uploads/2026/09/thumbnail_nafta.jpg",
+    "koha": "01/12/2026 09:03",
+    "published_at": "2026-12-01T09:03:16.485044+01:00",
+    "source_published_at": "2026-12-01T07:53:37Z",
+    "link_origjinal": "https://www.gazetaexpress.com/teprice-nafte-ne-tregun-boteror-cmimet-shenojne-renie-te-forte/",
+    "slug": "teprice-nafte-ne-tregun-boteror-cmimet-shenojne-renie-te-forte",
+    "eshte_balline": false,
+    "burime": [
+      {
+        "url": "https://www.gazetaexpress.com/teprice-nafte-ne-tregun-boteror-cmimet-shenojne-renie-te-forte/",
+        "titulli": "Tepricë nafte në tregun botëror, çmimet shënojnë rënie të fortë"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
     "titulli": "Nga 100 eurot për studentët te trenat e fushatës – Sadiku ironizon me videot: “Ta merr mendja se jemi në Japoni”",
     "permbajtja": "Deputeti i Lidhjes Demokratike të Kosovës, Ermal Sadiku, ka kritikuar mënyrën e ndarjes së ndihmës prej 100 eurosh për studentët dhe mënyrën se si Qeveria i promovon investimet.\nNë “Përballje Podcast” në Telegrafi, ai e ilustroi kritikën e parë me shembullin e një veture 200 mijë euro dhe, kur foli për videot e fushatës me trenat, ironizoi se “ta merr mendja se jemi në Japoni”.\nSadiku tha se mbështetja për qytetarët që kanë vështirësi financiare është detyrë e shtetit. Sipas tij, skemat e ndihmës duhet të marrin parasysh gjendjen ekonomike të përfituesve.\nPër ta ilustruar dallimin, ai krahasoi një student që mezi ia del deri në fund të muajit me një student që mund të përballojë një veturë të shtrenjtë.\n“Njëqind euro i jepen një studenti që ka probleme me e kalu muajin, po i jepen edhe një studenti që vozit një veturë 200 mijë euro. Sepse nuk ka kritere”, tha ai, shkruan Telegrafi.\nKur diskutimi kaloi te investimet, Sadiku kritikoi daljet publike për prerjen e shiritave dhe promovimin e projekteve në rrjete sociale. Si shembull përmendi fotografitë dhe videot e publikuara me trenat gjatë fushatës.\nNjë miliard euro për investime – pse Sadiku thotë se buxheti i vitit 2027 nuk ka vizion?\n“Bënin foto e video me ata trenat, ta merr mendja se jemi në Japoni”, u shpreh ai.\n- YouTube www.youtube.com\nDeputeti i LDK-së përmendi edhe fotografitë e zyrtarëve gjatë vizitave në Korporatën Energjetike të Kosovës (KEK). Ai tha se përfaqësuesit e pushtetit dalin shpejt për t’i promovuar investimet, ndërsa gjatë intervistës ngriti pikëpyetje për furnizimin me energji në dimër. /Telegrafi/.",
     "content_blocks": [
@@ -72,10 +258,29 @@
       {
         "url": "https://telegrafi.com/nga-100-eurot-per-studentet-te-trenat-e-fushates-sadiku-ironizon-me-videot-ta-merr-mendja-se-jemi-ne-japoni/",
         "titulli": "Nga 100 eurot për studentët te trenat e fushatës – Sadiku ironizon me videot: “Ta merr mendja se jemi në Japoni”"
+      },
+      {
+        "url": "https://www.gazetaexpress.com/nga-100-eurot-per-studentet-te-trenat-e-fushates-sadiku-ironizon-me-videot-ta-merr-mendja-se-jemi-ne-japoni/",
+        "titulli": "Nga 100 eurot për studentët te trenat e fushatës, Sadiku ironizon me videot: Ta merr mendja se jemi në Japoni"
       }
     ],
-    "source_count": 1,
-    "komunat": []
+    "source_count": 2,
+    "komunat": [],
+    "last_seen_at": "2026-12-01T09:03:03.214901+01:00",
+    "featured_rank": 1,
+    "selection_reasons": [
+      "Freskia: 39.34/40",
+      "Në ballinën e burimit: +12",
+      "Burime të ndryshme: +8",
+      "Ndikim te qytetarët — Arsim: +14",
+      "Tema: Arsim",
+      "Larmi burimesh dhe temash"
+    ],
+    "hero_image": {
+      "source": "https://telegrafi.com/media-library/image.jpg?id=68807040&width=980",
+      "small": "/news-images/bcca3b7975c6791e-480.webp",
+      "large": "/news-images/bcca3b7975c6791e-1000.webp"
+    }
   },
   {
     "titulli": "Gjendet pa shenja jete një grua në Prishtinë, policia jep detaje",
@@ -198,14 +403,7 @@
       }
     ],
     "source_count": 1,
-    "komunat": [],
-    "featured_rank": 5,
-    "selection_reasons": [
-      "Freskia: 39.78/40",
-      "Në ballinën e burimit: +12",
-      "Tema: Sport",
-      "Larmi burimesh dhe temash"
-    ]
+    "komunat": []
   },
   {
     "titulli": "Ndërtesa e IKSHPK-së mbrëmë u ndriçua me ngjyrë të kuqe: Fundi i AIDS fillon me qasjen në shërbime",
@@ -229,7 +427,7 @@
     "komunat": [],
     "featured_rank": 3,
     "selection_reasons": [
-      "Freskia: 39.45/40",
+      "Freskia: 39.02/40",
       "Ndikim te qytetarët — Shëndetësi: +14",
       "Tema: Shëndetësi",
       "Larmi burimesh dhe temash"
@@ -845,16 +1043,7 @@
       "source": "https://telegrafi.com/media-library/foto-nga-arkivi.jpg?id=68806953&width=980",
       "small": "/news-images/4f7bade047a6ea5f-480.webp",
       "large": "/news-images/4f7bade047a6ea5f-1000.webp"
-    },
-    "featured_rank": 1,
-    "selection_reasons": [
-      "Freskia: 37.97/40",
-      "Në ballinën e burimit: +12",
-      "Ndikim te qytetarët — Vendime publike: +10",
-      "Referencë e qartë në Kosovë/komunë: +6",
-      "Tema: Vendime publike",
-      "Larmi burimesh dhe temash"
-    ]
+    }
   },
   {
     "titulli": "Rusia e çon frikën e luftës bërthamore edhe në librari, publikon manual për mbijetesë pas një sulmi atomik",
@@ -1098,7 +1287,7 @@
     "komunat": [],
     "featured_rank": 2,
     "selection_reasons": [
-      "Freskia: 38.17/40",
+      "Freskia: 37.74/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Ekonomia familjare: +14",
       "Tema: Ekonomia familjare",
@@ -1788,7 +1977,7 @@
     "komunat": [],
     "featured_rank": 4,
     "selection_reasons": [
-      "Freskia: 23.98/40",
+      "Freskia: 23.55/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shërbime publike: +18",
       "Tema: Shërbime publike",
@@ -256303,96 +256492,6 @@
       {
         "url": "https://indeksonline.net/anis-mehmeti-reagon-ashper-pas-perjashtimit-nga-kombetarja-fshin-te-gjitha-fotografite-me-shqiperine/",
         "titulli": "Anis Mehmeti reagon ashpër pas përjashtimit nga Kombëtarja, fshin të gjitha fotografitë me Shqipërinë"
-      }
-    ],
-    "source_count": 1
-  },
-  {
-    "titulli": "Gërvalla dhe Shasivari flasin për mundësitë për studentët e drejtësisë",
-    "permbajtja": "Ministrja e Drejtësisë, Donika Gërvalla, ka takuar sot homologun e saj nga Maqedona e Veriut, Jeton Shasivari, me të cilin ka diskutuar për thellimin e bashkëpunimit dypalësh dhe forcimin e marrëdhënieve ndërinstitucionale në fushën e drejtësisë.\nMe këtë rast, Gërvalla theksoi rëndësinë që Republika e Kosovës i kushton marrëdhënieve të fqinjësisë së mirë me Maqedoninë e Veriut, duke vënë në pah nevojën që këto marrëdhënie të avancohen përmes bashkëpunimit konkret.\n“Fqinjësia e mirë me Maqedoninë e Veriut është një vlerë që Republika e Kosovës e çmon dhe për të cilën angazhohet vazhdimisht. Thellimi i kësaj fqinjësie përmes bashkëpunimit konkret ndërinstitucional ishte edhe në fokus të takimit dypalësh me Ministrin e Drejtësisë të Maqedonisë së Veriut, z. Jeton Shasivari”, u shpreh Gërvalla.\nNë këtë drejtim, dy ministrat theksuan rëndësinë e shkëmbimit të përvojave dhe praktikave më të mira institucionale, si dhe krijimit të mundësive edhe për studentët dhe praktikantët e fushës së drejtësisë që të përfitojnë nga përvojat e ndërsjella.\nNë fund, Gërvalla tha se marrëdhëniet e afërta ndërmjet Republikës së Kosovës dhe Republikës së Maqedonisë së Veriut në fushën e drejtësisë dhe të sundimit të ligjit janë të rëndësishme për të garantuar institucione më të forta, zbatim më efektiv të ligjit dhe standarde të njëjta evropiane në shërbim të qytetarëve tanë.",
-    "kategoria": "Politikë",
-    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/11/Foto-1-MD.jpg",
-    "koha": "06/11/2026 22:32",
-    "link_origjinal": "https://indeksonline.net/gervalla-dhe-shasivari-flasin-per-mundesite-per-studentet-e-drejtesise/",
-    "slug": "gervalla-dhe-shasivari-flasin-per-mundesite-per-studentet-e-drejtesise",
-    "eshte_balline": false,
-    "komunat": [],
-    "burime": [
-      {
-        "url": "https://indeksonline.net/gervalla-dhe-shasivari-flasin-per-mundesite-per-studentet-e-drejtesise/",
-        "titulli": "Gërvalla dhe Shasivari flasin për mundësitë për studentët e drejtësisë"
-      }
-    ],
-    "source_count": 1
-  },
-  {
-    "titulli": "Presidenti i Italisë: Evropa në udhëkryq historik",
-    "permbajtja": "Presidenti i Italisë, Sergio Mattarella, tha se Evropa duhet të marrë përsipër më shumë përgjegjësi në arenën ndërkombëtare, ndërsa përballet me konflikte dhe kriza gjithnjë e më të mëdha.\n“Nuk ka dyshim se Evropa sot ndodhet në një udhëkryq të ri në historinë e saj dhe duhet të zgjedhë të marrë përsipër përgjegjësi më të mëdha në jetën ndërkombëtare”, tha Mattarella gjatë një takimi me një delegacion vizitues të Fondacionit Nizami Ganjavi, organizatë kulturore me seli në Azerbajxhan.\nAi e përshkroi situatën ndërkombëtare si komplekse dhe, në disa raste, të paprecedentë, duke përmendur luftën mes Rusisë dhe Ukrainës, përshkallëzimin e konflikteve në Lindjen e Mesme dhe thellimin e krizave në rajone të tjera, të cilat ndonjëherë marrin pak vëmendje.\nDeklaratat e Mattarellas vijnë në një kohë të shqetësimeve të sigurisë në Evropë për shkak të luftës në Ukrainë dhe përshkallëzimit të konflikteve në Lindjen e Mesme.\nNjë seri kërcënimesh me bomba shkaktuan gjithashtu ndërprerje të trafikut ajror në gjithë Evropën këtë javë, ku të paktën 18 fluturime u vunë në shënjestër të enjten. /AA/",
-    "kategoria": "Politikë",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68616814&width=980",
-    "koha": "06/11/2026 22:16",
-    "link_origjinal": "https://telegrafi.com/presidenti-i-italise-evropa-ne-udhekryq-historik/",
-    "slug": "presidenti-i-italise-evropa-ne-udhekryq-historik",
-    "eshte_balline": true,
-    "komunat": [],
-    "burime": [
-      {
-        "url": "https://telegrafi.com/presidenti-i-italise-evropa-ne-udhekryq-historik/",
-        "titulli": "Presidenti i Italisë: Evropa në udhëkryq historik"
-      }
-    ],
-    "source_count": 1
-  },
-  {
-    "titulli": "Hallgrimsson flet për Kosovën dhe zbulon çfarë synon Irlanda në ndeshjen vendimtare",
-    "permbajtja": "Kombëtarja e Kosovës ka hyrë në planet e Irlandës për dy ndeshjet e fundit të Grupit B3 në Ligën e Kombeve, me përzgjedhësin Heimir Hallgrimsson që e ka bërë të qartë objektivin e skuadrës së tij.\nPërzgjedhësi islandez ka deklaruar se Irlanda synon ta përfundojë kampanjën në vendin e dytë, pozitë që aktualisht mbahet nga Kosova, me të dyja përfaqësueset që kanë nga pesë pikë.\nNë krye të grupit gjendet Austria me tetë pikë, ndërsa Izraeli renditet i fundit me dy pikë. Irlanda fillimisht do të përballet me Austrinë në udhëtim më 14 nëntor, përpara se ta presë Kosovën në Dublin më 17 nëntor, në ndeshjen që mund të jetë vendimtare për renditjen përfundimtare.\nHallgrimsson ka pranuar se dy fitoret në këto përballje do t'i jepnin Irlandës mundësinë për ta mbyllur grupin në vendin e parë, por ka theksuar se edhe pozita e dytë mbetet një objektiv i rëndësishëm.\n“Me dy fitore do të ishim të parët në grup, ndërsa me fitore ndaj Kosovës në stadiumin ‘Aviva’, me shumë gjasë do ta siguronim vendin e dytë, që padyshim se është synimi ynë, për të qenë në vazon e dytë kur të tërhiqet shorti për Evropian, në muajin dhjetor në Belfast”, ka deklaruar përzgjedhësi i Irlandës.\nKjo deklaratë tregon rëndësinë që ka për irlandezët përballja e fundit me Dardanët, të cilët aktualisht janë përpara tyre në tabelë.\nKosova, ndërkohë, ka një avantazh psikologjik nga përballja e parë, e zhvilluar në Prishtinë, ku kishte triumfuar me rezultat 1-0. Heroi i asaj fitoreje ishte Vedat Muriqi, i cili realizoi golin vendimtar në minutën e 83-të.\nKështu, dueli i 17 nëntorit në Dublin pritet të ketë peshë të madhe në përcaktimin e pozitës së dytë në grup, me Kosovën që synon ta mbrojë vendin aktual dhe Irlandën që kërkon ta përmbysë renditjen në ndeshjen e fundit.",
-    "kategoria": "Sport",
-    "imazhi": "https://telegrafi.com/media-library/image.png?id=68616608&width=980",
-    "koha": "06/11/2026 22:16",
-    "link_origjinal": "https://telegrafi.com/hallgrimsson-flet-per-kosoven-dhe-zbulon-cfare-synon-irlanda-ne-ndeshjen-vendimtare/",
-    "slug": "hallgrimsson-flet-per-kosoven-dhe-zbulon-cfare-synon-irlanda-ne-ndeshjen-vendimtare",
-    "eshte_balline": true,
-    "komunat": [],
-    "burime": [
-      {
-        "url": "https://telegrafi.com/hallgrimsson-flet-per-kosoven-dhe-zbulon-cfare-synon-irlanda-ne-ndeshjen-vendimtare/",
-        "titulli": "Hallgrimsson flet për Kosovën dhe zbulon çfarë synon Irlanda në ndeshjen vendimtare"
-      }
-    ],
-    "source_count": 1
-  },
-  {
-    "titulli": "MASH shpalli konkurs për ndarjen e 3.000 bursave studentore për vitin akademik 2026/2027",
-    "permbajtja": "Ministria e Arsimit dhe Shkencës ka shpallur Konkurs të ri për ndarjen e 3.000 bursave studentore për vitin akademik 2026/2027.\nNga MASH-i njoftojnë se ndarja e bursave do të bëhet me modelin e ri, që ndryshon nga ai i viteve të kaluara.\n“Ky model njëkohësisht njeh cenueshmërinë sociale, vlerëson suksesin akademik dhe nxit arsimimin e kuadrove në fusha me rëndësi strategjike për shtetin. Në kuadër të kategorisë prej 1.200 bursash për mbështetje sociale, për herë të parë parashikohen bursa të veçanta për studentët me aftësi të kufizuara dhe studentët me sëmundje të rralla, me nga 50 bursa për secilën kategori.\nMe këtë, Ministria ndërmerr një hap të rëndësishëm drejt arsimit më gjithëpërfshirës dhe krijimit të mundësive të barabarta për studentët, duke njohur nevojat e tyre specifike dhe duke mbështetur të drejtën e tyre për arsimim dhe zhvillim akademik.\nNjëkohësisht, po krijohet një kategori e re prej 1.050 bursash strategjike, të dedikuara për studentët që arsimohen në fusha me rëndësi të veçantë për zhvillimin e ardhshëm të shtetit.\nPërzgjedhja e programeve studimore është përcaktuar me Vendimin nr. 1410-183, të datës 3 nëntor 2026, të Këshillit Nacional për Arsim të Lartë dhe Veprimtari Kërkimore-Shkencore, me të cilin janë përcaktuar programet studimore me interes strategjik për shtetin. Bëhet fjalë për programet studimore në matematikë, fizikë, kimi, bujqësi, pylltari, biologji për mësimdhënie dhe xehetari. Qëllimi është që të rinjtë të nxiten të përcaktohen për këto fusha dhe të krijohen kuadro profesionale që do t’u përgjigjen nevojave të shoqërisë dhe ekonomisë”, informon Ministria e Arsimit dhe Shkencës.\nPërveç kësaj, po prezantohen 750 bursa për studentët që arrijnë sukses të lartë akademik, përkatësisht kanë një notë mesatare prej të paktën 8.50 dhe që përmbushin vazhdimisht detyrimet e tyre akademike.\n“Në këtë mënyrë, Ministria vlerëson më tej dijen, përkushtimin dhe punën e studentëve që arrijnë rezultate të veçanta gjatë studimeve. Një veçori e rëndësishme e modelit të ri është se, pavarësisht futjes së kategorive të reja dhe rishpërndarjes së mjeteve financiare, numri i përgjithshëm i bursave mbetet i pandryshuar – 3.000. Ndryshimi nuk qëndron në zvogëlimin e mbështetjes, por në orientimin më të mirë të saj dhe në njohjen më të gjerë të nevojave dhe potencialeve të studentëve”, thekson MASH në kumtesë.\nPër bursat strategjike, shuma mujore është 18.000 denarë, ndërsa për bursat sociale dhe bursat për sukses të lartë akademik, 6.050 denarë. Bursat paguhen gjatë nëntë muajve të vitit akademik.\nAplikimi bëhet ekskluzivisht në mënyrë elektronike, përmes portalit e-uslugi.mon.gov.mk , në periudhën nga 6 deri më 20 nëntor 2026.\nMinistria e Arsimit dhe Shkencës thekson se me këtë konkurs vendoset baza për një sistem më modern dhe më të orientuar të bursave studentore, i cili ofron mbështetje për ata që kanë më së shumti nevojë, njeh dhe shpërblen arritjet akademike, si dhe investon në njohuritë dhe kompetencat që do të jenë të rëndësishme për të ardhmen e shtetit.\nMASH-i njofton se është në vijim edhe aplikimi për Konkursin për ndarjen e 15 bursave për studentët e regjistruar në vitin e parë të programeve studimore në gjuhën maqedonase, për vitin akademik 2026/2027, i shpallur në përputhje me Ligjin për përdorimin e gjuhës maqedonase.\nMë shumë informacion rreth këtij konkursi mund të gjeni në linkun: https://mon.gov.mk/mk-MK/konkursi-i-stipendii/stip...\nGjithashtu, në vijim është edhe aplikimi për Konkursin për rimbursimin e fondeve për instrumentet muzikore të blera për vitin akademik 2026/2027.",
-    "kategoria": "Lajme",
-    "imazhi": "https://telegrafi.com/media-library/image.png?id=68617896&width=980",
-    "koha": "06/11/2026 22:01",
-    "link_origjinal": "https://telegrafi.com/mash-shpalli-konkurs-per-ndarjen-e-3-000-bursave-studentore-per-vitin-akademik-2026-2027/",
-    "slug": "mash-shpalli-konkurs-per-ndarjen-e-3000-bursave-studentore-per-vitin-akademik-20262027",
-    "eshte_balline": true,
-    "komunat": [],
-    "burime": [
-      {
-        "url": "https://telegrafi.com/mash-shpalli-konkurs-per-ndarjen-e-3-000-bursave-studentore-per-vitin-akademik-2026-2027/",
-        "titulli": "MASH shpalli konkurs për ndarjen e 3.000 bursave studentore për vitin akademik 2026/2027"
-      }
-    ],
-    "source_count": 1
-  },
-  {
-    "titulli": "Egjipti zbulon burim të ri të gazit në Mesdhe",
-    "permbajtja": "Egjipti njoftoi të premten zbulimin e një vendburimi të gazit natyror në Detin Mesdhe, me vlerësimet paraprake që tregojnë rreth 5,7 miliardë metra kub gaz në rezervuar.\nMinistria e Naftës dhe Burimeve Minerale bëri të ditur se shpimi dhe vlerësimi i pusit kërkimor Nasseem-1X në zonën e koncesionit Tiba zbuluan një formacion gazmbajtës me karakteristika premtuese gjeologjike dhe fizike.\nPusi zbuloi një shtresë gazmbajtëse me trashësi rreth 15 metra, njoftoi ministria.\nStudimet teknike po vazhdojnë për të përcaktuar rezervat e nxjerrshme dhe kapacitetin e mundshëm të prodhimit ditor, ndërsa ministria ende nuk ka njoftuar se kur mund të fillojë prodhimi.\nKoncesioni Tiba operohet nga kompania italiane e energjisë Eni në partneritet me kompaninë australiane Woodside, ndërsa kompania egjiptiane Petrobel po kryen operacionet e shpimit në emër të partnerëve.\nPlanifikohet lidhja me tubacion për të përshpejtuar prodhimin\nMinistria tha se planifikon ta lidhë pusin me objektet ekzistuese të prodhimit përmes një tubacioni me gjatësi rreth 22 kilometra.\nLidhja e propozuar me tubacionin Abu Madi-El Gamil do të mundësonte shfrytëzimin e infrastrukturës ekzistuese, duke shkurtuar kohën e nevojshme për vënien në prodhim të gazit të zbuluar rishtazi.\nZbulimi mund të ndihmojë në rritjen e prodhimit vendor të gazit natyror, pasi të përfundojnë vlerësimet teknike dhe të përcaktohet leverdishmëria e tij tregtare, tha ministria.\nAjo ia atribuoi rezultatet pozitive të kërkimeve rritjes së investimeve dhe aktivitetit të kërkimit, duke përmendur përmirësimin e klimës së investimeve dhe përparimin në shlyerjen e detyrimeve të prapambetura ndaj partnerëve ndërkombëtarë të energjisë.\nEgjipti po synon të rrisë prodhimin vendor të gazit natyror përmes zhvillimit të vendburimeve ekzistuese dhe përshpejtimit të kërkimeve, me qëllim përmbushjen e kërkesës së brendshme dhe uljen e varësisë nga importet.",
-    "kategoria": "Ekonomi",
-    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/11/Pamja-e-ekranit-2026-11-06-205845.jpg",
-    "koha": "06/11/2026 22:01",
-    "link_origjinal": "https://indeksonline.net/egjipti-zbulon-burim-te-ri-te-gazit-ne-mesdhe/",
-    "slug": "egjipti-zbulon-burim-te-ri-te-gazit-ne-mesdhe",
-    "eshte_balline": false,
-    "komunat": [],
-    "burime": [
-      {
-        "url": "https://indeksonline.net/egjipti-zbulon-burim-te-ri-te-gazit-ne-mesdhe/",
-        "titulli": "Egjipti zbulon burim të ri të gazit në Mesdhe"
       }
     ],
     "source_count": 1
