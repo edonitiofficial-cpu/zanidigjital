@@ -1,5 +1,365 @@
 [
   {
+    "titulli": "Inteligjenca artificiale dhe siguria kibernetike, dita e dytë e DEMNEXT vë në pah sfidat për institucionet",
+    "permbajtja": "Me diskutime për rolin e arsimit, lirinë e medias, manipulimin e informacioneve të huaja (FIMI), sigurinë kibernetike dhe sfidat digjitale, ka vazhduar dita e dytë e konferencës DEMNEXT 2026.\nNë një bashkëbisedim të moderuar nga Ana Kovaçeviq Kadoviq, drejtoreshë e lartë rezidente në NDI Albania, ministri i Arsimit dhe Shkencës, Hajrulla Çeku, foli për rëndësinë e arsimit në zhvillimin e të menduarit kritik te të rinjtë në kohën kur informacioni mund të gjenerohet lehtësisht përmes inteligjencës artificiale (AI).\nAi trajtoi edhe mënyrën se si sistemi arsimor mund t’i përgatisë nxënësit dhe të rinjtë që të qasen me përgjegjësi dhe mendim kritik ndaj teknologjisë dhe botës digjitale.\nNë kuadër të ditës së dytë u shfaq edhe një video-mesazh i Jan Braathu, përfaqësues i OSBE-së për Lirinë e Medias, i cili foli për ruajtjen e lirisë së medias në epokën e AI-së.\nAi vuri në dukje se inteligjenca artificiale mund të amplifikojë manipulimin dhe ndërhyrjen e huaj të informacionit (FIMI), të zbehë kufijtë mes përmbajtjes autentike dhe asaj sintetike, si dhe të krijojë sfida të reja për institucionet publike, redaksitë dhe platformat teknologjike.\nDita e dytë u hap me fjalët hyrëse të përfaqësuesve të trupit diplomatik, ku Sh.S. Jessica Blitt, ambasadore e Kanadasë në Kroaci dhe Kosovë, Sh.S. Jonathan Hargreaves, ambasador i Mbretërisë së Bashkuar në Prishtinë, dhe Sh.S. Gerrard McGruk, ambasador i Misionit të OSBE-së në Kosovë, shtruan pyetjen se si institucionet demokratike mund të mbajnë ritmin me kërcënimet digjitale që po evoluojnë me shpejtësi.\nNë sesionin kushtuar mënyrës se si AI ndikon në përhapjen e informacionit, ekspertë ndërkombëtarë dhe rajonalë diskutuan se si inteligjenca artificiale dhe platformat digjitale po ndryshojnë taktikat dhe shtrirjen e FIMI-t.\nGjatë panelit u theksua rëndësia e reagimeve të koordinuara dhe e forcimit të rezistencës demokratike në një mjedis gjithnjë e më kompleks informativ.\nGjetjet për ekspozimin e vendit ndaj këtyre kërcënimeve i prezantoi Albana Rexha, menaxhere e lartë e projekteve në Democracy Plus, e cila foli mbi Indeksin e Cenueshmërisë ndaj Manipulimit dhe Ndërhyrjes së Huaj të Informacionit, të zhvilluar me mbështetjen e Konrad-Adenauer-Stiftung.\nPrezantimi nxori në pah sfidat institucionale, si dhe nevojën për politika të bazuara në fakte dhe bashkëpunim rajonal për të forcuar rezistencën demokratike.\nNdërkaq, përvojën rajonale në përballje me sulmet kibernetike e ndau Orkidea Xhaferaj, eksperte e politikave të inovacionit digjital në SciDev, në kuadër të DEMSTORY. Ajo foli për reagimin e Shqipërisë ndaj sulmeve kibernetike të vitit 2022 të atribuara ndaj Iranit dhe ndaj incidenteve pasuese që shënjestruan institucione dhe shërbime publike, duke nënvizuar se siguria kibernetike është pjesë e pandashme e rezistencës demokratike.\nKonferenca DEMNEXT vazhdon të trajtojë çështjet kyçe që lidhen me mbrojtjen e demokracisë dhe të hapësirës informative përballë zhvillimeve të shpejta digjitale. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Me diskutime për rolin e arsimit, lirinë e medias, manipulimin e informacioneve të huaja (FIMI), sigurinë kibernetike dhe sfidat digjitale, ka vazhduar dita e dytë e konferencës DEMNEXT 2026."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në një bashkëbisedim të moderuar nga Ana Kovaçeviq Kadoviq, drejtoreshë e lartë rezidente në NDI Albania, ministri i Arsimit dhe Shkencës, Hajrulla Çeku, foli për rëndësinë e arsimit në zhvillimin e të menduarit kritik te të rinjtë në kohën kur informacioni mund të gjenerohet lehtësisht përmes inteligjencës artificiale (AI)."
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.jpg?id=68815037&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Ai trajtoi edhe mënyrën se si sistemi arsimor mund t’i përgatisë nxënësit dhe të rinjtë që të qasen me përgjegjësi dhe mendim kritik ndaj teknologjisë dhe botës digjitale."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në kuadër të ditës së dytë u shfaq edhe një video-mesazh i Jan Braathu, përfaqësues i OSBE-së për Lirinë e Medias, i cili foli për ruajtjen e lirisë së medias në epokën e AI-së."
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.jpg?id=68815036&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Ai vuri në dukje se inteligjenca artificiale mund të amplifikojë manipulimin dhe ndërhyrjen e huaj të informacionit (FIMI), të zbehë kufijtë mes përmbajtjes autentike dhe asaj sintetike, si dhe të krijojë sfida të reja për institucionet publike, redaksitë dhe platformat teknologjike."
+      },
+      {
+        "type": "paragraph",
+        "text": "Dita e dytë u hap me fjalët hyrëse të përfaqësuesve të trupit diplomatik, ku Sh.S. Jessica Blitt, ambasadore e Kanadasë në Kroaci dhe Kosovë, Sh.S. Jonathan Hargreaves, ambasador i Mbretërisë së Bashkuar në Prishtinë, dhe Sh.S. Gerrard McGruk, ambasador i Misionit të OSBE-së në Kosovë, shtruan pyetjen se si institucionet demokratike mund të mbajnë ritmin me kërcënimet digjitale që po evoluojnë me shpejtësi."
+      },
+      {
+        "type": "embed",
+        "url": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FNDIKosovo%2Fposts%2Fpfbid02aHBjM3kwo4iCeakCRZ3b1DkYHhxC8Wy9HgrNdTJXjTDuJELoDMstxSF7CJBHdBcSl&show_text=true&width=500",
+        "label": "Shiko videon te burimi"
+      },
+      {
+        "type": "paragraph",
+        "text": "Në sesionin kushtuar mënyrës se si AI ndikon në përhapjen e informacionit, ekspertë ndërkombëtarë dhe rajonalë diskutuan se si inteligjenca artificiale dhe platformat digjitale po ndryshojnë taktikat dhe shtrirjen e FIMI-t."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjatë panelit u theksua rëndësia e reagimeve të koordinuara dhe e forcimit të rezistencës demokratike në një mjedis gjithnjë e më kompleks informativ."
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.jpg?id=68815038&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjetjet për ekspozimin e vendit ndaj këtyre kërcënimeve i prezantoi Albana Rexha, menaxhere e lartë e projekteve në Democracy Plus, e cila foli mbi Indeksin e Cenueshmërisë ndaj Manipulimit dhe Ndërhyrjes së Huaj të Informacionit, të zhvilluar me mbështetjen e Konrad-Adenauer-Stiftung."
+      },
+      {
+        "type": "paragraph",
+        "text": "Prezantimi nxori në pah sfidat institucionale, si dhe nevojën për politika të bazuara në fakte dhe bashkëpunim rajonal për të forcuar rezistencën demokratike."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndërkaq, përvojën rajonale në përballje me sulmet kibernetike e ndau Orkidea Xhaferaj, eksperte e politikave të inovacionit digjital në SciDev, në kuadër të DEMSTORY. Ajo foli për reagimin e Shqipërisë ndaj sulmeve kibernetike të vitit 2022 të atribuara ndaj Iranit dhe ndaj incidenteve pasuese që shënjestruan institucione dhe shërbime publike, duke nënvizuar se siguria kibernetike është pjesë e pandashme e rezistencës demokratike."
+      },
+      {
+        "type": "paragraph",
+        "text": "Konferenca DEMNEXT vazhdon të trajtojë çështjet kyçe që lidhen me mbrojtjen e demokracisë dhe të hapësirës informative përballë zhvillimeve të shpejta digjitale. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Teknologji",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68815041&width=980",
+    "koha": "02/12/2026 14:02",
+    "published_at": "2026-12-02T14:02:59.628573+01:00",
+    "source_published_at": "2026-12-02T12:58:25Z",
+    "link_origjinal": "https://telegrafi.com/inteligjenca-artificiale-dhe-siguria-kibernetike-dita-e-dyte-e-demnext-it-ve-ne-pah-sfidat-per-institucionet/",
+    "slug": "inteligjenca-artificiale-dhe-siguria-kibernetike-dita-e-dyte-e-demnext-ve-ne-pah-sfidat-per-institucionet",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/inteligjenca-artificiale-dhe-siguria-kibernetike-dita-e-dyte-e-demnext-it-ve-ne-pah-sfidat-per-institucionet/",
+        "titulli": "Inteligjenca artificiale dhe siguria kibernetike, dita e dytë e DEMNEXT vë në pah sfidat për institucionet"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Schlotterbeck drejt Barcelonës? Klauzola speciale u jep katalunasve një avantazh",
+    "permbajtja": "Barcelona ka fituar një avantazh në garën për transferimin e Nico Schlotterbeck, pasi mbrojtësi gjerman i Borussia Dortmundit ka një klauzolë të veçantë që mund t’ia lehtësojë kalimin në klubin katalunas në verën e vitit 2027.\nQendërmbrojtësi 27-vjeçar është një nga lojtarët që pëlqehet nga trajneri Hansi Flick, ndërsa vlera e klauzolës së tij të largimit raportohet të jetë nga 50 deri në 60 milionë euro. Megjithatë, pavarësisht interesimit të Barcelonës, brenda drejtuesve të klubit nuk ka ende pajtim të plotë për transferimin e tij.\nSipas raportimit të mediumit gjerman FussballTransfers, më 1 dhjetor, drejtori sportiv i Barcelonës, Deco, tashmë ka kontaktuar me përfaqësuesit e futbollistit për t'u informuar rreth kushteve të mundshme të transferimit.\nDeri më tani, këto kontakte nuk kanë çuar në paraqitjen e një oferte zyrtare.\nSchlotterbeck e vazhdoi kontratën me Borussia Dortmundin më 10 prill 2026, duke u lidhur me klubin gjerman deri më 30 qershor 2031. Megjithatë, gjatë negociatave, mbrojtësi kishte përfshirë një klauzolë të veçantë që i mundëson largimin drejt disa klubeve të caktuara.\nSipas informacioneve nga Gjermania, nga kjo dispozitë mund të përfitojnë vetëm tri klube evropiane: Barcelona, Real Madridi dhe Liverpooli. Ndërkohë, Bayern Munichu është lënë jashtë kësaj marrëveshjeje, me qëllim që Dortmundi të mos ia lehtësojë përforcimin njërit prej rivalëve të tij kryesorë në futbollin gjerman.\nKlauzola mund të aktivizohet pas përfundimit të këtij sezoni dhe deri në mesin e muajit korrik, sipas raportimeve të Mundo Deportivo. Kjo do t'i jepte Barcelonës një mundësi konkrete për ta siguruar shërbimin e qendërmbrojtësit me kushte të përcaktuara paraprakisht.\nMegjithatë, transferimi i tij nuk është një çështje e vendosur në klubin katalunas. Flick e vlerëson Schlotterbeckun për aftësinë e tij për ta nisur lojën nga mbrojtja, faktin që është mbrojtës me këmbën e majtë dhe forcën në duele.\nNë anën tjetër, sipas mediumit Sport, drejtuesit e Barcelonës kanë shqetësime për shpejtësinë e tij dhe aftësinë për të mbrojtur hapësirat e mëdha pas vijës së mbrojtjes.\nSistemi i Flickut kërkon qendërmbrojtës që mund të përballojnë situata të tilla, pasi skuadra shpesh luan me vijën mbrojtëse shumë të avancuar.\nPër këtë arsye, në Barcelonë nuk dëshirojnë të investojnë deri në 60 milionë euro pa qenë të bindur plotësisht se gjermani përshtatet me kërkesat taktike të trajnerit.\nSchlotterbeck nuk është as alternativa e vetme në listën e Decos. Sipas Mundo Deportivo, Barcelona po shqyrton gjithashtu mundësinë e transferimit të Alessandro Bastonit dhe Lisandro Martinezit për ta përforcuar repartin defensiv.\nNdërkohë, Borussia Dortmundi ndodhet në një pozitë të favorshme negociuese falë kontratës së re të mbrojtësit deri në vitin 2031.\nVlera e tij aktuale në treg vlerësohet rreth 55 milionë euro, sipas Transfermarkt, ndërsa nëse klauzola e veçantë nuk aktivizohet brenda afatit të paraparë, klubi gjerman mund të kërkojë një shumë tjetër për shitjen e tij.\nDeco dhe Flick pritet ta shqyrtojnë me kujdes këtë mundësi gjatë muajve të ardhshëm, përpara se Barcelona të marrë një vendim përfundimtar rreth transferimit të mbrojtësit gjerman. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Barcelona ka fituar një avantazh në garën për transferimin e Nico Schlotterbeck, pasi mbrojtësi gjerman i Borussia Dortmundit ka një klauzolë të veçantë që mund t’ia lehtësojë kalimin në klubin katalunas në verën e vitit 2027."
+      },
+      {
+        "type": "paragraph",
+        "text": "Qendërmbrojtësi 27-vjeçar është një nga lojtarët që pëlqehet nga trajneri Hansi Flick, ndërsa vlera e klauzolës së tij të largimit raportohet të jetë nga 50 deri në 60 milionë euro. Megjithatë, pavarësisht interesimit të Barcelonës, brenda drejtuesve të klubit nuk ka ende pajtim të plotë për transferimin e tij."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas raportimit të mediumit gjerman FussballTransfers, më 1 dhjetor, drejtori sportiv i Barcelonës, Deco, tashmë ka kontaktuar me përfaqësuesit e futbollistit për t'u informuar rreth kushteve të mundshme të transferimit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Deri më tani, këto kontakte nuk kanë çuar në paraqitjen e një oferte zyrtare."
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.webp?id=68815025&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Schlotterbeck e vazhdoi kontratën me Borussia Dortmundin më 10 prill 2026, duke u lidhur me klubin gjerman deri më 30 qershor 2031. Megjithatë, gjatë negociatave, mbrojtësi kishte përfshirë një klauzolë të veçantë që i mundëson largimin drejt disa klubeve të caktuara."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas informacioneve nga Gjermania, nga kjo dispozitë mund të përfitojnë vetëm tri klube evropiane: Barcelona, Real Madridi dhe Liverpooli. Ndërkohë, Bayern Munichu është lënë jashtë kësaj marrëveshjeje, me qëllim që Dortmundi të mos ia lehtësojë përforcimin njërit prej rivalëve të tij kryesorë në futbollin gjerman."
+      },
+      {
+        "type": "paragraph",
+        "text": "Klauzola mund të aktivizohet pas përfundimit të këtij sezoni dhe deri në mesin e muajit korrik, sipas raportimeve të Mundo Deportivo. Kjo do t'i jepte Barcelonës një mundësi konkrete për ta siguruar shërbimin e qendërmbrojtësit me kushte të përcaktuara paraprakisht."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, transferimi i tij nuk është një çështje e vendosur në klubin katalunas. Flick e vlerëson Schlotterbeckun për aftësinë e tij për ta nisur lojën nga mbrojtja, faktin që është mbrojtës me këmbën e majtë dhe forcën në duele."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në anën tjetër, sipas mediumit Sport, drejtuesit e Barcelonës kanë shqetësime për shpejtësinë e tij dhe aftësinë për të mbrojtur hapësirat e mëdha pas vijës së mbrojtjes."
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.webp?id=68815026&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Sistemi i Flickut kërkon qendërmbrojtës që mund të përballojnë situata të tilla, pasi skuadra shpesh luan me vijën mbrojtëse shumë të avancuar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Për këtë arsye, në Barcelonë nuk dëshirojnë të investojnë deri në 60 milionë euro pa qenë të bindur plotësisht se gjermani përshtatet me kërkesat taktike të trajnerit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Schlotterbeck nuk është as alternativa e vetme në listën e Decos. Sipas Mundo Deportivo, Barcelona po shqyrton gjithashtu mundësinë e transferimit të Alessandro Bastonit dhe Lisandro Martinezit për ta përforcuar repartin defensiv."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndërkohë, Borussia Dortmundi ndodhet në një pozitë të favorshme negociuese falë kontratës së re të mbrojtësit deri në vitin 2031."
+      },
+      {
+        "type": "paragraph",
+        "text": "Vlera e tij aktuale në treg vlerësohet rreth 55 milionë euro, sipas Transfermarkt, ndërsa nëse klauzola e veçantë nuk aktivizohet brenda afatit të paraparë, klubi gjerman mund të kërkojë një shumë tjetër për shitjen e tij."
+      },
+      {
+        "type": "paragraph",
+        "text": "Deco dhe Flick pritet ta shqyrtojnë me kujdes këtë mundësi gjatë muajve të ardhshëm, përpara se Barcelona të marrë një vendim përfundimtar rreth transferimit të mbrojtësit gjerman. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Sport",
+    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68815027&width=980",
+    "koha": "02/12/2026 14:03",
+    "published_at": "2026-12-02T14:03:03.479721+01:00",
+    "source_published_at": "2026-12-02T12:56:02Z",
+    "link_origjinal": "https://telegrafi.com/schlotterbeck-drejt-barcelones-klauzola-speciale-u-jep-katalunasve-nje-avantazh/",
+    "slug": "schlotterbeck-drejt-barcelones-klauzola-speciale-u-jep-katalunasve-nje-avantazh",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/schlotterbeck-drejt-barcelones-klauzola-speciale-u-jep-katalunasve-nje-avantazh/",
+        "titulli": "Schlotterbeck drejt Barcelonës? Klauzola speciale u jep katalunasve një avantazh"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "A i pastroni veshët me shkopinj pambuku? Doktori i ORL-së Lavdrim Agushi tregon rreziqet",
+    "permbajtja": "Pastrimi i veshëve me shkopinj pambuku është një shprehi e përditshme për shumë qytetarë, por përdorimi i tyre brenda kanalit të veshit mund të shkaktojë probleme shëndetësore.\nGjatë podcastit “Shëndeti në rend të parë”, i mbështetur nga United Hospital dhe Qendra Laserike e Syrit \"Kubati\", specialisti i Otorinolaringologjisë, Lavdrim Agushi ka shpjeguar se shkopinjtë e pambukut duhet të përdoren vetëm për pastrimin e pjesës së jashtme të veshit.\nAi ka treguar se gjatë përvojës së tij klinike ka hasur edhe raste kur pambuku ka mbetur brenda kanalit të veshit, duke kërkuar ndërhyrjen e mjekut.\nNga dëmtimi i dëgjimit te problemet me frymëmarrjen – doktor i ORL-së Lavdrim Agushi tregon simptomat që nuk duhet t’i neglizhojmë\nSipas tij, mbetja e pambukut brenda veshit mund të shkaktojë infeksione dhe pengesa në dëgjim.\nAgushi ka theksuar gjithashtu se dylli i veshit nuk është i padobishëm për organizmin, pasi ka funksion mbrojtës ndaj mikroorganizmave.\nPër më shumë shikoni të plotë podcastin \"Shëndeti në rend të parë\":\nhttps://www.youtube.com/watch?v=IgQLiw6J1DI&list=PLFQqQb3gVhzTCtOaeez2BHjI7bwYQ9f8D&index=1",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Pastrimi i veshëve me shkopinj pambuku është një shprehi e përditshme për shumë qytetarë, por përdorimi i tyre brenda kanalit të veshit mund të shkaktojë probleme shëndetësore."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjatë podcastit “Shëndeti në rend të parë”, i mbështetur nga United Hospital dhe Qendra Laserike e Syrit \"Kubati\", specialisti i Otorinolaringologjisë, Lavdrim Agushi ka shpjeguar se shkopinjtë e pambukut duhet të përdoren vetëm për pastrimin e pjesës së jashtme të veshit."
+      },
+      {
+        "type": "embed",
+        "url": "https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F29428681276784605%2F&show_text=false&width=267&t=0",
+        "label": "Shiko videon te burimi"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ai ka treguar se gjatë përvojës së tij klinike ka hasur edhe raste kur pambuku ka mbetur brenda kanalit të veshit, duke kërkuar ndërhyrjen e mjekut."
+      },
+      {
+        "type": "heading",
+        "text": "Nga dëmtimi i dëgjimit te problemet me frymëmarrjen – doktor i ORL-së Lavdrim Agushi tregon simptomat që nuk duhet t’i neglizhojmë"
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.png?id=68807352&width=300",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas tij, mbetja e pambukut brenda veshit mund të shkaktojë infeksione dhe pengesa në dëgjim."
+      },
+      {
+        "type": "paragraph",
+        "text": "Agushi ka theksuar gjithashtu se dylli i veshit nuk është i padobishëm për organizmin, pasi ka funksion mbrojtës ndaj mikroorganizmave."
+      },
+      {
+        "type": "paragraph",
+        "text": "Për më shumë shikoni të plotë podcastin \"Shëndeti në rend të parë\":"
+      },
+      {
+        "type": "paragraph",
+        "text": "https://www.youtube.com/watch?v=IgQLiw6J1DI&list=PLFQqQb3gVhzTCtOaeez2BHjI7bwYQ9f8D&index=1"
+      }
+    ],
+    "kategoria": "Lajme",
+    "imazhi": "https://telegrafi.com/media-library/image.png?id=68814416&width=980",
+    "koha": "02/12/2026 14:03",
+    "published_at": "2026-12-02T14:03:07.261533+01:00",
+    "source_published_at": "2026-12-02T12:48:35Z",
+    "link_origjinal": "https://telegrafi.com/a-i-pastroni-veshet-me-shkopinj-pambuku-doktori-i-orl-se-lavdrim-agushi-tregon-rreziqet/",
+    "slug": "a-i-pastroni-veshet-me-shkopinj-pambuku-doktori-i-orl-se-lavdrim-agushi-tregon-rreziqet",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/a-i-pastroni-veshet-me-shkopinj-pambuku-doktori-i-orl-se-lavdrim-agushi-tregon-rreziqet/",
+        "titulli": "A i pastroni veshët me shkopinj pambuku? Doktori i ORL-së Lavdrim Agushi tregon rreziqet"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "\"Nuk e dinte ku kishte dhimbje, u tërhoq nga frika\" - ish boksieri i njohur godet me deklaratë Nelson Hysën",
+    "permbajtja": "Reagimet për duelin mes Nelson Hysës dhe Agit Kabayel vazhdojnë të jenë të shumta. Kësaj radhe, komentet kanë ardhur nga ish-boksieri britanik Barry Jones, ish-kampion bote në WBO, i cili ka kritikuar mënyrën se si boksieri shqiptar u tërhoq nga përballja me gjermanin.\nJones, që aktualisht punon si analist dhe komentator boksi, ka shprehur dyshime për arsyet që çuan në ndërprerjen e duelit.\nSipas tij, Hysa nuk dha përshtypjen e një boksieri që dëshironte të vazhdonte përballjen, duke ngritur edhe mundësinë që tërheqja të ishte shkaktuar nga frika përballë fuqisë së Kabayelit.\ntelegrafi.com\n“Hysa nuk dukej sikur dëshironte të luftonte. Mendoj se u tërhoq nga frika. E di që është e tmerrshme ta thuash këtë dhe shpresoj të jem gabim”, u shpreh ish-kampioni i botës.\nJones komentoi edhe momentin kur Hysa sinjalizoi se kishte probleme fizike. Ai vuri në dukje se boksieri fillimisht preku shpatullën, ndërsa më pas tregoi shqetësime në të dyja duart.\n“Nuk e dinte as vetë se ku ishte goditur. Njëherë kapi shpatullën, pastaj dorën e majtë, më pas të djathtën. Ky ishte një duel për titullin botëror. Të paktën, para se të tërhiqesh, lëre kundërshtarin të të godasë pak”, deklaroi Jones.\nKëto komente kanë shtuar polemikat rreth përfundimit të parakohshëm të duelit, ndërsa mbetet të shihet nëse Nelson Hysa do të reagojë ndaj kritikave të ish-boksierit britanik. Përballja me Kabayel-in përfundoi para kohe, por diskutimet për arsyet e tërheqjes vazhdojnë. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Reagimet për duelin mes Nelson Hysës dhe Agit Kabayel vazhdojnë të jenë të shumta. Kësaj radhe, komentet kanë ardhur nga ish-boksieri britanik Barry Jones, ish-kampion bote në WBO, i cili ka kritikuar mënyrën se si boksieri shqiptar u tërhoq nga përballja me gjermanin."
+      },
+      {
+        "type": "paragraph",
+        "text": "Jones, që aktualisht punon si analist dhe komentator boksi, ka shprehur dyshime për arsyet që çuan në ndërprerjen e duelit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas tij, Hysa nuk dha përshtypjen e një boksieri që dëshironte të vazhdonte përballjen, duke ngritur edhe mundësinë që tërheqja të ishte shkaktuar nga frika përballë fuqisë së Kabayelit."
+      },
+      {
+        "type": "paragraph",
+        "text": "telegrafi.com"
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.jpg?id=68805559&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "“Hysa nuk dukej sikur dëshironte të luftonte. Mendoj se u tërhoq nga frika. E di që është e tmerrshme ta thuash këtë dhe shpresoj të jem gabim”, u shpreh ish-kampioni i botës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Jones komentoi edhe momentin kur Hysa sinjalizoi se kishte probleme fizike. Ai vuri në dukje se boksieri fillimisht preku shpatullën, ndërsa më pas tregoi shqetësime në të dyja duart."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Nuk e dinte as vetë se ku ishte goditur. Njëherë kapi shpatullën, pastaj dorën e majtë, më pas të djathtën. Ky ishte një duel për titullin botëror. Të paktën, para se të tërhiqesh, lëre kundërshtarin të të godasë pak”, deklaroi Jones."
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.jpg?id=68814977&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Këto komente kanë shtuar polemikat rreth përfundimit të parakohshëm të duelit, ndërsa mbetet të shihet nëse Nelson Hysa do të reagojë ndaj kritikave të ish-boksierit britanik. Përballja me Kabayel-in përfundoi para kohe, por diskutimet për arsyet e tërheqjes vazhdojnë. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Sport",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68814990&width=980",
+    "koha": "02/12/2026 14:03",
+    "published_at": "2026-12-02T14:03:11.255149+01:00",
+    "source_published_at": "2026-12-02T12:48:14Z",
+    "link_origjinal": "https://telegrafi.com/nuk-e-dinte-ku-kishte-dhimbje-u-terhoq-nga-frika-ish-boksieri-i-njohur-godet-me-deklarate-nelson-hysen/",
+    "slug": "nuk-e-dinte-ku-kishte-dhimbje-u-terhoq-nga-frika-ish-boksieri-i-njohur-godet-me-deklarate-nelson-hysen",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/nuk-e-dinte-ku-kishte-dhimbje-u-terhoq-nga-frika-ish-boksieri-i-njohur-godet-me-deklarate-nelson-hysen/",
+        "titulli": "\"Nuk e dinte ku kishte dhimbje, u tërhoq nga frika\" - ish boksieri i njohur godet me deklaratë Nelson Hysën"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Janevska: Për dy vite Qeveria i ka dyfishuar mjetet për shkencën, stimulojmë hulumtimet, inovacionet dhe punimet shkencore",
+    "permbajtja": "Ministria e Arsimit dhe Shkëcës (MASH) njofton se sot, në Fakultetin e elektroteknikës dhe teknologjive të informacionit në Shkup, u prezantuan rezultatet e projektit shkencoro-hulumtues \"Sistem i integruar metrologjik-komunikues për Industrinë 4.0\", i financuar me 8 milionë denarë të siguruar nga Ministria e arsimit dhe shkencës (MASH).\nNga atje thonë se skipi hulumtues i projektit krijoi një algoritëm inovativ që mundëson mbledhjen dhe përpunimin e automatizuar të të dhënave në kohë reale, me qëllim optimizimin e prodhimit dhe parashikimin në kohë të defekteve. Përveç kësaj, në kuadër të projektit janë hartuar 12 punime shkencore, të cilat tashmë janë publikuar në revista ndërkombëtare me faktor të ndikimit.\nMinistrja e MASH, Vesna Janevska, shprehu kënaqësinë për rezultatet e arritura dhe pritshmërinë që sistemi inovativ të komercializohet dhe të zbatohet në kompanitë që merren me prodhim industrial.\n\"Veçanërisht më vjenë mirë që ky është një nga 50 projektet shkencoro-hulumtuese me interes publik, të cilat realizohen nga institucionet publike shkencore dhe të arsimit të lartë, ASHAM -së dhe komuniteti i biznesit, në përputhje me objektivat e Strategjisë së specializimit të mençur të shtetit, të cilët vitin e kaluar Qeveria i financoi me një buxhet prej 6 milionë eurosh. Tashmë po i shohim rezultatet. Kemi një veprimtari shkencore dhe hulumtuese të gjallëruar, kemi zgjidhje inovative në fusha të ndryshme dhe 400 punime shkencore të përgatitura, prej të cilave rreth 100 janë publikuar në revista ndërkombëtare mefaktor të ndikimit. Vetëm nga ky projekt janë nxjerrë 12 punime shkencore\", tha Janevska.\nPublikimi i punimeve në revista me faktor ndikimi e bën shkencën maqedonase më të dukshme në arenën globale dhe siç theksoi ministrja, do të mundësojë pozicionim më të mirë ndërkombëtar të institucioneve tona shkencore dhe të arsimit të lartë./Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Ministria e Arsimit dhe Shkëcës (MASH) njofton se sot, në Fakultetin e elektroteknikës dhe teknologjive të informacionit në Shkup, u prezantuan rezultatet e projektit shkencoro-hulumtues \"Sistem i integruar metrologjik-komunikues për Industrinë 4.0\", i financuar me 8 milionë denarë të siguruar nga Ministria e arsimit dhe shkencës (MASH)."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nga atje thonë se skipi hulumtues i projektit krijoi një algoritëm inovativ që mundëson mbledhjen dhe përpunimin e automatizuar të të dhënave në kohë reale, me qëllim optimizimin e prodhimit dhe parashikimin në kohë të defekteve. Përveç kësaj, në kuadër të projektit janë hartuar 12 punime shkencore, të cilat tashmë janë publikuar në revista ndërkombëtare me faktor të ndikimit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ministrja e MASH, Vesna Janevska, shprehu kënaqësinë për rezultatet e arritura dhe pritshmërinë që sistemi inovativ të komercializohet dhe të zbatohet në kompanitë që merren me prodhim industrial."
+      },
+      {
+        "type": "paragraph",
+        "text": "\"Veçanërisht më vjenë mirë që ky është një nga 50 projektet shkencoro-hulumtuese me interes publik, të cilat realizohen nga institucionet publike shkencore dhe të arsimit të lartë, ASHAM -së dhe komuniteti i biznesit, në përputhje me objektivat e Strategjisë së specializimit të mençur të shtetit, të cilët vitin e kaluar Qeveria i financoi me një buxhet prej 6 milionë eurosh. Tashmë po i shohim rezultatet. Kemi një veprimtari shkencore dhe hulumtuese të gjallëruar, kemi zgjidhje inovative në fusha të ndryshme dhe 400 punime shkencore të përgatitura, prej të cilave rreth 100 janë publikuar në revista ndërkombëtare mefaktor të ndikimit. Vetëm nga ky projekt janë nxjerrë 12 punime shkencore\", tha Janevska."
+      },
+      {
+        "type": "paragraph",
+        "text": "Publikimi i punimeve në revista me faktor ndikimi e bën shkencën maqedonase më të dukshme në arenën globale dhe siç theksoi ministrja, do të mundësojë pozicionim më të mirë ndërkombëtar të institucioneve tona shkencore dhe të arsimit të lartë./Telegrafi/"
+      }
+    ],
+    "kategoria": "Teknologji",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68814840&width=980",
+    "koha": "02/12/2026 14:03",
+    "published_at": "2026-12-02T14:03:15.607424+01:00",
+    "source_published_at": "2026-12-02T12:44:19Z",
+    "link_origjinal": "https://telegrafi.com/janevska-per-dy-vite-qeveria-i-ka-dyfishuar-mjetet-per-shkencen-stimulojme-hulumtimet-inovacionet-dhe-punimet-shkencore/",
+    "slug": "janevska-per-dy-vite-qeveria-i-ka-dyfishuar-mjetet-per-shkencen-stimulojme-hulumtimet-inovacionet-dhe-punimet-shkencore",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/janevska-per-dy-vite-qeveria-i-ka-dyfishuar-mjetet-per-shkencen-stimulojme-hulumtimet-inovacionet-dhe-punimet-shkencore/",
+        "titulli": "Janevska: Për dy vite Qeveria i ka dyfishuar mjetet për shkencën, stimulojmë hulumtimet, inovacionet dhe punimet shkencore"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
     "titulli": "City i bindur se Haaland do të qëndrojë, pavarësisht interesimit nga Reali dhe Barcelona",
     "permbajtja": "Manchester City është i bindur se sulmuesi norvegjez, Erling Haaland, do të qëndrojë në “Etihad Stadium”, pavarësisht interesimit në rritje nga dy gjigantët spanjollë, Real Madridi dhe Barcelona.\nSipas këtij burimi, të dyja klubet spanjolle besojnë se një lëvizje e mundshme e Haalandit mund të realizohet në vitin 2027, por drejtuesit e Cityt nuk shohin asnjë sinjal se sulmuesi dëshiron të largohet nga Anglia raporton TEAMtalk, transmeton IndeksOnline.\nKampioni anglez vlerëson se investimet e mëdha të bëra gjatë verës kanë përmbushur premtimet e dhëna ndaj Haalandit, i cili ka kontratë të vlefshme me klubin deri në vitin 2034. /IndeksOnline/",
     "content_blocks": [],
@@ -636,7 +996,7 @@
     "komunat": [],
     "featured_rank": 1,
     "selection_reasons": [
-      "Freskia: 38.67/40",
+      "Freskia: 38.26/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shërbime publike: +18",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -1074,7 +1434,7 @@
     "komunat": [],
     "featured_rank": 4,
     "selection_reasons": [
-      "Freskia: 38.12/40",
+      "Freskia: 37.71/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Ekonomia familjare: +14",
       "Tema: Ekonomia familjare",
@@ -1358,7 +1718,7 @@
     "komunat": [],
     "featured_rank": 5,
     "selection_reasons": [
-      "Freskia: 37.28/40",
+      "Freskia: 36.87/40",
       "Ndikim te qytetarët — Arsim: +14",
       "Referencë e qartë në Kosovë/komunë: +6",
       "Tema: Arsim",
@@ -1555,7 +1915,7 @@
     "komunat": [],
     "featured_rank": 2,
     "selection_reasons": [
-      "Freskia: 37.03/40",
+      "Freskia: 36.62/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Arsim: +14",
       "Tema: Arsim",
@@ -3151,7 +3511,7 @@
     ],
     "featured_rank": 3,
     "selection_reasons": [
-      "Freskia: 34.07/40",
+      "Freskia: 33.66/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Siguri dhe emergjenca: +16",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -267220,96 +267580,6 @@
       {
         "url": "https://telegrafi.com/egjipti-ka-njoftuar-nje-zbulim-te-ri-masiv-te-gazit-natyror-ne-detin-mesdhe/",
         "titulli": "Egjipti ka njoftuar një zbulim të ri \"masiv\" të gazit natyror në Detin Mesdhe"
-      }
-    ],
-    "source_count": 1
-  },
-  {
-    "titulli": "Siljanovska-Davkova shpreh ngushëllime pas sulmit në Krakov: Qëndrojmë në krah të Polonisë",
-    "permbajtja": "Presidentja e Maqedonisë së Veriut, Gordana Siljanovska-Davkova, ka shprehur ngushëllimet e saj për familjet e viktimave, të plagosurit dhe popullin polak pas sulmit të rëndë në Krakov, të cilin e ka cilësuar si akt terrorist.\nPërmes një mesazhi të publikuar në rrjetin social X, presidentja ka shprehur pikëllimin e thellë për tragjedinë, ku humbën jetën njerëz të pafajshëm dhe u plagosën shumë të tjerë.\n„Në këto momente të vështira, populli maqedonas qëndron në solidaritet të plotë me Poloninë. Ne ndajmë dhimbjen tuaj dhe shprehim ngushëllimet tona më të thella për të gjithë ata që janë prekur nga kjo tragjedi“, thuhet në mesazhin e Siljanovska-Davkovës.\nAjo theksoi se, në emër të qytetarëve të Maqedonisë së Veriut, përcjell mbështetjen dhe ngushëllimet më të sinqerta për popullin polak, duke dënuar ashpër dhunën që u mori jetën njerëzve të pafajshëm.\nSipas informacioneve të publikuara, në sulmin e ndodhur më 7 nëntor në qendër të Krakovit kanë humbur jetën gjashtë persona, ndërsa të paktën 15 të tjerë janë plagosur. Autoritetet polake kanë nisur hetimet për dyshimet për terrorizëm, ndërsa në vend është shpallur dy ditë zie kombëtare.",
-    "kategoria": "Politikë",
-    "imazhi": "https://telegrafi.com/media-library/gordana-siljanovska.png?id=66709923&width=980",
-    "koha": "08/11/2026 15:29",
-    "link_origjinal": "https://telegrafi.com/siljanovska-davkova-shpreh-ngushellime-pas-sulmit-ne-krakov-qendrojme-ne-krah-te-polonise/",
-    "slug": "siljanovska-davkova-shpreh-ngushellime-pas-sulmit-ne-krakov-qendrojme-ne-krah-te-polonise",
-    "eshte_balline": true,
-    "komunat": [],
-    "burime": [
-      {
-        "url": "https://telegrafi.com/siljanovska-davkova-shpreh-ngushellime-pas-sulmit-ne-krakov-qendrojme-ne-krah-te-polonise/",
-        "titulli": "Siljanovska-Davkova shpreh ngushëllime pas sulmit në Krakov: Qëndrojmë në krah të Polonisë"
-      }
-    ],
-    "source_count": 1
-  },
-  {
-    "titulli": "Mbetesh pa frymë ndërsa ngjitesh shkallët? Kjo nuk është gjithmonë rezultat i një gjendjeje të dobët fizike",
-    "permbajtja": "Shumica e njerëzve ia atribuojnë gulçimin kur ngjiten shkallët gjendjes së dobët fizike ose moshës. Megjithatë, mjekët paralajmërojnë se kjo mund të jetë gjithashtu një shenjë e hershme e sëmundjes së zemrës ose të mushkërive, veçanërisht nëse simptoma është shfaqur kohët e fundit ose po përkeqësohet.\nKardiologu Micah J. Eimer i sistemit shëndetësor amerikan Northwestern Medicine shpjegon në një tekst të botuar në faqen e internetit të institucionit se ngjitja e shkallëve është një nga përpjekjet më të vështira ditore. Me çdo hap, muskujt punojnë kundër gravitetit dhe zemra dhe mushkëritë duhet t'i përgjigjen menjëherë nevojës në rritje për oksigjen. Prandaj, shkallët mund të zbulojnë probleme me zemrën ose mushkëritë që nuk vihen re në qetësi ose kur ecni në terren të sheshtë.\nShkaqe të padëmshme\nSipas Northwestern Medicine, shkaqet më të zakonshme nuk janë të rrezikshme. Ato janë forma e dobët fizike, mbipesha, plakja, stresi dhe ankthi, dehidratimi dhe gjumi i dobët.\nKur mund të jetë çështje sëmundjeje\nI njëjti burim pohon se gulçimi gjatë sforcimit fizik mund të shoqërohet me sëmundje të zemrës, pamjaftueshmëri të zemrës, çrregullime të ritmit të zemrës, astmë, sëmundje pulmonare obstruktive kronike (SPOK) dhe anemi.\nKardiologia Tanmai Yermal (Jain) nga Spitali Manipal në Pune, Indi, i thotë ETV Bharat se kjo simptomë mund të shkaktohet nga sëmundja e arteries koronare, pamjaftueshmëria e zemrës, sëmundja e valvulave të zemrës ose çrregullimet e ritmit. Ajo shton se zemra nuk është gjithmonë shkaku. Gulçimi mund të shkaktohet edhe nga astma, COPD, anemia, çrregullimet e tiroides, shërimi më i ngadaltë nga infeksionet e frymëmarrjes, ankthi dhe efektet anësore të ilaçeve.\nSipas Eimerit, çelësi është nëse diçka ka ndryshuar. Nëse gulçimi është i ri, nëse po përkeqësohet ose nëse shfaqet me më pak sforcim se më parë, duhet të vizitoni një mjek. Mesazhi i tij për pacientët është: \"Mos e shpërfillni, por as mos u frikësoni.\"\nShenjat paralajmëruese\nDuhet të kontaktoni mjekun tuaj sa më shpejt të jetë e mundur nëse përjetoni gulçim, dhimbje, presion ose ngushtësi në gjoks, palpitacione, marramendje ose ënjtje të këmbëve, kyçeve të këmbëve dhe shputave. ETV Bharat raporton gjithashtu lodhje të pazakontë, të fikët, gulçim gjatë shtrirjes dhe zgjimit natën për shkak të gulçimit. Humbja e papritur ose e rëndë e frymëmarrjes, veçanërisht me dhimbje në gjoks, kërkon kujdes urgjent.\nMjekët zakonisht e kërkojnë shkakun me anë të një elektrokardiograme (EKG), ultratingujve të zemrës, analizave të gjakut, testeve të funksionit të mushkërive dhe testeve të ushtrimeve fizike. Nëse shkaku është gjendja e dobët fizike, Northwestern Medicine këshillon një hyrje graduale në aktivitet: së pari ecje në terren të sheshtë, pastaj ngjitje në pjerrësi dhe shkallë, së bashku me gjumë dhe lëngje të mjaftueshme.",
-    "kategoria": "Lajme",
-    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68632121&width=980",
-    "koha": "08/11/2026 15:16",
-    "link_origjinal": "https://telegrafi.com/mbetesh-pa-fryme-ndersa-ngjitesh-shkallet-kjo-nuk-eshte-gjithmone-rezultat-i-nje-gjendjeje-te-dobet-fizike/",
-    "slug": "mbetesh-pa-fryme-ndersa-ngjitesh-shkallet-kjo-nuk-eshte-gjithmone-rezultat-i-nje-gjendjeje-te-dobet-fizike",
-    "eshte_balline": true,
-    "komunat": [],
-    "burime": [
-      {
-        "url": "https://telegrafi.com/mbetesh-pa-fryme-ndersa-ngjitesh-shkallet-kjo-nuk-eshte-gjithmone-rezultat-i-nje-gjendjeje-te-dobet-fizike/",
-        "titulli": "Mbetesh pa frymë ndërsa ngjitesh shkallët? Kjo nuk është gjithmonë rezultat i një gjendjeje të dobët fizike"
-      }
-    ],
-    "source_count": 1
-  },
-  {
-    "titulli": "Pamje që të lënë pa fjalë: Astronauti filmon aurorën nga hapësira",
-    "permbajtja": "Astronauti Don Pettit ka publikuar një video të realizuar nga orbita, ku shihen aurorat duke ndriçuar dhe ndryshuar vazhdimisht në qiell.\nPamjet spektakolare tregojnë dritat natyrore shumëngjyrëshe duke pulsuar me intensitet, ndërsa mes aurorës së gjelbër shfaqen për disa çaste edhe nuanca të kuqe, përpara se të zhduken.\nDuke e shpërndarë videon në rrjetet sociale, Pettit e përshkroi aurorën si një “shfaqje natyrore të dritave”, duke theksuar se pamja ndryshonte vazhdimisht dhe se ngjyra e gjelbër dominonte pjesën më të madhe të horizontit.\nAuroras pulsing intensely through this orbital timelapse. Natural light shows! If you look closely, wisps of the higher altitude red auroras briefly appear within the sea of green before fading away, like sprites from a thunderstorm. Watching them never gets old! https://t.co/bPTPXRt8AE\n— Don Pettit (@astro_Pettit) November 6, 2026\nAi tërhoqi vëmendjen edhe te aurorat e kuqe, më të zbehta dhe më të rralla, që shfaqeshin për pak çaste mbi dritat e gjelbra.\nAstronauti nuk e fshehu entuziazmin për pamjen, duke thënë se shikimi i aurorave nga hapësira është një përvojë që nuk bëhet kurrë e mërzitshme.",
-    "kategoria": "Teknologji",
-    "imazhi": "https://telegrafi.com/media-library/image.png?id=68631195&width=980",
-    "koha": "08/11/2026 15:16",
-    "link_origjinal": "https://telegrafi.com/pamje-qe-te-lene-pa-fjale-astronauti-filmon-auroren-nga-hapesira/",
-    "slug": "pamje-qe-te-lene-pa-fjale-astronauti-filmon-auroren-nga-hapesira",
-    "eshte_balline": true,
-    "komunat": [],
-    "burime": [
-      {
-        "url": "https://telegrafi.com/pamje-qe-te-lene-pa-fjale-astronauti-filmon-auroren-nga-hapesira/",
-        "titulli": "Pamje që të lënë pa fjalë: Astronauti filmon aurorën nga hapësira"
-      }
-    ],
-    "source_count": 1
-  },
-  {
-    "titulli": "Goditet organizata kriminale shqiptare në Itali, trafikoi 240 kilogramë kokainë dhe transferoi 14 milionë euro drejt Shqipërisë",
-    "permbajtja": "Një organizatë kriminale e përbërë kryesisht nga shtetas shqiptarë, e dyshuar për trafik ndërkombëtar të drogës dhe pastrim parash në disa shtete evropiane, është goditur nga autoritetet italiane në kuadër të një operacioni të madh antimafia.\nHetimet kanë zbuluar një rrjet që dyshohet se trafikonte kokainë mes Shqipërisë, Italisë, Holandës dhe Gjermanisë, ndërsa miliona euro nga aktiviteti kriminal dërgoheshin drejt Shqipërisë.\nSipas mediumit italian Il Giorno, operacioni i koduar “Caveau 38” është zhvilluar nga Guardia di Finanza në Lecco, nën drejtimin e Drejtorisë së Antimafias në Milano dhe në bashkëpunim me hetuesit e SPAK-ut në Tiranë.\nNga hetimet dyshohet se gjatë periudhës 2019–2022, organizata ka trafikuar rreth 240 kilogramë kokainë nga Shqipëria drejt Italisë, ndërsa mbi 14 milionë euro të ardhura nga aktiviteti kriminal janë mbledhur dhe transferuar në drejtim të Shqipërisë.\nAutoritetet kanë identifikuar gjithsej 52 persona nën hetim, ndërsa gjatë operacionit janë arrestuar në flagrancë gjashtë persona.\nPo ashtu, janë sekuestruar mbi 1.5 milion euro para të gatshme dhe rreth 32 kilogramë lëndë narkotike, përfshirë kokainë, heroinë dhe marihuanë, transmeton\nNjë prej elementeve kryesore të skemës së dyshuar ishte pastrimi i parave përmes blerjes së arit.\nSipas hetuesve, organizata kishte siguruar afro tetë kilogramë lingota ari përmes një kompanie që merrej me përpunimin e metaleve të çmuara dhe që kishte seli në Milano dhe Alessandria.\nNjë tjetër kompani në zonën e Lecco-s dyshohet se përdorej si kasafortë financiare e grupit kriminal, përmes investimeve në pasuri të paluajtshme. Të dyja kompanitë janë vendosur nën sekuestro preventive, ndërsa për to është caktuar administrator gjyqësor për të garantuar vazhdimësinë e aktivitetit të ligjshëm.\nHetuesit kanë zbuluar se anëtarët e organizatës përdornin aplikacione të enkriptuara për të koordinuar transaksionet e drogës dhe transferimin e parave. Transporti i lëndëve narkotike dhe i shumave të mëdha të parave bëhej në automjete dhe kamionë të përshtatur me hapësira të fshehta.\nHetimet nisën pas kontrolleve të Guardia di Finanza-s për shitjen e drogës në hapësirat publike të Cernusco Lombardone dhe Merate, por më pas u zgjeruan duke zbuluar një rrjet ndërkombëtar të trafikimit dhe pastrimit të parave.\nNë operacion kanë marrë pjesë edhe hetuesit e SPAK-ut, institucioni shqiptar që merret me luftimin e krimit të organizuar dhe korrupsionit. Bashkëpunimi mes autoriteteve italiane dhe shqiptare ka mundësuar rindërtimin e rrjedhës së drogës dhe të parave ndërmjet katër shteteve.\nRasti përbën një tjetër hetim të madh ndërkombëtar ku në fokus janë shtetas shqiptarë të dyshuar për përfshirje në trafikun e narkotikëve dhe pastrimin e fitimeve kriminale në disa vende evropiane.",
-    "kategoria": "Lajme",
-    "imazhi": "https://telegrafi.com/media-library/image.png?id=68632234&width=980",
-    "koha": "08/11/2026 15:16",
-    "link_origjinal": "https://telegrafi.com/goditet-organizata-kriminale-shqiptare-ne-itali-trafikoi-240-kilograme-kokaine-dhe-transferoi-14-milione-euro-drejt-shqiperise/",
-    "slug": "goditet-organizata-kriminale-shqiptare-ne-itali-trafikoi-240-kilograme-kokaine-dhe-transferoi-14-milione-euro-drejt-shqiperise",
-    "eshte_balline": false,
-    "komunat": [],
-    "burime": [
-      {
-        "url": "https://telegrafi.com/goditet-organizata-kriminale-shqiptare-ne-itali-trafikoi-240-kilograme-kokaine-dhe-transferoi-14-milione-euro-drejt-shqiperise/",
-        "titulli": "Goditet organizata kriminale shqiptare në Itali, trafikoi 240 kilogramë kokainë dhe transferoi 14 milionë euro drejt Shqipërisë"
-      }
-    ],
-    "source_count": 1
-  },
-  {
-    "titulli": "Klubi italian ku Samir Ujkani kaloi më mirë si portier",
-    "permbajtja": "Në episodin e radhës të podcastit “Arena e Yjeve”, mysafir është ish-kapiteni i Kombëtares së Kosovës, Samir Ujkani, tashmë zëvendësdrejtor i ekipit kombëtar. Ai flet për zhvillimet e fundit te “Dardanët” siç janë tri prurjet e reja, punën e Franco Fodës dhe objektivin madhor të Kombëtares. Ky episod realizohet me mbështetjen e sponsorit zyrtarë Exfis.\nUjkani ka folur edhe për karrierën e tij si portier, ku ndër tjerash ka treguar edhe klubin tek i cili ka kaluar më mirë.\n“Unë personalisht, me të thanë të drejtë, kam qenë në shumë vende mirë. Më kanë lënë shumë vende, shumë shoqëri, dashni, ku kam qenë mirë në fushë dhe jashtë fushe, si Palermo, si Torino”.\n“Por normalisht edhe në Cremonese kam qenë perfekt për shkak se vajza domethënë fëmija i parë më ka lindë aty”.\n“Në Pisa kam qëndruar vetëm një vit, ka qenë krizë totale sepse klubi më shkoi gati në falimentim, domethënë pa parë ishte”.\n“Edhe kena mujt me mbajt gjallë klubin, edhe erdh investitori katër muajt e fundit erdh, edhe e blejti klubin e shpëtuan, domethënë për mos me u zhdukë”, ka thënë Ujkani mes tjerash.\nEpisodin e plotë me Samir Ujkanin mund ta ndiqni në kanalin zyrtar të Telegrafit në YouTube.",
-    "kategoria": "Sport",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68627882&width=980",
-    "koha": "08/11/2026 15:16",
-    "link_origjinal": "https://telegrafi.com/klubi-italian-ku-samir-ujkani-kaloi-me-mire-si-portier/",
-    "slug": "klubi-italian-ku-samir-ujkani-kaloi-me-mire-si-portier",
-    "eshte_balline": true,
-    "komunat": [],
-    "burime": [
-      {
-        "url": "https://telegrafi.com/klubi-italian-ku-samir-ujkani-kaloi-me-mire-si-portier/",
-        "titulli": "Klubi italian ku Samir Ujkani kaloi më mirë si portier"
       }
     ],
     "source_count": 1
