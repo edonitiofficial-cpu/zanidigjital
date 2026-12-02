@@ -7,7 +7,8 @@ import urllib.request
 from news_utils import facebook_queue_path, load_news_file
 
 
-def wait_for_article(link, timeout=420, interval=15):
+# Includes time spent building and deploying the pushed revision.
+def wait_for_article(link, timeout=12 * 60, interval=15):
     deadline = time.monotonic() + timeout
     url = urllib.parse.urlsplit(link)
     while time.monotonic() < deadline:
