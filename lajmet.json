@@ -1,5 +1,199 @@
 [
   {
+    "titulli": "Gemini mund të funksionojë pa internet, të krijojë vetë aftësi të reja dhe të përgjigjet përmes dritareve ‘lundruese’",
+    "permbajtja": "Google po punon në disa veçori të reja për Gemini në pajisjet Android, të cilat synojnë ta bëjnë përdorimin e asistentit me inteligjencë artificiale më praktik.\nSipas një analize të kodit të versionit më të fundit të aplikacionit Google për Android, përditësimet e ardhshme mund të sjellin funksionim të pjesshëm pa internet, krijimin automatik të aftësive dhe përgjigje përmes dritareve lundruese.\nNjë nga veçoritë e zbuluara është opsioni “Save recent chats and images for offline use”, i cili do të mundësojë ruajtjen e bisedave dhe imazheve të fundit në pajisje, në mënyrë që përdoruesit t’i shohin edhe kur nuk kanë lidhje interneti, transmeton Telegrafi.\nGoogle duket se po punon edhe për regjistrimin e kërkesave zanore gjatë kohës kur pajisja është jashtë linje. Këto regjistrime do të dërgoheshin automatikisht sapo të rikthehej lidhja me internetin. Përdoruesit do të mund t’i dëgjonin përsëri, të lëviznin nëpër regjistrim ose ta anulonin kërkesën e vendosur në radhë përmes opsionit “Unsend”.\nNjë tjetër risi lidhet me krijimin e aftësive të ripërdorshme, të njohura si “Skills”, të cilat Google i shtoi në Gemini në shtator. Aktualisht, përdoruesit mund t’i krijojnë vetë këto udhëzime ose të kërkojnë ndihmën e Gemini-t, ndërsa asistenti mund t’i përdorë automatikisht kur ato janë të përshtatshme për një kërkesë.\nKodi i ri sugjeron se Gemini mund të shkojë edhe më tej, duke krijuar vetë aftësi të reja bazuar në bisedat e mëparshme me përdoruesin. Një njoftim i mundshëm do të tregonte se “Gemini e krijoi këtë aftësi bazuar në bisedat tuaja të mëparshme”.\nMegjithatë, ende nuk dihet nëse këto aftësi do të aktivizohen automatikisht apo nëse përdoruesit do të kenë mundësi t’i shqyrtojnë dhe miratojnë para përdorimit.\nPërditësimi përmban gjithashtu një opsion të ri, të quajtur “Chat bubbles”, në cilësimet e njoftimeve të Gemini-t. Kur asistenti të përfundojë përgjigjen ndaj një kërkese që kërkon më shumë kohë për t’u përpunuar, biseda mund të shfaqet në një dritare të vogël lundruese.\nDuke prekur këtë dritare, përdoruesi do të mund ta hapë bisedën në një hapësirë të veçantë, ku mund të lexojë përgjigjen, të bëjë pyetje shtesë dhe të bashkëngjisë skedarë, pa pasur nevojë të hapë aplikacionin e plotë.\nAndroid tashmë lejon hapjen e të gjithë aplikacionit Gemini në formën e një dritareje lundruese, por risia e mundshme është se tani do të shfaqeshin automatikisht bisedat individuale sapo të mbërrinte një përgjigje e re.\nMegjithatë, asnjëra prej këtyre veçorive nuk është ende e disponueshme për përdoruesit. Ato janë zbuluar në kodin e papërfunduar të aplikacionit dhe mund të mos përfshihen në versionin përfundimtar. Veçanërisht krijimi automatik i aftësive duket se ndodhet ende në fazat e hershme të zhvillimit. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Google po punon në disa veçori të reja për Gemini në pajisjet Android, të cilat synojnë ta bëjnë përdorimin e asistentit me inteligjencë artificiale më praktik."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas një analize të kodit të versionit më të fundit të aplikacionit Google për Android, përditësimet e ardhshme mund të sjellin funksionim të pjesshëm pa internet, krijimin automatik të aftësive dhe përgjigje përmes dritareve lundruese."
+      },
+      {
+        "type": "paragraph",
+        "text": "Një nga veçoritë e zbuluara është opsioni “Save recent chats and images for offline use”, i cili do të mundësojë ruajtjen e bisedave dhe imazheve të fundit në pajisje, në mënyrë që përdoruesit t’i shohin edhe kur nuk kanë lidhje interneti, transmeton Telegrafi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Google duket se po punon edhe për regjistrimin e kërkesave zanore gjatë kohës kur pajisja është jashtë linje. Këto regjistrime do të dërgoheshin automatikisht sapo të rikthehej lidhja me internetin. Përdoruesit do të mund t’i dëgjonin përsëri, të lëviznin nëpër regjistrim ose ta anulonin kërkesën e vendosur në radhë përmes opsionit “Unsend”."
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.jpg?id=68821836&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Një tjetër risi lidhet me krijimin e aftësive të ripërdorshme, të njohura si “Skills”, të cilat Google i shtoi në Gemini në shtator. Aktualisht, përdoruesit mund t’i krijojnë vetë këto udhëzime ose të kërkojnë ndihmën e Gemini-t, ndërsa asistenti mund t’i përdorë automatikisht kur ato janë të përshtatshme për një kërkesë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kodi i ri sugjeron se Gemini mund të shkojë edhe më tej, duke krijuar vetë aftësi të reja bazuar në bisedat e mëparshme me përdoruesin. Një njoftim i mundshëm do të tregonte se “Gemini e krijoi këtë aftësi bazuar në bisedat tuaja të mëparshme”."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, ende nuk dihet nëse këto aftësi do të aktivizohen automatikisht apo nëse përdoruesit do të kenë mundësi t’i shqyrtojnë dhe miratojnë para përdorimit."
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.jpg?id=68821837&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Përditësimi përmban gjithashtu një opsion të ri, të quajtur “Chat bubbles”, në cilësimet e njoftimeve të Gemini-t. Kur asistenti të përfundojë përgjigjen ndaj një kërkese që kërkon më shumë kohë për t’u përpunuar, biseda mund të shfaqet në një dritare të vogël lundruese."
+      },
+      {
+        "type": "paragraph",
+        "text": "Duke prekur këtë dritare, përdoruesi do të mund ta hapë bisedën në një hapësirë të veçantë, ku mund të lexojë përgjigjen, të bëjë pyetje shtesë dhe të bashkëngjisë skedarë, pa pasur nevojë të hapë aplikacionin e plotë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Android tashmë lejon hapjen e të gjithë aplikacionit Gemini në formën e një dritareje lundruese, por risia e mundshme është se tani do të shfaqeshin automatikisht bisedat individuale sapo të mbërrinte një përgjigje e re."
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.jpg?id=68821838&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, asnjëra prej këtyre veçorive nuk është ende e disponueshme për përdoruesit. Ato janë zbuluar në kodin e papërfunduar të aplikacionit dhe mund të mos përfshihen në versionin përfundimtar. Veçanërisht krijimi automatik i aftësive duket se ndodhet ende në fazat e hershme të zhvillimit. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Teknologji",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68821834&width=980",
+    "koha": "03/12/2026 18:47",
+    "published_at": "2026-12-03T18:47:36.190071+01:00",
+    "source_published_at": "2026-12-03T17:35:02Z",
+    "link_origjinal": "https://telegrafi.com/gemini-mund-te-funksionoje-pa-internet-te-krijoje-vete-aftesi-te-reja-dhe-te-pergjigjet-permes-dritareve-lundruese/",
+    "slug": "gemini-mund-te-funksionoje-pa-internet-te-krijoje-vete-aftesi-te-reja-dhe-te-pergjigjet-permes-dritareve-lundruese",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/gemini-mund-te-funksionoje-pa-internet-te-krijoje-vete-aftesi-te-reja-dhe-te-pergjigjet-permes-dritareve-lundruese/",
+        "titulli": "Gemini mund të funksionojë pa internet, të krijojë vetë aftësi të reja dhe të përgjigjet përmes dritareve ‘lundruese’"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "“Nasim Haradinaj u kidnapu sot, cilën drejtësi e pengoi ai”, Hysni Gucati e quan të papranueshëm veprimin e Speciales",
+    "permbajtja": "Hysni Gucati, kryetar i OVL’së, i ftuar në Frontal në T7, ka folur për arrestimin e Nasim Haradinajt nga Specialja.\nGucati e ka cilësuar si ‘’kidnapim’’ arrestimin e Haradinajt, dhe si të ‘’papranueshme’’.\n‘’Mëngjesi i sotëm na ka trondit. Ai ishte duke udhëtuar, duke shkuar për Mitrovicë dhe kanë dalë forcat e EULEX’it me maska që ai është kidnapim jo arrestim. Nasim Haradinajn e kanë kidnapu në fshatin Bec të Gjakovës, në orën 7:45 është arrestu”, ka thënë Gucati.\n”Për mua është e papranueshme dhe shkelje të drejtave të njeriut. Unë nuk e di kanë e ka pengu Nasim HAradinaj, cilën drejtësi e ka pengu, kënd e ka pengu’’, ka shtuar tutje Gucati.",
+    "content_blocks": [],
+    "kategoria": "Politikë",
+    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/10/hysni-gucati.png",
+    "koha": "03/12/2026 18:47",
+    "published_at": "2026-12-03T18:47:40.683878+01:00",
+    "source_published_at": "2026-12-03T17:46:47Z",
+    "link_origjinal": "https://indeksonline.net/nasim-haradinaj-u-kidnapu-sot-cilen-drejtesi-e-pengoi-ai-hysni-gucati-e-quan-te-papranueshem-veprimin-e-speciales/",
+    "slug": "nasim-haradinaj-u-kidnapu-sot-cilen-drejtesi-e-pengoi-ai-hysni-gucati-e-quan-te-papranueshem-veprimin-e-speciales",
+    "eshte_balline": false,
+    "burime": [
+      {
+        "url": "https://indeksonline.net/nasim-haradinaj-u-kidnapu-sot-cilen-drejtesi-e-pengoi-ai-hysni-gucati-e-quan-te-papranueshem-veprimin-e-speciales/",
+        "titulli": "“Nasim Haradinaj u kidnapu sot, cilën drejtësi e pengoi ai”, Hysni Gucati e quan të papranueshëm veprimin e Speciales"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Oda Ekonomike mbledh kompanitë e sigurimeve dhe BQK-në, në fokus reformat rregullative",
+    "permbajtja": "Oda Ekonomike e Kosovës ka organizuar një takim me përfaqësuesit e kompanive të sigurimeve dhe drejtuesit e Bankës Qendrore të Kosovës (BQK), ku është diskutuar për reformat rregullative dhe ndikimin e tyre në tregun e sigurimeve.\nNë takim morën pjesë guvernatori i BQK-së dhe zëvendësguvernatori për Mbikëqyrje Financiare, si dhe themelues, drejtues ekzekutivë dhe përfaqësues të kompanive të sigurimeve.\nTema qendrore e diskutimit ishte “Sigurimet në Kosovë: Reformat e BQK-së dhe reflektimi te siguruesit”, me fokus në zhvillimet rregullative, reformat në sektor dhe ndikimin e tyre në funksionimin e tregut.\nSipas njoftimit të Odës Ekonomike, takimi shërbeu si platformë për dialog ndërmjet institucioneve dhe sektorit privat, ku u trajtuan sfidat aktuale, perspektiva e zhvillimit dhe mundësitë për zgjerimin e industrisë së sigurimeve në Kosovë.\nOda Ekonomike ka theksuar se bashkëpunimi institucional dhe dialogu i vazhdueshëm ndërmjet palëve janë të rëndësishëm për ndërtimin e një tregu të qëndrueshëm, transparent dhe konkurrues të sigurimeve në vend./Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Oda Ekonomike e Kosovës ka organizuar një takim me përfaqësuesit e kompanive të sigurimeve dhe drejtuesit e Bankës Qendrore të Kosovës (BQK), ku është diskutuar për reformat rregullative dhe ndikimin e tyre në tregun e sigurimeve."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në takim morën pjesë guvernatori i BQK-së dhe zëvendësguvernatori për Mbikëqyrje Financiare, si dhe themelues, drejtues ekzekutivë dhe përfaqësues të kompanive të sigurimeve."
+      },
+      {
+        "type": "paragraph",
+        "text": "Tema qendrore e diskutimit ishte “Sigurimet në Kosovë: Reformat e BQK-së dhe reflektimi te siguruesit”, me fokus në zhvillimet rregullative, reformat në sektor dhe ndikimin e tyre në funksionimin e tregut."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas njoftimit të Odës Ekonomike, takimi shërbeu si platformë për dialog ndërmjet institucioneve dhe sektorit privat, ku u trajtuan sfidat aktuale, perspektiva e zhvillimit dhe mundësitë për zgjerimin e industrisë së sigurimeve në Kosovë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Oda Ekonomike ka theksuar se bashkëpunimi institucional dhe dialogu i vazhdueshëm ndërmjet palëve janë të rëndësishëm për ndërtimin e një tregu të qëndrueshëm, transparent dhe konkurrues të sigurimeve në vend./Telegrafi/"
+      },
+      {
+        "type": "embed",
+        "url": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fodaekonomike%2Fposts%2Fpfbid0pYTGziR1TrEdDeGMnaaBPM8FLdaZBRpR9KAcCsn9YZjYQDvAV6XCbH2vXApqxDPBl&show_text=true&width=500",
+        "label": "Shiko videon te burimi"
+      }
+    ],
+    "kategoria": "Ekonomi",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68823305&width=980",
+    "koha": "03/12/2026 18:47",
+    "published_at": "2026-12-03T18:47:44.649603+01:00",
+    "source_published_at": "2026-12-03T17:32:34Z",
+    "link_origjinal": "https://telegrafi.com/oda-ekonomike-mbledh-kompanite-e-sigurimeve-dhe-bqk-ne-ne-fokus-reformat-rregullative/",
+    "slug": "oda-ekonomike-mbledh-kompanite-e-sigurimeve-dhe-bqk-ne-ne-fokus-reformat-rregullative",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/oda-ekonomike-mbledh-kompanite-e-sigurimeve-dhe-bqk-ne-ne-fokus-reformat-rregullative/",
+        "titulli": "Oda Ekonomike mbledh kompanitë e sigurimeve dhe BQK-në, në fokus reformat rregullative"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Kamberi me rol të ri në Kuvendin e Serbisë: Pres që të ndryshojë imazhi për shqiptarët",
+    "permbajtja": "“Pres që bashkëpunimi të kontribuojë që imazhi për shqiptarët të ndryshojë në Serbi dhe që kërkesat tona të fillojnë të realizohen”, thotë për Radio Evropa e Lirë (REL) deputeti Shaip Kamberi, pas zgjedhjes së tij në krye të Komisionit Parlamentar për të Drejtat e Njeriut dhe të Pakicave në Serbi.\nKamberi është shqiptari i parë që është zgjedhur në krye të Komisionit parlamentar që merret me mbrojtjen e të drejtave të pakicave kombëtare që nga themelimi i tij në vitin 2012.\nAi është kryetar i Partisë për Veprim Demokratik, e cila në zgjedhjet parlamentare të 25 tetorit garoi në kuadër të Koalicionit Shqiptar, së bashku me shtatë parti të tjera nga Presheva, Bujanoci dhe Medvegja, tri komuna të banuara me shqiptar në jug të Serbisë, që njihen edhe me termin Lugina e Preshevës.\nKamberi u zgjodh në krye të Komisionit Parlamentar për të Drejtat e Njeriut dhe të Pakicave dhe Barazinë Gjinore me propozim të Listës Studentore, shumicës së re parlamentare në Serbi.\n“Ky është sinjali i parë pozitiv. Mund të konsiderohet si një mjet përmes të cilit, nëpërmjet bashkëpunimit institucional, mund të arrijmë t’i zgjidhim çështjet që shqetësojnë komunitetin shqiptar”, thotë Kamberi.\nIntegrimin ai e sheh si problem të përbashkët të të gjitha pakicave, prandaj mendon se duhet të niset pikërisht nga kjo çështje.\n“Pakicat përbëjnë 20 për qind të popullsisë së Republikës së Serbisë, pra një pjesë të konsiderueshme të saj, dhe mund të japin një kontribut të rëndësishëm në demokratizimin e vendit”, vlerëson Kamberi.\nRadio Evropa e Lirë: Në reagimet e para pas zgjedhjes suaj në krye të Komisionit Parlamentar për të Drejtat e Njeriut dhe të Pakicave dhe Barazinë Gjinore, ky zhvillim u vlerësua si lajm i mirë. Çfarë mesazhi institucional përfaqëson kjo për ju?\nShaip Kamberi: Ky është sinjali i parë pozitiv, megjithëse vetë emërimi në krye të një komisioni, sado i rëndësishëm të jetë ai, nuk është qëllimi ynë politik. Kjo mund të konsiderohet si një mjet përmes të cilit, nëpërmjet bashkëpunimit institucional, mund të arrijmë t’i zgjidhim çështjet që shqetësojnë komunitetin shqiptar.\nNuk bëhet fjalë për pozita, por për mekanizma institucionalë përmes të cilëve do të luftojmë për kërkesat tona politike. Mbi të gjitha, për realizimin e kërkesave që burojnë nga Plani shtatëpikësh, të cilin shteti e ka pranuar përmes një vendimi të Qeverisë në vitin 2013, si dhe përmes Planit të Veprimit të vitit 2022, ku janë përcaktuar afate të sakta për realizimin e tyre.\nMegjithatë, për shkak se bashkëpunimi ynë me pushtetin e kaluar ishte i tillë siç ishte, nuk kemi lëvizur nga vendi. Prandaj, pres që ky bashkëpunim, i cili tashmë ka filluar të krijohet, të kontribuojë, para së gjithash, në ndryshimin e imazhit për shqiptarët në Serbi dhe në fillimin e realizimit të kërkesave tona.\nRadio Evropa e Lirë: A prisni që zgjedhja juaj të mundësojë që problemet e pakicave kombëtare, veçanërisht të shqiptarëve në Serbi, të dëgjohen në nivelin më të lartë institucional?\nShaip Kamberi: Natyrisht. Unë flas për komunitetin shqiptar që përfaqësoj, por si kryetar i Komisionit duhet të kujdesem për të gjitha pakicat kombëtare në Serbi, veçanërisht për ato që jetojnë jashtë territorit të Vojvodinës, statusi i të cilave është më i rrezikuar. Pakicat që jetojnë jashtë Vojvodinës përballen me probleme disi më të mëdha.\nMegjithatë, integrimi është problem i përbashkët i të gjitha pakicave kombëtare dhe, për këtë arsye, ndoshta kjo duhet të jetë çështja e parë me të cilën duhet të merremi.\nRadio Evropa e Lirë: A prisni që funksioni juaj i ri të kontribuojë në përmirësimin e komunikimit ndërmjet pushtetit qendror dhe vetëqeverisjeve lokale në jug të Serbisë?\nShaip Kamberi: Ky është vetëm njëri nga mekanizmat përmes të cilëve duhet të arrihet kjo. Ekziston edhe një mekanizëm tjetër, shumë më i rëndësishëm, e ai është Trupi Koordinues, nëse do të ketë një Ministri për të Drejtat e Njeriut.\nTë gjithë mekanizmat ekzistues, parlamentarë dhe qeveritarë, duhet të shfrytëzohen në mënyrë që ndryshimet që po ndodhin në Serbi të mos kufizohen vetëm në ndërrimin e pushtetit, por të sjellin, mbi të gjitha, një qasje tjetër ndaj pakicave kombëtare. Ky do të ishte një hap i rëndësishëm drejt demokratizimit të Serbisë.\nRadio Evropa e Lirë: Cilat do të jenë prioritetet tuaja në punë?\nShaip Kamberi: Para së gjithash, do të kërkoj raporte nga ministritë përkatëse për gjendjen e pakicave në fushën e të drejtave të njeriut, do të ndërmarr nisma, ndoshta edhe do të organizoj seanca dëgjimore publike, si dhe do të vendos kontakte më të mira me Këshillat Kombëtarë të Pakicave.\nRadio Evropa e Lirë: Në çfarë mënyre mund të ndikojë Komisioni në mbrojtjen e të drejtave të pakicave?\nShaip Kamberi: Përmes nismave, propozimeve dhe vendosjes së bashkëpunimit të ngushtë me përfaqësuesit e pakicave, përmes këshillave kombëtarë, përfaqësuesve të zgjedhur, kryetarëve të komunave apo përfaqësuesve të tjerë të zgjedhur.\nPakicat përbëjnë 20 për qind të popullsisë së Republikës së Serbisë, pra një pjesë të konsiderueshme të saj, dhe mund të japin një kontribut të rëndësishëm në demokratizimin e vendit. Por, siç po shohim, përgjegjësia kryesore i takon popullsisë shumicë: asaj i takon të krijojë mundësitë që pakicat t’i shfaqin potencialet e tyre dhe të kontribuojnë në demokratizimin e vendit.",
+    "content_blocks": [],
+    "kategoria": "Politikë",
+    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/12/Shaip-Kamberi.jpg",
+    "koha": "03/12/2026 18:47",
+    "published_at": "2026-12-03T18:47:56.584681+01:00",
+    "source_published_at": "2026-12-03T17:39:21Z",
+    "link_origjinal": "https://indeksonline.net/kamberi-me-rol-te-ri-ne-kuvendin-e-serbise-pres-qe-te-ndryshoje-imazhi-per-shqiptaret/",
+    "slug": "kamberi-me-rol-te-ri-ne-kuvendin-e-serbise-pres-qe-te-ndryshoje-imazhi-per-shqiptaret",
+    "eshte_balline": false,
+    "burime": [
+      {
+        "url": "https://indeksonline.net/kamberi-me-rol-te-ri-ne-kuvendin-e-serbise-pres-qe-te-ndryshoje-imazhi-per-shqiptaret/",
+        "titulli": "Kamberi me rol të ri në Kuvendin e Serbisë: Pres që të ndryshojë imazhi për shqiptarët"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Hysaj stërvitet me Empolin, mbrojtësi shqiptar ende në pritje të një skuadre",
+    "permbajtja": "Mbrojtësi i kombëtares, Elseid Hysaj po vazhdon përgatitjet fizike në Itali, në pritje të gjetjes së një skuadre të re. Mbrojtësi i Kombëtares shqiptare, i cili është pa kontratë që prej largimit nga Lazio më 30 qershor, po stërvitet me ekipin e të rinjve të Empolit, klub ku hodhi hapat e parë në futbollin italian.\nPër shërbimet e 32-vjeçarit kanë shfaqur interes Lecce dhe Bologna, por asnjëra prej mundësive nuk u konkretizua. Në rastin e Lecce-s, pengesë u bënë kërkesat financiare, ndërsa Bologna në fund zgjodhi Matteo Darmianin.\nMbrojtësi i kombëtares, Hysaj ka marrë gjithashtu interesime nga klube të Emirateve të Bashkuara Arabe, por dëshira e tij është të vazhdojë karrierën në Europë. Për momentin, ai po mban formën fizike në ambientet e Empolit, ndërsa pret ofertën që do t’i mundësojë rikthimin në futbollin profesionist.",
+    "content_blocks": [],
+    "kategoria": "Sport",
+    "imazhi": "https://indeksonline.net/wp-content/uploads/2025/06/hysaj.jpg",
+    "koha": "03/12/2026 18:48",
+    "published_at": "2026-12-03T18:48:01.492320+01:00",
+    "source_published_at": "2026-12-03T17:34:56Z",
+    "link_origjinal": "https://indeksonline.net/hysaj-stervitet-me-empolin-mbrojtesi-shqiptar-ende-ne-pritje-te-nje-skuadre/",
+    "slug": "hysaj-stervitet-me-empolin-mbrojtesi-shqiptar-ende-ne-pritje-te-nje-skuadre",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://indeksonline.net/hysaj-stervitet-me-empolin-mbrojtesi-shqiptar-ende-ne-pritje-te-nje-skuadre/",
+        "titulli": "Hysaj stërvitet me Empolin, mbrojtësi shqiptar ende në pritje të një skuadre"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
     "titulli": "Roboti japonez zgjidh kubin e Rubikut për 0.081 sekonda, duke vendosur rekord të ri botëror",
     "permbajtja": "Një robot i zhvilluar nga kompania japoneze Mitsubishi Electric ka vendosur rekord të ri botëror, pasi arriti ta zgjidhë kubin e Rubikut për vetëm 0.081 sekonda – më shpejt se koha që i duhet një njeriu për të pulitur sytë.\nKompania njoftoi më 1 dhjetor se roboti TOKUFASTbot3 Ver. 2 e përfundoi sfidën në kohë rekord, duke thyer rekordin e mëparshëm prej 0.103 sekondash, të vendosur vitin e kaluar nga një ekip studentësh të Universitetit Purdue në SHBA, transmeton Telegrafi.\nPamjet në kohë reale dhe ato me lëvizje të ngadalësuar tregojnë robotin duke rrotulluar me shpejtësi të jashtëzakonshme faqet me ngjyra të kubit, derisa arrin ta zgjidhë atë në një pjesë të sekondës.\nMe këtë arritje, rekordi rikthehet në duart e Mitsubishi Electric. Ndërkohë, koha më e shpejtë e regjistruar nga një njeri është dukshëm më e ngadaltë: 2.51 sekonda, rezultat i arritur nga nëntëvjeçari kinez Geng Xuanyi në tetor.\nKubi i Rubikut u shpik në vitin 1974 nga skulptori hungarez Ernő Rubik, fillimisht si një mjet për të eksploruar aftësitë e zgjidhjes së problemeve. Që atëherë, ai është shndërruar në një fenomen global, me më shumë se 500 milionë njësi të shitura në mbarë botën. /Telegrafi/\n- YouTube www.youtube.com",
     "content_blocks": [
@@ -235,7 +429,7 @@
     "komunat": [],
     "featured_rank": 3,
     "selection_reasons": [
-      "Freskia: 39.8/40",
+      "Freskia: 39.39/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Ekonomia familjare: +14",
       "Tema: Ekonomia familjare",
@@ -503,7 +697,7 @@
     },
     "featured_rank": 1,
     "selection_reasons": [
-      "Freskia: 39.06/40",
+      "Freskia: 38.65/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shërbime publike: +18",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -1229,7 +1423,7 @@
     "komunat": [],
     "featured_rank": 5,
     "selection_reasons": [
-      "Freskia: 38.08/40",
+      "Freskia: 37.67/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Siguri dhe emergjenca: +16",
       "Tema: Siguri dhe emergjenca",
@@ -2023,7 +2217,7 @@
     ],
     "featured_rank": 2,
     "selection_reasons": [
-      "Freskia: 36.43/40",
+      "Freskia: 36.02/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shëndetësi: +14",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -5572,7 +5766,7 @@
     ],
     "featured_rank": 4,
     "selection_reasons": [
-      "Freskia: 31.3/40",
+      "Freskia: 30.89/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Vendime publike: +10",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -281535,96 +281729,6 @@
       {
         "url": "https://indeksonline.net/nuk-shitet-dhe-nuk-porositet-mercedes-krijon-veturen-unike-qe-do-ti-dhurohet-kampiones-se-tenisit/",
         "titulli": "Nuk shitet dhe nuk porositet, Mercedes krijon veturën unike që do t’i dhurohet kampiones së tenisit"
-      }
-    ],
-    "source_count": 1
-  },
-  {
-    "titulli": "Hoti: Deklarata e Pavarësisë dhe portreti i Rugovës nuk janë dekor që hiqen sipas shijes",
-    "permbajtja": "Ish-kryeministri i Kosovës, Avdullah Hoti, ka reaguar lidhur me mënyrën e prezantimit dhe respektimit të Deklaratës së Pavarësisë dhe portretit të presidentit historik, Ibrahim Rugova.\nPërmes një postimi në Facebook, Hoti ka thënë se këto dy simbole nuk janë dekor që vendoset apo hiqet sipas shijes së zyrtarëve, por përfaqësojnë themelet mbi të cilat qëndron Republika e Kosovës.\nAi ka theksuar se respektimi i simboleve shtetërore dhe protokollit shtetëror nuk duhet të jetë në diskrecionin e asnjë zyrtari.\nSipas Hotit, është e domosdoshme që me ligjin për protokollin e simboleve shtetërore të përcaktohet qartë mënyra e prezantimit dhe respektimit të Deklaratës së Pavarësisë dhe portretit të Ibrahim Rugovës, në mënyrë që të shmangen ndryshimet e bëra nga zyrtarë të ndryshëm.",
-    "kategoria": "Politikë",
-    "imazhi": "https://indeksonline.net/wp-content/uploads/2023/02/Avdullah-Hoti.jpg",
-    "koha": "09/11/2026 21:02",
-    "link_origjinal": "https://indeksonline.net/hoti-deklarata-e-pavaresise-dhe-portreti-i-rugoves-nuk-jane-dekor-qe-hiqen-sipas-shijes/",
-    "slug": "hoti-deklarata-e-pavaresise-dhe-portreti-i-rugoves-nuk-jane-dekor-qe-hiqen-sipas-shijes",
-    "eshte_balline": false,
-    "komunat": [],
-    "burime": [
-      {
-        "url": "https://indeksonline.net/hoti-deklarata-e-pavaresise-dhe-portreti-i-rugoves-nuk-jane-dekor-qe-hiqen-sipas-shijes/",
-        "titulli": "Hoti: Deklarata e Pavarësisë dhe portreti i Rugovës nuk janë dekor që hiqen sipas shijes"
-      }
-    ],
-    "source_count": 1
-  },
-  {
-    "titulli": "Infarkt edhe me kolesterol normal: Faktori i trashëguar i rrezikut që analizat e zakonshme nuk e zbulojnë",
-    "permbajtja": "Rezultatet e mira laboratorike nuk e tregojnë gjithmonë gjendjen e vërtetë të arterieve. Një analizë që shumë njerëz nuk e kanë bërë asnjëherë mund të zbulojë një rrezik të rëndësishëm për zemrën\nInfarkti i zemrës mund të ndodhë edhe te personat që kanë vlera normale ose jo shumë të larta të kolesterolit. Kjo ndodh sepse analizat e zakonshme të gjakut nuk i identifikojnë të gjithë faktorët që ndikojnë në shëndetin e arterieve.\nNjëri prej tyre është lipoproteina(a), e njohur si Lp(a), një tregues që zakonisht nuk përfshihet në analizën standarde të yndyrave në gjak.\nLipoproteina(a) konsiderohet faktor i pavarur rreziku për aterosklerozën, procesin gjatë të cilit krijohen pllaka yndyrore në muret e arterieve.\nPër këtë arsye, një person mund të zhvillojë aterosklerozë apo të pësojë infarkt edhe pa pasur kolesterol shumë të lartë. Niveli i rritur i kësaj lipoproteine mund të jetë një nga faktorët që shpjegojnë rrezikun e shtuar kardiovaskular.\nÇfarë është lipoproteina(a) dhe pse konsiderohet e rrezikshme?\nLipoproteina(a) është një grimcë që transporton kolesterolin në gjak. Ajo i ngjan kolesterolit LDL, të njohur si kolesteroli i keq, por përmban edhe një proteinë shtesë, të quajtur apolipoproteina(a).\nKur niveli i saj është i lartë, mund të kontribuojë në krijimin e pllakave aterosklerotike, në proceset inflamatore dhe në rritjen e rrezikut për ngjarje kardiovaskulare.\nVeçoria kryesore është se niveli i Lp(a) përcaktohet kryesisht nga faktorët gjenetikë, prandaj një person mund ta ketë të lartë pavarësisht ushqyerjes së shëndetshme, aktivitetit fizik dhe peshës trupore.\nSipas Shoqatës Amerikane të Zemrës (AHA), nivelet e larta të Lp(a) lidhen jo vetëm me infarktin dhe goditjen në tru, por edhe me stenozën e valvulës së aortës, një sëmundje që pengon rrjedhjen normale të gjakut nga zemra.\nSa duhet të jetë vlera e lipoproteinës(a)?\nUdhëzimet e përditësuara të vitit 2026 të American College of Cardiology dhe American Heart Association e konsiderojnë Lp(a) faktor që rrit rrezikun kardiovaskular kur vlera arrin ose tejkalon:\n50 mg/dL, në laboratorët që përdorin këtë njësi matëse;\n125 nmol/L, në laboratorët që raportojnë përqendrimin në këtë njësi.\nSipas këtyre udhëzimeve, vlera të tilla lidhen me një rrezik afërsisht 40 për qind më të lartë për sëmundje aterosklerotike kardiovaskulare. Në nivele edhe më të larta, rreziku mund të rritet më tej.\nMegjithatë, kjo nuk do të thotë se çdo person me Lp(a) të lartë do të pësojë infarkt. Rreziku individual varet edhe nga mosha, tensioni arterial, diabeti, duhanpirja, kolesteroli LDL dhe faktorë të tjerë.\nKush duhet ta bëjë këtë analizë?\nRekomandimet më të reja amerikane dhe ato të Shoqatës Evropiane të Kardiologjisë (ESC) këshillojnë matjen e Lp(a) të paktën një herë gjatë jetës së çdo të rrituri.\nAnaliza është veçanërisht e rëndësishme për personat që kanë histori familjare të infarktit në moshë të re, sëmundje të hershme të arterieve, kolesterol të lartë të trashëguar ose familjarë me Lp(a) të rritur.\nPër shkak se niveli i saj zakonisht mbetet relativisht i qëndrueshëm, matja e përvitshme nuk është e nevojshme për shumicën e njerëzve.\nNëse rezultati është i lartë, mund të rekomandohet testimi edhe i familjarëve të afërt.\nÇfarë duhet bërë nëse lipoproteina(a) është e lartë?\nNdryshe nga kolesteroli LDL, niveli i Lp(a) nuk ulet në mënyrë të konsiderueshme vetëm nëpërmjet dietës apo aktivitetit fizik.\nMegjithatë, këto masa mbeten shumë të rëndësishme për mbrojtjen e zemrës.\nTe personat me Lp(a) të rritur, mjeku mund të rekomandojë kontroll më intensiv të kolesterolit LDL, tensionit arterial dhe diabetit, ndërprerjen e duhanit dhe, sipas rrezikut individual, trajtim me barna për uljen e LDL-së.\nStatinat, për shembull, nuk e ulin drejtpërdrejt Lp(a), por mund të zvogëlojnë ndjeshëm rrezikun kardiovaskular duke ulur kolesterolin LDL.\nMesazhi kryesor është se kolesteroli normal nuk nënkupton domosdoshmërisht mungesë të rrezikut për infarkt. Një analizë relativisht e thjeshtë gjaku, e kryer të paktën një herë gjatë jetës, mund të zbulojë një faktor të rëndësishëm të trashëguar dhe të ndihmojë në parandalimin më të mirë të sëmundjeve të zemrës.",
-    "kategoria": "Lajme",
-    "imazhi": "https://telegrafi.com/media-library/image.png?id=68642233&width=980",
-    "koha": "09/11/2026 20:46",
-    "link_origjinal": "https://telegrafi.com/infarkt-edhe-me-kolesterol-normal-faktori-i-trasheguar-i-rrezikut-qe-analizat-e-zakonshme-nuk-e-zbulojne/",
-    "slug": "infarkt-edhe-me-kolesterol-normal-faktori-i-trasheguar-i-rrezikut-qe-analizat-e-zakonshme-nuk-e-zbulojne",
-    "eshte_balline": true,
-    "komunat": [],
-    "burime": [
-      {
-        "url": "https://telegrafi.com/infarkt-edhe-me-kolesterol-normal-faktori-i-trasheguar-i-rrezikut-qe-analizat-e-zakonshme-nuk-e-zbulojne/",
-        "titulli": "Infarkt edhe me kolesterol normal: Faktori i trashëguar i rrezikut që analizat e zakonshme nuk e zbulojnë"
-      }
-    ],
-    "source_count": 1
-  },
-  {
-    "titulli": "Hegseth minimizon rrezikun e shkarkimit, thotë se është i gatshëm të mbrojë punën e tij në Pentagon",
-    "permbajtja": "Sekretari amerikan i Mbrojtjes, Pete Hegseth, minimizoi të hënën mundësinë e përballjes me një procedurë për shkarkimin e tij, duke deklaruar se nuk është i shqetësuar për këtë nismë dhe se është i gatshëm të mbrojë punën e tij në krye të Pentagonit.\nI pyetur nëse ka mbështetjen e mjaftueshme të republikanëve në Kongres për të penguar miratimin e neneve të shkarkimit, Hegseth u shpreh se nuk e sheh këtë si një shqetësim, transmeton\n“Ne nuk jemi të shqetësuar për këtë”, deklaroi ai, duke iu përgjigjur pyetjes lidhur me mundësinë që nisma kundër tij të marrë mbështetjen e nevojshme në Dhomën e Përfaqësuesve.\nDeklaratat e Hegsethit vijnë në një kohë kur kongresisti republikan Thomas Massie po përpiqet të sigurojë mbajtjen e një votimi në Dhomën e Përfaqësuesve për nenet e shkarkimit të sekretarit të Mbrojtjes.\nNisma synon të çojë përpara procedurën kundër Hegsethit, ndërsa vetë ai ka bërë të qartë se është i gatshëm të përballet me kritikat dhe të mbrojë veprimtarinë e tij në krye të Departamentit të Mbrojtjes.",
-    "kategoria": "Politikë",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68642087&width=980",
-    "koha": "09/11/2026 20:46",
-    "link_origjinal": "https://telegrafi.com/hegseth-minimizon-rrezikun-e-shkarkimit-thote-se-eshte-i-gatshem-te-mbroje-punen-e-tij-ne-pentagon/",
-    "slug": "hegseth-minimizon-rrezikun-e-shkarkimit-thote-se-eshte-i-gatshem-te-mbroje-punen-e-tij-ne-pentagon",
-    "eshte_balline": true,
-    "komunat": [],
-    "burime": [
-      {
-        "url": "https://telegrafi.com/hegseth-minimizon-rrezikun-e-shkarkimit-thote-se-eshte-i-gatshem-te-mbroje-punen-e-tij-ne-pentagon/",
-        "titulli": "Hegseth minimizon rrezikun e shkarkimit, thotë se është i gatshëm të mbrojë punën e tij në Pentagon"
-      }
-    ],
-    "source_count": 1
-  },
-  {
-    "titulli": "“Nëse ka të paprekshëm, ju do të jeni adresa jonë” – Sijarina tregon çfarë i kërkuan kryeprokurorit Gashi",
-    "permbajtja": "Aktivistja nga Kolektivi për Mendim dhe Veprim Feminist, Liridona Sijarina, ka deklaruar se kryeprokurorit Zejnullah Gashi, i kanë kërkuar që në trajtimin e rastit të Arlinda Zekajt të mos ketë njerëz të paprekshëm, duke paralajmëruar se do të kërkojnë përgjegjësi prej tij nëse ky zotim nuk përmbushet.\nNë “Përballje Podcast” në Telegrafi, Sijarina ka thënë se këtë kërkesë ia kanë përcjellë edhe koordinatorit kundër dhunës në familje. Sipas saj, gjatë takimit kanë marrë garanci se nuk do të ketë persona të paprekshëm.\n“Ne e dimë shumë mirë që në këtë shtet, edhe në të kaluarën, ka pasur njerëz të paprekshëm. Këtë mesazh ia kemi dhënë edhe kryeprokurorit dhe koordinatorit kundër dhunës në familje”, ka deklaruar ajo.\nSijarina ka theksuar se aktivistët do t’i mbajnë përgjegjës përfaqësuesit institucionalë për zotimet e dhëna.\n“Na garantuan që nuk do të ketë njerëz të paprekshëm. Ne thamë që, po pati njerëz të paprekshëm, ju do të jeni adresa jonë, sepse nuk mund të vazhdojë ky shtet t’i mbrojë të pushtetshmit në kurriz të viktimave, në kurriz të qytetarëve të Kosovës”, ka thënë ajo.\n- YouTube www.youtube.com\nKrahas kërkesës për llogaridhënie, Sijarina ka kritikuar mungesën e informacionit publik për përgjegjësinë institucionale në rastin e Arlinda Zekajt. Sipas saj, përtej denoncimeve që ka lënë vetë viktima, ende mungojnë përgjigjet për personat që përmenden përgjatë rastit.\n“Ka njerëz të cilët përmenden përgjatë rastit, për të cilët ne nuk kemi përgjigje”, ka theksuar ajo.\nSijarina ka shtuar se aktivistët i kuptojnë procedurat penale, por kërkojnë veprim më urgjent dhe përparësi institucionale për këtë çështje.\n“Neve po na thonë që të gjithë mekanizmat janë funksionalizuar, por ajo që po kërkojmë është të jetë në krye të agjendës”, ka deklaruar Sijarina.",
-    "kategoria": "Politikë",
-    "imazhi": "https://telegrafi.com/media-library/image.png?id=68639680&width=980",
-    "koha": "09/11/2026 20:47",
-    "link_origjinal": "https://telegrafi.com/nese-ka-te-paprekshem-ju-do-te-jeni-adresa-jone-sijarina-tregon-cfare-i-kerkuan-kryeprokurorit-gashi/",
-    "slug": "nese-ka-te-paprekshem-ju-do-te-jeni-adresa-jone-sijarina-tregon-cfare-i-kerkuan-kryeprokurorit-gashi",
-    "eshte_balline": true,
-    "komunat": [],
-    "burime": [
-      {
-        "url": "https://telegrafi.com/nese-ka-te-paprekshem-ju-do-te-jeni-adresa-jone-sijarina-tregon-cfare-i-kerkuan-kryeprokurorit-gashi/",
-        "titulli": "“Nëse ka të paprekshëm, ju do të jeni adresa jonë” – Sijarina tregon çfarë i kërkuan kryeprokurorit Gashi"
-      }
-    ],
-    "source_count": 1
-  },
-  {
-    "titulli": "Harry Kane fitoi 'Topin e Artë', por lihet jashtë formacionit më të mirë të vitit nga FIFPRO",
-    "permbajtja": "Harry Kane ka fituar Topin e Artë të këtij viti, por çuditërisht nuk është përfshirë në formacionin ideal të sezonit 2025/26, të përzgjedhur nga vetë futbollistët përmes votimit të organizatës FIFPRO.\nNë votim kanë marrë pjesë futbollistë nga 73 vende të ndryshme, ndërsa Lionel Messi është përzgjedhur për herë të 18-të në karrierën e tij në formacionin më të mirë të vitit, duke vendosur një rekord të ri.\nArgjentinasi rikthehet në këtë njëmbëdhjetëshe pasi kishte munguar në vitin 2023.\ntelegrafi.com\nMessi është pjesë e një reparti sulmuesi me Erling Haaland, Kylian Mbappén dhe Lamine Yamalin. Ky i fundit është njëri prej katër futbollistëve spanjollë të përfshirë në formacion, së bashku me Rodrin, Pau Cubarsín dhe David Rayan.\nInteresant është edhe fakti se portieri i Arsenalit, David Raya, është përzgjedhur në formacionin ideal, ndonëse gjatë Kupës së Botës këtë verë ishte zëvendësues i Unai Simónit, i cili ndërkohë fitoi çmimin e portierit më të mirë nga revista “France Football”.\nKane, pavarësisht fitimit të Topit të Artë, nuk gjeti vend në mesin e 11 futbollistëve të përzgjedhur nga kolegët e tij.\ntelegrafi.com\nFormacioni ideal i FIFPRO-s për sezonin 2025/26\n- Portier: David Raya (Arsenal, Spanjë)\n- Mbrojtja: Pau Cubarsí (Barcelona, Spanjë), Achraf Hakimi (Paris Saint-Germain, Marok), Nuno Mendes (Paris Saint-Germain, Portugali)\n- Mesfusha: Jude Bellingham (Real Madrid, Angli), Rodri (Manchester City/Barcelona, Spanjë), Vitinha (Paris Saint-Germain, Portugali)\n- Sulmi: Erling Haaland (Manchester City, Norvegji), Kylian Mbappé (Real Madrid, Francë), Lionel Messi (Inter Miami, Argjentinë), Lamine Yamal (Barcelona, Spanjë)\nThe 2026 FIFPRO Men’s #World11 ✨Decided exclusively by 19,806 professional men’s footballers worldwide.By the players, for the players 🏆 https://t.co/MnHEMHxtf1",
-    "kategoria": "Sport",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68642011&width=980",
-    "koha": "09/11/2026 20:47",
-    "link_origjinal": "https://telegrafi.com/harry-kane-fitoi-topin-e-arte-por-lihet-jashte-formacionit-me-te-mire-te-vitit-nga-fifpro/",
-    "slug": "harry-kane-fitoi-topin-e-arte-por-lihet-jashte-formacionit-me-te-mire-te-vitit-nga-fifpro",
-    "eshte_balline": true,
-    "komunat": [],
-    "burime": [
-      {
-        "url": "https://telegrafi.com/harry-kane-fitoi-topin-e-arte-por-lihet-jashte-formacionit-me-te-mire-te-vitit-nga-fifpro/",
-        "titulli": "Harry Kane fitoi 'Topin e Artë', por lihet jashtë formacionit më të mirë të vitit nga FIFPRO"
       }
     ],
     "source_count": 1
