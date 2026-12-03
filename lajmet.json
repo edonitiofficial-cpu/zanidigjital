@@ -1,5 +1,317 @@
 [
   {
+    "titulli": "Sulm i dyshuar kibernetik ndaj gjigantit farmaceutik në Zvicër, të dhënat e 3 milionë personave mund të jenë vjedhur",
+    "permbajtja": "Gjiganti farmaceutik zviceran Roche, me seli në Bazel, po heton një sulm të mundshëm kibernetik, pas pretendimeve të një grupi hakerësh se ka arritur të sigurojë të dhënat e rreth tre milionë personave, përfshirë pacientë dhe profesionistë shëndetësorë.\nGrupi i hakerëve, i njohur si “Inception”, publikoi më 2 dhjetor 2026 në rrjetin e errët (Dark Web) pretendimet për vjedhjen e të dhënave, ndërsa ka vendosur 4 dhjetorin si afat për publikimin e tyre, shkruan Watson.\nSipas grupit, bëhet fjalë për rreth 169 gigabajt të dhëna, të cilat dyshohet se përmbajnë informacione personale të pacientëve, punonjësve, profesionistëve mjekësorë, kujdestarëve dhe partnerëve të kompanisë.\nPretendimet janë regjistruar edhe nga disa platforma të specializuara për sigurinë kibernetike.\nRoche ende nuk ka konfirmuar nëse të dhënat janë vjedhur, ndërsa nuk ka dhënë detaje lidhur me kërkesat e sulmuesve.\nZëdhënësi i kompanisë, Karsten Kleine, ka konfirmuar se Roche është në dijeni të raportimeve për një incident të mundshëm kibernetik, transmeton Telegrafi.\n“Si pjesë e procedurave tona standarde, ne kemi ndërmarrë masa të përshtatshme me ekspertë të brendshëm dhe të jashtëm të sigurisë së IT-së”, ka deklaruar Kleine.\nAi ka shtuar se kompania po e heton rastin dhe do të ofrojë informacione të mëtejshme në përputhje me rregulloret në fuqi.\nRoche ka siguruar gjithashtu se furnizimi me barna dhe produkte diagnostikuese do të vazhdojë të garantohet.\n“Siguria e pacientëve tanë mbetet përparësia jonë kryesore”, ka theksuar kompania.\nTë dhënat shëndetësore, objektiv i kriminelëve kibernetikë\nZyra Federale për Sigurinë Kibernetike në Zvicër (BACS) ka bërë të ditur se sektori i shëndetësisë është ndër objektivat tërheqës për kriminelët kibernetikë, për shkak të natyrës së ndjeshme të informacioneve që posedon.\nMegjithëse nuk ka komentuar rastin konkret të Roche, institucioni ka paralajmëruar se të dhënat shëndetësore mund të përdoren për të ushtruar presion dhe për të zhvatur organizatat e prekura.\n“Jo vetëm spitalet e mëdha preken, por edhe ordinancat më të vogla, farmacitë dhe qendrat shëndetësore”, ka deklaruar zëdhënësja e BACS, Manuela Sonderegger, transmeton Telegrafi.\nAutoritetet zvicerane rekomandojnë që organizatat e prekura nga sulmet kibernetike të veprojnë shpejt, të mos paguajnë shpërblime ndaj hakerëve, të bashkëpunojnë me policinë dhe të informojnë personat e prekur.\nSipas legjislacionit zviceran, incidentet që përbëjnë rrezik të lartë për individët duhet t’i raportohen Komisionerit Federal për Mbrojtjen e të Dhënave dhe Informacionit.\nNdërkohë, operatorët e infrastrukturës kritike në Zvicër janë të detyruar të raportojnë sulmet kibernetike brenda 24 orëve.\nRoche kishte raportuar edhe në qershor të këtij viti për një fushatë sulmesh kibernetike që synonte pajisjet e sigurisë së rrjeteve, por atëkohë kishte deklaruar se nuk kishte prova për qasje të paautorizuar apo ndikim te klientët.\nMbetet të shihet nëse grupi i hakerëve do të publikojë të dhënat e pretenduara më 4 dhjetor, ndërsa hetimet e kompanisë zvicerane vazhdojnë. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Gjiganti farmaceutik zviceran Roche, me seli në Bazel, po heton një sulm të mundshëm kibernetik, pas pretendimeve të një grupi hakerësh se ka arritur të sigurojë të dhënat e rreth tre milionë personave, përfshirë pacientë dhe profesionistë shëndetësorë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Grupi i hakerëve, i njohur si “Inception”, publikoi më 2 dhjetor 2026 në rrjetin e errët (Dark Web) pretendimet për vjedhjen e të dhënave, ndërsa ka vendosur 4 dhjetorin si afat për publikimin e tyre, shkruan Watson."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas grupit, bëhet fjalë për rreth 169 gigabajt të dhëna, të cilat dyshohet se përmbajnë informacione personale të pacientëve, punonjësve, profesionistëve mjekësorë, kujdestarëve dhe partnerëve të kompanisë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pretendimet janë regjistruar edhe nga disa platforma të specializuara për sigurinë kibernetike."
+      },
+      {
+        "type": "paragraph",
+        "text": "Roche ende nuk ka konfirmuar nëse të dhënat janë vjedhur, ndërsa nuk ka dhënë detaje lidhur me kërkesat e sulmuesve."
+      },
+      {
+        "type": "paragraph",
+        "text": "Zëdhënësi i kompanisë, Karsten Kleine, ka konfirmuar se Roche është në dijeni të raportimeve për një incident të mundshëm kibernetik, transmeton Telegrafi."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Si pjesë e procedurave tona standarde, ne kemi ndërmarrë masa të përshtatshme me ekspertë të brendshëm dhe të jashtëm të sigurisë së IT-së”, ka deklaruar Kleine."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ai ka shtuar se kompania po e heton rastin dhe do të ofrojë informacione të mëtejshme në përputhje me rregulloret në fuqi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Roche ka siguruar gjithashtu se furnizimi me barna dhe produkte diagnostikuese do të vazhdojë të garantohet."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Siguria e pacientëve tanë mbetet përparësia jonë kryesore”, ka theksuar kompania."
+      },
+      {
+        "type": "paragraph",
+        "text": "Të dhënat shëndetësore, objektiv i kriminelëve kibernetikë"
+      },
+      {
+        "type": "paragraph",
+        "text": "Zyra Federale për Sigurinë Kibernetike në Zvicër (BACS) ka bërë të ditur se sektori i shëndetësisë është ndër objektivat tërheqës për kriminelët kibernetikë, për shkak të natyrës së ndjeshme të informacioneve që posedon."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithëse nuk ka komentuar rastin konkret të Roche, institucioni ka paralajmëruar se të dhënat shëndetësore mund të përdoren për të ushtruar presion dhe për të zhvatur organizatat e prekura."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Jo vetëm spitalet e mëdha preken, por edhe ordinancat më të vogla, farmacitë dhe qendrat shëndetësore”, ka deklaruar zëdhënësja e BACS, Manuela Sonderegger, transmeton Telegrafi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Autoritetet zvicerane rekomandojnë që organizatat e prekura nga sulmet kibernetike të veprojnë shpejt, të mos paguajnë shpërblime ndaj hakerëve, të bashkëpunojnë me policinë dhe të informojnë personat e prekur."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas legjislacionit zviceran, incidentet që përbëjnë rrezik të lartë për individët duhet t’i raportohen Komisionerit Federal për Mbrojtjen e të Dhënave dhe Informacionit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndërkohë, operatorët e infrastrukturës kritike në Zvicër janë të detyruar të raportojnë sulmet kibernetike brenda 24 orëve."
+      },
+      {
+        "type": "paragraph",
+        "text": "Roche kishte raportuar edhe në qershor të këtij viti për një fushatë sulmesh kibernetike që synonte pajisjet e sigurisë së rrjeteve, por atëkohë kishte deklaruar se nuk kishte prova për qasje të paautorizuar apo ndikim te klientët."
+      },
+      {
+        "type": "paragraph",
+        "text": "Mbetet të shihet nëse grupi i hakerëve do të publikojë të dhënat e pretenduara më 4 dhjetor, ndërsa hetimet e kompanisë zvicerane vazhdojnë. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Teknologji",
+    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68824618&width=980",
+    "koha": "03/12/2026 21:33",
+    "published_at": "2026-12-03T21:33:24.623933+01:00",
+    "source_published_at": "2026-12-03T20:22:32Z",
+    "link_origjinal": "https://telegrafi.com/sulm-i-dyshuar-kibernetik-ndaj-gjigantit-farmaceutik-ne-zvicer-te-dhenat-e-3-milione-personave-mund-te-jene-vjedhur/",
+    "slug": "sulm-i-dyshuar-kibernetik-ndaj-gjigantit-farmaceutik-ne-zvicer-te-dhenat-e-3-milione-personave-mund-te-jene-vjedhur",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/sulm-i-dyshuar-kibernetik-ndaj-gjigantit-farmaceutik-ne-zvicer-te-dhenat-e-3-milione-personave-mund-te-jene-vjedhur/",
+        "titulli": "Sulm i dyshuar kibernetik ndaj gjigantit farmaceutik në Zvicër, të dhënat e 3 milionë personave mund të jenë vjedhur"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Kuvendi rrëzon veton e ish-presidentes Vjosa Osmani - kalon Ligji për Këshillin e Sigurisë",
+    "permbajtja": "Kuvendi i Kosovës ka rrëzuar veton presidenciale ndaj Ligjit për Këshillin e Sigurisë së Republikës së Kosovës, duke i hapur rrugë miratimit të tij.\nNë votimin elektronik, fillimisht ishin regjistruar 60 vota për dhe gjashtë kundër. Megjithatë, kryetarja e Kuvendit, Albulena Haxhiu, kishte konstatuar se vetoja nuk ishte rrëzuar dhe se ligji nuk kishte kaluar.\nSituata ndryshoi pas ndërhyrjes së deputetit të pushtetit, Nezir Kraki, i cili mori fjalën dhe tha se kishte qenë i pranishëm në sallë dhe kishte votuar pro, por vota e tij nuk ishte regjistruar për shkak të një problemi teknik me pajisjen elektronike.\nKraki kërkoi që të mos shkelej vullneti i tij si deputet për shkak të një problemi teknik të aparatit të votimit.\nPas këtij reagimi, Haxhiu e llogariti edhe votën e Krakit dhe konstatoi se vetoja presidenciale ishte rrëzuar, ndërsa Ligji për Këshillin e Sigurisë së Republikës së Kosovës kishte kaluar.\nKy vendim nxiti reagime nga deputetët e opozitës, të cilëve Haxhiu u tha se, nëse kanë kundërshtime, mund t'i drejtohen Gjykatës Kushtetuese.\nNdryshe, ligjit në fjalë i kishte vendosur veto presidentja e atëhershme e Kosovës, Vjosa Osmani, më 19 nëntor 2024.\nNë arsyetimin e saj, Osmani kishte pretenduar se ligji ishte në kundërshtim me tri nene të Kushtetutës së Kosovës. Ajo kishte ngritur gjithashtu shqetësimin se shfuqizimi i ligjit të mëparshëm dhe mungesa e dispozitave që rregullojnë funksionimin e Këshillit të Sigurisë gjatë gjendjes së jashtëzakonshme krijonin një vakum ligjor.\nPër këtë arsye, Osmani kishte kërkuar që në ligj të përfshihej një kapitull i veçantë për funksionimin e Këshillit të Sigurisë së Republikës së Kosovës në rrethana të gjendjes së jashtëzakonshme.",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Kuvendi i Kosovës ka rrëzuar veton presidenciale ndaj Ligjit për Këshillin e Sigurisë së Republikës së Kosovës, duke i hapur rrugë miratimit të tij."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në votimin elektronik, fillimisht ishin regjistruar 60 vota për dhe gjashtë kundër. Megjithatë, kryetarja e Kuvendit, Albulena Haxhiu, kishte konstatuar se vetoja nuk ishte rrëzuar dhe se ligji nuk kishte kaluar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Situata ndryshoi pas ndërhyrjes së deputetit të pushtetit, Nezir Kraki, i cili mori fjalën dhe tha se kishte qenë i pranishëm në sallë dhe kishte votuar pro, por vota e tij nuk ishte regjistruar për shkak të një problemi teknik me pajisjen elektronike."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kraki kërkoi që të mos shkelej vullneti i tij si deputet për shkak të një problemi teknik të aparatit të votimit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pas këtij reagimi, Haxhiu e llogariti edhe votën e Krakit dhe konstatoi se vetoja presidenciale ishte rrëzuar, ndërsa Ligji për Këshillin e Sigurisë së Republikës së Kosovës kishte kaluar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ky vendim nxiti reagime nga deputetët e opozitës, të cilëve Haxhiu u tha se, nëse kanë kundërshtime, mund t'i drejtohen Gjykatës Kushtetuese."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndryshe, ligjit në fjalë i kishte vendosur veto presidentja e atëhershme e Kosovës, Vjosa Osmani, më 19 nëntor 2024."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në arsyetimin e saj, Osmani kishte pretenduar se ligji ishte në kundërshtim me tri nene të Kushtetutës së Kosovës. Ajo kishte ngritur gjithashtu shqetësimin se shfuqizimi i ligjit të mëparshëm dhe mungesa e dispozitave që rregullojnë funksionimin e Këshillit të Sigurisë gjatë gjendjes së jashtëzakonshme krijonin një vakum ligjor."
+      },
+      {
+        "type": "paragraph",
+        "text": "Për këtë arsye, Osmani kishte kërkuar që në ligj të përfshihej një kapitull i veçantë për funksionimin e Këshillit të Sigurisë së Republikës së Kosovës në rrethana të gjendjes së jashtëzakonshme."
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68824540&width=980",
+    "koha": "03/12/2026 21:33",
+    "published_at": "2026-12-03T21:33:28.564919+01:00",
+    "source_published_at": "2026-12-03T20:21:26Z",
+    "link_origjinal": "https://telegrafi.com/kuvendi-rrezon-veton-presidenciale-kalon-ligji-per-keshillin-e-sigurise/",
+    "slug": "kuvendi-rrezon-veton-e-ish-presidentes-vjosa-osmani-kalon-ligji-per-keshillin-e-sigurise",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/kuvendi-rrezon-veton-presidenciale-kalon-ligji-per-keshillin-e-sigurise/",
+        "titulli": "Kuvendi rrëzon veton e ish-presidentes Vjosa Osmani - kalon Ligji për Këshillin e Sigurisë"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Gashi për arrestimin e Haradinajt: Specialja po dërgon sinjal për frikësimin e shqiptarëve",
+    "permbajtja": "Avokati Tomë Gashi ka deklaruar se veprimet e fundit të Gjykatës Speciale, përfshirë arrestimin e Nasim Haradinajt, po nxisin edhe më shumë kritika ndaj këtij institucioni.\nDuke folur në Debat Plus në TV Dukagjini, Gashi ka thënë se veprimet e Gjykatës Speciale po përcjellin një sinjal që, sipas tij, synon t’i frikësojë shqiptarët dhe t’i pengojë ata të shprehin kritika ndaj saj.\n“Nëse po themi gjithçka kundër Gjykatës Speciale, pak më shumë po na ndihmon Gjykata Speciale me veprimet që po i bën. Dhe këta po dërgojnë një sinjal që dojnë me i frikësu gjithë shqiptarët. Që të mos kemi kritika të ashpra në raport me GJS”, ka deklaruar Gashi.",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Avokati Tomë Gashi ka deklaruar se veprimet e fundit të Gjykatës Speciale, përfshirë arrestimin e Nasim Haradinajt, po nxisin edhe më shumë kritika ndaj këtij institucioni."
+      },
+      {
+        "type": "paragraph",
+        "text": "Duke folur në Debat Plus në TV Dukagjini, Gashi ka thënë se veprimet e Gjykatës Speciale po përcjellin një sinjal që, sipas tij, synon t’i frikësojë shqiptarët dhe t’i pengojë ata të shprehin kritika ndaj saj."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Nëse po themi gjithçka kundër Gjykatës Speciale, pak më shumë po na ndihmon Gjykata Speciale me veprimet që po i bën. Dhe këta po dërgojnë një sinjal që dojnë me i frikësu gjithë shqiptarët. Që të mos kemi kritika të ashpra në raport me GJS”, ka deklaruar Gashi."
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68824449&width=980",
+    "koha": "03/12/2026 21:33",
+    "published_at": "2026-12-03T21:33:34.503038+01:00",
+    "source_published_at": "2026-12-03T20:19:29Z",
+    "link_origjinal": "https://telegrafi.com/gashi-per-arrestimin-e-haradinajt-specialja-po-dergon-sinjal-per-frikesimin-e-shqiptareve/",
+    "slug": "gashi-per-arrestimin-e-haradinajt-specialja-po-dergon-sinjal-per-frikesimin-e-shqiptareve",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/gashi-per-arrestimin-e-haradinajt-specialja-po-dergon-sinjal-per-frikesimin-e-shqiptareve/",
+        "titulli": "Gashi për arrestimin e Haradinajt: Specialja po dërgon sinjal për frikësimin e shqiptarëve"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "AGK e alarmuar me kërkesën e Gjykatës Speciale për largimin e intervistës së Nasim Haradinajt nga T7",
+    "permbajtja": "Asociacioni i Gazetarëve të Kosovës (AGK) ka shprehur shqetësim të thellë lidhur me kërkesën e Zyrës së Prokurorit të Specializuar (ZPS) drejtuar televizionit T7 dhe Gazeta Express për fshirjen dhe largimin e intervistës së Nasim Haradinajt, të realizuar më 25 nëntor 2026.\nNë një reagim publik, AGK-ja ka bërë të ditur se kërkesa fillimisht ishte përcjellë përmes një telefonate, të cilën e ka cilësuar si intimiduese, ku gazetarit Leonard Kërquki i ishte përmendur edhe mundësia e ndjekjes penale.\nSipas AGK-së, më pas kërkesa është dërguar edhe në formë të shkruar, duke e cilësuar këtë veprim si rast të paprecedentë dhe të rrezikshëm për lirinë e shprehjes dhe të medias në Kosovë.\n“Veprime të tilla ndaj mediave nuk tolerohen në asnjë shtet demokratik”, thuhet në reagimin e Asociacionit.\nAGK-ja ka dënuar atë që e konsideron presion ndaj gazetarit dhe televizionit, duke vlerësuar se kërcënimi me ndjekje penale përbën ndërhyrje në të drejtën e mediave për ta ushtruar profesionin në mënyrë të lirë dhe të pavarur.\nPo ashtu, Asociacioni ka kundërshtuar kërkesën për largimin e përmbajtjes përmes një kërkese të prokurores dhe jo përmes një urdhri gjyqësor.\nAGK-ja ka theksuar se, pa paragjykuar përmbajtjen e kërkesës, e cila nuk është bërë publike për shkak të karakterit konfidencial, ajo duhet të përmbajë arsyet për një veprim të tillë dhe të drejtën për përdorimin e mjeteve juridike për ta kundërshtuar.\nNë reagim bëhet e ditur se AGK-ja qëndron në mbështetje të gazetarit Leonard Kërquki dhe T7, të cilët kanë vendosur për momentin ta respektojnë kërkesën me shkrim të ZPS-së, por kanë zgjedhur të përdorin mjetet juridike për ta kundërshtuar atë.\nAsociacioni vlerëson se kjo ndërhyrje është në kundërshtim me nenin 42 të Kushtetutës së Kosovës dhe nenin 10 të Konventës Evropiane për të Drejtat e Njeriut, që garantojnë lirinë e shprehjes dhe të medias.",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Asociacioni i Gazetarëve të Kosovës (AGK) ka shprehur shqetësim të thellë lidhur me kërkesën e Zyrës së Prokurorit të Specializuar (ZPS) drejtuar televizionit T7 dhe Gazeta Express për fshirjen dhe largimin e intervistës së Nasim Haradinajt, të realizuar më 25 nëntor 2026."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në një reagim publik, AGK-ja ka bërë të ditur se kërkesa fillimisht ishte përcjellë përmes një telefonate, të cilën e ka cilësuar si intimiduese, ku gazetarit Leonard Kërquki i ishte përmendur edhe mundësia e ndjekjes penale."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas AGK-së, më pas kërkesa është dërguar edhe në formë të shkruar, duke e cilësuar këtë veprim si rast të paprecedentë dhe të rrezikshëm për lirinë e shprehjes dhe të medias në Kosovë."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Veprime të tilla ndaj mediave nuk tolerohen në asnjë shtet demokratik”, thuhet në reagimin e Asociacionit."
+      },
+      {
+        "type": "paragraph",
+        "text": "AGK-ja ka dënuar atë që e konsideron presion ndaj gazetarit dhe televizionit, duke vlerësuar se kërcënimi me ndjekje penale përbën ndërhyrje në të drejtën e mediave për ta ushtruar profesionin në mënyrë të lirë dhe të pavarur."
+      },
+      {
+        "type": "embed",
+        "url": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fleonard.kerquki%2Fposts%2Fpfbid067J47Pi1jJXZGq1BvkMyFSqQ2p9zDoNLbyJgWA89BvkcD88uuppHJpDmqyNrz6khl&show_text=true&width=500",
+        "label": "Shiko videon te burimi"
+      },
+      {
+        "type": "paragraph",
+        "text": "Po ashtu, Asociacioni ka kundërshtuar kërkesën për largimin e përmbajtjes përmes një kërkese të prokurores dhe jo përmes një urdhri gjyqësor."
+      },
+      {
+        "type": "paragraph",
+        "text": "AGK-ja ka theksuar se, pa paragjykuar përmbajtjen e kërkesës, e cila nuk është bërë publike për shkak të karakterit konfidencial, ajo duhet të përmbajë arsyet për një veprim të tillë dhe të drejtën për përdorimin e mjeteve juridike për ta kundërshtuar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në reagim bëhet e ditur se AGK-ja qëndron në mbështetje të gazetarit Leonard Kërquki dhe T7, të cilët kanë vendosur për momentin ta respektojnë kërkesën me shkrim të ZPS-së, por kanë zgjedhur të përdorin mjetet juridike për ta kundërshtuar atë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Asociacioni vlerëson se kjo ndërhyrje është në kundërshtim me nenin 42 të Kushtetutës së Kosovës dhe nenin 10 të Konventës Evropiane për të Drejtat e Njeriut, që garantojnë lirinë e shprehjes dhe të medias."
+      },
+      {
+        "type": "embed",
+        "url": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fasociacioniigazetareve%2Fposts%2Fpfbid02CTzERcS6Jy9PdcUCDqf792zgJCxkP36nB5THki7GDeeZ6peEMi1H98EtYpaCbdy2l&show_text=true&width=500",
+        "label": "Shiko videon te burimi"
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68824019&width=980",
+    "koha": "03/12/2026 21:33",
+    "published_at": "2026-12-03T21:33:38.383121+01:00",
+    "source_published_at": "2026-12-03T19:59:35Z",
+    "link_origjinal": "https://telegrafi.com/agk-e-alarmuar-me-kerkesen-e-gjykates-speciale-per-largimin-e-intervistes-se-nasim-haradinajt-nga-t7/",
+    "slug": "agk-e-alarmuar-me-kerkesen-e-gjykates-speciale-per-largimin-e-intervistes-se-nasim-haradinajt-nga-t7",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/agk-e-alarmuar-me-kerkesen-e-gjykates-speciale-per-largimin-e-intervistes-se-nasim-haradinajt-nga-t7/",
+        "titulli": "AGK e alarmuar me kërkesën e Gjykatës Speciale për largimin e intervistës së Nasim Haradinajt nga T7"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Malisheva arrin marrëveshje me Marius Croitoru, nesër del për herë të parë në stërvitje",
+    "permbajtja": "Klubi kosovar Malisheva ka arritur më në fund marrëveshje për pasuesin e gjermanit Thomas Bradric, ndërsa ka mbyllur diskutimet me trajnerin Marius Croitoru, mëson Telegrafi.\nCroitoru vjen pas një karrierë të ndërtuar në Rumani, ku ka drejtuar klubet e Superligës Rumune, si Bostoni, U.Craiova, Botosani dhe Arges ndër vite.\nSë fundmi ai ishte në krye të FC Botosani, ku e drejtoi klubin në 28 ndeshje, për të pasur një rekord prej 1.14 pikëve të fituar për lojë.\nTelegrafi gjithashtu mëson se tekniku rumun nesër do të dalë për herë të parë në stërvitje me Malishevën, aty ku edhe do të njoftohet me lojtarët.\nMalisheva në gjashtë ndeshjet e fundit ka qenë e drejtuar nga asistenti Kastriot Rexha, i cili mori drejtimin e klubit përkohësisht që nga largimi i Bradric për në Arabinë Saudite.\nPërndryshe, Malisheva aktualisht zë pozitën e dytë në Superligën e Kosovës me 30 pikë të fituara pas 15 xhirove, gjashtë më pak se lideri Prishtina./Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Klubi kosovar Malisheva ka arritur më në fund marrëveshje për pasuesin e gjermanit Thomas Bradric, ndërsa ka mbyllur diskutimet me trajnerin Marius Croitoru, mëson Telegrafi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Croitoru vjen pas një karrierë të ndërtuar në Rumani, ku ka drejtuar klubet e Superligës Rumune, si Bostoni, U.Craiova, Botosani dhe Arges ndër vite."
+      },
+      {
+        "type": "paragraph",
+        "text": "Së fundmi ai ishte në krye të FC Botosani, ku e drejtoi klubin në 28 ndeshje, për të pasur një rekord prej 1.14 pikëve të fituar për lojë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Telegrafi gjithashtu mëson se tekniku rumun nesër do të dalë për herë të parë në stërvitje me Malishevën, aty ku edhe do të njoftohet me lojtarët."
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.jpg?id=68824021&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Malisheva në gjashtë ndeshjet e fundit ka qenë e drejtuar nga asistenti Kastriot Rexha, i cili mori drejtimin e klubit përkohësisht që nga largimi i Bradric për në Arabinë Saudite."
+      },
+      {
+        "type": "paragraph",
+        "text": "Përndryshe, Malisheva aktualisht zë pozitën e dytë në Superligën e Kosovës me 30 pikë të fituara pas 15 xhirove, gjashtë më pak se lideri Prishtina./Telegrafi/"
+      }
+    ],
+    "kategoria": "Sport",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68824022&width=980",
+    "koha": "03/12/2026 21:33",
+    "published_at": "2026-12-03T21:33:42.270185+01:00",
+    "source_published_at": "2026-12-03T19:58:50Z",
+    "link_origjinal": "https://telegrafi.com/mesohet-emri-i-trajnerit-te-ri-te-malisheves-neser-del-per-here-te-pare-ne-stervitje/",
+    "slug": "malisheva-arrin-marreveshje-me-marius-croitoru-neser-del-per-here-te-pare-ne-stervitje",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/mesohet-emri-i-trajnerit-te-ri-te-malisheves-neser-del-per-here-te-pare-ne-stervitje/",
+        "titulli": "Malisheva arrin marrëveshje me Marius Croitoru, nesër del për herë të parë në stërvitje"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [
+      "Malishevë"
+    ]
+  },
+  {
     "titulli": "Largimi i intervistës së Nasim Haradinajt, reagon Kadaj-Bujupi: Diktat nën petkun e një misioni ndërkombëtar",
     "permbajtja": "Ish-këshilltarja e ish-presidentes Vjosa Osmani, Donika Kadaj-Bujupi, ka reaguar pas njoftimit se Gjykata Speciale i ka kërkuar televizionit T7 largimin e intervistës me Nasim Haradinajn e transmetuar më 25 nëntor në emisionin “Pressing”.\nPërmes një reagimi në rrjetet sociale, Kadaj-Bujupi ka kundërshtuar këtë kërkesë duke e cilësuar atë si ndërhyrje ndaj lirisë së shprehjes.\nAjo ka shkruar se fillimisht u arrestua Nasim Haradinaj, ndërsa më pas u kërkua edhe fshirja e intervistës së tij.\n“Kjo nuk është prokurori, sepse këtu nuk kemi të bëjmë me drejtësi. Ky është diktat nën petkun e një misioni ndërkombëtar. E, si çdo diktaturë, po fillon me ndaljen e fjalës së lirë”, ka shkruar Kadaj-Bujupi. /IndeksOnline/",
     "content_blocks": [],
@@ -1809,7 +2121,7 @@
     "komunat": [],
     "featured_rank": 5,
     "selection_reasons": [
-      "Freskia: 37.63/40",
+      "Freskia: 37.21/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Ekonomia familjare: +14",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -1869,7 +2181,7 @@
     "komunat": [],
     "featured_rank": 3,
     "selection_reasons": [
-      "Freskia: 37.6/40",
+      "Freskia: 37.19/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Vendime publike: +10",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -2335,7 +2647,7 @@
     },
     "featured_rank": 1,
     "selection_reasons": [
-      "Freskia: 36.41/40",
+      "Freskia: 35.99/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shërbime publike: +18",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -2550,7 +2862,7 @@
     ],
     "featured_rank": 2,
     "selection_reasons": [
-      "Freskia: 36.09/40",
+      "Freskia: 35.68/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shërbime publike: +18",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -4971,7 +5283,7 @@
     ],
     "featured_rank": 4,
     "selection_reasons": [
-      "Freskia: 31.84/40",
+      "Freskia: 31.42/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shëndetësi: +14",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -283559,98 +283871,6 @@
       {
         "url": "https://indeksonline.net/eisenkot-mori-mandatin-netanyahu-kerkon-te-jete-ne-krye-te-qeverise-se-re/",
         "titulli": "Eisenkot mori mandatin, Netanyahu kërkon të jetë në krye të qeverisë së re"
-      }
-    ],
-    "source_count": 1
-  },
-  {
-    "titulli": "Forcat ukrainase godasin bazën e njësisë ruse të dronëve “Rubicon” në territorin e pushtuar",
-    "permbajtja": "Ukraina ka goditur një bazë të njësisë elitare ruse të dronëve “Rubicon”, e vendosur thellë në territorin e pushtuar, në qytetin e Berdjanskut, në rajonin e Zaporizhzhias.\nForcat e Mbrojtjes Jugore të Ukrainës njoftuan më 9 nëntor se operacioni ishte realizuar në bashkëpunim me Shërbimin e Inteligjencës së Jashtme, Shërbimin e Sigurisë së Ukrainës dhe Regjimentin e 412-të të Sistemeve të Veçanta Pa Pilot.\nSipas Shtabit të Përgjithshëm ukrainas, sulmi ishte kryer më 7 nëntor, ndërsa objektivat ishin një pikë e përkohshme e vendosjes së njësisë “Rubicon” dhe një qendër për kontrollin e dronëve.\nBaza ndodhej rreth 107 kilometra prapa vijës së frontit, transmeton\n“Humbjet e armikut ende po vlerësohen, por ndikimi tashmë është i dukshëm: çdo pikë kontrolli e çaktivizuar nënkupton më pak dronë rusë mbi pozicionet dhe rrugët tona”, deklaroi Shtabi i Përgjithshëm ukrainas.\nForcat e Mbrojtjes Jugore thanë se në sulm njësia ruse humbi specialistë të trajnuar, të cilët merreshin me përgatitjen e operatorëve të dronëve dhe përcillnin përvojën e tyre te pjesëtarët e tjerë.\nPamjet e publikuara nga operacioni tregojnë dronët ukrainas duke goditur disa pika përreth një kompleksi ndërtesash, që dyshohet se shërbente si bazë e njësisë “Rubicon”.\n“Ky operacion dëshmon edhe një herë se për pushtuesit rusë nuk ekziston asnjë zonë e sigurt prapa frontit”, deklaruan forcat ukrainase.\nQendra për Teknologji të Avancuara Pa Pilot “Rubicon” është një njësi e madhe ruse e specializuar në përdorimin e dronëve dhe përbën një nga strukturat kryesore të forcave ruse të sistemeve pa pilot.\nAjo specializohet në ndërprerjen e logjistikës ukrainase, gjurmimin dhe goditjen e ekipeve ukrainase të dronëve në terren, si dhe interceptimin e mjeteve ajrore pa pilot të përdorura për zbulim dhe sulme ndaj objektivave me rëndësi të lartë.\nNjësia përbëhet nga disa detashmente, secila me qindra pjesëtarë.\nNë shtator, Rusia kishte tërhequr njësitë “Rubicon” nga vija e frontit në pjesën veriore të rajonit të Donetskut, pas humbjeve të mëdha gjatë ofensivës ukrainase “Vivaldi”.\nNdërkohë, gjatë muajve të fundit, njësitë ukrainase të dronëve kanë zgjeruar ndjeshëm sulmet ndaj objektivave ruse, duke arritur nga 35 deri në 300 kilometra prapa vijës së frontit.\nKëto sulme, të cilat përfshijnë zonën e quajtur “rreze e mesme”, synojnë kryesisht të pengojnë furnizimin dhe logjistikën e ushtrisë ruse.\nGjatë pranverës dhe verës së vitit 2026, njësitë elitare ukrainase të dronëve e zgjeruan ndjeshëm shtrirjen dhe intensitetin e këtyre operacioneve, të mbështetura nga përmirësimet teknologjike dhe rritja e prokurimeve shtetërore.",
-    "kategoria": "Politikë",
-    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68644326&width=980",
-    "koha": "09/11/2026 23:46",
-    "link_origjinal": "https://telegrafi.com/forcat-ukrainase-godasin-bazen-e-njesise-ruse-te-droneve-rubicon-ne-territorin-e-pushtuar/",
-    "slug": "forcat-ukrainase-godasin-bazen-e-njesise-ruse-te-droneve-rubicon-ne-territorin-e-pushtuar",
-    "eshte_balline": true,
-    "komunat": [],
-    "burime": [
-      {
-        "url": "https://telegrafi.com/forcat-ukrainase-godasin-bazen-e-njesise-ruse-te-droneve-rubicon-ne-territorin-e-pushtuar/",
-        "titulli": "Forcat ukrainase godasin bazën e njësisë ruse të dronëve “Rubicon” në territorin e pushtuar"
-      }
-    ],
-    "source_count": 1
-  },
-  {
-    "titulli": "E rëndë, elektricisti 34-vjeçar humb jetën në Shkodër",
-    "permbajtja": "Një tjetër elektriçist ka humbur jetën në Shqipëri. Bëhet me dije se A.N 34-vjeç ka mbërritur pa shenja jete në spitalin e Shkdorës.\n34-vjeçari ka rënë në kontakt me rrymën elektrike, gjatë kohës që po kryente riparimin e një defekti në një shtyllë elektrike, pasi ai ishte thirrur jashtë orarit të punës nga disa familje, të cilat kishin mungesë të energjisë elektrike, në fshatin Bardhaj, por pa njoftuar dispeçerinë e OSHEE-së.\nNjoftim:\nRreth orës 20:36, në Urgjencën e Spitalit Rajonal Shkodër është dërguar pa shenja jete shtetasi A. N., 34 vjeç, me detyrë elektricist i zonës.\nNga të dhënat paraprake dyshohet se 34-vjeçari ka rënë në kontakt me rrymën elektrike, gjatë kohës që po kryente riparimin e një defekti në një shtyllë elektrike, pasi ai ishte thirrur jashtë orarit të punës nga disa familje, të cilat kishin mungesë të energjisë elektrike, në fshatin Bardhaj, por pa njoftuar dispeçerinë e OSHEE-së.\nGrupi hetimor ndodhet në vendngjarje dhe, nën drejtimin e Prokurorisë, vijon punën për sqarimin e plotë të rrethanave dhe dokumentimin ligjor të rastit.",
-    "kategoria": "Lajme",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68644142&width=980",
-    "koha": "09/11/2026 23:46",
-    "link_origjinal": "https://telegrafi.com/e-rende-elektricisti-34-vjecar-humb-jeten-ne-shkoder/",
-    "slug": "e-rende-elektricisti-34-vjecar-humb-jeten-ne-shkoder",
-    "eshte_balline": true,
-    "komunat": [],
-    "burime": [
-      {
-        "url": "https://telegrafi.com/e-rende-elektricisti-34-vjecar-humb-jeten-ne-shkoder/",
-        "titulli": "E rëndë, elektricisti 34-vjeçar humb jetën në Shkodër"
-      }
-    ],
-    "source_count": 1
-  },
-  {
-    "titulli": "Fushë Kosova hap kuletën, ndan mijëra euro për kanalizimet atmosferike",
-    "permbajtja": "Komuna e Fushë Kosovës ka finalizuar procedurën e prokurimit për një projekt infrastrukturor që parasheh ndërtimin e kanalizimeve atmosferike në qytet dhe në fshatrat përreth.\nPër realizimin e këtij projekti, komuna ka nënshkruar kontratë në vlerë prej 99 mijë e 990 eurosh, shumë kjo pothuajse e barabartë me buxhetin e parashikuar prej 100 mijë eurosh.\nSipas dokumentacionit të prokurimit, punët i janë besuar grupit të operatorëve ekonomikë “Muhamet Muçiqi” dhe “HARST Group SH.P.K.”, me të cilët kontrata është nënshkruar më 6 nëntor, raporton\nInteresimi për këtë aktivitet të prokurimit ishte më i madh në fazën e tërheqjes së dosjes, ku figurojnë 60 kërkesa. Megjithatë, në garë ishin dorëzuar vetëm dy oferta, prej të cilave vetëm njëra ishte vlerësuar si e përgjegjshme.\nProjekti është paraparë të realizohet brenda dy muajve dhe do të financohet nga mjetet vetanake të komunës dhe Buxheti i Konsoliduar i Kosovës.\nKontrata synon përmirësimin e infrastrukturës së kanalizimeve atmosferike në Fushë Kosovë dhe fshatra, në kuadër të investimeve në sistemin e menaxhimit të ujërave të reshjeve.",
-    "kategoria": "Ekonomi",
-    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/11/pp1.png",
-    "koha": "09/11/2026 23:47",
-    "link_origjinal": "https://indeksonline.net/fushe-kosova-hap-kuleten-ndan-mijera-euro-per-kanalizimet-atmosferike/",
-    "slug": "fushe-kosova-hap-kuleten-ndan-mijera-euro-per-kanalizimet-atmosferike",
-    "eshte_balline": true,
-    "komunat": [
-      "Fushë Kosovë"
-    ],
-    "burime": [
-      {
-        "url": "https://indeksonline.net/fushe-kosova-hap-kuleten-ndan-mijera-euro-per-kanalizimet-atmosferike/",
-        "titulli": "Fushë Kosova hap kuletën, ndan mijëra euro për kanalizimet atmosferike"
-      }
-    ],
-    "source_count": 1
-  },
-  {
-    "titulli": "​Pjesëtarët e FSK-së trajnohen nga njësia kundër terrorizmit e Kroacisë",
-    "permbajtja": "Pjesëtarët e Forcës së Sigurisë së Kosovës (FSK) kanë përfunduar një trajnim ndërkombëtar në Kroaci, ku janë aftësuar për intervenime taktike dhe operacione në kushte të ndryshme.\nMinistri i Mbrojtjes, Ejup Maqedonci, ka njoftuar se pjesëtarët e Togut për Intervenime të Policisë Ushtarake të FSK-së morën pjesë në trajnimin “Training Based on SOP – Standards of Interventions”, të zhvilluar nga 2 deri më 6 nëntor 2026, në Slunj të Kroacisë.\nSipas tij, trajnimi u realizua nën udhëheqjen e instruktorëve të Njësisë Kundër Terrorizmit të Policisë Ushtarake Kroate.\nGjatë këtij aktiviteti, pjesëtarët e FSK-së zhvilluan ushtrime praktike për procedurat standarde të intervenimit, luftimin në hapësira të mbyllura (CQB), si dhe qitje gjatë ditës, natës dhe nga automjetet në lëvizje.\nMaqedonci ka theksuar se aktivitete të tilla ndikojnë në avancimin e aftësive taktike, rritjen e gatishmërisë operacionale dhe harmonizimin e procedurave me standardet e partnerëve ndërkombëtarë.\n“Bashkëpunimi bilateral me Republikën e Kroacisë në fushën e mbrojtjes përbën një dimension të rëndësishëm të partneritetit tonë strategjik, me synim avancimin e kapaciteteve dhe shkëmbimin e përvojave profesionale ndërmjet forcave tona”, ka deklaruar Maqedonci.\nAi ka ritheksuar përkushtimin e Ministrisë së Mbrojtjes për thellimin e bashkëpunimit me Kroacinë dhe partnerët ndërkombëtarë, si dhe për zhvillimin profesional të pjesëtarëve të FSK-së.\nSipas ministrit, forcimi i këtyre partneriteteve mbetet pjesë e përpjekjeve për ngritjen e kapaciteteve të Forcës së Sigurisë së Kosovës.",
-    "kategoria": "Politikë",
-    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/11/Pamja-e-castit-2026-11-09-223953.png",
-    "koha": "09/11/2026 23:47",
-    "link_origjinal": "https://indeksonline.net/pjesetaret-e-fsk-se-trajnohen-nga-njesia-kunder-terrorizmit-e-kroacise/",
-    "slug": "pjesetaret-e-fsk-se-trajnohen-nga-njesia-kunder-terrorizmit-e-kroacise",
-    "eshte_balline": true,
-    "komunat": [],
-    "burime": [
-      {
-        "url": "https://indeksonline.net/pjesetaret-e-fsk-se-trajnohen-nga-njesia-kunder-terrorizmit-e-kroacise/",
-        "titulli": "​Pjesëtarët e FSK-së trajnohen nga njësia kundër terrorizmit e Kroacisë"
-      }
-    ],
-    "source_count": 1
-  },
-  {
-    "titulli": "Si mund ta përballojnë më lehtë dhimbjen fëmijët me kancer? Studimi zbulon metodat që japin rezultate",
-    "permbajtja": "Një hulumtim ndërkombëtar ka identifikuar mënyra që mund ta ndryshojnë përjetimin e procedurave të dhimbshme. Rezultatet hapin mundësi të reja për kujdesin ndaj pacientëve më të vegjël\nPavarësisht përparimeve të mëdha në trajtimin e kancerit te fëmijët, dhimbja dhe frika vazhdojnë të jenë ndër sfidat më të vështira të kujdesit onkologjik. Procedurat e përsëritura me gjilpëra, punksionet lumbale dhe ndërhyrjet e tjera mund të shkaktojnë shqetësime të konsiderueshme fizike dhe emocionale.\nMegjithatë, një studim i shkencëtarëve australianë sugjeron se hipnoza terapeutike, realiteti virtual dhe teknikat e përqendrimit të vëmendjes mund t'i ndihmojnë fëmijët ta përballojnë më lehtë dhimbjen dhe ankthin gjatë trajtimit.\nHulumtimi është udhëhequr nga dr. Karin Plummer, në Universitetin Griffith të Australisë, ndërsa rezultatet janë publikuar në revistën shkencore PAIN.\nMbi 2.000 fëmijë të përfshirë në studime\nStudiuesit analizuan 42 studime klinike të kontrolluara dhe të rastësishme, të zhvilluara në 16 vende, nga viti 1982 deri më 2025.\nNë total, studimet përfshinë 2.167 fëmijë që po trajtoheshin për kancer, ndërsa të dhënat e 27 studimeve u përdorën në analizën statistikore.\nQëllimi ishte të vlerësohej efektiviteti i ndërhyrjeve psikosociale në zvogëlimin e dhimbjes dhe ankthit gjatë procedurave mjekësore.\nCilat metoda rezultuan më efektive?\nRezultatet treguan se disa ndërhyrje psikosociale mund ta zvogëlojnë ndjeshëm intensitetin e dhimbjes.\nNdër metodat që dhanë rezultatet më të mira ishin:\n- Hipnoza terapeutike, e cila përdor përqendrimin dhe sugjestionet e drejtuara për të ndihmuar fëmijën të menaxhojë dhimbjen.\n- Shpërqendrimi i vëmendjes, përmes lojërave, muzikës, tregimeve apo aktiviteteve të tjera.\n- Teknikat që lidhin mendjen me trupin, duke përfshirë frymëmarrjen e kontrolluar dhe relaksimin.\nRealiteti virtual, hipnoza dhe shpërqendrimi i mbështetur nga teknologjia treguan gjithashtu rezultate premtuese për zvogëlimin e ankthit.\nPërmes syzeve të realitetit virtual, fëmija mund të përfshihet në një lojë ose mjedis imagjinar gjatë procedurës, duke e larguar pjesërisht vëmendjen nga ndërhyrja.\nPse frika mund ta shtojë dhimbjen?\nDhimbja nuk është vetëm reagim fizik. Përjetimi i saj ndikohet edhe nga emocionet, kujtesa, pritshmëritë dhe vëmendja.\nTe fëmijët që u nënshtrohen procedurave të përsëritura, frika nga ndërhyrja e ardhshme mund të bëhet burim i rëndësishëm ankthi.\nSipas Universitetit Griffith, ndërhyrjet psikosociale mund t'i ndihmojnë fëmijët të ndryshojnë mënyrën se si e përjetojnë dhimbjen.\nMegjithatë, këto metoda nuk i zëvendësojnë barnat kundër dhimbjes, anestezinë apo trajtimin onkologjik, por mund të përdoren si mbështetje plotësuese.\nMbështetje edhe për prindërit\nTrajtimi i kancerit ndikon në gjithë familjen. Prindërit shpesh përjetojnë ankth dhe pafuqishmëri kur shohin fëmijën duke kaluar procedura të dhimbshme.\nPërgatitja psikologjike, komunikimi i përshtatur me moshën dhe prania qetësuese e familjarëve mund ta bëjnë përvojën më pak traumatike.\nA mund të bëhen pjesë e kujdesit të përditshëm?\nBashkautorja e studimit, Maria McCarthy, nga Murdoch Children's Research Institute, thekson se rezultatet ofrojnë bazë për zhvillimin e praktikave të reja klinike.\nMegjithatë, shumica e provave lidhen me procedurat e shkurtra. Nevojiten studime të tjera për të vlerësuar ndikimin në dhimbjen kronike dhe gjatë trajtimit afatgjatë.\nStudiuesit rekomandojnë që mbështetja psikosociale të përfshihet më gjerësisht në kujdesin onkologjik pediatrik.\nMesazhi kryesor është se lehtësimi i dhimbjes te fëmijët me kancer nuk duhet të mbështetet vetëm te barnat. Kujdesi që përfshin edhe nevojat emocionale mund ta bëjë trajtimin më të përballueshëm për fëmijët dhe familjet e tyre.",
-    "kategoria": "Lajme",
-    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68644131&width=980",
-    "koha": "09/11/2026 23:31",
-    "link_origjinal": "https://telegrafi.com/si-mund-ta-perballojne-me-lehte-dhimbjen-femijet-me-kancer-studimi-zbulon-metodat-qe-japin-rezultate/",
-    "slug": "si-mund-ta-perballojne-me-lehte-dhimbjen-femijet-me-kancer-studimi-zbulon-metodat-qe-japin-rezultate",
-    "eshte_balline": true,
-    "komunat": [],
-    "burime": [
-      {
-        "url": "https://telegrafi.com/si-mund-ta-perballojne-me-lehte-dhimbjen-femijet-me-kancer-studimi-zbulon-metodat-qe-japin-rezultate/",
-        "titulli": "Si mund ta përballojnë më lehtë dhimbjen fëmijët me kancer? Studimi zbulon metodat që japin rezultate"
       }
     ],
     "source_count": 1
