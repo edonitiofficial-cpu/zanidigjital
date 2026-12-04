@@ -1,5 +1,330 @@
 [
   {
+    "titulli": "Inteligjenca artificiale vë në pikëpyetje sigurinë e Bitcoinit",
+    "permbajtja": "Bitcoin-i ka pësuar rënie të ndjeshme, duke zbritur në nivelin më të ulët në më shumë se dy vjet, pas paralajmërimeve se përparimi i inteligjencës artificiale dhe kompjuterëve kuantikë mund të rrezikojë sistemet e sigurisë mbi të cilat mbështeten kriptomonedhat.\nKriptomonedha më e madhe në botë ra në një moment nën 51 mijë dollarë, ndërsa edhe Ethereum-i, i dyti për nga madhësia, humbi një pjesë të konsiderueshme të vlerës së tij.\nShqetësimet u shtuan pasi Agjencia e Sigurisë Kombëtare e SHBA-së (NSA) paralajmëroi për zbulime të reja në fushën e inteligjencës artificiale, të cilat mund të ndikojnë në sigurinë e sistemeve aktuale të enkriptimit.\nKëto sisteme përdoren për mbrojtjen e transaksioneve financiare, komunikimeve dhe informacioneve konfidenciale, por edhe për garantimin e sigurisë së kriptomonedhave, shkruan euronews.\nNSA u ka rekomanduar institucioneve amerikane që të përshpejtojnë kalimin drejt kriptografisë post-kuantike, e cila është projektuar për t'u rezistuar sulmeve nga kompjuterët kuantikë.\nParalajmërimi u mbështet edhe nga një deklaratë e përbashkët e kompanive të mëdha teknologjike, përfshirë Amazon, Anthropic, Apple, Google, Microsoft, OpenAI dhe Oracle, të cilat u kërkuan qeverive dhe organizatave të përgatiten për këto kërcënime.\nBitcoin humb mbi 10 mijë dollarë, bie në nivelin më të ulët në dy vjet\nShqetësimi kryesor lidhet me kriptografinë e kurbave eliptike, teknologji që përdoret për të vërtetuar transaksionet dhe për të mbrojtur kuletat digjitale të Bitcoin-it dhe Ethereum-it.\nDrejtori ekzekutiv i kompanisë Cloudflare, Matthew Prince, paralajmëroi se sistemet që mbështeten në këtë teknologji duhet të konsiderohen potencialisht të ekspozuara ndaj rreziqeve të reja.\nMegjithatë, deri më tani nuk është bërë publik ndonjë rast konkret në të cilin këto sisteme të jenë thyer me sukses.\nAutoritetet amerikane, përfshirë NSA-në dhe Agjencinë për Sigurinë Kibernetike dhe Sigurinë e Infrastrukturës (CISA), u përpoqën të qetësojnë shqetësimet, duke theksuar se përparimi i inteligjencës artificiale nuk përbën aktualisht një kërcënim të menjëhershëm dhe të përhapur për sistemet ekzistuese të kriptografisë.\nEdhe drejtues të industrisë së kriptomonedhave kanë theksuar se përgatitjet për këto rreziqe kanë nisur prej vitesh. Drejtori ekzekutiv i Coinbase, Brian Armstrong, tha se kompania po punon për përditësimin e sistemeve të saj në mënyrë që të përballojë kërcënimet e mundshme.\nParalajmërimet për sigurinë nuk janë faktori i vetëm që ka ndikuar në rënien e Bitcoin-it. Në treg kanë ndikuar edhe likuidimet masive të pozicioneve të investitorëve që përdorin levën financiare, duke përforcuar presionin për shitje.\nVetëm brenda katër orëve të tregtimit, pozicionet e likuiduara arritën vlerën e më shumë se një miliard dollarëve.\nNë të njëjtën kohë, investitorët po përballen me pasiguri lidhur me politikën monetare amerikane dhe mundësinë e ndryshimit të normave të interesit nga Rezerva Federale.\nKombinimi i frikës për sigurinë teknologjike, shitjeve masive dhe pasigurisë ekonomike ka shtuar presionin mbi tregun e kriptomonedhave, duke rikthyer shqetësimet për qëndrueshmërinë e tij. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Bitcoin-i ka pësuar rënie të ndjeshme, duke zbritur në nivelin më të ulët në më shumë se dy vjet, pas paralajmërimeve se përparimi i inteligjencës artificiale dhe kompjuterëve kuantikë mund të rrezikojë sistemet e sigurisë mbi të cilat mbështeten kriptomonedhat."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kriptomonedha më e madhe në botë ra në një moment nën 51 mijë dollarë, ndërsa edhe Ethereum-i, i dyti për nga madhësia, humbi një pjesë të konsiderueshme të vlerës së tij."
+      },
+      {
+        "type": "paragraph",
+        "text": "Shqetësimet u shtuan pasi Agjencia e Sigurisë Kombëtare e SHBA-së (NSA) paralajmëroi për zbulime të reja në fushën e inteligjencës artificiale, të cilat mund të ndikojnë në sigurinë e sistemeve aktuale të enkriptimit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Këto sisteme përdoren për mbrojtjen e transaksioneve financiare, komunikimeve dhe informacioneve konfidenciale, por edhe për garantimin e sigurisë së kriptomonedhave, shkruan euronews."
+      },
+      {
+        "type": "paragraph",
+        "text": "NSA u ka rekomanduar institucioneve amerikane që të përshpejtojnë kalimin drejt kriptografisë post-kuantike, e cila është projektuar për t'u rezistuar sulmeve nga kompjuterët kuantikë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Paralajmërimi u mbështet edhe nga një deklaratë e përbashkët e kompanive të mëdha teknologjike, përfshirë Amazon, Anthropic, Apple, Google, Microsoft, OpenAI dhe Oracle, të cilat u kërkuan qeverive dhe organizatave të përgatiten për këto kërcënime."
+      },
+      {
+        "type": "heading",
+        "text": "Bitcoin humb mbi 10 mijë dollarë, bie në nivelin më të ulët në dy vjet"
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.jpg?id=68822566&width=300",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Shqetësimi kryesor lidhet me kriptografinë e kurbave eliptike, teknologji që përdoret për të vërtetuar transaksionet dhe për të mbrojtur kuletat digjitale të Bitcoin-it dhe Ethereum-it."
+      },
+      {
+        "type": "paragraph",
+        "text": "Drejtori ekzekutiv i kompanisë Cloudflare, Matthew Prince, paralajmëroi se sistemet që mbështeten në këtë teknologji duhet të konsiderohen potencialisht të ekspozuara ndaj rreziqeve të reja."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, deri më tani nuk është bërë publik ndonjë rast konkret në të cilin këto sisteme të jenë thyer me sukses."
+      },
+      {
+        "type": "paragraph",
+        "text": "Autoritetet amerikane, përfshirë NSA-në dhe Agjencinë për Sigurinë Kibernetike dhe Sigurinë e Infrastrukturës (CISA), u përpoqën të qetësojnë shqetësimet, duke theksuar se përparimi i inteligjencës artificiale nuk përbën aktualisht një kërcënim të menjëhershëm dhe të përhapur për sistemet ekzistuese të kriptografisë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Edhe drejtues të industrisë së kriptomonedhave kanë theksuar se përgatitjet për këto rreziqe kanë nisur prej vitesh. Drejtori ekzekutiv i Coinbase, Brian Armstrong, tha se kompania po punon për përditësimin e sistemeve të saj në mënyrë që të përballojë kërcënimet e mundshme."
+      },
+      {
+        "type": "paragraph",
+        "text": "Paralajmërimet për sigurinë nuk janë faktori i vetëm që ka ndikuar në rënien e Bitcoin-it. Në treg kanë ndikuar edhe likuidimet masive të pozicioneve të investitorëve që përdorin levën financiare, duke përforcuar presionin për shitje."
+      },
+      {
+        "type": "paragraph",
+        "text": "Vetëm brenda katër orëve të tregtimit, pozicionet e likuiduara arritën vlerën e më shumë se një miliard dollarëve."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në të njëjtën kohë, investitorët po përballen me pasiguri lidhur me politikën monetare amerikane dhe mundësinë e ndryshimit të normave të interesit nga Rezerva Federale."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kombinimi i frikës për sigurinë teknologjike, shitjeve masive dhe pasigurisë ekonomike ka shtuar presionin mbi tregun e kriptomonedhave, duke rikthyer shqetësimet për qëndrueshmërinë e tij. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Ekonomi",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68827069&width=980",
+    "koha": "04/12/2026 12:47",
+    "published_at": "2026-12-04T12:47:40.186502+01:00",
+    "source_published_at": "2026-12-04T11:38:53Z",
+    "link_origjinal": "https://telegrafi.com/inteligjenca-artificiale-ve-ne-pikepyetje-sigurine-e-bitcoinit/",
+    "slug": "inteligjenca-artificiale-ve-ne-pikepyetje-sigurine-e-bitcoinit",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/inteligjenca-artificiale-ve-ne-pikepyetje-sigurine-e-bitcoinit/",
+        "titulli": "Inteligjenca artificiale vë në pikëpyetje sigurinë e Bitcoinit"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Aleanca dorëzon në Kushtetuese ankesën kundër vendimit për shkarkimin e anëtarëve të KPMSHCK-së",
+    "permbajtja": "Grupi Parlamentar i Aleancës ka dorëzuar në Gjykatën Kushtetuese ankesën kundër vendimit të Kuvendit për shkarkimin e anëtarëve të Këshillit të Pavarur Mbikëqyrës për Shërbimin Civil të Kosovës.\nDeputeti i Aleancës, Besnik Tahiri, pas dorëzimit të ankesës, tha se shkarkimi i anëtarëve të këtij këshilli ishte i kundërligjshëm dhe pret që kjo të vërtetohet edhe nga Gjykata Kushtetuese.\nAi tha se institucionet e pavarura të Republikës së Kosovës, të cilat janë mandatuar me Kushtetutë, duhet të jenë jopolitike dhe se anëtarët e tyre nuk duhet të shkarkohen apo emërohen mbi baza politike.\n“Sot dorëzuam ankesën në Gjykatën Kushtetuese për shkarkimin e anëtarëve të Këshillit të Pavarur Mbikëqyrës për Shërbimin Civil, i cili ka qenë shkarkim i kundërligjshëm dhe i cili, besoj, do të vërtetohet edhe nga ky institucion. Institucionet e pavarura të Republikës së Kosovës, të cilat janë mandatuar me Kushtetutë, në këtë rast neni 101, pika 2, që e formëson këtë institucion, duhet të jenë jopolitike. Nuk duhet të jenë as të shkarkuara e as të emëruara politikisht.\nKy institucion, pra ky këshill, është gjykata e 13 mijë shërbyesve civilë. 700 prej tyre janë në proces. Janë shkarkuar gjashtë muaj para se t'u përfundojë mandati. Me sa di unë, në mars u përfundon mandati. Ajo që është shumë e rëndësishme është se shkarkimi nuk ka bazë ligjore. Ai e kundërshton aktvendimin e Gjykatës Kushtetuese të vitit 2021, nëse nuk gaboj, dhe po ashtu shkel procedurën në procesin e shkarkimit. Këto të gjitha i kemi evidentuar”, tha Tahiri.\nTahiri bëri të ditur se ankesën e kanë nënshkruar deputetë të tri partive politike, përkatësisht të Lidhjes Demokratike të Kosovës, Partisë Demokratike të Kosovës dhe Aleancës.\nAi tha se është autorizuar nga këto parti për ta përfaqësuar lëndën në Gjykatën Kushtetuese, nëse një gjë e tillë do të jetë e nevojshme.\n“Unë sot jam i autorizuar prej tri partive politike, si nënshkrues të kësaj ankese. Nuk është vetëm Aleanca, por janë edhe deputetë të Lidhjes Demokratike të Kosovës dhe të Partisë Demokratike të Kosovës. Në emër të tyre, unë këtë lëndë do ta përfaqësoj, nëse është e nevojshme. Në të njëjtën kohë do të luftojmë bashkërisht për ta mbrojtur kushtetutshmërinë”, përfundoi Tahiri.\nKuvendi i Kosovës shkarkoi katër anëtarë të Këshillit të Pavarur Mbikëqyrës për Shërbimin Civil të Kosovës më 26 nëntor 2026. Shkarkimi u miratua me rekomandimin e Komisionit për Administratë Publike. Të njëjtët anëtarë, të cilët kishin mandat deri në tetor 2027, ishin shkarkuar edhe në vitin 2021, por ishin rikthyer në detyrë nga Kushtetuesja. /kp/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Grupi Parlamentar i Aleancës ka dorëzuar në Gjykatën Kushtetuese ankesën kundër vendimit të Kuvendit për shkarkimin e anëtarëve të Këshillit të Pavarur Mbikëqyrës për Shërbimin Civil të Kosovës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Deputeti i Aleancës, Besnik Tahiri, pas dorëzimit të ankesës, tha se shkarkimi i anëtarëve të këtij këshilli ishte i kundërligjshëm dhe pret që kjo të vërtetohet edhe nga Gjykata Kushtetuese."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ai tha se institucionet e pavarura të Republikës së Kosovës, të cilat janë mandatuar me Kushtetutë, duhet të jenë jopolitike dhe se anëtarët e tyre nuk duhet të shkarkohen apo emërohen mbi baza politike."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Sot dorëzuam ankesën në Gjykatën Kushtetuese për shkarkimin e anëtarëve të Këshillit të Pavarur Mbikëqyrës për Shërbimin Civil, i cili ka qenë shkarkim i kundërligjshëm dhe i cili, besoj, do të vërtetohet edhe nga ky institucion. Institucionet e pavarura të Republikës së Kosovës, të cilat janë mandatuar me Kushtetutë, në këtë rast neni 101, pika 2, që e formëson këtë institucion, duhet të jenë jopolitike. Nuk duhet të jenë as të shkarkuara e as të emëruara politikisht."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ky institucion, pra ky këshill, është gjykata e 13 mijë shërbyesve civilë. 700 prej tyre janë në proces. Janë shkarkuar gjashtë muaj para se t'u përfundojë mandati. Me sa di unë, në mars u përfundon mandati. Ajo që është shumë e rëndësishme është se shkarkimi nuk ka bazë ligjore. Ai e kundërshton aktvendimin e Gjykatës Kushtetuese të vitit 2021, nëse nuk gaboj, dhe po ashtu shkel procedurën në procesin e shkarkimit. Këto të gjitha i kemi evidentuar”, tha Tahiri."
+      },
+      {
+        "type": "paragraph",
+        "text": "Tahiri bëri të ditur se ankesën e kanë nënshkruar deputetë të tri partive politike, përkatësisht të Lidhjes Demokratike të Kosovës, Partisë Demokratike të Kosovës dhe Aleancës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ai tha se është autorizuar nga këto parti për ta përfaqësuar lëndën në Gjykatën Kushtetuese, nëse një gjë e tillë do të jetë e nevojshme."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Unë sot jam i autorizuar prej tri partive politike, si nënshkrues të kësaj ankese. Nuk është vetëm Aleanca, por janë edhe deputetë të Lidhjes Demokratike të Kosovës dhe të Partisë Demokratike të Kosovës. Në emër të tyre, unë këtë lëndë do ta përfaqësoj, nëse është e nevojshme. Në të njëjtën kohë do të luftojmë bashkërisht për ta mbrojtur kushtetutshmërinë”, përfundoi Tahiri."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kuvendi i Kosovës shkarkoi katër anëtarë të Këshillit të Pavarur Mbikëqyrës për Shërbimin Civil të Kosovës më 26 nëntor 2026. Shkarkimi u miratua me rekomandimin e Komisionit për Administratë Publike. Të njëjtët anëtarë, të cilët kishin mandat deri në tetor 2027, ishin shkarkuar edhe në vitin 2021, por ishin rikthyer në detyrë nga Kushtetuesja. /kp/"
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.png?id=68827608&width=980",
+    "koha": "04/12/2026 12:47",
+    "published_at": "2026-12-04T12:47:44.038055+01:00",
+    "source_published_at": "2026-12-04T11:38:35Z",
+    "link_origjinal": "https://telegrafi.com/aleanca-dorezon-ne-kushtetuese-ankesen-kunder-vendimit-per-shkarkimin-e-anetareve-te-kpmshck-se/",
+    "slug": "aleanca-dorezon-ne-kushtetuese-ankesen-kunder-vendimit-per-shkarkimin-e-anetareve-te-kpmshck-se",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/aleanca-dorezon-ne-kushtetuese-ankesen-kunder-vendimit-per-shkarkimin-e-anetareve-te-kpmshck-se/",
+        "titulli": "Aleanca dorëzon në Kushtetuese ankesën kundër vendimit për shkarkimin e anëtarëve të KPMSHCK-së"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "APK sqaron arsyet e pezullimit të punës: Objekti i vjetër dhe instalimet e amortizuara elektrike",
+    "permbajtja": "Agjencia për Parandalimin e Korrupsionit (APK) ka reaguar pas njoftimit të mëngjesit për pezullimin e përkohshëm të punës në zyra, duke sqaruar se shkak i kësaj situate janë problemet teknike në objektin ku zhvillon aktivitetin.\nNë reagimin e saj, APK ka bërë të ditur se pamundësia e vazhdimit të punës në zyra lidhet me gjendjen e vjetër të objektit dhe instalimet elektrike të amortizuara, të cilat kanë pamundësuar ndërhyrjet dhe zgjidhjet e menjëhershme teknike.\nAgjencia ka theksuar se mungesa e ngrohjes dhe temperaturat shumë të ulëta në hapësirat e punës e kanë bërë të pamundur funksionimin normal të zyrave.\nNdërprerjet e energjisë dhe mungesa e karburantit, Agjencia për Parandalimin e Korrupsionit pezullon punën në zyra\nAPK ka njoftuar se është në koordinim me institucionet përgjegjëse për tejkalimin e situatës dhe rikthimin sa më të shpejtë të kushteve normale të punës.\nMë herët, Agjencia kishte njoftuar për pezullimin e punës në zyra, duke përmendur problemet me furnizimin me energji elektrike dhe mungesën e karburantit për ngrohje. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Agjencia për Parandalimin e Korrupsionit (APK) ka reaguar pas njoftimit të mëngjesit për pezullimin e përkohshëm të punës në zyra, duke sqaruar se shkak i kësaj situate janë problemet teknike në objektin ku zhvillon aktivitetin."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në reagimin e saj, APK ka bërë të ditur se pamundësia e vazhdimit të punës në zyra lidhet me gjendjen e vjetër të objektit dhe instalimet elektrike të amortizuara, të cilat kanë pamundësuar ndërhyrjet dhe zgjidhjet e menjëhershme teknike."
+      },
+      {
+        "type": "paragraph",
+        "text": "Agjencia ka theksuar se mungesa e ngrohjes dhe temperaturat shumë të ulëta në hapësirat e punës e kanë bërë të pamundur funksionimin normal të zyrave."
+      },
+      {
+        "type": "heading",
+        "text": "Ndërprerjet e energjisë dhe mungesa e karburantit, Agjencia për Parandalimin e Korrupsionit pezullon punën në zyra"
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.jpg?id=68827283&width=300",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "APK ka njoftuar se është në koordinim me institucionet përgjegjëse për tejkalimin e situatës dhe rikthimin sa më të shpejtë të kushteve normale të punës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Më herët, Agjencia kishte njoftuar për pezullimin e punës në zyra, duke përmendur problemet me furnizimin me energji elektrike dhe mungesën e karburantit për ngrohje. /Telegrafi/"
+      },
+      {
+        "type": "embed",
+        "url": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3Dpfbid02pp548wipU6tJQ6s4WdSaL3Qk4QL3r9NbGHYj6YwQumnd3qUMukrZmK9xdNTdd51ml%26id%3D100078646440789&show_text=true&width=500",
+        "label": "Shiko videon te burimi"
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68827601&width=980",
+    "koha": "04/12/2026 12:47",
+    "published_at": "2026-12-04T12:47:47.862462+01:00",
+    "source_published_at": "2026-12-04T11:35:49Z",
+    "link_origjinal": "https://telegrafi.com/apk-sqaron-arsyet-e-pezullimit-te-punes-objekti-i-vjeter-dhe-instalimet-e-amortizuara-elektrike/",
+    "slug": "apk-sqaron-arsyet-e-pezullimit-te-punes-objekti-i-vjeter-dhe-instalimet-e-amortizuara-elektrike",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/apk-sqaron-arsyet-e-pezullimit-te-punes-objekti-i-vjeter-dhe-instalimet-e-amortizuara-elektrike/",
+        "titulli": "APK sqaron arsyet e pezullimit të punës: Objekti i vjetër dhe instalimet e amortizuara elektrike"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Dikur “hero” i policisë serbe, sot i dyshuar për krime lufte në Kosovë – arkivat e shtypit serb zbulojnë të kaluarën e Fatmir Qerimit",
+    "permbajtja": "Arrestimi i Fatmir Qerimit nën dyshimet për krime lufte në Kosovë ka rikthyer në vëmendje të kaluarën e tij në strukturat policore të ish-Jugosllavisë.\nDukagjini ka siguruar ekskluzivisht shkrime të shtypit jugosllav të vitit 1989, të cilat dëshmojnë se Qerimi jo vetëm që kishte qenë pjesëtar i policisë në Lipjan, por edhe ishte dekoruar për veprimtarinë e tij policore në Kosovë.\nQerimi, i cili ka punuar në Ministrinë e Punëve të Brendshme të Serbisë (MUP) dhe në Stacionin Policor në Lipjan, dyshohet se ka qenë pjesë e strukturave policore serbe deri në përfundim të luftës në Kosovë, kur forcat serbe u tërhoqën nga vendi më 1999.\nProkuroria Speciale kërkon paraburgim për dy të arrestuarit për krime lufte në Lipjan\nAi është arrestuar më 1 dhjetor 2026, në komunën e Lipjanit, së bashku me Cvetko Todoroviqin, nën dyshimet për krime lufte.\nShtypi jugosllav e paraqiste si ’’hero’’ të milicisë\nNjë artikull i gazetës jugosllave “Borba”, të cilin Dukagjini e ka siguruar ekskluzivisht, ishte botuar në kuadër të aksionit “Heroizmi i ushtarit ’89” dhe e kishte paraqitur Fatmir Qerimin si hero të milicisë, duke i kushtuar një shkrim të veçantë një aksioni policor të zhvilluar më 8 qershor 1989.\nArtikulli, i titulluar “Të shtënat në kanal” (Pucnjava u jarku), dokumenton përkatësinë e Qerimit në Njësinë e Bashkuar të Sekretariatit Federativ të Punëve të Brendshme (SUP), strukturë policore e ish-Jugosllavisë.\nSipas përshkrimit të gazetës, Qerimi punonte në terren nga ora 15:00 deri në 23:00 dhe ishte i angazhuar në patrullimin e zonave të Lipjanit. Në shkrim përmenden edhe fshatrat e cilësuara nga gazeta si të “rebeluara”, në një periudhë të shoqëruar me demonstrata të shqiptarëve dhe tensione të mëdha politike në Kosovë.\n“Borba” e përshkruante aksionin e 8 qershorit, kur Qerimi, së bashku me dy kolegët e tij, Mirko Shimiqin dhe Mehmedija Tufhedzhiqin, ishte nisur nga Lipjani për të patrulluar në sektorin e tyre.\nGjatë patrullimit, në rrugën ndërmjet fshatrave Hallaç dhe Karishtë, ata kishin vërejtur dy persona të panjohur. Sipas artikullit, kur milicët u kishin kërkuar dokumentet e identifikimit, njëri prej tyre kishte nxjerrë revolverin dhe kishte qëlluar në drejtim të patrullës.\nQerimi, sipas rrëfimit të gazetës, ishte hedhur mbi sulmuesin dhe ishte përleshur me të, duke përfunduar së bashku në një kanal të mbushur me ujë. Pas përleshjes, ai kishte arritur ta mposhtte sulmuesin, ndërsa dy kolegët e tij kishin arrestuar personin tjetër dhe i kishin dalë në ndihmë.\nNë artikull thuhej se gjatë këtij rasti Qerimi kishte pësuar një lëndim në kokë, por pa pasoja të rënda. Ndërkaq, te personi i arrestuar, sipas gazetës, ishin gjetur 78 fishekë dhe një grumbull fletushkash.\nU dekorua nga gazeta “Borba”\nPër këtë veprim, Fatmir Qerimi ishte shpërblyer me pllaketën “Heroizmi i ushtarit ’89”, të ndarë nga gazeta “Borba”.\nNë ceremoninë e ndarjes së mirënjohjes, ai ishte shoqëruar nga kolegu dhe miku i tij i ngushtë, Dimitrije Beliq, gjithashtu pjesëtar i milicisë në Lipjan.\nGazeta theksonte se të dy njiheshin prej tre-katër vjetësh dhe se ishin të pandashëm, ndërsa kolegët i quanin me nofkat Boro dhe Ramiz. Artikulli përmendte edhe faktin se miqësia e tyre, pavarësisht përkatësisë së ndryshme kombëtare, u pengonte disa personave.\nNë një shkrim tjetër, të titulluar “Heroi i Njësisë së Bashkuar”, gazeta “Borba” i kishte kushtuar Qerimit një portret të veçantë, duke e paraqitur si pjesëtar të guximshëm të milicisë dhe duke përshkruar të njëjtin incident të 8 qershorit 1989.\nShkrimet e siguruara ekskluzivisht nga Dukagjini dokumentojnë se Fatmir Qerimi ishte pjesëtar i strukturave policore të ish-Jugosllavisë në Kosovë dhe se ishte dekoruar nga gazeta “Borba” për një aksion policor në zonën e Lipjanit.\nNdërkaq, sot, më shumë se tri dekada më vonë, ai është në mesin e personave të arrestuar nga autoritetet e Kosovës nën dyshimet për krime lufte.\nProkuroria Speciale e Republikës së Kosovës ka kërkuar caktimin e masës së paraburgimit ndaj të dyshuarve, pas veprimeve hetimore lidhur me dyshimet për kryerjen e krimeve të luftës në këtë komunë.\nSipas njoftimit të Prokurorisë Speciale, gjatë kontrolleve të realizuara me urdhër të saj janë gjetur dhe sekuestruar prova relevante, të cilat do të trajtohen në kuadër të hetimeve të mëtejshme. /TV Dukagjini/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Arrestimi i Fatmir Qerimit nën dyshimet për krime lufte në Kosovë ka rikthyer në vëmendje të kaluarën e tij në strukturat policore të ish-Jugosllavisë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Dukagjini ka siguruar ekskluzivisht shkrime të shtypit jugosllav të vitit 1989, të cilat dëshmojnë se Qerimi jo vetëm që kishte qenë pjesëtar i policisë në Lipjan, por edhe ishte dekoruar për veprimtarinë e tij policore në Kosovë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Qerimi, i cili ka punuar në Ministrinë e Punëve të Brendshme të Serbisë (MUP) dhe në Stacionin Policor në Lipjan, dyshohet se ka qenë pjesë e strukturave policore serbe deri në përfundim të luftës në Kosovë, kur forcat serbe u tërhoqën nga vendi më 1999."
+      },
+      {
+        "type": "heading",
+        "text": "Prokuroria Speciale kërkon paraburgim për dy të arrestuarit për krime lufte në Lipjan"
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.png?id=68815093&width=300",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Ai është arrestuar më 1 dhjetor 2026, në komunën e Lipjanit, së bashku me Cvetko Todoroviqin, nën dyshimet për krime lufte."
+      },
+      {
+        "type": "paragraph",
+        "text": "Shtypi jugosllav e paraqiste si ’’hero’’ të milicisë"
+      },
+      {
+        "type": "paragraph",
+        "text": "Një artikull i gazetës jugosllave “Borba”, të cilin Dukagjini e ka siguruar ekskluzivisht, ishte botuar në kuadër të aksionit “Heroizmi i ushtarit ’89” dhe e kishte paraqitur Fatmir Qerimin si hero të milicisë, duke i kushtuar një shkrim të veçantë një aksioni policor të zhvilluar më 8 qershor 1989."
+      },
+      {
+        "type": "paragraph",
+        "text": "Artikulli, i titulluar “Të shtënat në kanal” (Pucnjava u jarku), dokumenton përkatësinë e Qerimit në Njësinë e Bashkuar të Sekretariatit Federativ të Punëve të Brendshme (SUP), strukturë policore e ish-Jugosllavisë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas përshkrimit të gazetës, Qerimi punonte në terren nga ora 15:00 deri në 23:00 dhe ishte i angazhuar në patrullimin e zonave të Lipjanit. Në shkrim përmenden edhe fshatrat e cilësuara nga gazeta si të “rebeluara”, në një periudhë të shoqëruar me demonstrata të shqiptarëve dhe tensione të mëdha politike në Kosovë."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Borba” e përshkruante aksionin e 8 qershorit, kur Qerimi, së bashku me dy kolegët e tij, Mirko Shimiqin dhe Mehmedija Tufhedzhiqin, ishte nisur nga Lipjani për të patrulluar në sektorin e tyre."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjatë patrullimit, në rrugën ndërmjet fshatrave Hallaç dhe Karishtë, ata kishin vërejtur dy persona të panjohur. Sipas artikullit, kur milicët u kishin kërkuar dokumentet e identifikimit, njëri prej tyre kishte nxjerrë revolverin dhe kishte qëlluar në drejtim të patrullës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Qerimi, sipas rrëfimit të gazetës, ishte hedhur mbi sulmuesin dhe ishte përleshur me të, duke përfunduar së bashku në një kanal të mbushur me ujë. Pas përleshjes, ai kishte arritur ta mposhtte sulmuesin, ndërsa dy kolegët e tij kishin arrestuar personin tjetër dhe i kishin dalë në ndihmë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në artikull thuhej se gjatë këtij rasti Qerimi kishte pësuar një lëndim në kokë, por pa pasoja të rënda. Ndërkaq, te personi i arrestuar, sipas gazetës, ishin gjetur 78 fishekë dhe një grumbull fletushkash."
+      },
+      {
+        "type": "paragraph",
+        "text": "U dekorua nga gazeta “Borba”"
+      },
+      {
+        "type": "paragraph",
+        "text": "Për këtë veprim, Fatmir Qerimi ishte shpërblyer me pllaketën “Heroizmi i ushtarit ’89”, të ndarë nga gazeta “Borba”."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në ceremoninë e ndarjes së mirënjohjes, ai ishte shoqëruar nga kolegu dhe miku i tij i ngushtë, Dimitrije Beliq, gjithashtu pjesëtar i milicisë në Lipjan."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gazeta theksonte se të dy njiheshin prej tre-katër vjetësh dhe se ishin të pandashëm, ndërsa kolegët i quanin me nofkat Boro dhe Ramiz. Artikulli përmendte edhe faktin se miqësia e tyre, pavarësisht përkatësisë së ndryshme kombëtare, u pengonte disa personave."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në një shkrim tjetër, të titulluar “Heroi i Njësisë së Bashkuar”, gazeta “Borba” i kishte kushtuar Qerimit një portret të veçantë, duke e paraqitur si pjesëtar të guximshëm të milicisë dhe duke përshkruar të njëjtin incident të 8 qershorit 1989."
+      },
+      {
+        "type": "paragraph",
+        "text": "Shkrimet e siguruara ekskluzivisht nga Dukagjini dokumentojnë se Fatmir Qerimi ishte pjesëtar i strukturave policore të ish-Jugosllavisë në Kosovë dhe se ishte dekoruar nga gazeta “Borba” për një aksion policor në zonën e Lipjanit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndërkaq, sot, më shumë se tri dekada më vonë, ai është në mesin e personave të arrestuar nga autoritetet e Kosovës nën dyshimet për krime lufte."
+      },
+      {
+        "type": "paragraph",
+        "text": "Prokuroria Speciale e Republikës së Kosovës ka kërkuar caktimin e masës së paraburgimit ndaj të dyshuarve, pas veprimeve hetimore lidhur me dyshimet për kryerjen e krimeve të luftës në këtë komunë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas njoftimit të Prokurorisë Speciale, gjatë kontrolleve të realizuara me urdhër të saj janë gjetur dhe sekuestruar prova relevante, të cilat do të trajtohen në kuadër të hetimeve të mëtejshme. /TV Dukagjini/"
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68827594&width=980",
+    "koha": "04/12/2026 12:47",
+    "published_at": "2026-12-04T12:47:51.591291+01:00",
+    "source_published_at": "2026-12-04T11:29:04Z",
+    "link_origjinal": "https://telegrafi.com/dikur-hero-i-policise-serbe-sot-i-dyshuar-per-krime-lufte-ne-kosove-arkivat-e-shtypit-serb-zbulojne-te-kaluaren-e-fatmir-qerimit/",
+    "slug": "dikur-hero-i-policise-serbe-sot-i-dyshuar-per-krime-lufte-ne-kosove-arkivat-e-shtypit-serb-zbulojne-te-kaluaren-e-fatmir-qerimit",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/dikur-hero-i-policise-serbe-sot-i-dyshuar-per-krime-lufte-ne-kosove-arkivat-e-shtypit-serb-zbulojne-te-kaluaren-e-fatmir-qerimit/",
+        "titulli": "Dikur “hero” i policisë serbe, sot i dyshuar për krime lufte në Kosovë – arkivat e shtypit serb zbulojnë të kaluarën e Fatmir Qerimit"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [
+      "Lipjan"
+    ]
+  },
+  {
     "titulli": "E pazakonta e letërsisë së mërgimit",
     "permbajtja": "Nga: Harry Stecopoulos\nStudentët e mi nuk e pëlqejnë Hemingwayin. E urrejnë mizogjininë e tij. I kundërshtojnë demat, gjakun dhe alkoolin që ndotin faqet e tij. Nuk e durojnë dot personazhin e “Papa”-s.\nKëta studentë nuk janë aspak të vetmit. Gjatë dyzet vjetëve të fundit, Hemingway ka humbur simpatinë e botës akademike. Me përjashtim të bashkëpunëtorëve të revistës The Hemingway Review, shumica e studiuesve nuk botojnë artikuj apo libra për shkrimtarin. Dhe, nëse ua japin studentëve veprën e tij, zakonisht kufizohen te Në kohën tonë (1925) ose te Dhe lind dielli (1926). Në fushën e studimeve letrare, Hemingway duket se nuk ka më rëndësi.\nNë pamje të parë, njëqindvjetori i Dhe lind dielli vështirë se do ta ndryshojë këtë qëndrim apo do t’i frymëzojë lexuesit jashtë botës akademike ta zbulojnë nobelistin. Me ndonjë përjashtim të rrallë, studentëve, profesorëve dhe njerëzve të letrave pak u intereson ky përvjetor. (Krahasoni interesimin fare të vogël për përvjetorin e Dhe lind dielli me bujën që shoqëroi njëqindvjetorin e Getsbit të madh.) Megjithatë, mua ky çast më duket i vlefshëm: për të shqyrtuar se çfarë mund të ketë shpërfillur kritika mbizotëruese ndaj veprës së tij, pa marrë përsipër mbrojtjen e Papas. Me gjithë kufizimet që kishte, Hemingway ishte jashtëzakonisht i ndjeshëm ndaj politikës së përkatësisë kombëtare dhe i vetëdijshëm, në mënyrë të sikletshme, për ndryshimet në rolet gjinore. Vepra e tij luajti në historinë letrare të Shteteve të Bashkuara një rol më jokonvencional nga sa kemi qenë të gatshëm të pranojmë, dhe një rivlerësim i Dhe lind dielli e nxjerr në pah këtë anë të pazakontë të tij.\nKy tekst tejet maçoist - mjafton të kujtojmë demat e Pamplonës dhe verën që rrjedh me galona - e vë në pikëpyetje maskulinitetin nga fillimi në fund. Siç do ta kujtojë çdo lexues i romanit, Xhek Barnsi, rrëfimtari në vetën e parë, ka marrë në luftë një plagë që e ka lënë impotent. Në pamundësi për të kryer marrëdhënie seksuale me Lejdi Bret Eshlin, gruan që dashuron, Xheku ndihet i pasigurt për identitetin e vet gjinor. Ai admiron prerjen djaloshare të flokëve të Bretit, por menjëherë më pas nxiton të përmendë “format” e saj. Reagon në mënyrë homofobike ndaj një grupi burrash homoseksualë në Paris, e megjithatë duket se tërhiqet nga Pedro Romeroja - matadori i pashëm me të cilin Breti ka një lidhje jetëshkurtër. I pëlqen afërsia me mikun e vet, Bill Gertonin, dhe i nxit shakatë e këtij të fundit për homoseksualitetin gjatë Luftës Civile. Kur Xheku vështron veten në pasqyrë dhe mendon “Vetja më dukej e çuditshme”, ai sinjalizon atë që disa lexues tashmë mund të kenë filluar ta dyshojnë: ky personazh i Hemingwayit është, po të huazojmë një shprehje nga një ese e Mikaella Clementsit, botuar në Lit Hub më 2018, “qartësisht queer”.\nNjë nga mësimet e pashprehura të romanit është se kjo natyrë queer duhet kuptuar në dritën e jetës së Xhekut në mërgim. Xheku përpiqet ta bindë Robert Konin se “të shkosh në një vend tjetër nuk ndryshon asgjë ... Nuk mund t’i ikësh vetes duke lëvizur nga një vend në tjetrin”, por teksti parashtron një argument tjetër. Maskuliniteti i trazuar i Xhekut lidhet ngushtësisht me ndjesinë e tij të shkëputjes, me ndryshimin që sjell pashmangshëm jeta jashtë atdheut. Xheku dhe amerikanët e tjerë të mërguar shpresojnë ta gjejnë veten në Paris. Por, kjo zhvendosje ua këput lidhjen me vendlindjen dhe i lë të pasigurt për identitetet e tyre. Kur Billi i përgjigjet pyetjes së Konit, “Ku janë të huajt?” - duke deklaruar “Të huajt jemi ne” - ai e emërton problemin: duke jetuar në Paris, larg shtëpisë, këta burra amerikanë kanë filluar të pyesin veten se kush dhe çfarë janë.\nTe Kthimi i të mërguarit, rrëfimi i famshëm për shkrimtarët amerikanë të viteve 1920, kritiku letrar Malcolm Cowley shprehet se brezi i Xhekut - brezi i Hemingwayit - “ishte i humbur, sepse u përpoq të jetonte në mërgim”. Por, i njëjti argument shfaqet me një ngjyrim seksual te Dhe lind dielli, kur Billi përshkruan, në mënyrë komike, ndikimet shkatërrimtare të jetës në mërgim mbi burrin amerikan. “E di çfarë problemi ke ti?” - e pyet Billi Xheku në fillim të këtij shkëmbimi thumbues.\nJe një i mërguar ... E ke humbur lidhjen me tokën. Bëhesh i stërholluar. Të kanë shkatërruar standardet e rreme evropiane. Pi derisa vdes. Fiksohesh pas seksit. E kalon gjithë kohën duke folur, pa punuar. Je një i mërguar, e kupton? Rri kafeneve ... Nuk punon. Një palë thotë se të mbajnë gratë. Një palë tjetër thotë se je impotent.\nKomenti i fundit kërcënon t’i japë fund ngacmimit miqësor, por aktakuza tallëse kundër amerikanit jashtë atdheut - i stërholluar, i dehur, tepër i dhënë pas seksit ose i privuar prej tij - vazhdon kur Billi përmend Henry Jamesit. “Kjo është ajo për të cilën nuk mund të flitet”, - thotë Billi për impotencën. “Si biçikleta e Henryt.” Referimi i tërthortë ndaj “lëndimit të errët” të Xhejmsit, dëmtimit misterioz që bëri që romancieri të mbetej aseksual gjatë gjithë jetës, nuk i shton ndonjë gjë të madhe anës komike, por sugjeron një lidhje mes romanit të mërgimit të Hemingwayit dhe prozës së Jamesit me subjekt në Evropë. Duke e larguar vëmendjen nga lumi spanjoll dhe kallamat e peshkimit, Hemingway na drejton te përpjekja e Christopher Newmanit për të gjetur rrugën në marrëdhëniet dashurore franceze dhe te misioni i Lambert Stredherit për ta shpëtuar Çad Njusomin nga Parisi dekadent.\nPër lexuesin e shekullit XXI, ky nderim i shkurtër ndaj një pararendësi të rëndësishëm mund të nxitë edhe mendime për marrëdhënien e anasjelltë historike: trashëgiminë e Papas në letërsinë moderne amerikane. Shumë kritikë dhe lexues e lidhin Hemingwayin me William Faulknerin (“Ariu”), Norman Mailerin (Të zhveshurit dhe të vdekurit), James Jonesin (Që këtej në përjetësi) dhe Saul Bellowin (Hendersoni, mbreti i shiut). Por, në vend që të pohojmë lidhjen e tij me burra të tjerë të ashpër e maçoistë, përse të mos e bashkojmë autorin e Dhe lind dielli me sivëllezërit dhe simotrat e tij romancierë të mërgimit, shumë prej të cilëve homoseksualë ose lesbike? Le të marrim më të afërmit e tij, shkrimtarët e tjerë amerikanë që rrëfyen jetën në Paris. Gertrude Steinin, sigurisht: gruaja që i dha epigrafin romanit të Hemingwayit e përfshiu atë në romanin e vet me personazhe reale të maskuara, Autobiografia e Alisë B. Toklasit, një libër shumë i shitur që përmban edhe rrëfimin e hollësishëm për një sallon letrar lesbikesh. Por, edhe Djuna Barnesin, autoren e Pyllit të natës, një roman eksperimental për marrëdhëniet lesbike dhe një burim të mundshëm të mbiemrit të Xhek Barnsit; si edhe James Baldwinin, i cili me Dhomën e Xhovanit shkroi një roman që, siç ka treguar së fundmi Jessica Kent, “ka të përbashkëta me Dhe lind dielli mjedisin parisian dhe një ‘rrëfimtar-protagonist’ të mërguar, që vuan nga probleme seksuale.”\nDhe lind dielli mund të ketë ndikuar edhe te romane të mërgimit që zhvillohen në vende të tjera. Xheku, Breti dhe dashnorët e saj të ndryshëm shfaqen si hije te Qielli mbrojtës (1949) i Paul Bowlesit, një roman që përqendrohet te tre amerikanë, të cilët përpiqen t’u gjejnë zgjidhje marrëdhënieve të tyre jofunksionale ndërsa përshkojnë Afrikën e Veriut. Fantazma e Papas fshihet edhe në skajet e Gabimeve të domosdoshme (2013) të Caleb Crainit, një roman mërgimi që zhvillohet në Pragën e viteve 1990. Craini e quan “Jakob” protagonistin e vet, i cili vetëm pjesërisht e ka bërë të njohur homoseksualitetin e tij, dhe e përqendron rrëfimin te një grup të mërguarish që enden nëpër kryeqytetin çek, frekuentojnë baret, krijojnë lidhje seksuale dhe përpiqen të gjejnë njëfarë kuptimi në fundin e historisë.\nKohët e fundit, modeli i Dhe lind dielli është rimarrë dhe shndërruar në romane bashkëkohore si Gjermania e zezë (2016) i Darryl Pinckneyit dhe Vrapim (2017) i Cara Hoffmanit - dy vepra që shqyrtojnë gjithashtu ndërthurjen e seksualitetit queer me shkëputjen nga atdheu. Pinckney ia vë protagonistit të vet emrin “Xhed”, por më pas e ripërcakton trashëgiminë e Hemingwayit duke u përqendruar kryesisht te të mërguarit zezakë në Berlin dhe duke ia kushtuar gjysmën e parë të romanit dëshirës së personazhit kryesor për burra të bardhë gjermanë. Po kështu, Hoffmani i referohet modelit të romanit të mërgimit sipas Hemingwayit - këtë herë me ngjarje të vendosura në Athinën e viteve 1980 - për ta ndryshuar më pas, duke u përqendruar te një treshe e varfër njerëzish me prejardhje të ndryshme racore, lufta e të cilëve për të mbijetuar në një vend të huaj më shumë e nxit eksplorimin seksual sesa e pengon.\nA largohen ndonjëherë vërtet nga Shtetet e Bashkuara të mërguarit? Cowley mendonte se jo. Në një letër drejtuar John C. Farrarit, kritiku këmbëngulte se qëndrimi në Paris vetëm sa ia kishte përforcuar identitetin amerikan. “Përfitimi kryesor nga dy vjet në Francë është se të ngjallin dëshirën për Amerikën” - shprehej Cowley. “Qëlloi që linda në anën tjetër të oqeanit dhe do të jetë një ditë e trishtë ajo kur ta harroj këtë.” Për Cowleyin, “mërgimi” të çon gjithmonë drejt një ndjesie të përtërirë lidhjeje me atdheun. Por, ndoshta “përfitimi” i jetës në mërgim, qoftë në Paris apo në Pragë, qëndron më pak te “ngjallja e dëshirës për atë që njeh” dhe më shumë te çlirimi nga kjo dije, te mundësia për të gjetur një epistemologji të re. Jeta jashtë atdheut e nxiti Hemingwayin të mendonte për trupa dhe kënaqësi të tjera - për këtë dëshmon Kopshti i Edenit (1986), i botuar, domethënë, pas vdekjes së tij - edhe pse vazhdonte të mbahej fort pas heteronormativitetit.\nMegjithatë, romani i tij më i famshëm qëndron më vete nga biografia. Rrëfimi i Papas për impotencën mashkullore dhe dashurinë e papërmbushur në dhe të huaj u la hapësirë shprehjeve të tjera, më të guximshme, të dashurisë dhe seksit në qytete të huaja. Paradoksalisht, kufizimet e përfytyrimit të tij erotik mund t’i kenë ndihmuar shkrimtarët queer ta bëjnë të tyren traditën letrare të mërgimit. Ndoshta njëqindvjetori i Dhe lind dielli është më pak një rast për të kremtuar një romancier mizogjen dhe më shumë një mundësi për të pohuar kthesat e paparashikueshme e të mrekullueshme të historisë sonë letrare. /Gazeta “ExLibris”/",
     "content_blocks": [
@@ -137,7 +462,7 @@
     "komunat": [],
     "featured_rank": 5,
     "selection_reasons": [
-      "Freskia: 39.59/40",
+      "Freskia: 39.18/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shëndetësi: +14",
       "Tema: Shëndetësi",
@@ -465,7 +790,7 @@
     "komunat": [],
     "featured_rank": 1,
     "selection_reasons": [
-      "Freskia: 39.49/40",
+      "Freskia: 39.08/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shërbime publike: +18",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -1566,7 +1891,7 @@
     "komunat": [],
     "featured_rank": 3,
     "selection_reasons": [
-      "Freskia: 38.04/40",
+      "Freskia: 37.63/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Siguri dhe emergjenca: +16",
       "Tema: Siguri dhe emergjenca",
@@ -1595,7 +1920,7 @@
     "komunat": [],
     "featured_rank": 4,
     "selection_reasons": [
-      "Freskia: 38.16/40",
+      "Freskia: 37.75/40",
       "Në ballinën e burimit: +12",
       "Tema: Sport",
       "Larmi burimesh dhe temash"
@@ -2056,7 +2381,7 @@
     ],
     "featured_rank": 2,
     "selection_reasons": [
-      "Freskia: 37.28/40",
+      "Freskia: 36.87/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Arsim: +14",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -288640,86 +288965,6 @@
       {
         "url": "https://indeksonline.net/vdes-ambasadori-rus-ne-shba-alexander-darchiev-nderroi-jete-papritur-ne-moshen-66-vjecare/",
         "titulli": "Vdes ambasadori rus në SHBA/ Alexander Darchiev ndërroi jetë papritur në moshën 66-vjeçare"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Të dërguarit amerikanë do të takohen me Putinin dhe Zelenskyn pas një \"momemtumi të mirë\" në bisedimet në Abu Dabi",
-    "permbajtja": "Të dërguarit amerikanë do të udhëtojnë drejt Moskës të enjten për t'u takuar me presidentin Vladimir Putin, pas dy ditësh bisedimesh në Abu Dabi – të ndërmjetësuara nga SHBA-ja – mes negociatorëve ukrainas dhe rusë lidhur me luftën e tyre që zgjat prej gati pesë vitesh.\nPas vizitës në Moskë, Jared Kushner dhe i dërguari tjetër, Steve Witkoff, do të udhëtojnë drejt Dublinit – ku këtë javë mbahen samite evropiane – për t'u takuar me presidentin ukrainas, Volodymyr Zelensky.\nTë mërkurën, Kushner deklaroi se takimi me Putinin do të shërbejë për të \"shqyrtuar atë që u diskutua sot dhe për të tentuar arritjen e përparimit të mëtejshëm në disa nga çështjet e diskutuara, pasi shohim hapësira për zhvillime të reja\".\nSa i përket takimit me Zelenskyn, dyshja do të \"shqyrtojë më thellë disa nga idetë që dolën sot këtu\", u tha ai gazetarëve pas përfundimit të bisedimeve dyditore.\nPalët ranë dakord për një shkëmbim të gjerë të të burgosurve – më i madhi i realizuar ndonjëherë, sipas Kushnerit – ndonëse asnjëra palë nuk dha shifra konkrete.\nMegjithatë, palët mbeten të ndara lidhur me rolin që duhet të luajë Evropa në bisedimet e ardhshme.\nEdhe pse nga bisedimet në Abu Dabi – të parat që nga shkurti, kur tensionet mes SHBA-së dhe Iranit ndërprenë përpjekjet diplomatike – nuk dolën rezultate të tjera thelbësore, të gjitha palët theksuan se është shënuar përparim dhe konfirmuan se bisedimet do të vazhdojnë.\nNegociatori ukrainas, David Arakhamia, deklaroi se pas diskutimeve vërehet një \"dinamikë pozitive\", por shtoi se ka \"çështje që nuk mund t'i bëjmë publike për momentin\".\nKryenegociatori rus, Vladimir Medinsky, u tha gazetarëve se \"diskutimet, sigurisht, do të vazhdojnë\".\nMegjithatë, ai shprehu rezerva lidhur me përfshirjen e Evropës në këto bisedime.\n\"Nuk e kuptojmë vërtet se për çfarë duhet të diskutojmë me ta. Nuk kemi marrë asnjë nismë paqeje, asnjë propozim konkret nga vendet evropiane\", tha ai pas bisedimeve.\nUkraina kërkon një përfshirje më të madhe nga mbështetësit e saj kryesorë evropianë.\nKushner bëri të ditur se në agjendën e bisedimeve me Putinin do të jetë edhe shqyrtimi i mundësisë për \"përfshirjen e evropianëve në këtë format\".\nZyrtarë nga Britania e Madhe, Franca, Gjermania dhe Italia, si dhe përfaqësues nga NATO-ja dhe BE-ja, udhëtuan drejt Abu Dabit për të zhvilluar takime paralele. /Telegrafi/",
-    "kategoria": "Politikë",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68662264&width=980",
-    "koha": "11/11/2026 23:47",
-    "published_at": "2026-11-11T23:47:00.827757+01:00",
-    "source_published_at": "2026-11-11T22:22:03Z",
-    "link_origjinal": "https://telegrafi.com/te-derguarit-amerikane-do-te-takohen-me-putinin-dhe-zelenskyn-pas-nje-momemtumi-te-mire-ne-bisedimet-ne-abu-dabi/",
-    "slug": "te-derguarit-amerikane-do-te-takohen-me-putinin-dhe-zelenskyn-pas-nje-momemtumi-te-mire-ne-bisedimet-ne-abu-dabi",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/te-derguarit-amerikane-do-te-takohen-me-putinin-dhe-zelenskyn-pas-nje-momemtumi-te-mire-ne-bisedimet-ne-abu-dabi/",
-        "titulli": "Të dërguarit amerikanë do të takohen me Putinin dhe Zelenskyn pas një \"momemtumi të mirë\" në bisedimet në Abu Dabi"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Anëtari i Gardës së Nderit humb ndjenjat në Elysee, ky është reagimi i Macron",
-    "permbajtja": "Një pjesëtar i Gardës së Nderit franceze ka humbur ndjenjat të mërkurën, më 11 nëntor, gjatë ceremonisë zyrtare të pritjes së presidentit të Sllovakisë, Peter Pellegrini, në Pallatin Elysee në Paris.\nPresidenti francez, Emmanuel Macron, iu afrua menjëherë gardistit për të parë gjendjen e tij dhe për ta ndihmuar, së bashku me pjesëtarë të tjerë të stafit.\nMë pas, ushtari u largua nga vendi i ceremonisë nga personeli i sigurisë. Deri më tani nuk janë bërë të ditura arsyet e alivanosjes apo gjendja e tij shëndetësore.\nPalais de l’Élysée: un membre de la garde d’honneur s’effondre près d’Emmanuel Macron https://t.co/7S0FBUYhx7\n— BFM (@BFMTV) November 11, 2026",
-    "kategoria": "Lajme",
-    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/11/reagimi.png",
-    "koha": "11/11/2026 23:47",
-    "published_at": "2026-11-11T23:47:05.885055+01:00",
-    "source_published_at": "2026-11-11T22:37:27Z",
-    "link_origjinal": "https://indeksonline.net/anetari-i-gardes-se-nderit-humb-ndjenjat-ne-elysee-ky-eshte-reagimi-i-macron/",
-    "slug": "anetari-i-gardes-se-nderit-humb-ndjenjat-ne-elysee-ky-eshte-reagimi-i-macron",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://indeksonline.net/anetari-i-gardes-se-nderit-humb-ndjenjat-ne-elysee-ky-eshte-reagimi-i-macron/",
-        "titulli": "Anëtari i Gardës së Nderit humb ndjenjat në Elysee, ky është reagimi i Macron"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Zvicër, zbulohet metodë e re për identifikimin e “drogës së përdhunimit”, mund të zbulohet deri në tri ditë pas konsumimit",
-    "permbajtja": "Studiuesit e Universitetit të Cyrihut kanë zbuluar një metodë të re që mundëson identifikimin e GHB-së, e njohur si “droga e përdhunimit”, edhe disa ditë pas konsumimit.\nZbulimi pritet të ndihmojë në hetimin e rasteve kur viktimat drogohet pa dijeninë e tyre.\nNjë metodë e re e zhvilluar nga Instituti i Mjekësisë Ligjore në Universitetin e Cyrihut në Zvicër mundëson zbulimin e substancës GHB në organizëm për një periudhë dukshëm më të gjatë sesa metodat e deritanishme.\nSipas televizionit publik zviceran SRF, deri më tani kjo substancë mund të identifikohej në gjak deri në gjashtë orë pas konsumimit, ndërsa në urinë deri në 12 orë. Kjo e bënte shumë të vështirë konfirmimin e rasteve, pasi mostrat biologjike shpesh nuk arrinin të merreshin brenda këtij intervali.\nMetoda e re bazohet në zbulimin e një biomarkeri, një produkt metabolik të GHB-së, i cili qëndron në organizëm më gjatë se vetë substanca, transmeton Telegrafi.\nAndrea Steuer, zëvendësdrejtuese e Institutit të Mjekësisë Ligjore në Universitetin e Cyrihut, ka shpjeguar për SRF se në studimet e kontrolluara biomarkeri është identifikuar te të gjithë pjesëmarrësit edhe 28 orë pas marrjes së substancës. Te shumica e tyre ai është zbuluar edhe pas 48 orësh, ndërsa në disa raste deri në 72 orë.\nStudiuesja ka bërë të ditur se biomarkeri i ri tashmë është përfshirë në metodologjinë e analizave të institutit, duke mundësuar marrjen e rezultateve edhe kur mostrat merren 24 orë pas ngjarjes së dyshuar.\nMegjithatë, ajo ka theksuar se personat që dyshojnë se janë droguar duhet të kërkojnë sa më shpejt ndihmë mjekësore dhe të sigurojnë marrjen e mostrave biologjike, pasi koha vazhdon të jetë faktor i rëndësishëm.\nSipas SRF-së, problemi i zbulimit të GHB-së për një kohë të shkurtër është i pranishëm edhe në institutet e mjekësisë ligjore në vende të tjera të botës. Për këtë arsye, metoda e re mund të ketë rëndësi edhe për institucionet ndërkombëtare që merren me hetimin e rasteve të tilla.\nZbulimi i Universitetit të Cyrihut paraqet një mundësi të re për sigurimin e provave në rastet e dyshuara të përdorimit të kësaj substance, veçanërisht kur viktimat nuk arrijnë të raportojnë menjëherë atë që u ka ndodhur./Telegrafi/",
-    "kategoria": "Lajme",
-    "imazhi": "https://telegrafi.com/media-library/image.png?id=68662391&width=980",
-    "koha": "11/11/2026 23:47",
-    "published_at": "2026-11-11T23:47:10.327344+01:00",
-    "source_published_at": "2026-11-11T22:20:30Z",
-    "link_origjinal": "https://telegrafi.com/zvicer-zbulohet-metode-e-re-per-identifikimin-e-droges-se-perdhunimit-mund-te-zbulohet-deri-ne-tri-dite-pas-konsumimit/",
-    "slug": "zvicer-zbulohet-metode-e-re-per-identifikimin-e-droges-se-perdhunimit-mund-te-zbulohet-deri-ne-tri-dite-pas-konsumimit",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/zvicer-zbulohet-metode-e-re-per-identifikimin-e-droges-se-perdhunimit-mund-te-zbulohet-deri-ne-tri-dite-pas-konsumimit/",
-        "titulli": "Zvicër, zbulohet metodë e re për identifikimin e “drogës së përdhunimit”, mund të zbulohet deri në tri ditë pas konsumimit"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Të shtëna në Budva të Malit të Zi, një person i vrarë – mediat sjellin detaje rreth ngjarjes",
-    "permbajtja": "Një person u vra dhe një tjetër u plagos nga të shtënat me armë në Budva të Malit të Zi.\nSipas informacioneve nga \"Vijesti\", të shtënat ndodhën në një restorant pranë semaforëve kryesorë në Budva, përcjell Telegrafi.\nNjë person u vra dhe trupi u la në trotuarin përpara restorantit turk, ndërsa tjetri, i plagosur, iku nga vendi i ngjarjes.\nTek burri i plagosur u gjetën dy pistoleta.\nPolicia e gjeti atë pranë shkollës fillore, nga ku u transportua me ambulancë për ndihmë mjekësore.\nPolicia është në kërkim të dy personave të tjerë që ikën.\nPolicia bllokoi kryqëzimin kryesor dhe po zhvillohet një kontroll i restorantit dhe marrja në pyetje e dëshmitarëve.\nDrejtoria e Policisë (UP) konfirmoi këtë mbrëmje se një person u vra.\n\"Sonte, rreth orës 21:10, Shërbimi i Kujdestarisë i Departamentit të Sigurisë së Budvës u njoftua se ishte përdorur një armë zjarri. Me të mbërritur në vendngjarje, u përcaktua se një person ishte vrarë. Menjëherë pas incidentit, oficerët e policisë nga Departamenti i Sigurisë së Budvës vendosën bllokada dhe ndërmorën masa dhe veprime urgjente për të identifikuar, gjetur dhe kapur autorin e krimit pas kryerjes së krimit\", thuhet në deklaratë.\nPolicia shtoi se duke ndërmarrë masat dhe veprimet e para operative, oficerët e policisë gjetën dhe ndaluan një person në ndjekje, dhe se gjetën armë zjarri - dy pistoleta, si dhe gjurmë të tjera në vendngjarje. /Telegrafi/",
-    "kategoria": "Lajme",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68662357&width=980",
-    "koha": "11/11/2026 23:32",
-    "published_at": "2026-11-11T23:32:09.553181+01:00",
-    "source_published_at": "2026-11-11T22:12:25Z",
-    "link_origjinal": "https://telegrafi.com/te-shtena-ne-budva-te-malit-te-zi-nje-person-i-vrare-mediat-sjellin-detaje-rreth-ngjarjes/",
-    "slug": "te-shtena-ne-budva-te-malit-te-zi-nje-person-i-vrare-mediat-sjellin-detaje-rreth-ngjarjes",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/te-shtena-ne-budva-te-malit-te-zi-nje-person-i-vrare-mediat-sjellin-detaje-rreth-ngjarjes/",
-        "titulli": "Të shtëna në Budva të Malit të Zi, një person i vrarë – mediat sjellin detaje rreth ngjarjes"
       }
     ],
     "source_count": 1,
