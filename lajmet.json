@@ -1,5 +1,282 @@
 [
   {
+    "titulli": "Inteligjenca Artificiale zbulon dobësi në sigurinë e internetit, alarmohen gjigantët teknologjikë",
+    "permbajtja": "Gjigantët e teknologjisë OpenAI dhe Anthropic kanë njoftuar se po ndërmarrin ndryshime në sistemet e tyre të sigurisë për t'u përballur me kërcënimet që paraqet zhvillimi i inteligjencës artificiale.\nNë një deklaratë të përbashkët, dy kompanitë kanë bërë të ditur se do të përshpejtojnë kalimin drejt sistemeve të reja të kriptimit, duke synuar ta realizojnë këtë proces në gjysmën e parë të vitit 2027, shumë më herët sesa ishte planifikuar.\nNdryshimet në sistemet kritike të kompanive do të realizohen edhe më shpejt, raporton Sky News.\nVendimi vjen pasi studiuesit e të dyja kompanive, në mënyrë të pavarur, zbuluan dobësi në disa prej mekanizmave kriptografikë që mbrojnë internetin, gjatë testimit të modeleve të inteligjencës artificiale që ende nuk janë publikuar.\nMegjithatë, kompanitë theksuan se këto dobësi kanë ekzistuar edhe më parë dhe nuk përbëjnë një kërcënim të menjëhershëm për publikun.\nOpenAI dhe Anthropic mbështetën thirrjen e qeverisë amerikane për përshpejtimin e kalimit drejt kriptografisë post-kuantike, një teknologji sigurie që mbështetet në parime të ndryshme matematikore dhe që nuk pritet të ketë të njëjtat dobësi.\nAto paralajmëruan gjithashtu se ngadalësimi i kërkimeve shkencore nuk do t'i pengonte aktorët keqdashës të arrinin në zbulime të ngjashme.\nNjoftimi vjen në të njëjtën ditë kur shefja e inteligjencës britanike MI6, Blaise Metreweli, paralajmëroi për rreziqe potencialisht katastrofike nga inteligjenca artificiale.\nGjatë fjalimit në Forumin e Dohas, ajo tha se bota duhet të përgatitet për një periudhë të trazirave të gjera dhe komplekse kibernetike.\nSipas saj, MI6 po monitoron nga afër kërcënimet që lidhen me përdorimin e inteligjencës artificiale për sulme ndaj infrastrukturës kritike dhe sistemeve kriptografike mbi të cilat mbështetet ekonomia globale. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Gjigantët e teknologjisë OpenAI dhe Anthropic kanë njoftuar se po ndërmarrin ndryshime në sistemet e tyre të sigurisë për t'u përballur me kërcënimet që paraqet zhvillimi i inteligjencës artificiale."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në një deklaratë të përbashkët, dy kompanitë kanë bërë të ditur se do të përshpejtojnë kalimin drejt sistemeve të reja të kriptimit, duke synuar ta realizojnë këtë proces në gjysmën e parë të vitit 2027, shumë më herët sesa ishte planifikuar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndryshimet në sistemet kritike të kompanive do të realizohen edhe më shpejt, raporton Sky News."
+      },
+      {
+        "type": "paragraph",
+        "text": "Vendimi vjen pasi studiuesit e të dyja kompanive, në mënyrë të pavarur, zbuluan dobësi në disa prej mekanizmave kriptografikë që mbrojnë internetin, gjatë testimit të modeleve të inteligjencës artificiale që ende nuk janë publikuar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, kompanitë theksuan se këto dobësi kanë ekzistuar edhe më parë dhe nuk përbëjnë një kërcënim të menjëhershëm për publikun."
+      },
+      {
+        "type": "paragraph",
+        "text": "OpenAI dhe Anthropic mbështetën thirrjen e qeverisë amerikane për përshpejtimin e kalimit drejt kriptografisë post-kuantike, një teknologji sigurie që mbështetet në parime të ndryshme matematikore dhe që nuk pritet të ketë të njëjtat dobësi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ato paralajmëruan gjithashtu se ngadalësimi i kërkimeve shkencore nuk do t'i pengonte aktorët keqdashës të arrinin në zbulime të ngjashme."
+      },
+      {
+        "type": "paragraph",
+        "text": "Njoftimi vjen në të njëjtën ditë kur shefja e inteligjencës britanike MI6, Blaise Metreweli, paralajmëroi për rreziqe potencialisht katastrofike nga inteligjenca artificiale."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjatë fjalimit në Forumin e Dohas, ajo tha se bota duhet të përgatitet për një periudhë të trazirave të gjera dhe komplekse kibernetike."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas saj, MI6 po monitoron nga afër kërcënimet që lidhen me përdorimin e inteligjencës artificiale për sulme ndaj infrastrukturës kritike dhe sistemeve kriptografike mbi të cilat mbështetet ekonomia globale. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Teknologji",
+    "imazhi": "https://telegrafi.com/media-library/image.png?id=68844325&width=980",
+    "koha": "05/12/2026 22:03",
+    "published_at": "2026-12-05T22:03:49.513168+01:00",
+    "source_published_at": "2026-12-05T21:01:02Z",
+    "link_origjinal": "https://telegrafi.com/inteligjenca-artificiale-zbulon-dobesi-ne-sigurine-e-internetit-alarmohen-gjigantet-teknologjike/",
+    "slug": "inteligjenca-artificiale-zbulon-dobesi-ne-sigurine-e-internetit-alarmohen-gjigantet-teknologjike",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/inteligjenca-artificiale-zbulon-dobesi-ne-sigurine-e-internetit-alarmohen-gjigantet-teknologjike/",
+        "titulli": "Inteligjenca Artificiale zbulon dobësi në sigurinë e internetit, alarmohen gjigantët teknologjikë"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Gavi kalon Barcelonën në epërsi ndaj Celta Vigos",
+    "permbajtja": "Barcelona ka kaluar në avantazh 1-0 ndaj Celta Vigos në ndeshjen e javës së 15-të të La Ligës spanjolle, duke e mbyllur pjesën e parë në epërsi.\nPas një fillimi me tension, ku në minutën e 5-të u anulua një penallti pas rishikimit, katalanasit gjetën rrugën e rrjetës në minutën e 42-të përmes mesfushorit Gavi, i cili zhbllokoi rezultatin pak para përfundimit të 45 minutave të para./IndeksOnline/\n🚨🚨| GAVI GOLAZOOOOOOO !! OH MY GODDDD !!! https://t.co/3uWRSWpbfX\n— Kalshi FC (@KalshiFC) December 5, 2026",
+    "content_blocks": [],
+    "kategoria": "Sport",
+    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/12/lol.png",
+    "koha": "05/12/2026 22:03",
+    "published_at": "2026-12-05T22:03:54.433190+01:00",
+    "source_published_at": "2026-12-05T20:49:56Z",
+    "link_origjinal": "https://indeksonline.net/gavi-kalon-barcelonen-ne-epersi-ndaj-celta-vigos/",
+    "slug": "gavi-kalon-barcelonen-ne-epersi-ndaj-celta-vigos",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://indeksonline.net/gavi-kalon-barcelonen-ne-epersi-ndaj-celta-vigos/",
+        "titulli": "Gavi kalon Barcelonën në epërsi ndaj Celta Vigos"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [],
+    "featured_rank": 4,
+    "selection_reasons": [
+      "Freskia: 39.6/40",
+      "Në ballinën e burimit: +12",
+      "Tema: Sport",
+      "Larmi burimesh dhe temash"
+    ]
+  },
+  {
+    "titulli": "Australiani krijon fotoaparatin më të vogël në botë",
+    "permbajtja": "Një entuziast australian i fotografisë ka krijuar fotoaparatin analog më të vogël në botë, me përmasa më të vogla se 2.54 centimetra në secilin dimension.\nLuke Fazekas, 40 vjeç, ka siguruar një certifikatë nga Guinness World Records për krijimin e tij, të quajtur “Pocket Obscura”.\nFazekas, mësues i arteve vizuale dhe bibliotekar në Melburn, tregoi se projekti nisi rreth një vit më parë, gjatë eksperimenteve me teknologjinë e printimit 3D.\n“Gjithmonë e kam dashur fotografinë analoge dhe kam eksploruar mënyra për t'i mbajtur teknologjitë e vjetra fotografike ende në përdorim”, tha ai.\nPër dizajnin e fotoaparatit, australiani u frymëzua nga modelet e hershme Kodak Brownie, të cilat e bënë fotografinë më të përballueshme dhe të qasshme për publikun.\nNë vend të një objektivi tradicional, pajisja përdor një vrimë shumë të vogël, përmes së cilës depërton drita dhe formon imazhin në letrën fotografike brenda saj.\nPavarësisht përmasave miniaturale, fotoaparati është plotësisht funksional. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Një entuziast australian i fotografisë ka krijuar fotoaparatin analog më të vogël në botë, me përmasa më të vogla se 2.54 centimetra në secilin dimension."
+      },
+      {
+        "type": "paragraph",
+        "text": "Luke Fazekas, 40 vjeç, ka siguruar një certifikatë nga Guinness World Records për krijimin e tij, të quajtur “Pocket Obscura”."
+      },
+      {
+        "type": "paragraph",
+        "text": "Fazekas, mësues i arteve vizuale dhe bibliotekar në Melburn, tregoi se projekti nisi rreth një vit më parë, gjatë eksperimenteve me teknologjinë e printimit 3D."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Gjithmonë e kam dashur fotografinë analoge dhe kam eksploruar mënyra për t'i mbajtur teknologjitë e vjetra fotografike ende në përdorim”, tha ai."
+      },
+      {
+        "type": "paragraph",
+        "text": "Për dizajnin e fotoaparatit, australiani u frymëzua nga modelet e hershme Kodak Brownie, të cilat e bënë fotografinë më të përballueshme dhe të qasshme për publikun."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në vend të një objektivi tradicional, pajisja përdor një vrimë shumë të vogël, përmes së cilës depërton drita dhe formon imazhin në letrën fotografike brenda saj."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pavarësisht përmasave miniaturale, fotoaparati është plotësisht funksional. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Teknologji",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68844107&width=980",
+    "koha": "05/12/2026 22:03",
+    "published_at": "2026-12-05T22:03:58.733728+01:00",
+    "source_published_at": "2026-12-05T21:00:02Z",
+    "link_origjinal": "https://telegrafi.com/australiani-krijon-fotoaparatin-me-te-vogel-ne-bote/",
+    "slug": "australiani-krijon-fotoaparatin-me-te-vogel-ne-bote",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/australiani-krijon-fotoaparatin-me-te-vogel-ne-bote/",
+        "titulli": "Australiani krijon fotoaparatin më të vogël në botë"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Haaland shënon nga penalltia, City në epërsi ndaj Brentfordit",
+    "permbajtja": "Sulmuesi norvegjez realizoi nga pika e bardhë dhe “Qytetarët” po fitojnë 1-0 pas pjesës së parë.\nManchester City e ka mbyllur pjesën e parë në avantazh minimal ndaj Brentfordit, në ndeshjen e xhiros së 14-të të Ligës Premier.\nGolin e vetëm deri tani e ka shënuar Erling Haaland, i cili nuk gaboi nga penalltia dhe i kaloi mysafirët në epërsi.\nGjithsesi, me vetëm një gol diferencë, gjithçka mbetet e hapur për pjesën e dytë. Brentford do të kërkojë barazimin, ndërsa City do të synojë ta thellojë epërsinë dhe t’i sigurojë tri pikët./IndeksOnline/\nGOOOAL! ⚽️ E. Haaland 🆚 Brentford 0-(1) Manchester City https://t.co/r6rhR68nW3\n— Pro_Foot HQ (@ProFoot_HQ) December 5, 2026",
+    "content_blocks": [],
+    "kategoria": "Sport",
+    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/12/hjkjljg.png",
+    "koha": "05/12/2026 22:04",
+    "published_at": "2026-12-05T22:04:03.649248+01:00",
+    "source_published_at": "2026-12-05T20:47:48Z",
+    "link_origjinal": "https://indeksonline.net/haaland-shenon-nga-penalltia-city-ne-epersi-ndaj-brentfordit/",
+    "slug": "haaland-shenon-nga-penalltia-city-ne-epersi-ndaj-brentfordit",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://indeksonline.net/haaland-shenon-nga-penalltia-city-ne-epersi-ndaj-brentfordit/",
+        "titulli": "Haaland shënon nga penalltia, City në epërsi ndaj Brentfordit"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Ju bien dhëmbët apo dikush ju ndjek? Çfarë mund të zbulojnë pesë ëndrrat më të zakonshme për ju",
+    "permbajtja": "Skenarët që përsëriten gjatë gjumit mund të pasqyrojnë emocione, frikëra dhe pasiguri që gjatë ditës nuk arrijmë t'i artikulojmë\nZgjoheni të shqetësuar pasi keni parë në ëndërr sikur dikush po ju ndiqte, ju kishin rënë dhëmbët apo ishit vonuar për një takim të rëndësishëm? Megjithëse këto përvoja mund të duken të çuditshme, ato janë më të zakonshme nga sa mendoni.\nNga këndvështrimi psikologjik, ëndrrat mund të pasqyrojnë përjetimet, kujtimet, shqetësimet dhe emocionet tona. Megjithatë, nuk ekziston një interpretim universal për secilën ëndërr, pasi kuptimi i saj mund të ndryshojë nga një individ te tjetri.\nJa pesë nga skenarët më të zakonshëm që përjetojmë gjatë gjumit dhe interpretimet e tyre të mundshme psikologjike.\nDikush ju ndjek\nËndrrat në të cilat përpiqeni të largoheni nga dikush mund të lidhen me stresin, ankthin apo shmangien e një situate të pakëndshme në jetën reale.\nNdoshta po përballeni me një marrëdhënie të komplikuar, një përgjegjësi të rëndë profesionale apo një vendim që vazhdimisht e shtyni.\nNdjesia e të qenët i ndjekur mund të pasqyrojë presionin emocional që përjetoni dhe dëshirën për t'u çliruar nga një situatë që ju rëndon.\nZbuloni një shteg të panjohur\nEcja nëpër një rrugë të re ose zbulimi i një hapësire të panjohur mund të simbolizojë kuriozitetin, dëshirën për ndryshim dhe eksplorimin e mundësive të reja.\nNë aspektin simbolik, kjo ëndërr mund të pasqyrojë një periudhë zhvillimi personal, gjatë së cilës po zbuloni aftësi, interesa apo anë të karakterit tuaj që më parë nuk i kishit vënë re.\nVonoheni për diçka të rëndësishme\nPavarësisht nëse bëhet fjalë për një takim, një udhëtim apo një ngjarje të rëndësishme, vonesa në ëndërr mund të pasqyrojë frikën nga humbja e mundësive.\nKjo përvojë mund të lidhet me presionin e afateve, përgjegjësitë e shumta, ndjenjën e pamjaftueshmërisë ose shqetësimin se koha po kalon pa arritur objektivat që i keni vënë vetes.\nJeni të papërgatitur për një provim\nEdhe shumë vite pas përfundimit të shkollimit, njerëzit mund të shohin në ëndërr sikur gjenden përpara një provimi për të cilin nuk janë përgatitur.\nKjo ëndërr mund të lidhet me dyshimet në aftësitë personale, frikën nga dështimi, perfeksionizmin ose shqetësimin se si vlerësoheni nga të tjerët.\nAjo mund të shfaqet veçanërisht gjatë periudhave kur përballeni me sfida të reja dhe pritshmëri të larta, transmeton Telegrafi.\nJu bien dhëmbët\nRënia e dhëmbëve është ndër ëndrrat më intriguese dhe shqetësuese. Në interpretimet simbolike, ajo shpesh shoqërohet me frikën nga plakja, humbjen e kontrollit, pasigurinë për pamjen fizike apo ndryshimet e mëdha në jetë.\nMegjithatë, ëndrra të tilla mund të ndikohen edhe nga ndjesitë fizike gjatë gjumit, përfshirë shtrëngimin e nofullave ose kërcitjen e dhëmbëve.\nNë fund të fundit, ëndrrat nuk janë parashikime të së ardhmes dhe as instrumente diagnostikuese. Ato mund të jenë një pikënisje interesante për të reflektuar mbi emocionet dhe përvojat që na shoqërojnë në jetën e përditshme. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Skenarët që përsëriten gjatë gjumit mund të pasqyrojnë emocione, frikëra dhe pasiguri që gjatë ditës nuk arrijmë t'i artikulojmë"
+      },
+      {
+        "type": "paragraph",
+        "text": "Zgjoheni të shqetësuar pasi keni parë në ëndërr sikur dikush po ju ndiqte, ju kishin rënë dhëmbët apo ishit vonuar për një takim të rëndësishëm? Megjithëse këto përvoja mund të duken të çuditshme, ato janë më të zakonshme nga sa mendoni."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nga këndvështrimi psikologjik, ëndrrat mund të pasqyrojnë përjetimet, kujtimet, shqetësimet dhe emocionet tona. Megjithatë, nuk ekziston një interpretim universal për secilën ëndërr, pasi kuptimi i saj mund të ndryshojë nga një individ te tjetri."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ja pesë nga skenarët më të zakonshëm që përjetojmë gjatë gjumit dhe interpretimet e tyre të mundshme psikologjike."
+      },
+      {
+        "type": "paragraph",
+        "text": "Dikush ju ndjek"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ëndrrat në të cilat përpiqeni të largoheni nga dikush mund të lidhen me stresin, ankthin apo shmangien e një situate të pakëndshme në jetën reale."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndoshta po përballeni me një marrëdhënie të komplikuar, një përgjegjësi të rëndë profesionale apo një vendim që vazhdimisht e shtyni."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndjesia e të qenët i ndjekur mund të pasqyrojë presionin emocional që përjetoni dhe dëshirën për t'u çliruar nga një situatë që ju rëndon."
+      },
+      {
+        "type": "paragraph",
+        "text": "Zbuloni një shteg të panjohur"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ecja nëpër një rrugë të re ose zbulimi i një hapësire të panjohur mund të simbolizojë kuriozitetin, dëshirën për ndryshim dhe eksplorimin e mundësive të reja."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në aspektin simbolik, kjo ëndërr mund të pasqyrojë një periudhë zhvillimi personal, gjatë së cilës po zbuloni aftësi, interesa apo anë të karakterit tuaj që më parë nuk i kishit vënë re."
+      },
+      {
+        "type": "paragraph",
+        "text": "Vonoheni për diçka të rëndësishme"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pavarësisht nëse bëhet fjalë për një takim, një udhëtim apo një ngjarje të rëndësishme, vonesa në ëndërr mund të pasqyrojë frikën nga humbja e mundësive."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kjo përvojë mund të lidhet me presionin e afateve, përgjegjësitë e shumta, ndjenjën e pamjaftueshmërisë ose shqetësimin se koha po kalon pa arritur objektivat që i keni vënë vetes."
+      },
+      {
+        "type": "paragraph",
+        "text": "Jeni të papërgatitur për një provim"
+      },
+      {
+        "type": "paragraph",
+        "text": "Edhe shumë vite pas përfundimit të shkollimit, njerëzit mund të shohin në ëndërr sikur gjenden përpara një provimi për të cilin nuk janë përgatitur."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kjo ëndërr mund të lidhet me dyshimet në aftësitë personale, frikën nga dështimi, perfeksionizmin ose shqetësimin se si vlerësoheni nga të tjerët."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ajo mund të shfaqet veçanërisht gjatë periudhave kur përballeni me sfida të reja dhe pritshmëri të larta, transmeton Telegrafi."
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.webp?id=68845842&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Ju bien dhëmbët"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rënia e dhëmbëve është ndër ëndrrat më intriguese dhe shqetësuese. Në interpretimet simbolike, ajo shpesh shoqërohet me frikën nga plakja, humbjen e kontrollit, pasigurinë për pamjen fizike apo ndryshimet e mëdha në jetë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, ëndrra të tilla mund të ndikohen edhe nga ndjesitë fizike gjatë gjumit, përfshirë shtrëngimin e nofullave ose kërcitjen e dhëmbëve."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në fund të fundit, ëndrrat nuk janë parashikime të së ardhmes dhe as instrumente diagnostikuese. Ato mund të jenë një pikënisje interesante për të reflektuar mbi emocionet dhe përvojat që na shoqërojnë në jetën e përditshme. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Lajme",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68845845&width=980",
+    "koha": "05/12/2026 22:04",
+    "published_at": "2026-12-05T22:04:19.224515+01:00",
+    "source_published_at": "2026-12-05T20:57:31Z",
+    "link_origjinal": "https://telegrafi.com/qe-nga-sikleti-ndjekjes-e-deri-te-renia-e-dhembeve-shpjegimi-endrrave-te-zakonshme/",
+    "slug": "ju-bien-dhembet-apo-dikush-ju-ndjek-cfare-mund-te-zbulojne-pese-endrrat-me-te-zakonshme-per-ju",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/qe-nga-sikleti-ndjekjes-e-deri-te-renia-e-dhembeve-shpjegimi-endrrave-te-zakonshme/",
+        "titulli": "Ju bien dhëmbët apo dikush ju ndjek? Çfarë mund të zbulojnë pesë ëndrrat më të zakonshme për ju"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
     "titulli": "Tre ushqime që shkaktojnë djersitje dhe erë të keqe, madje edhe gjatë ditëve më të ftohta",
     "permbajtja": "Shkaktari i aromave të pakëndshme nuk është gjithmonë djersa – ndonjëherë përgjigjja fshihet në pjatën tuaj\nEdhe gjatë ditëve të ftohta, kur temperaturat e ulëta nuk favorizojnë djersitjen, disa njerëz përballen me aroma të pakëndshme të trupit. Përveç predispozitës gjenetike, ndryshimeve hormonale, gjendjes shëndetësore dhe përdorimit të medikamenteve, edhe mënyra e të ushqyerit mund të luajë një rol të rëndësishëm.\nGjatë metabolizimit të ushqimeve të caktuara, organizmi prodhon përbërës që mund të eliminohen përmes frymëmarrjes, djersës ose urinës, duke krijuar aroma karakteristike.\nNëse vëreni ndryshime në erën e trupit, ia vlen t’i kushtoni vëmendje edhe asaj që konsumoni.\nDietat me pak karbohidrate\nPersonat që ndjekin një dietë me përmbajtje shumë të ulët karbohidratesh mund të vërejnë ndryshime në aromën e frymëmarrjes dhe, ndonjëherë, edhe të trupit.\nKur organizmi nuk merr sasi të mjaftueshme karbohidratesh, ai fillon të përdorë yndyrat si burim alternativ energjie. Ky proces mund ta çojë trupin në një gjendje metabolike të njohur si ketozë, gjatë së cilës prodhohen trupa ketonikë.\nNjëri prej tyre, acetoni, eliminohet kryesisht përmes frymëmarrjes dhe mund të krijojë një aromë karakteristike, të ngjashme me atë të frutave të tejpjekura ose të tretësve kimikë, transmeton Telegrafi.\nHudhra dhe qepa\nMegjithëse njihen për vlerat e tyre ushqyese, hudhra dhe qepa mund të ndikojnë ndjeshëm në aromën e trupit.\nTë dyja përmbajnë komponime squfurore, të cilat, pas tretjes dhe metabolizimit, mund të kalojnë në qarkullimin e gjakut dhe të eliminohen përmes mushkërive dhe lëkurës.\nPikërisht për këtë arsye, aroma e tyre mund të vazhdojë të ndihet edhe disa orë pas konsumimit, pavarësisht larjes së dhëmbëve apo përdorimit të deodorantit.\nShpargulli\nKjo perime, e pasur me vitamina dhe minerale, përmban acid asparaguzik, i cili gjatë metabolizimit zbërthehet në komponime të paqëndrueshme squfurore.\nKëto substanca mund t’i japin urinës një erë të fortë dhe karakteristike, ndonjëherë vetëm pak kohë pas konsumimit.\nMegjithatë, jo të gjithë njerëzit e perceptojnë këtë aromë në të njëjtën mënyrë, për shkak të dallimeve gjenetike në shqisën e nuhatjes.\nKur duhet të shqetësoheni?",
     "content_blocks": [
@@ -441,15 +718,7 @@
       }
     ],
     "source_count": 1,
-    "komunat": [],
-    "featured_rank": 5,
-    "selection_reasons": [
-      "Freskia: 39.36/40",
-      "Në ballinën e burimit: +12",
-      "Ndikim te qytetarët — Ekonomia familjare: +14",
-      "Tema: Ekonomia familjare",
-      "Larmi burimesh dhe temash"
-    ]
+    "komunat": []
   },
   {
     "titulli": "Pochettino pas fitores së parë: Nuk është prekje magjike, duhet të vazhdojmë të punojmë",
@@ -1007,7 +1276,7 @@
     "komunat": [],
     "featured_rank": 2,
     "selection_reasons": [
-      "Freskia: 37.11/40",
+      "Freskia: 36.66/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shërbime publike: +18",
       "Tema: Shërbime publike",
@@ -1342,7 +1611,7 @@
     },
     "featured_rank": 1,
     "selection_reasons": [
-      "Freskia: 36.17/40",
+      "Freskia: 35.72/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Siguri dhe emergjenca: +16",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -2225,7 +2494,15 @@
       }
     ],
     "source_count": 1,
-    "komunat": []
+    "komunat": [],
+    "featured_rank": 5,
+    "selection_reasons": [
+      "Freskia: 34.87/40",
+      "Në ballinën e burimit: +12",
+      "Ndikim te qytetarët — Shëndetësi: +14",
+      "Tema: Shëndetësi",
+      "Larmi burimesh dhe temash"
+    ]
   },
   {
     "titulli": "Arrestohet 25-vjeçari në Gjilan, kërkohej për grabitje",
@@ -3125,15 +3402,7 @@
       }
     ],
     "source_count": 1,
-    "komunat": [],
-    "featured_rank": 4,
-    "selection_reasons": [
-      "Freskia: 32.02/40",
-      "Në ballinën e burimit: +12",
-      "Ndikim te qytetarët — Shëndetësi: +14",
-      "Tema: Shëndetësi",
-      "Larmi burimesh dhe temash"
-    ]
+    "komunat": []
   },
   {
     "titulli": "I riu shqiptar përfundon në pranga, policia gjermane ia gjen kokainën që e mbante të fshehur në një park",
@@ -6664,7 +6933,7 @@
     ],
     "featured_rank": 3,
     "selection_reasons": [
-      "Freskia: 26.47/40",
+      "Freskia: 26.02/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Arsim: +14",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -304373,113 +304642,6 @@
       {
         "url": "https://telegrafi.com/mexhiti-bdi-po-tenton-ta-keqperdore-badinterin-per-ta-bllokuar-ligjin-per-provimin-e-jurisprudences-ne-shqip/",
         "titulli": "Mexhiti: BDI po tenton ta keqpërdorë Badinterin për ta bllokuar Ligjin për provimin e jurisprudencës në shqip"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Ambasadori Wendt takim me studentët: Ndërtojnë të ardhmen e Shqipërisë, të frymëzuar nga SHBA",
-    "permbajtja": "Ambasadori amerikan, Eric Wendt ka vijuar takimet pas marrjes së detyrës së tij të re, ku kësaj here është takuar me studentë të rinj të cilët kanë qenë pjesë e programit exhange në SHBA. Ambasada amerikane ka ndarë detaje si dhe pamjet nga takimi.\nNë postim mësohet se në fokus kanë qenë idetë dhe perspektivat e reja të studentëve për zgjidhur problematikat e tyre lokale me ndihmën e SHBA-së.\n“I frymëzuar nga Amerika, duke ndërtuar të ardhmen e Shqipërisë. Ambasadori Eric Ëendt u takua me studentë të rinj të programit të shkëmbimit në SHBA për të dëgjuar perspektivat e tyre të reja dhe për të diskutuar se si Shtetet e Bashkuara mund të ndihmojnë në zbatimin e zgjidhjeve të tyre lokale”, shkruhet në postimin e ambasadës Amerikane.\nInspired by America, building Albania’s future. Ambassador Eric Wendt met with young U.S exchange alumni to hear their fresh perspectives and discuss how the United States can help bring their local solutions to life. https://t.co/oqsMilaeOD\n— U.S. Embassy Tirana (@USEmbassyTirana) November 13, 2026",
-    "kategoria": "Politikë",
-    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/11/frtgbtgft.jpg",
-    "koha": "13/11/2026 14:02",
-    "published_at": "2026-11-13T14:02:01.511783+01:00",
-    "source_published_at": "2026-11-13T12:45:48Z",
-    "link_origjinal": "https://indeksonline.net/ambasadori-wendt-takim-me-studentet-ndertojne-te-ardhmen-e-shqiperise-te-frymezuar-nga-shba/",
-    "slug": "ambasadori-wendt-takim-me-studentet-ndertojne-te-ardhmen-e-shqiperise-te-frymezuar-nga-shba",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://indeksonline.net/ambasadori-wendt-takim-me-studentet-ndertojne-te-ardhmen-e-shqiperise-te-frymezuar-nga-shba/",
-        "titulli": "Ambasadori Wendt takim me studentët: Ndërtojnë të ardhmen e Shqipërisë, të frymëzuar nga SHBA"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Zyrtare: Mauricio Pochettino, trajner i ri i Manchester Unitedit",
-    "permbajtja": "Manchester United ka emëruar zyrtarisht Mauricio Pochettino si trajnerin e ri, me argjentinasin që do të marrë përsipër detyrën pas largimit të Michael Carrick.\nPochettino do të largohet nga pozicioni i tij si trajner i ekipit kombëtar të Shteteve të Bashkuara të Amerikës për të filluar një kapitull të ri në futbollin anglez.\nUnitedi ka aktivizuar një klauzolë lirimi me vlerë rreth 9 milionë eurosh, ndërsa 54-vjeçari thuhet se ka rënë dakord për një kontratë dyvjeçare e gjysmë në Old Trafford, duke e mbajtur atë në klub deri në verën e vitit 2029.\n“Mauricio Pochettino ka rënë dakord të bëhet trajneri kryesor i ekipit të meshkujve të Manchester United duke filluar nga 18 nëntori”.\n“Klubi ka arritur një marrëveshje me Federatën Amerikane të Futbollit që Mauricio dhe stafi i tij të lirohen pas përfundimit të përgjegjësive të tyre me Ekipin Kombëtar të Meshkujve të SHBA-së”, thuhet në njoftimin e anglezëve.\nMauricio Pochettino has agreed to become the Manchester United men’s head coach.\n— Manchester United (@ManUtd) November 13, 2026\nIsh-trajneri i Tottenham, Chelsea dhe Paris Saint-Germain më parë e kishte vendosur veten si një nga trajnerët më të respektuar të Ligës Premier, duke e udhëhequr Spurs drejt finales së Ligës së Kampionëve në vitin 2019.\nPrioriteti i tij i menjëhershëm do të jetë ndryshimi i fatit të United pas një fillimi katastrofik të sezonit. Djajtë e Kuq janë aktualisht në zonën e rënies nga kategoria, duke fituar vetëm një nga 10 ndeshjet e tyre të para në kampionat.\nPochettino pritet të marrë drejtimin e skuadrës përpara ndeshjes së United me Liverpoolin në Anfield më 22 nëntor. /Telegrafi/",
-    "kategoria": "Sport",
-    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68674575&width=980",
-    "koha": "13/11/2026 13:46",
-    "published_at": "2026-11-13T13:46:56.803582+01:00",
-    "source_published_at": "2026-11-13T12:34:10Z",
-    "link_origjinal": "https://telegrafi.com/zyrtare-mauricio-pochettino-trajner-i-ri-i-manchester-unitedit/",
-    "slug": "zyrtare-mauricio-pochettino-trajner-i-ri-i-manchester-unitedit",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/zyrtare-mauricio-pochettino-trajner-i-ri-i-manchester-unitedit/",
-        "titulli": "Zyrtare: Mauricio Pochettino, trajner i ri i Manchester Unitedit"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Paralajmërimet për erëra të forta, Komuna e Prishtinës: Kujdes gjatë orëve të pasdites dhe mbrëmjes",
-    "permbajtja": "Drejtoria për Siguri dhe Emergjenca e Prishtinës u bën thirrje qytetarëve që të tregojnë kujdes të shtuar për shkak të erërave dhe mundësisë së intensifikimit të tyre gjatë orëve në vijim.\nNë njoftim, Drejtoria për Siguri dhe Emergjenca ka dhënë edhe numrat kontaktues në rast të emergjencave.\nLexoni të plotë postimin:\nNJOFTIM DHE PARALAJMËRIM PËR QYTETARËT E KRYEQYTETIT – ERËRA TË FORTA\nKujdes i shtuar gjatë orëve të pasdites dhe mbrëmjes!\nDrejtoria për Siguri dhe Emergjenca e Kryeqytetit, duke përcjellë zhvillimet meteorologjike dhe parashikimet e modeleve atmosferike, u bën thirrje qytetarëve që të tregojnë kujdes të shtuar për shkak të erërave dhe mundësisë së intensifikimit të tyre gjatë orëve në vijim.\nREKOMANDIME PËR QYTETARËT\nSiguroni objektet e lëvizshme në ballkone, terasa dhe oborre.\nShmangni qëndrimin e panevojshëm pranë pemëve të dëmtuara, shtyllave elektrike dhe konstruksioneve të pasigurta.\nTregoni kujdes gjatë lëvizjes në hapësira të hapura dhe gjatë drejtimit të automjeteve.\nPronarët dhe përgjegjësit e objekteve ndërtimore të sigurojnë materialet dhe pajisjet që mund të zhvendosen nga era.\nRaportoni menjëherë çdo rrezik që mund të cenojë sigurinë publike.\nDrejtoria për Siguri dhe Emergjenca, në koordinim me Brigadën Profesionale të Zjarrfikësve dhe Policinë e Kryeqytetit, do të vazhdojë monitorimin e situatës dhe koordinimin e reagimit sipas nevojës.\nQendra Operative Emergjente e Kryeqytetit – 24/7\n0800 122 33\n0800 122 44. /Telegrafi/",
-    "kategoria": "Lajme",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68674558&width=980",
-    "koha": "13/11/2026 13:47",
-    "published_at": "2026-11-13T13:47:05.587352+01:00",
-    "source_published_at": "2026-11-13T12:27:46Z",
-    "link_origjinal": "https://telegrafi.com/paralajmerimet-per-erera-te-forta-komuna-e-prishtines-kujdes-gjate-oreve-te-pasdites-dhe-mbremjes/",
-    "slug": "paralajmerimet-per-erera-te-forta-komuna-e-prishtines-kujdes-gjate-oreve-te-pasdites-dhe-mbremjes",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/paralajmerimet-per-erera-te-forta-komuna-e-prishtines-kujdes-gjate-oreve-te-pasdites-dhe-mbremjes/",
-        "titulli": "Paralajmërimet për erëra të forta, Komuna e Prishtinës: Kujdes gjatë orëve të pasdites dhe mbrëmjes"
-      },
-      {
-        "url": "https://indeksonline.net/paralajmerime-1per-erera-te-forta-komuna-e-prishtines-apelon-per-kujdes-gjate-oreve-te-pasdites-dhe-mbremjes/",
-        "titulli": "Paralajmërime për erëra të forta, Komuna e Prishtinës apelon për kujdes gjatë orëve të pasdites dhe mbrëmjes"
-      }
-    ],
-    "source_count": 2,
-    "komunat": [
-      "Prishtinë"
-    ],
-    "last_seen_at": "2026-11-13T14:01:41.951417+01:00"
-  },
-  {
-    "titulli": "“Lumë na që të kemi ”, Vitia i replikon Reshitajt",
-    "permbajtja": "Ministri i Shëndetësisë, Arben Vitia, është përplasur në Kuvend me deputeten e Lidhjes Demokratike të Kosovës (LDK), Albena Reshitaj, e cila paraprakisht e kishte kritikuar për mungesën e barnave.\nGjatë replikës, Vitia iu drejtua Reshitajt duke thënë se në takimet e mëparshme ajo e kishte lavdëruar për punën në sistemin shëndetësor.\n“Lumë na që të kemi, më keni lavdëruar. Në shumë takime ku kemi folur gjatë, ju vetëm lëvdata keni pasur për sistemin shëndetësor. I keni pasur edhe disa kërkesa personale, për të cilat ju kam thënë se nuk mund t’i realizoj”, tha Vitia.\nAi shtoi se investimet në shëndetësi nuk maten me fotografi, por me punën dhe projektet e realizuara, duke pretenduar se Reshitaj kishte qenë e pranishme në disa prej takimeve ku e kishte lavdëruar punën e ministrisë.\nPas kësaj deklarate, Reshitaj reagoi duke mohuar se kishte qenë në zyrën e ministrit në takimet për të cilat ai po fliste. Ajo tha se Vitia e kishte ngatërruar me dikë tjetër.\nGjatë debatit, ministri Vitia nxori edhe një fotografi nga telefoni i tij dhe ia tregoi deputetes, në përpjekje për të mbështetur pretendimin e tij.",
-    "kategoria": "Politikë",
-    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/10/Arben-Vitiaaaa.jpg",
-    "koha": "13/11/2026 13:47",
-    "published_at": "2026-11-13T13:47:12.038219+01:00",
-    "source_published_at": "2026-11-13T12:39:00Z",
-    "link_origjinal": "https://indeksonline.net/lume-na-qe-te-kemi-vitia-i-replikon-reshitajt/",
-    "slug": "lume-na-qe-te-kemi-vitia-i-replikon-reshitajt",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://indeksonline.net/lume-na-qe-te-kemi-vitia-i-replikon-reshitajt/",
-        "titulli": "“Lumë na që të kemi ”, Vitia i replikon Reshitajt"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "SHBA raporton numër rekord dëbimesh dhe arrestimesh në vitin 2026",
-    "permbajtja": "Qeveria e Shteteve të Bashkuara ka raportuar një nivel historikisht të lartë të dëbimeve dhe arrestimeve gjatë këtij viti fiskal, duke tejkaluar rekordet e mëparshme.\nDepartamenti i Sigurisë Kombëtare (DHS) njoftoi të mërkurën se Shërbimi i Emigracionit dhe Doganave (ICE) kreu 483,200 dëbime dhe më shumë se 491,000 arrestime që lidhen me emigracionin gjatë vitit 2026.\nNumri i përgjithshëm i dëbimeve thyen çdo rekord në historinë 23-vjeçare të ICE-së, përfshirë rekordin e mëparshëm prej 442,640 dëbimesh të regjistruar në vitin 2025.\nRaporti vjen pak ditë pasi presidenti i SHBA-së, Donald Trump, pranoi se masa e ashpër e administratës së tij ndaj emigracionit mund të ketë qenë “tepër e rreptë”.\n“Viti fiskal 2026 shënoi numrin më të lartë të dëbimeve dhe arrestimeve nga ICE-ja në krahasim me çdo vit tjetër në historinë e këtij institucioni. Shtatori i vitit 2026 ishte shtatori më intensiv në historinë e ICE-së për sa i përket arrestimeve”, deklaroi Sekretari i Sigurisë Kombëtare, Markwayne Mullin.\nICE-ja njoftoi se ka kryer më shumë se 48,000 arrestime gjatë muajit shtator, duke mbyllur kështu një periudhë dymujore me shifra rekord, të cilat në muajin gusht arritën në 50,925.\n“Nuk ka dyshim se administrata ka intensifikuar zbatimin e ligjit më shumë se çdo president tjetër më parë. Ekzistojnë gjithashtu prova se numri i emigrantëve të paligjshëm është ulur ndjeshëm, si pasojë e largimeve të shtuara nga vendi, të nxitura nga frika ndaj masave të zbatimit të ligjit”, ka thënë për Al Jazeera, Steven Camarota, drejtor kërkimor në Qendrën për Studime të Emigracionit (CIS) me seli në Uashington, D.C.\nMegjithatë, ai vuri në dukje paqartësi në shifrat e publikuara nga DHS-ja.\n“Sigurisht, të dhënat janë gjithmonë të paplota dhe është e vështirë të maten. Lidhur me shifrat specifike të bëra publike sot, çështja kryesore që nuk kam arritur të përcaktoj është se çfarë përqindjeje e këtyre individëve i përkasin zbatimit të ligjit brenda vendit, sa janë dëbime nga brendësia e Shteteve të Bashkuara dhe sa janë persona që janë kthyer mbrapsht në kufi apo në aeroporte”. /Telegrafi/",
-    "kategoria": "Politikë",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68674548&width=980",
-    "koha": "13/11/2026 13:47",
-    "published_at": "2026-11-13T13:47:16.305052+01:00",
-    "source_published_at": "2026-11-13T12:25:30Z",
-    "link_origjinal": "https://telegrafi.com/shba-raporton-numer-rekord-debimesh-dhe-arrestimesh-ne-vitin-2026/",
-    "slug": "shba-raporton-numer-rekord-debimesh-dhe-arrestimesh-ne-vitin-2026",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/shba-raporton-numer-rekord-debimesh-dhe-arrestimesh-ne-vitin-2026/",
-        "titulli": "SHBA raporton numër rekord dëbimesh dhe arrestimesh në vitin 2026"
       }
     ],
     "source_count": 1,
