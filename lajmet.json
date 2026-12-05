@@ -164,10 +164,15 @@
       {
         "url": "https://indeksonline.net/haxhiu-projektligji-per-specialen-pritet-te-procedohet-gjate-dhjetorit/",
         "titulli": "Haxhiu: Projektligji për Specialen pritet të procedohet gjatë dhjetorit"
+      },
+      {
+        "url": "https://telegrafi.com/haxhiu-projektligji-per-specialen-pritet-te-procedohet-gjate-dhjetorit/",
+        "titulli": "Haxhiu: Projektligji për Specialen pritet të procedohet gjatë dhjetorit"
       }
     ],
-    "source_count": 1,
-    "komunat": []
+    "source_count": 2,
+    "komunat": [],
+    "last_seen_at": "2026-12-05T20:47:46.963856+01:00"
   },
   {
     "titulli": "Ndahet nga jeta fotografi pas imazhit ikonik të “Windows XP”",
@@ -274,7 +279,7 @@
     "komunat": [],
     "featured_rank": 2,
     "selection_reasons": [
-      "Freskia: 39.17/40",
+      "Freskia: 38.78/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shërbime publike: +18",
       "Tema: Shërbime publike",
@@ -609,7 +614,7 @@
     },
     "featured_rank": 1,
     "selection_reasons": [
-      "Freskia: 38.22/40",
+      "Freskia: 37.84/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Siguri dhe emergjenca: +16",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -2395,7 +2400,7 @@
     "komunat": [],
     "featured_rank": 4,
     "selection_reasons": [
-      "Freskia: 34.08/40",
+      "Freskia: 33.69/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shëndetësi: +14",
       "Tema: Shëndetësi",
@@ -5931,7 +5936,7 @@
     ],
     "featured_rank": 3,
     "selection_reasons": [
-      "Freskia: 28.53/40",
+      "Freskia: 28.14/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Arsim: +14",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -14183,7 +14188,7 @@
     "komunat": [],
     "featured_rank": 5,
     "selection_reasons": [
-      "Freskia: 0.72/40",
+      "Freskia: 0.34/40",
       "Tema: Sport",
       "Larmi burimesh dhe temash"
     ]
