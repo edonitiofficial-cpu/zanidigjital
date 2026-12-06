@@ -320,6 +320,13 @@
     "source_url": "https://www.meteokosova.com/",
     "forecasts": [
       {
+        "title": "Parashikimi i motit për të dielën, 06.12.2026",
+        "date": "2026-12-06",
+        "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-dielen-06-12-2026/",
+        "published_at": "2026-12-05T21:29:19+00:00",
+        "excerpt": "Të dielën parashikohet mot me vranësira dhe intervale kthjellimesh. Vranësirat më të përqëndruara pritet të jenë në Rrafshin e Kosovës."
+      },
+      {
         "title": "Parashikimi i motit për të shtunën, 05.12.2026",
         "date": "2026-12-05",
         "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-shtunen-05-12-2026/",
@@ -346,19 +353,11 @@
         "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-merkuren-02-12-2026/",
         "published_at": "2026-12-01T22:09:27+00:00",
         "excerpt": "Të mërkurën parashikohet mot me diell dhe i ftohtë. Deri në orët e mëngjesit do të mbajë acar i fortë, ndërsa nuk përjashtohet mundësia e krijimit të mjegullës në ultësira dhe lugina."
-      },
-      {
-        "title": "Parashikimi i motit për të martën, 01.12.2026",
-        "date": "2026-12-01",
-        "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-marten-01-12-2026/",
-        "published_at": "2026-11-30T23:38:32+00:00",
-        "excerpt": "Të martën parashikohet mot me diell dhe vranësira të pakta të shtresave të ulëta. Era do të fryjë nga drejtimi i verilindjes, me shpejtësi prej 5-29 km/h."
       }
     ],
-    "status": "error",
-    "collected_on": "2026-12-05",
-    "updated_at": "2026-12-05T21:32:49.596467+01:00",
-    "checked_at": "2026-12-06T21:32:53.125904+01:00",
-    "error_type": "HTTPError"
+    "status": "ok",
+    "collected_on": "2026-12-06",
+    "updated_at": "2026-12-06T21:48:29.072661+01:00",
+    "checked_at": "2026-12-06T21:48:29.072661+01:00"
   }
 }
