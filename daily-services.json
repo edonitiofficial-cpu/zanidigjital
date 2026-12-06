@@ -12,126 +12,13 @@
       "Gjilan"
     ],
     "dates": [
-      "2026-12-05",
       "2026-12-06",
       "2026-12-07",
       "2026-12-08",
-      "2026-12-09"
+      "2026-12-09",
+      "2026-12-10"
     ],
     "notices": [
-      {
-        "region": "Prishtinë",
-        "date": "2026-12-05",
-        "text": "Punime të domosdoshme për siguri të sistemit\nNga TS TS 110/35/10(20)kV Fushë Kosova do të ndërprehet: nga ora 10:30 deri 13:30\nDalja 10 kV J22 Vragoli me Kod 15100007\nVendet: Vragolli, Vragoli, Te Ura, Sllatine e Madhe, Sllatin E Madhe, Miradi E Eperme, Miradi E Eperm, Miradi e Ulët, Miradi, Henc, Gjin Gazulli Miradi e Ulët, Fsh.Vragoli, F.Henc, D.Dobrevo, Bresje Pejes 60, Berasti, Batuse, Batus, Albanë e Madhe, 32 L.HARADINAJ te betonjerka R.sad, 12 Maji, 1. Dardania\nArsyeja: Punime në projektin “TS Henc” – Nderrimi i oramnit per montim te jashtem 400 kVA\n2. Nga TS TS 110/35/10(20)kV Fushë Kosova\nNë Daljen 10 kV J22 Vragoli me Kod 15100007 do të ndërprehet: nga ora 10:30 deri 15:30\nTS 10/0.4 kV 15100007014-Henc\nVendet: F.Henc\nArsyeja: Punime në projektin “TS Henc” – Nderrimi i oramnit per montim te jashtem 400 kVA\nNga TS TS 110/35/10(20)kV Fushë Kosova do të ndërprehet: nga ora 09:00 deri 14:00\nDalja 10 kV J17 Zona industriale Vragoli me Kod 15100014\nVendet: Vragoli afër Q.Homologimit, Vragoli, V+A2676:I2676ragoli afër Q.Homologimit, Peja, Miradi E Eperme, Miradi e Ulët, Miradi, L.Pejes, Bresje, 1. Dardania\nArsyeja: Ndrrimi i shtyllave te demtuara TM dhe demontimi i tyre.",
-        "outages": [
-          {
-            "start": "10:30",
-            "end": "13:30",
-            "locations": "Vragolli, Vragoli, Te Ura, Sllatine e Madhe, Sllatin E Madhe, Miradi E Eperme, Miradi E Eperm, Miradi e Ulët, Miradi, Henc, Gjin Gazulli Miradi e Ulët, Fsh.Vragoli, F.Henc, D.Dobrevo, Bresje Pejes 60, Berasti, Batuse, Batus, Albanë e Madhe, 32 L.HARADINAJ te betonjerka R.sad, 12 Maji, 1. Dardania",
-            "reason": "Punime në projektin “TS Henc” – Nderrimi i oramnit per montim te jashtem 400 kVA 2."
-          },
-          {
-            "start": "10:30",
-            "end": "15:30",
-            "locations": "F.Henc",
-            "reason": "Punime në projektin “TS Henc” – Nderrimi i oramnit per montim te jashtem 400 kVA"
-          },
-          {
-            "start": "09:00",
-            "end": "14:00",
-            "locations": "Vragoli afër Q.Homologimit, Vragoli, V+A2676:I2676ragoli afër Q.Homologimit, Peja, Miradi E Eperme, Miradi e Ulët, Miradi, L.Pejes, Bresje, 1. Dardania",
-            "reason": "Ndrrimi i shtyllave te demtuara TM dhe demontimi i tyre."
-          }
-        ],
-        "status": "notice"
-      },
-      {
-        "region": "Pejë",
-        "date": "2026-12-05",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
-      {
-        "region": "Prizren",
-        "date": "2026-12-05",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
-      {
-        "region": "Ferizaj",
-        "date": "2026-12-05",
-        "text": "Punime të domosdoshme për siguri të sistemit\n1. Nga TS TS 110/6kV Sharrcemi do të ndërprehet: nga ora 09:00 deri 14:00\n1. Dalja 10 kV J05 Kolonija me Kod 42000001\n2. Dalja 10 kV J01 Glloboqicë me Kod 42000002\n3. Dalja 10 kV J02 Shar-Salloniti me Kod 42000003\n4. Dalja 10 kV J03 Palidenica me Kod 42000004\n5. Dalja 10 kV Vlashet - Llapori me Kod 42000005\n6. Dalja 10 kV G09 TERMINALI DOGANOR me Kod 42000009\nVendet: Nuri Bushi, Hani I Elezit, Dëshmorët e Kombit, Adem Jashari, Të përndjekurve, Seçishtë, Rezhancë, Lagjja e Re, Krivenik, Gorancë, Glloboçicë, Fusha e Seçishtës, Hani I Elezit, Paldenicë, Neçavc, Kashan, Imer Vila, Dramjak, Dimcë, Zona Kufitare, Adem Jashari, Zona Kufitare\nArsyeja: Punime ne rrjet\nPunime nga pala e tretë\nNga TS TS 110/35/10kV Bibaj do të ndërprehet: nga ora 09:00 deri 13:00\nDalja 10 kV Varoshi me Kod 40000018\nvendet: Varosh, Rakaj, Nikadin, Magj. Ferizaj-Kaçanik, Greme, Gërlicë\nArsyeja: Perfundimi i punimeve sipas PEE.",
-        "outages": [
-          {
-            "start": "09:00",
-            "end": "14:00",
-            "locations": "Nuri Bushi, Hani I Elezit, Dëshmorët e Kombit, Adem Jashari, Të përndjekurve, Seçishtë, Rezhancë, Lagjja e Re, Krivenik, Gorancë, Glloboçicë, Fusha e Seçishtës, Hani I Elezit, Paldenicë, Neçavc, Kashan, Imer Vila, Dramjak, Dimcë, Zona Kufitare, Adem Jashari, Zona Kufitare",
-            "reason": "Punime ne rrjet Punime nga pala e tretë"
-          },
-          {
-            "start": "09:00",
-            "end": "13:00",
-            "locations": "Varosh, Rakaj, Nikadin, Magj. Ferizaj-Kaçanik, Greme, Gërlicë",
-            "reason": "Perfundimi i punimeve sipas PEE."
-          }
-        ],
-        "status": "notice"
-      },
-      {
-        "region": "Mitrovicë",
-        "date": "2026-12-05",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
-      {
-        "region": "Gjakovë",
-        "date": "2026-12-05",
-        "text": "Punime në projekte investive\n1. Nga TS TS 35/10 kV Gjakova I do të ndërprehet: nga ora 10:00 deri 12:00\nDalja 10 kV J15 Dalja Erenikut me Kod 80080011\nVendet: Qerim, Fehmi Agani\nArsyeja: Punime ne rrjet.\n2. Nga TS TS 35/10 kV Gjakova I do të ndërprehet: nga ora 10:00 deri 18:00\nDalja 10 kV J16 Cermjani me Kod 80080012\nVendet: Zhdrell, Zhabel Plak, Zhabel, Wesley Clark, Shqiponje, Raskoc, Rashkoc, Qerim, Meqe, Krelan, KDoblibar., Gergoc, Doblibare, Cermjan, Bordosanë, Bordosan, Bec, Bare Emadhe, Bardhaniq, Vraniq\nArsyeja: Punime ne rrjet.\n3. Nga TS TS 35/10 kV Gjakova I do të ndërprehet: nga ora 08:30 deri 16:30\nDalja 10 kV J14 Beci me Kod 80080010\nVendet: Trakaniq, Sopot, Qerim, Privat, Palabardh, Osek Pashë, Novoselle e ulet, Novosellë e Epërme, Novoselle e eperme, Mark Malota, Lukbunar, Lugbunar, Janosh, Dobrixhë, Bitesh\nArsyeja: Konvertimi i daljes ne nivelin e tensionit 20kV",
-        "outages": [
-          {
-            "start": "10:00",
-            "end": "12:00",
-            "locations": "Qerim, Fehmi Agani",
-            "reason": "Punime ne rrjet. 2."
-          },
-          {
-            "start": "10:00",
-            "end": "18:00",
-            "locations": "Zhdrell, Zhabel Plak, Zhabel, Wesley Clark, Shqiponje, Raskoc, Rashkoc, Qerim, Meqe, Krelan, KDoblibar., Gergoc, Doblibare, Cermjan, Bordosanë, Bordosan, Bec, Bare Emadhe, Bardhaniq, Vraniq",
-            "reason": "Punime ne rrjet. 3."
-          },
-          {
-            "start": "08:30",
-            "end": "16:30",
-            "locations": "Trakaniq, Sopot, Qerim, Privat, Palabardh, Osek Pashë, Novoselle e ulet, Novosellë e Epërme, Novoselle e eperme, Mark Malota, Lukbunar, Lugbunar, Janosh, Dobrixhë, Bitesh",
-            "reason": "Konvertimi i daljes ne nivelin e tensionit 20kV"
-          }
-        ],
-        "status": "notice"
-      },
-      {
-        "region": "Gjilan",
-        "date": "2026-12-05",
-        "text": "Punime të domosdoshme për siguri të sistemit\nNga TS TS 35/10 kV Rrafshina do të ndërprehet: nga ora 11:00 deri 16:00\nDalja 10 kV Gërmova me Kod 61067003\nVendet: Habibi, FABRIKA E ARMATURËS Sherif Fetahu, Gërmovë-Ura, Gërmovë-Kulla, Sadovinë e Jerlive-Shkolla, Fetëve, NP \"SADOVINA\", N.P.T.SH.\"GRANITI\" Mentor Berisha, Pompa Lindi, Mobileria, Plastika, Pompa -Zymeri, Sadovinë Muhaxherëve, Fluidi, Goshicë -Kulla, Vërban-Sokoli, Shavarinët, Jasharët, Enver Haziri, Vërban-Kezët, Goshicë te Shkolla, Vërban te Shkolla, Sadovinë e Jerlive-Përmendorja, Buzovik-Te Bilalli, Binqa, Shushët, Buzovik-Te Bilalli, Debëlldeh-Hyrje, Debelldej-Hasani, Binqa-e re, Debëlldeh-Qendra e skijimit, Gërmovë - te varrezat, Islam Ferat Hyseni, Hidrocentrali te Shushtë, LDPE - Plast - Begracë\nArsyeja: Kryerja e punimeve sipas PEE dhe projektit të aprovuar\nPunime nga pala e tretë\n1. Nga TS TS 35/10 kV Gjilani III do të ndërprehet: nga ora 10:00 deri 14:00\nDalja 10 kV J06 Velekinca me Kod 60062006\nVendet: Velekincë te ferma, Velekincë, rr. Zabeli i S. Agës, rr. Mulla Idrizi, rr. Bajram Llovca, Arbëri, te Vishnjet, Arbëri, te Vishnjet\nArsyeja: Realizimi i sistemit hyrje dalje",
-        "outages": [
-          {
-            "start": "11:00",
-            "end": "16:00",
-            "locations": "Habibi, FABRIKA E ARMATURËS Sherif Fetahu, Gërmovë-Ura, Gërmovë-Kulla, Sadovinë e Jerlive-Shkolla, Fetëve, NP \"SADOVINA\", N.P.T.SH.\"GRANITI\" Mentor Berisha, Pompa Lindi, Mobileria, Plastika, Pompa -Zymeri, Sadovinë Muhaxherëve, Fluidi, Goshicë -Kulla, Vërban-Sokoli, Shavarinët, Jasharët, Enver Haziri, Vërban-Kezët, Goshicë te Shkolla, Vërban te Shkolla, Sadovinë e Jerlive-Përmendorja, Buzovik-Te Bilalli, Binqa, Shushët, Buzovik-Te Bilalli, Debëlldeh-Hyrje, Debelldej-Hasani, Binqa-e re, Debëlldeh-Qendra e skijimit, Gërmovë - te varrezat, Islam Ferat Hyseni, Hidrocentrali te Shushtë, LDPE - Plast - Begracë",
-            "reason": "Kryerja e punimeve sipas PEE dhe projektit të aprovuar Punime nga pala e tretë 1."
-          },
-          {
-            "start": "10:00",
-            "end": "14:00",
-            "locations": "Velekincë te ferma, Velekincë, rr. Zabeli i S. Agës, rr. Mulla Idrizi, rr. Bajram Llovca, Arbëri, te Vishnjet, Arbëri, te Vishnjet",
-            "reason": "Realizimi i sistemit hyrje dalje"
-          }
-        ],
-        "status": "notice"
-      },
       {
         "region": "Prishtinë",
         "date": "2026-12-06",
@@ -373,12 +260,61 @@
         "text": "",
         "outages": [],
         "status": "none"
+      },
+      {
+        "region": "Prishtinë",
+        "date": "2026-12-10",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Pejë",
+        "date": "2026-12-10",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Prizren",
+        "date": "2026-12-10",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Ferizaj",
+        "date": "2026-12-10",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Mitrovicë",
+        "date": "2026-12-10",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Gjakovë",
+        "date": "2026-12-10",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Gjilan",
+        "date": "2026-12-10",
+        "text": "",
+        "outages": [],
+        "status": "none"
       }
     ],
     "status": "ok",
-    "collected_on": "2026-12-05",
-    "updated_at": "2026-12-05T21:32:49.596467+01:00",
-    "checked_at": "2026-12-05T21:32:49.596467+01:00"
+    "collected_on": "2026-12-06",
+    "updated_at": "2026-12-06T21:32:53.125904+01:00",
+    "checked_at": "2026-12-06T21:32:53.125904+01:00"
   },
   "weather": {
     "source_url": "https://www.meteokosova.com/",
@@ -419,9 +355,10 @@
         "excerpt": "Të martën parashikohet mot me diell dhe vranësira të pakta të shtresave të ulëta. Era do të fryjë nga drejtimi i verilindjes, me shpejtësi prej 5-29 km/h."
       }
     ],
-    "status": "ok",
+    "status": "error",
     "collected_on": "2026-12-05",
     "updated_at": "2026-12-05T21:32:49.596467+01:00",
-    "checked_at": "2026-12-05T21:32:49.596467+01:00"
+    "checked_at": "2026-12-06T21:32:53.125904+01:00",
+    "error_type": "HTTPError"
   }
 }
