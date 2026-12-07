@@ -314,7 +314,7 @@
     "status": "error",
     "collected_on": "2026-12-06",
     "updated_at": "2026-12-06T21:32:53.125904+01:00",
-    "checked_at": "2026-12-07T22:03:08.591116+01:00",
+    "checked_at": "2026-12-07T22:18:20.938023+01:00",
     "error_type": "ValueError"
   },
   "weather": {
