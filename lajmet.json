@@ -473,7 +473,7 @@
     "komunat": [],
     "featured_rank": 2,
     "selection_reasons": [
-      "Freskia: 38.99/40",
+      "Freskia: 38.58/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shërbime publike: +18",
       "Tema: Shërbime publike",
@@ -716,10 +716,15 @@
       {
         "url": "https://indeksonline.net/tirana-kthehet-ne-arene-perleshjesh-fishekzjarre-e-molotov-drejt-policise-disa-te-shoqeruar-ne-komisariat/",
         "titulli": "Tirana kthehet në arenë përleshjesh, fishekzjarrë e molotov drejt policisë – disa të shoqëruar në komisariat"
+      },
+      {
+        "url": "https://telegrafi.com/tirana-ne-arene-perleshjesh-fishekzjarre-dhe-molotove/",
+        "titulli": "Tirana në arenë përleshjesh – fishekzjarrë dhe molotovë"
       }
     ],
-    "source_count": 1,
-    "komunat": []
+    "source_count": 2,
+    "komunat": [],
+    "last_seen_at": "2026-12-08T20:33:34.789128+01:00"
   },
   {
     "titulli": "Zvicra kryeson Evropën për pagat më të larta, punonjësit fitojnë mesatarisht mbi 104 mijë euro në vit",
@@ -1049,7 +1054,7 @@
     "komunat": [],
     "featured_rank": 3,
     "selection_reasons": [
-      "Freskia: 37.95/40",
+      "Freskia: 37.53/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shëndetësi: +14",
       "Tema: Shëndetësi",
@@ -2543,7 +2548,7 @@
     "last_seen_at": "2026-12-08T18:03:29.478263+01:00",
     "featured_rank": 1,
     "selection_reasons": [
-      "Freskia: 35.68/40",
+      "Freskia: 35.26/40",
       "Në ballinën e burimit: +12",
       "Burime të ndryshme: +8",
       "Ndikim te qytetarët — Ekonomia familjare: +14",
@@ -3046,7 +3051,7 @@
     ],
     "featured_rank": 4,
     "selection_reasons": [
-      "Freskia: 34.76/40",
+      "Freskia: 34.34/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Vendime publike: +10",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -3380,7 +3385,7 @@
     "komunat": [],
     "featured_rank": 5,
     "selection_reasons": [
-      "Freskia: 34.42/40",
+      "Freskia: 34/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Arsim: +14",
       "Tema: Arsim",
