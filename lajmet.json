@@ -1,5 +1,313 @@
 [
   {
+    "titulli": "Pse tensioni i lartë e rrezikon zemrën edhe pasi normalizohet? Shkencëtarët zbulojnë arsyen",
+    "permbajtja": "Hipertensioni mund të lërë gjurmë afatgjata në sistemin imunitar, duke nxitur inflamacionin kronik dhe duke rritur rrezikun e sëmundjeve kardiovaskulare\nPacientët me hipertension kanë rrezik të shtuar për zhvillimin e sëmundjeve kardiovaskulare, edhe kur vlerat e tensionit arterial normalizohen me ndihmën e barnave.\nShkencëtarët nga Universiteti Vanderbilt dhe Universiteti i Indianës kanë zbuluar një mekanizëm që mund ta shpjegojë këtë dukuri: tensioni i lartë mund të shkaktojë ndryshime afatgjata në funksionimin e sistemit imunitar, duke nxitur inflamacionin kronik dhe zhvillimin e aterosklerozës.\nRezultatet e studimit, të publikuara më 9 dhjetor 2026 në revistën shkencore Nature Cardiovascular Research, hapin mundësi për zhvillimin e terapive të reja që mund të parandalojnë përparimin e sëmundjeve kardiovaskulare, pavarësisht kontrollit të suksesshëm të hipertensionit.\nSistemi imunitar ruan kujtesën e ndryshimeve\nAngiotenzina II, një hormon që merr pjesë në rregullimin e tensionit arterial, shkakton ngushtimin e enëve të gjakut, por njëkohësisht ndikon edhe në sistemin imunitar.\nAjo mund të nxisë procese inflamatore dhe formimin e pllakave aterosklerotike, të cilat rrisin rrezikun e infarktit të miokardit, goditjes në tru dhe sëmundjeve të arterieve periferike.\nStudiuesit zbuluan se ndërveprimi i këtij hormoni me receptorin dektin-1 shkakton riprogramimin e qelizave staminale hematopoietike në palcën e kockave, nga të cilat zhvillohen edhe qelizat e sistemit imunitar.\nPër shkak të aftësisë së këtyre qelizave për t’u vetëripërtërirë, ndryshimet mund të vazhdojnë për një periudhë të gjatë, edhe pasi faktori që i ka shkaktuar ato nuk është më i pranishëm.\nSipas dr. Amanda Doran, specialiste e mjekësisë kardiovaskulare në Universitetin Vanderbilt dhe njëra nga autoret kryesore të studimit, riprogramimi i këtyre qelizave ndikon në funksionimin e sistemit imunitar.\nNjë mekanizëm i tillë mund të jetë i dobishëm në mbrojtjen kundër infeksioneve, por në rastin e hipertensionit mund të kontribuojë në inflamacionin kronik, transmeton Telegrafi.\n@Pressmaster\nPërgjigjja mund të fshihet në palcën e kockave\nGjatë eksperimenteve me minj, shkencëtarët konstatuan se ulja e tensionit arterial nuk e ndaloi përparimin e aterosklerozës.\nNë të kundërt, frenimi i mekanizmit të ndërmjetësuar nga receptori dektin-1 pengoi riprogramimin e qelizave imunitare dhe përparimin e sëmundjes.\nEdhe eksperimentet laboratorike me qeliza staminale njerëzore treguan një përgjigje të shtuar inflamatore pas ekspozimit ndaj angiotenzinës II.\nSipas Vanderbilt Health, dr. Amanda Doran dhe prof. dr. Meena Madhur vlerësojnë se hipertensioni mund të krijojë një lloj «kujtese inflamatore» afatgjatë në palcën e kockave, e cila mund të vazhdojë edhe pas normalizimit të tensionit arterial.\nShpresë për zhvillimin e terapive të reja\nZbulimi mund të ndryshojë mënyrën se si shkencëtarët e kuptojnë lidhjen ndërmjet hipertensionit, inflamacionit kronik dhe sëmundjeve kardiovaskulare.\nNë të ardhmen, trajtimi mund të synojë jo vetëm normalizimin e tensionit arterial, por edhe mekanizmat inflamatorë që kontribuojnë në dëmtimin e enëve të gjakut.\nSfida kryesore do të jetë frenimi i këtij mekanizmi pa cenuar funksionet e tjera të rëndësishme të sistemit imunitar.\nMegjithatë, nevojiten studime të mëtejshme klinike për të konfirmuar këto rezultate te njerëzit dhe për të përcaktuar nëse ndërhyrje të tilla janë të sigurta dhe efektive.\nGjetjet nuk e zvogëlojnë rëndësinë e kontrollit të hipertensionit. Përkundrazi, ato nënvizojnë rëndësinë e diagnostikimit të hershëm, trajtimit të vazhdueshëm dhe kontrollit të faktorëve të tjerë të rrezikut kardiovaskular. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Hipertensioni mund të lërë gjurmë afatgjata në sistemin imunitar, duke nxitur inflamacionin kronik dhe duke rritur rrezikun e sëmundjeve kardiovaskulare"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pacientët me hipertension kanë rrezik të shtuar për zhvillimin e sëmundjeve kardiovaskulare, edhe kur vlerat e tensionit arterial normalizohen me ndihmën e barnave."
+      },
+      {
+        "type": "paragraph",
+        "text": "Shkencëtarët nga Universiteti Vanderbilt dhe Universiteti i Indianës kanë zbuluar një mekanizëm që mund ta shpjegojë këtë dukuri: tensioni i lartë mund të shkaktojë ndryshime afatgjata në funksionimin e sistemit imunitar, duke nxitur inflamacionin kronik dhe zhvillimin e aterosklerozës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Rezultatet e studimit, të publikuara më 9 dhjetor 2026 në revistën shkencore Nature Cardiovascular Research, hapin mundësi për zhvillimin e terapive të reja që mund të parandalojnë përparimin e sëmundjeve kardiovaskulare, pavarësisht kontrollit të suksesshëm të hipertensionit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sistemi imunitar ruan kujtesën e ndryshimeve"
+      },
+      {
+        "type": "paragraph",
+        "text": "Angiotenzina II, një hormon që merr pjesë në rregullimin e tensionit arterial, shkakton ngushtimin e enëve të gjakut, por njëkohësisht ndikon edhe në sistemin imunitar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ajo mund të nxisë procese inflamatore dhe formimin e pllakave aterosklerotike, të cilat rrisin rrezikun e infarktit të miokardit, goditjes në tru dhe sëmundjeve të arterieve periferike."
+      },
+      {
+        "type": "paragraph",
+        "text": "Studiuesit zbuluan se ndërveprimi i këtij hormoni me receptorin dektin-1 shkakton riprogramimin e qelizave staminale hematopoietike në palcën e kockave, nga të cilat zhvillohen edhe qelizat e sistemit imunitar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Për shkak të aftësisë së këtyre qelizave për t’u vetëripërtërirë, ndryshimet mund të vazhdojnë për një periudhë të gjatë, edhe pasi faktori që i ka shkaktuar ato nuk është më i pranishëm."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas dr. Amanda Doran, specialiste e mjekësisë kardiovaskulare në Universitetin Vanderbilt dhe njëra nga autoret kryesore të studimit, riprogramimi i këtyre qelizave ndikon në funksionimin e sistemit imunitar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Një mekanizëm i tillë mund të jetë i dobishëm në mbrojtjen kundër infeksioneve, por në rastin e hipertensionit mund të kontribuojë në inflamacionin kronik, transmeton Telegrafi."
+      },
+      {
+        "type": "paragraph",
+        "text": "@Pressmaster"
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.jpg?id=68905105&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Përgjigjja mund të fshihet në palcën e kockave"
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjatë eksperimenteve me minj, shkencëtarët konstatuan se ulja e tensionit arterial nuk e ndaloi përparimin e aterosklerozës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në të kundërt, frenimi i mekanizmit të ndërmjetësuar nga receptori dektin-1 pengoi riprogramimin e qelizave imunitare dhe përparimin e sëmundjes."
+      },
+      {
+        "type": "paragraph",
+        "text": "Edhe eksperimentet laboratorike me qeliza staminale njerëzore treguan një përgjigje të shtuar inflamatore pas ekspozimit ndaj angiotenzinës II."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas Vanderbilt Health, dr. Amanda Doran dhe prof. dr. Meena Madhur vlerësojnë se hipertensioni mund të krijojë një lloj «kujtese inflamatore» afatgjatë në palcën e kockave, e cila mund të vazhdojë edhe pas normalizimit të tensionit arterial."
+      },
+      {
+        "type": "paragraph",
+        "text": "Shpresë për zhvillimin e terapive të reja"
+      },
+      {
+        "type": "paragraph",
+        "text": "Zbulimi mund të ndryshojë mënyrën se si shkencëtarët e kuptojnë lidhjen ndërmjet hipertensionit, inflamacionit kronik dhe sëmundjeve kardiovaskulare."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në të ardhmen, trajtimi mund të synojë jo vetëm normalizimin e tensionit arterial, por edhe mekanizmat inflamatorë që kontribuojnë në dëmtimin e enëve të gjakut."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sfida kryesore do të jetë frenimi i këtij mekanizmi pa cenuar funksionet e tjera të rëndësishme të sistemit imunitar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, nevojiten studime të mëtejshme klinike për të konfirmuar këto rezultate te njerëzit dhe për të përcaktuar nëse ndërhyrje të tilla janë të sigurta dhe efektive."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjetjet nuk e zvogëlojnë rëndësinë e kontrollit të hipertensionit. Përkundrazi, ato nënvizojnë rëndësinë e diagnostikimit të hershëm, trajtimit të vazhdueshëm dhe kontrollit të faktorëve të tjerë të rrezikut kardiovaskular. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Lajme",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68905099&width=980",
+    "koha": "10/12/2026 23:32",
+    "published_at": "2026-12-10T23:32:45.849526+01:00",
+    "source_published_at": "2026-12-10T22:24:25Z",
+    "link_origjinal": "https://telegrafi.com/pse-tensioni-i-larte-e-rrezikon-zemren-edhe-pasi-normalizohet-shkencetaret-zbulojne-arsyen/",
+    "slug": "pse-tensioni-i-larte-e-rrezikon-zemren-edhe-pasi-normalizohet-shkencetaret-zbulojne-arsyen",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/pse-tensioni-i-larte-e-rrezikon-zemren-edhe-pasi-normalizohet-shkencetaret-zbulojne-arsyen/",
+        "titulli": "Pse tensioni i lartë e rrezikon zemrën edhe pasi normalizohet? Shkencëtarët zbulojnë arsyen"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Kartoni i kuq i Kastratit i hap rrugë fitores së Egnatias ndaj Kauno Zalgiris",
+    "permbajtja": "Egnatia ka regjistruar fitoren e dytë radhazi në Ligën e Konferencës, pasi triumfoi me rezultat 3:1 ndaj Kauno Zalgiris, në kuadër të xhiros së pestë të fazës së ligës.\nNdeshja mori rrjedhë tjetër qysh në minutën e shtatë, kur mbrojtësi kosovar i Kauno Zalgiris, Lirim Kastrati, u ndëshkua me karton të kuq direkt pas një ndërhyrjeje të ashpër.\nEgnatia kaloi në epërsi në minutën e 23-të me golin e Adjessës, me të cilin rezultat u mbyll pjesa e parë.\nNë pjesën e dytë, konkretisht në minutën e 59-të, vendasit dyfishuan epërsinë falë një autogoli të Burbës, transmeton IndeksOnline.\nMysafirët u munduan të kthehen në lojë kur Debeljuh ngushtoi shifrat në minutën e 66-të, por pa sukses për më shumë.\nNë minutat e fundit, Smajli shënoi golin e tretë për Egnatian, duke vulosur kështu fitoren e rëndësishme të kampionit të Shqipërisë.\nPas këtij triumfi, Egnatia ngjitet në vendin e 17-të me tetë pikë dhe mbetet shumë pranë sigurimit të play-offit.",
+    "content_blocks": [],
+    "kategoria": "Sport",
+    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/12/IMG_1422.png",
+    "koha": "10/12/2026 23:32",
+    "published_at": "2026-12-10T23:32:50.794924+01:00",
+    "source_published_at": "2026-12-10T22:28:31Z",
+    "link_origjinal": "https://indeksonline.net/kartoni-i-kuq-i-kastratit-i-hap-rruge-fitores-se-egnatias-ndaj-kauno-zalgiris/",
+    "slug": "kartoni-i-kuq-i-kastratit-i-hap-rruge-fitores-se-egnatias-ndaj-kauno-zalgiris",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://indeksonline.net/kartoni-i-kuq-i-kastratit-i-hap-rruge-fitores-se-egnatias-ndaj-kauno-zalgiris/",
+        "titulli": "Kartoni i kuq i Kastratit i hap rrugë fitores së Egnatias ndaj Kauno Zalgiris"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "“Duhet të rebelohet”, legjenda e Real Madridit i tregon Viniciusit çfarë duhet të bëjë",
+    "permbajtja": "Jorge Valdano i ka dhënë një këshillë të drejtpërdrejtë Vinicius Juniorit, duke e nxitur brazilianin të reagojë ndaj rolit të reduktuar te Real Madridi dhe të dëshmojë në fushë se e meriton besimin e trajnerit Jose Mourinho.\nVinicius ishte një zëvendësues i papërdorur në fitoren 4-2 të Real Madridit ndaj Arsenalit në Ligën e Kampionëve, me Mourinhon që në vend të tij preferoi Yan Diomanden.\nBraziliani e ka humbur vendin në formacionin titullar, ndërsa Diomande dhe Arda Guler janë shndërruar në alternativa të preferuara në situata të rëndësishme.\nDuke folur për Movistar+, ish-trajneri dhe futbollisti i Real Madridit, Jorge Valdano, tha se trajneri nuk do ta lejojë Viniciusin të mbetet thjesht një figurë dytësore në skuadër, pa pasur mundësinë të luftojë për rikthimin e statusit të tij.\n“Trajneri nuk do ta lërë të zërë një rol dytësor brenda ekipit. Gjërat fitohen në fushë”, deklaroi Valdano.\nAi gjithashtu vlerësoi paraqitjet e Diomandes, por theksoi se Viniciusi duhet të reagojë ndaj konkurrencës për një vend në formacion.\n“Diomande ka qenë një zbulim i vërtetë. Tani, ajo që i përshtatet Viniciusit është të rebelohet ndaj kësaj situate”, shtoi ai.\nPo kalon në një formë të tmerrshme, Real Madridi merr vendimin final për Viniciusin\nViniciusi kishte dhënë shenja përmirësimi pas pushimit të dytë për ndeshjet e kombëtareve, por nuk arriti ta ruante atë ritëm.\nAi gjithashtu nuk pati ndikim të madh në barazimin 1-1 të Real Madridit ndaj Athletic Bilbaos./Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Jorge Valdano i ka dhënë një këshillë të drejtpërdrejtë Vinicius Juniorit, duke e nxitur brazilianin të reagojë ndaj rolit të reduktuar te Real Madridi dhe të dëshmojë në fushë se e meriton besimin e trajnerit Jose Mourinho."
+      },
+      {
+        "type": "paragraph",
+        "text": "Vinicius ishte një zëvendësues i papërdorur në fitoren 4-2 të Real Madridit ndaj Arsenalit në Ligën e Kampionëve, me Mourinhon që në vend të tij preferoi Yan Diomanden."
+      },
+      {
+        "type": "paragraph",
+        "text": "Braziliani e ka humbur vendin në formacionin titullar, ndërsa Diomande dhe Arda Guler janë shndërruar në alternativa të preferuara në situata të rëndësishme."
+      },
+      {
+        "type": "paragraph",
+        "text": "Duke folur për Movistar+, ish-trajneri dhe futbollisti i Real Madridit, Jorge Valdano, tha se trajneri nuk do ta lejojë Viniciusin të mbetet thjesht një figurë dytësore në skuadër, pa pasur mundësinë të luftojë për rikthimin e statusit të tij."
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.webp?id=68904987&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "“Trajneri nuk do ta lërë të zërë një rol dytësor brenda ekipit. Gjërat fitohen në fushë”, deklaroi Valdano."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ai gjithashtu vlerësoi paraqitjet e Diomandes, por theksoi se Viniciusi duhet të reagojë ndaj konkurrencës për një vend në formacion."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Diomande ka qenë një zbulim i vërtetë. Tani, ajo që i përshtatet Viniciusit është të rebelohet ndaj kësaj situate”, shtoi ai."
+      },
+      {
+        "type": "heading",
+        "text": "Po kalon në një formë të tmerrshme, Real Madridi merr vendimin final për Viniciusin"
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.jpg?id=68903281&width=300",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Viniciusi kishte dhënë shenja përmirësimi pas pushimit të dytë për ndeshjet e kombëtareve, por nuk arriti ta ruante atë ritëm."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ai gjithashtu nuk pati ndikim të madh në barazimin 1-1 të Real Madridit ndaj Athletic Bilbaos./Telegrafi/"
+      }
+    ],
+    "kategoria": "Sport",
+    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68904986&width=980",
+    "koha": "10/12/2026 23:32",
+    "published_at": "2026-12-10T23:32:54.922943+01:00",
+    "source_published_at": "2026-12-10T22:20:02Z",
+    "link_origjinal": "https://telegrafi.com/duhet-te-rebelohet-legjenda-e-real-madridit-i-tregon-viniciusit-cfare-duhet-te-beje/",
+    "slug": "duhet-te-rebelohet-legjenda-e-real-madridit-i-tregon-viniciusit-cfare-duhet-te-beje",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/duhet-te-rebelohet-legjenda-e-real-madridit-i-tregon-viniciusit-cfare-duhet-te-beje/",
+        "titulli": "“Duhet të rebelohet”, legjenda e Real Madridit i tregon Viniciusit çfarë duhet të bëjë"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Mërgimtarët që vijnë nga Zvicra paralajmërohen se 18, 19 dhe 20 dhjetori ditët më të ngarkuara në Aeroportin e Cyrihut",
+    "permbajtja": "Mijëra mërgimtarë shqiptarë që jetojnë në Zvicër pritet të udhëtojnë drejt Kosovës për festat e fundvitit, ndërsa Aeroporti i Cyrihut ka paralajmëruar fluks të shtuar të udhëtarëve gjatë periudhës së Krishtlindjeve dhe Vitit të Ri.\nSipas njoftimit të Flughafen Zürich AG, ditët më të ngarkuara pritet të jenë 18, 19 dhe 20 dhjetori, kur parashikohet të ketë rreth 100 mijë pasagjerë në ditë.\nNë mesin e destinacioneve më të kërkuara sipas numrit të udhëtarëve është edhe Prishtina, krahas qyteteve si Nju Jorku, Londra dhe Amsterdami.\nKy njoftim është veçanërisht me interes për diasporën shqiptare në Zvicër, e cila tradicionalisht shfrytëzon festat e fundvitit për t'u kthyer në vendlindje dhe për të kaluar kohë me familjet e tyre, transmeton Telegrafi.\nAeroporti i Cyrihut ka këshilluar udhëtarët që të përgatiten paraprakisht për fluturimin, të kontrollojnë oraret dhe të llogarisin kohë të mjaftueshme për procedurat në aeroport, pasi pritjet mund të jenë më të gjata se zakonisht.\nNjë vëmendje e veçantë u është kushtuar edhe kontrolleve të sigurisë dhe bagazheve.\nUdhëtarëve që marrin dhurata për familjarët u rekomandohet që ato të mos i paketojnë paraprakisht, pasi mund të kërkohet hapja e tyre gjatë kontrollit.\nNdërkohë, falë skanerëve të rinj CT në Aeroportin e Cyrihut, udhëtarët që nisen nga ky aeroport mund të bartin në bagazhin e dorës lëngje në enë deri në dy litra.\nMegjithatë, për fluturimet me tranzit dhe udhëtimin e kthimit duhet të kontrollohen rregullat e aeroporteve të tjera.\nNjë tjetër paralajmërim ka të bëjë me sistemin e ri evropian të hyrje-daljeve (EES), i cili mund të shkaktojë pritje më të gjata në kontrollin e pasaportave për shtetasit e vendeve jashtë BE-së.\nPër shqiptarët që planifikojnë të udhëtojnë drejt Kosovës, rekomandohet regjistrimi online në fluturim, kontrollimi paraprak i kushteve të bagazhit dhe paraqitja në aeroport sipas kohës së rekomanduar nga kompania ajrore.\nPrishtina, e renditur nga Aeroporti i Cyrihut ndër destinacionet më të kërkuara gjatë sezonit festiv, pritet të jetë një nga pikat kryesore të lidhjes së diasporës me vendlindjen edhe këtë fundvit./Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Mijëra mërgimtarë shqiptarë që jetojnë në Zvicër pritet të udhëtojnë drejt Kosovës për festat e fundvitit, ndërsa Aeroporti i Cyrihut ka paralajmëruar fluks të shtuar të udhëtarëve gjatë periudhës së Krishtlindjeve dhe Vitit të Ri."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas njoftimit të Flughafen Zürich AG, ditët më të ngarkuara pritet të jenë 18, 19 dhe 20 dhjetori, kur parashikohet të ketë rreth 100 mijë pasagjerë në ditë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në mesin e destinacioneve më të kërkuara sipas numrit të udhëtarëve është edhe Prishtina, krahas qyteteve si Nju Jorku, Londra dhe Amsterdami."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ky njoftim është veçanërisht me interes për diasporën shqiptare në Zvicër, e cila tradicionalisht shfrytëzon festat e fundvitit për t'u kthyer në vendlindje dhe për të kaluar kohë me familjet e tyre, transmeton Telegrafi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Aeroporti i Cyrihut ka këshilluar udhëtarët që të përgatiten paraprakisht për fluturimin, të kontrollojnë oraret dhe të llogarisin kohë të mjaftueshme për procedurat në aeroport, pasi pritjet mund të jenë më të gjata se zakonisht."
+      },
+      {
+        "type": "paragraph",
+        "text": "Një vëmendje e veçantë u është kushtuar edhe kontrolleve të sigurisë dhe bagazheve."
+      },
+      {
+        "type": "paragraph",
+        "text": "Udhëtarëve që marrin dhurata për familjarët u rekomandohet që ato të mos i paketojnë paraprakisht, pasi mund të kërkohet hapja e tyre gjatë kontrollit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndërkohë, falë skanerëve të rinj CT në Aeroportin e Cyrihut, udhëtarët që nisen nga ky aeroport mund të bartin në bagazhin e dorës lëngje në enë deri në dy litra."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, për fluturimet me tranzit dhe udhëtimin e kthimit duhet të kontrollohen rregullat e aeroporteve të tjera."
+      },
+      {
+        "type": "paragraph",
+        "text": "Një tjetër paralajmërim ka të bëjë me sistemin e ri evropian të hyrje-daljeve (EES), i cili mund të shkaktojë pritje më të gjata në kontrollin e pasaportave për shtetasit e vendeve jashtë BE-së."
+      },
+      {
+        "type": "paragraph",
+        "text": "Për shqiptarët që planifikojnë të udhëtojnë drejt Kosovës, rekomandohet regjistrimi online në fluturim, kontrollimi paraprak i kushteve të bagazhit dhe paraqitja në aeroport sipas kohës së rekomanduar nga kompania ajrore."
+      },
+      {
+        "type": "paragraph",
+        "text": "Prishtina, e renditur nga Aeroporti i Cyrihut ndër destinacionet më të kërkuara gjatë sezonit festiv, pritet të jetë një nga pikat kryesore të lidhjes së diasporës me vendlindjen edhe këtë fundvit./Telegrafi/"
+      }
+    ],
+    "kategoria": "Lajme",
+    "imazhi": "https://telegrafi.com/media-library/image.png?id=68904874&width=980",
+    "koha": "10/12/2026 23:33",
+    "published_at": "2026-12-10T23:33:00.977016+01:00",
+    "source_published_at": "2026-12-10T22:18:02Z",
+    "link_origjinal": "https://telegrafi.com/mergimtaret-qe-vijne-nga-zvicra-paralajmerohen-se-18-19-dhe-20-dhjetori-ditet-me-te-ngarkuara-ne-aeroportin-e-cyrihut/",
+    "slug": "mergimtaret-qe-vijne-nga-zvicra-paralajmerohen-se-18-19-dhe-20-dhjetori-ditet-me-te-ngarkuara-ne-aeroportin-e-cyrihut",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/mergimtaret-qe-vijne-nga-zvicra-paralajmerohen-se-18-19-dhe-20-dhjetori-ditet-me-te-ngarkuara-ne-aeroportin-e-cyrihut/",
+        "titulli": "Mërgimtarët që vijnë nga Zvicra paralajmërohen se 18, 19 dhe 20 dhjetori ditët më të ngarkuara në Aeroportin e Cyrihut"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Arrestohet problematiku i Pejës, ua drejtoi armën policëve!",
+    "permbajtja": "Një incident i rëndë ka ndodhur në orët e mbrëmjes në Pejë, ku Dardan Manaj dyshohet se ka drejtuar armën në drejtim të zyrtarëve policorë.\nSipas burimeve të Indeksonline, pas insistimit dhe ndërhyrjes së njësive policore, Manaj është arrestuar.\nBurimet bëjnë të ditur se i dyshuari është djali i personit të njohur me nofkën “Manilla”.\nNë lidhje me rastin, detaje ka dhëë edhe policia e Kosovës.\n“Sot, rreth orës 22:00, derisa zyrtarët policorë ishin duke realizuar detyrat e tyre zyrtare në një pikë kontrolli, në rrugen ‘Eliot Engel’ në Pejë, kanë ndaluar një automjet, drejtuesi i të cilit nuk i është bindur urdhrit policor për ndalim dhe ka tentuar të largohet nga vendi i ngjarjes”, ka thënë për IndeksOnline Driton Rugova.\nSipas tij, zyrtarët policorë janë vënë menjëherë në ndjekje të automjetit dhe, pas ndalimit të tij, i dyshuari ka nxjerrë një armë zjarri dhe e ka drejtuar në drejtim të zyrtarëve policorë.\n“Me reagimin e shpejtë të zyrtarëve policorë, i dyshuari është arrestuar, ndërsa arma e zjarrit është sekuestruar në cilësinë e provës materiale. Fatmirësisht, gjatë këtij incidenti nuk ka pasur persona të lënduar”, ka thënë Rugova.\nAi ka bërë të ditur se për rastin është njoftuar prokurori kompetent dhe janë duke u ndërmarrë veprimet e mëtejme hetimore. /IndeksOnline/",
+    "content_blocks": [],
+    "kategoria": "Lajme",
+    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/02/policia-3.jpg",
+    "koha": "10/12/2026 23:33",
+    "published_at": "2026-12-10T23:33:05.960565+01:00",
+    "source_published_at": "2026-12-10T22:24:00Z",
+    "link_origjinal": "https://indeksonline.net/arrestohet-problematiku-i-pejes-ua-drejtoi-armen-policeve/",
+    "slug": "arrestohet-problematiku-i-pejes-ua-drejtoi-armen-policeve",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://indeksonline.net/arrestohet-problematiku-i-pejes-ua-drejtoi-armen-policeve/",
+        "titulli": "Arrestohet problematiku i Pejës, ua drejtoi armën policëve!"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [
+      "Pejë"
+    ]
+  },
+  {
     "titulli": "Nga emigrante shqiptare në Britani te një biznes me qarkullim prej 280 milionë dollarësh, historia e suksesit të Krissy Cela",
     "permbajtja": "Krissy Cela, familja e secilës emigroi në moshën vetëm pesëvjeçare nga Shqipëria në Britani, e fshehur në një kamion, sot është bashkëthemeluese e një prej brendeve në rritje në industrinë e veshjeve sportive, Oner Active, që synon të arrijë të ardhura prej 280 milionë dollarësh gjatë këtij viti.\nE rritur në një familje emigrantësh me të ardhura modeste, Cela ndoqi studimet për drejtësi dhe punoi si kameriere, përpara se pasionin e saj për fitnesin ta kthente në një biznes të suksesshëm.\nRrugëtimi i saj sipërmarrës nisi në vitin 2017, kur filloi të publikonte udhëzues digjitalë për ushtrime fizike. Vetëm brenda 22 muajve, këto produkte arritën të gjeneronin mbi një milion paund të ardhura.\nMegjithatë, hapi i saj më i madh në biznes erdhi në vitin 2020, kur vendosi të themelonte brendin e veshjeve sportive Oner Active. E pakënaqur me ofertën në treg dhe me vështirësinë për të gjetur veshje sportive që i përshtateshin preferencave të saj, Krissy vendosi të krijonte koleksionin e vet, duke investuar kursimet personale dhe pa marrë financime nga investitorë të jashtëm.\nVendimi rezultoi i suksesshëm. Oner Active realizoi 191 milionë dollarë të ardhura gjatë vitit 2025, ndërsa programi i saj i bashkëpunëtorëve, përmes të cilit promovuesit përfitojnë nga shitjet e realizuara, gjeneron rreth 52 milionë dollarë në vit.\nSot, brendi shet mesatarisht një produkt çdo nëntë sekonda, duke dëshmuar rritjen e shpejtë në tregun ndërkombëtar të veshjeve sportive.\nSuksesi i kompanisë po shoqërohet edhe me zgjerimin e saj fizik. Oner Active pritet të hapë dyqanin e parë fizik në Manhattan të New York-ut, duke shënuar një tjetër hap të rëndësishëm në zhvillimin e brendit.\nNga një vajzë shqiptare që emigroi në Britani në fëmijëri, te themelimi i një kompanie me miliona dollarë të ardhura, historia e Krissy Cela është një shembull i rrugëtimit nga pasioni personal drejt sipërmarrjes ndërkombëtare.",
     "content_blocks": [
@@ -371,7 +679,7 @@
     "komunat": [],
     "featured_rank": 1,
     "selection_reasons": [
-      "Freskia: 39.42/40",
+      "Freskia: 39.05/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shërbime publike: +18",
       "Tema: Shërbime publike",
@@ -523,10 +831,15 @@
       {
         "url": "https://telegrafi.com/jashari-shkelqen-me-gol-milani-e-mposht-bindshem-sunderlandin/",
         "titulli": "Jashari shkëlqen me gol, Milani e mposht bindshëm Sunderlandin"
+      },
+      {
+        "url": "https://indeksonline.net/jashari-shkelqen-me-gol-dhe-asist-milani-mposht-bindshem-sunderlandin/",
+        "titulli": "Jashari shkëlqen me gol dhe asist, Milani mposht bindshëm Sunderlandin"
       }
     ],
-    "source_count": 1,
-    "komunat": []
+    "source_count": 2,
+    "komunat": [],
+    "last_seen_at": "2026-12-10T23:32:55.080889+01:00"
   },
   {
     "titulli": "Gërvalla mesazh Serbinës: Pa njohjen e Kosovës nuk ka normalizim!",
@@ -936,7 +1249,7 @@
     "komunat": [],
     "featured_rank": 2,
     "selection_reasons": [
-      "Freskia: 38.22/40",
+      "Freskia: 37.86/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Arsim: +14",
       "Tema: Arsim",
@@ -2136,7 +2449,7 @@
     "komunat": [],
     "featured_rank": 4,
     "selection_reasons": [
-      "Freskia: 36.41/40",
+      "Freskia: 36.05/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Siguri dhe emergjenca: +16",
       "Tema: Siguri dhe emergjenca",
@@ -2917,7 +3230,7 @@
     "komunat": [],
     "featured_rank": 5,
     "selection_reasons": [
-      "Freskia: 34.98/40",
+      "Freskia: 34.62/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Ekonomia familjare: +14",
       "Tema: Ekonomia familjare",
@@ -3805,7 +4118,7 @@
     "komunat": [],
     "featured_rank": 3,
     "selection_reasons": [
-      "Freskia: 33.15/40",
+      "Freskia: 32.79/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Vendime publike: +10",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -338420,236 +338733,6 @@
       {
         "url": "https://telegrafi.com/haziri-jo-ne-emrin-tim-erdhem-ti-tregojme-jakup-krasniqit-se-nuk-eshte-vetem-po-eshte-bashke-me-krejt-kosoven/",
         "titulli": "​Haziri -“Jo në emrin tim”: Erdhëm t’i tregojmë Jakup Krasniqit se nuk është vetëm, po është bashkë me krejt Kosovën"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Ky është Grupi i plotë që do ta përgatisë strategjinë për përballje me Apelin në Hagë, Presidentja i ftoi në zyrë",
-    "permbajtja": "Presidentja Justina Shiroka-Pula ka ftuar në takim Grupin Punues për hartimin dhe harmonizimin e Strategjisë Shtetërore lidhur me procedurat e Apelit para Dhomave të Specializuara në Hagë ndaj ish-krerëve të Ushtrisë Çlirimtare të Kosovës.\nPresidenca tha se kryesuesi i Grupit Punues, ministri i Jashtëm Glauk Konjufca dhe anëtarët e tjerë të grupit e informuan Presidenten për ecurinë e deritashme të punës.\n“Gjithashtu u diskutua edhe për mbarëvajtjen e punës me qëllim të koordinimit ndërinstitucional, të mbështetjes juridike, institucionale dhe diplomatike për procesin e apelit”.\nPresidenca tha se Shiroka-Pula shprehu mbështetjen për Grupin Punues, me qëllim “të bashkërendimit të veprimeve ndërinstitucionale dhe diplomatike për dokumentimin, mbrojtjen dhe afirmimin e së vërtetës historike të luftës çlirimtare të Kosovës dhe të rolit të Ushtrisë Çlirimtare të Kosovës”.\nGrupi Punues për Apelin në Hagë deri tani nuk kanë pranuar të flasin publikisht për punën e tyre, duke thënë se ajo është konfidenciale. Po ashtu, ky grup deri më tani nuk kanë pasë një fotografi bashkë./Express/",
-    "content_blocks": [],
-    "kategoria": "Politikë",
-    "imazhi": "https://www.gazetaexpress.com/wp-content/uploads/2026/11/915715176_122114133230357940_4431505537232411210_n.jpg",
-    "koha": "18/11/2026 15:16",
-    "published_at": "2026-11-18T15:16:52.627874+01:00",
-    "source_published_at": "2026-11-18T14:05:49Z",
-    "link_origjinal": "https://www.gazetaexpress.com/ky-eshte-grupi-i-plote-qe-do-ta-pergatise-strategjine-per-perballje-me-apelin-ne-hage-presidentja-i-ftoi-ne-zyre/",
-    "slug": "ky-eshte-grupi-i-plote-qe-do-ta-pergatise-strategjine-per-perballje-me-apelin-ne-hage-presidentja-i-ftoi-ne-zyre",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://www.gazetaexpress.com/ky-eshte-grupi-i-plote-qe-do-ta-pergatise-strategjine-per-perballje-me-apelin-ne-hage-presidentja-i-ftoi-ne-zyre/",
-        "titulli": "Ky është Grupi i plotë që do ta përgatisë strategjinë për përballje me Apelin në Hagë, Presidentja i ftoi në zyrë"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Kamberi flet në Kuvendin e ri të Serbisë, uron për fitoren bindëse Listën Studentore, iu thotë që s’do të jetë konformist",
-    "permbajtja": "Deputeti shqiptar në Kuvendin e Serbisë, Shaip Kamberi, ka deklaruar se për të drejtat dhe barazinë e shqiptarëve në Luginën e Preshevës nuk mund të ketë negociata, ndërsa ka shprehur gatishmërinë për bashkëpunim politik me shumicën e re parlamentare në Serbi.\nNë fjalimin e tij në Kuvendin e Serbisë, Kamberi u është drejtuar veçanërisht deputetëve të rinj, duke i ftuar që ndryshimet politike në vend të reflektohen edhe në qasjen e institucioneve ndaj pakicave kombëtare dhe të drejtave të tyre.\nAi ka theksuar se kërkesat e shqiptarëve në Luginën e Preshevës nuk janë të reja, por vazhdojnë të mbeten të pazgjidhura prej më shumë se 36 vjetësh.\n“Gatishmëria për partneritet nuk nënkupton gatishmëri për konformizëm. Hapja ndaj dialogut nuk nënkupton heqje dorë nga parimet, ndërsa bashkëpunimi politik nuk mund të jetë zëvendësim për realizimin e të drejtave”, ka deklaruar Kamberi.\nAi ka renditur disa nga çështjet kryesore që, sipas tij, duhet të trajtohen nga institucionet e Serbisë, duke kërkuar përfaqësim të përshtatshëm të shqiptarëve në institucionet shtetërore, polici, gjyqësor dhe shërbime publike.\nKamberi ka kërkuar gjithashtu zgjidhjen e çështjes së njohjes së diplomave të fituara në universitetet e Kosovës, investime dhe zhvillim ekonomik për Preshevën, Bujanocin dhe Medvegjën, si dhe ndalimin e praktikës së pasivizimit të adresave të vendbanimit.\nNë mesin e kërkesave të tij kanë qenë edhe avancimi i arsimit në gjuhën shqipe, sigurimi i teksteve shkollore, respektimi i së drejtës për përdorimin zyrtar të gjuhës shqipe dhe zhbllokimi i fondeve që Këshilli Kombëtar Shqiptar përfiton nga Kosova.\nDeputeti shqiptar ka rikujtuar se baza për zgjidhjen e këtyre problemeve ekziston tashmë, duke përmendur Planin Shtatëpikësh dhe Planin e Veprimit të vitit 2022.\nKamberi ka kritikuar edhe qasjen historike të institucioneve serbe ndaj shqiptarëve, duke thënë se ata për dekada janë parë përmes paragjykimeve të sigurisë, dyshimeve politike dhe mosbesimit historik.\n“Shumë shpesh janë trajtuar si të padëshiruar, si një problem që duhet kontrolluar, madje edhe si një lloj ‘armiku i përhershëm’”, ka thënë ai.\nAi ka theksuar se qëndrimi i tij dhe i përfaqësuesve shqiptarë ndaj shumicës së re parlamentare do të varet nga veprimet konkrete dhe jo nga deklaratat apo etiketimet politike.\nKamberi ka bërë të ditur se do të mbështesin iniciativat që kontribuojnë në demokratizimin e Serbisë, forcimin e institucioneve, avancimin e të drejtave të qytetarëve dhe integrimin evropian, por ka përjashtuar mundësinë e heqjes dorë nga kërkesat e shqiptarëve në këmbim të posteve politike apo gjesteve simbolike.\n“Për mënyrën, dinamikën dhe mekanizmat institucionalë të zgjidhjes së problemeve mund të bisedojmë. Por për vetë të drejtën e barazisë nuk mund të negociojmë”, ka deklaruar Kamberi.\nNë përfundim të fjalimit, ai ka theksuar se përfaqësuesit shqiptarë nuk hyjnë në Kuvendin e Serbisë për të kërkuar poste në pushtet, por për të kërkuar përfaqësim dhe realizimin e të drejtave të shqiptarëve.\n“Ne nuk vijmë për të kërkuar një vend në pushtet. Vijmë për të luftuar për vendin e shqiptarëve në institucionet e këtij shteti”, ka përfunduar Kamberi.",
-    "content_blocks": [],
-    "kategoria": "Politikë",
-    "imazhi": "https://www.gazetaexpress.com/wp-content/uploads/2026/11/shaip-kamberi.png",
-    "koha": "18/11/2026 15:16",
-    "published_at": "2026-11-18T15:16:56.822204+01:00",
-    "source_published_at": "2026-11-18T14:05:24Z",
-    "link_origjinal": "https://www.gazetaexpress.com/kamberi-flet-ne-kuvendin-e-ri-te-serbise-uron-per-fitoren-bindese-listen-studentore-iu-thote-qe-sdo-te-jete-konformist/",
-    "slug": "kamberi-flet-ne-kuvendin-e-ri-te-serbise-uron-per-fitoren-bindese-listen-studentore-iu-thote-qe-sdo-te-jete-konformist",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://www.gazetaexpress.com/kamberi-flet-ne-kuvendin-e-ri-te-serbise-uron-per-fitoren-bindese-listen-studentore-iu-thote-qe-sdo-te-jete-konformist/",
-        "titulli": "Kamberi flet në Kuvendin e ri të Serbisë, uron për fitoren bindëse Listën Studentore, iu thotë që s’do të jetë konformist"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Schweinsteiger e cilëson Brajan Grudën futbollist të nivelit botëror: Një ëndërr ta kesh në skuadër",
-    "permbajtja": "Legjenda e futbollit gjerman, Bastian Schweinsteiger nuk i kurseu elozhet për talentin me origjinë shqiptare, Brajan Gruda duke e veçuar mes futbollistëve që mund të bëjnë diferencën.\nIsh-kapiteni i Gjermanisë dhe një prej emrave më të mëdhenj të futbollit gjerman ka dhënë një vlerësim të jashtëzakonshëm për Brajan Grudën.\nNë një prononcim për televizionin gjerman “ARD”, ish-mesfushori i Bayern Munichut dhe Manchester Unitedit e veçoi talentin me origjinë shqiptare, duke e cilësuar atë si futbollist të nivelit botëror.\nKlopp e lavdëron Grudën për paraqitjen ndaj Holandës\nSchweinsteiger foli me superlativa edhe për Florian Wirtzin dhe Scherhantin, por në veçanti ishte Gruda ai që mori vlerësimin më të madh nga legjenda gjermane.\n“Është një ëndërr të kesh në skuadër futbollistë si Wirtz, Scherhant apo Gruda. Ata janë lojtarë që bëjnë diferencën. Ky i fundit është i nivelit botëror”, deklaroi Schweinsteiger.\nBrajan Gruda mes yjeve të futbollit evropian, përfshihet në formacionin më të mirë të Ligës së Kombeve\nKy vlerësim nga një emër me peshën e Schweinsteigerit përbën një kompliment të madh për Grudën, i cili vazhdon të vlerësohet si një prej talenteve më premtuese të futbollit gjerman.\nNdryshe, Gruda debutoi këtë muaj me Gjermaninë në Ligën e Kombeve, duke shënuar një gol ndaj Serbisë dhe një gol dhe dy asistime ndaj Holandës. /Telegrafi/",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Legjenda e futbollit gjerman, Bastian Schweinsteiger nuk i kurseu elozhet për talentin me origjinë shqiptare, Brajan Gruda duke e veçuar mes futbollistëve që mund të bëjnë diferencën."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ish-kapiteni i Gjermanisë dhe një prej emrave më të mëdhenj të futbollit gjerman ka dhënë një vlerësim të jashtëzakonshëm për Brajan Grudën."
-      },
-      {
-        "type": "paragraph",
-        "text": "Në një prononcim për televizionin gjerman “ARD”, ish-mesfushori i Bayern Munichut dhe Manchester Unitedit e veçoi talentin me origjinë shqiptare, duke e cilësuar atë si futbollist të nivelit botëror."
-      },
-      {
-        "type": "heading",
-        "text": "Klopp e lavdëron Grudën për paraqitjen ndaj Holandës"
-      },
-      {
-        "type": "image",
-        "url": "https://telegrafi.com/media-library/image.webp?id=68697594&width=300",
-        "alt": "",
-        "caption": ""
-      },
-      {
-        "type": "paragraph",
-        "text": "Schweinsteiger foli me superlativa edhe për Florian Wirtzin dhe Scherhantin, por në veçanti ishte Gruda ai që mori vlerësimin më të madh nga legjenda gjermane."
-      },
-      {
-        "type": "paragraph",
-        "text": "“Është një ëndërr të kesh në skuadër futbollistë si Wirtz, Scherhant apo Gruda. Ata janë lojtarë që bëjnë diferencën. Ky i fundit është i nivelit botëror”, deklaroi Schweinsteiger."
-      },
-      {
-        "type": "heading",
-        "text": "Brajan Gruda mes yjeve të futbollit evropian, përfshihet në formacionin më të mirë të Ligës së Kombeve"
-      },
-      {
-        "type": "image",
-        "url": "https://telegrafi.com/media-library/image.jpg?id=68707417&width=300",
-        "alt": "",
-        "caption": ""
-      },
-      {
-        "type": "paragraph",
-        "text": "Ky vlerësim nga një emër me peshën e Schweinsteigerit përbën një kompliment të madh për Grudën, i cili vazhdon të vlerësohet si një prej talenteve më premtuese të futbollit gjerman."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ndryshe, Gruda debutoi këtë muaj me Gjermaninë në Ligën e Kombeve, duke shënuar një gol ndaj Serbisë dhe një gol dhe dy asistime ndaj Holandës. /Telegrafi/"
-      }
-    ],
-    "kategoria": "Sport",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68708092&width=980",
-    "koha": "18/11/2026 15:17",
-    "published_at": "2026-11-18T15:17:00.677546+01:00",
-    "source_published_at": "2026-11-18T14:05:04Z",
-    "link_origjinal": "https://telegrafi.com/schweinsteiger-e-cileson-brajan-gruden-futbollist-te-nivelit-boteror-nje-enderr-ta-kesh-ne-skuader/",
-    "slug": "schweinsteiger-e-cileson-brajan-gruden-futbollist-te-nivelit-boteror-nje-enderr-ta-kesh-ne-skuader",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/schweinsteiger-e-cileson-brajan-gruden-futbollist-te-nivelit-boteror-nje-enderr-ta-kesh-ne-skuader/",
-        "titulli": "Schweinsteiger e cilëson Brajan Grudën futbollist të nivelit botëror: Një ëndërr ta kesh në skuadër"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Nvidia ndalon dërgimin në Kinë të çipeve të inteligjencës artificiale të miratuara nga SHBA-ja",
-    "permbajtja": "Nvidia ka ndaluar dërgimin e çipave të fuqishëm për inteligjencën artificiale në Kinë, deklaroi drejtoresha ekzekutive e përkohshme e kompanisë, duke ngritur dyshime mbi të ardhmen e një marrëveshjeje të veçantë licencimi, të negociuar mes Uashingtonit dhe Pekinit.\nColette Kress, e cila zëvendësoi Jensen Huang-un pas dorëheqjes së tij javën e kaluar, tha gjatë një takimi të martën për prezantimin e rezultateve financiare se, në tremujorin e mbyllur më 25 tetor, prodhuesi amerikan i çipave i shiti Kinës produkte për qendra të dhënash të gjeneratës \"Hopper\" – të cilat i nënshtrohen një sistemi licencimi – në vlerë prej 2,4 miliardë dollarësh.\nMegjithatë, ajo theksoi se aktualisht nuk ka plane për dërgesa të mëtejshme.\n\"Parashikimet tona nuk përfshijnë asnjë produkt të licencuar të gjeneratës 'Hopper' për qendra të dhënash, dhe ne nuk po dërgojmë më produkte të tilla në Kinë\", u shpreh Kress, shkruajnë mediat e huaja, përcjell Telegrafi.\nAjo nuk dha shpjegime se përse Nvidia e ka ndaluar dërgimin e këtyre procesorëve, e as nëse ky ndalim do të jetë i përhershëm.\nFamilja e produkteve \"Hopper\" përfshin H200, një procesor i fuqishëm që përdoret për trajnimin dhe ekzekutimin e modeleve të avancuara të inteligjencës artificiale.\nSHBA-ja vendosi kontrolle mbi eksportin e këtyre çipave në vitin 2022 dhe më pas e kufizoi edhe më tej qasjen e Kinës ndaj tyre.\nMegjithatë, pas një takimi me presidentin kinez Xi Jinping vitin e kaluar, presidenti amerikan Donald Trump deklaroi se do të lejonte shitjen e modeleve H200 për klientë kinezë të miratuar.\nNë janar, SHBA-ja e lehtësoi politikën e licencimit për H200, duke mundësuar shqyrtimin individual të kërkesave për eksport, në varësi të kushteve të sigurisë.\nKy vendim erdhi pas muajsh të tërë lobimi nga ana e Huang-ut, i cili u largua nga detyra ndërsa përballej me akuza për lidhje jashtëmartesore me një person që dyshohet se ishte spiune kineze, si dhe me dy punonjëse të Nvidia-s.\nÇipat H200 prodhohen për Nvidia-n në Tajvan nga TSMC – prodhuesi më i madh në botë i çipave me kontratë. /Telegrafi/",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Nvidia ka ndaluar dërgimin e çipave të fuqishëm për inteligjencën artificiale në Kinë, deklaroi drejtoresha ekzekutive e përkohshme e kompanisë, duke ngritur dyshime mbi të ardhmen e një marrëveshjeje të veçantë licencimi, të negociuar mes Uashingtonit dhe Pekinit."
-      },
-      {
-        "type": "paragraph",
-        "text": "Colette Kress, e cila zëvendësoi Jensen Huang-un pas dorëheqjes së tij javën e kaluar, tha gjatë një takimi të martën për prezantimin e rezultateve financiare se, në tremujorin e mbyllur më 25 tetor, prodhuesi amerikan i çipave i shiti Kinës produkte për qendra të dhënash të gjeneratës \"Hopper\" – të cilat i nënshtrohen një sistemi licencimi – në vlerë prej 2,4 miliardë dollarësh."
-      },
-      {
-        "type": "paragraph",
-        "text": "Megjithatë, ajo theksoi se aktualisht nuk ka plane për dërgesa të mëtejshme."
-      },
-      {
-        "type": "paragraph",
-        "text": "\"Parashikimet tona nuk përfshijnë asnjë produkt të licencuar të gjeneratës 'Hopper' për qendra të dhënash, dhe ne nuk po dërgojmë më produkte të tilla në Kinë\", u shpreh Kress, shkruajnë mediat e huaja, përcjell Telegrafi."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ajo nuk dha shpjegime se përse Nvidia e ka ndaluar dërgimin e këtyre procesorëve, e as nëse ky ndalim do të jetë i përhershëm."
-      },
-      {
-        "type": "paragraph",
-        "text": "Familja e produkteve \"Hopper\" përfshin H200, një procesor i fuqishëm që përdoret për trajnimin dhe ekzekutimin e modeleve të avancuara të inteligjencës artificiale."
-      },
-      {
-        "type": "paragraph",
-        "text": "SHBA-ja vendosi kontrolle mbi eksportin e këtyre çipave në vitin 2022 dhe më pas e kufizoi edhe më tej qasjen e Kinës ndaj tyre."
-      },
-      {
-        "type": "paragraph",
-        "text": "Megjithatë, pas një takimi me presidentin kinez Xi Jinping vitin e kaluar, presidenti amerikan Donald Trump deklaroi se do të lejonte shitjen e modeleve H200 për klientë kinezë të miratuar."
-      },
-      {
-        "type": "paragraph",
-        "text": "Në janar, SHBA-ja e lehtësoi politikën e licencimit për H200, duke mundësuar shqyrtimin individual të kërkesave për eksport, në varësi të kushteve të sigurisë."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ky vendim erdhi pas muajsh të tërë lobimi nga ana e Huang-ut, i cili u largua nga detyra ndërsa përballej me akuza për lidhje jashtëmartesore me një person që dyshohet se ishte spiune kineze, si dhe me dy punonjëse të Nvidia-s."
-      },
-      {
-        "type": "paragraph",
-        "text": "Çipat H200 prodhohen për Nvidia-n në Tajvan nga TSMC – prodhuesi më i madh në botë i çipave me kontratë. /Telegrafi/"
-      }
-    ],
-    "kategoria": "Teknologji",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68707602&width=980",
-    "koha": "18/11/2026 15:17",
-    "published_at": "2026-11-18T15:17:10.877225+01:00",
-    "source_published_at": "2026-11-18T13:58:05Z",
-    "link_origjinal": "https://telegrafi.com/nvidia-ndalon-dergimin-ne-kine-te-cipeve-te-inteligjences-artificiale-te-miratuara-nga-shba-ja/",
-    "slug": "nvidia-ndalon-dergimin-ne-kine-te-cipeve-te-inteligjences-artificiale-te-miratuara-nga-shba-ja",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/nvidia-ndalon-dergimin-ne-kine-te-cipeve-te-inteligjences-artificiale-te-miratuara-nga-shba-ja/",
-        "titulli": "Nvidia ndalon dërgimin në Kinë të çipeve të inteligjencës artificiale të miratuara nga SHBA-ja"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Çitaku pas takimit me Presidenten Shiroka-Pula: Është koha që unitetin për mbrojtjen e çlirimtarëve ta dëshmojmë me veprime konkrete",
-    "permbajtja": "Ushtruesja e detyrës së kryetares së Partisë Demokratike të Kosovës, Vlora Çitaku, së bashku me grupin punues për mbrojtjen e çlirimtarëve në fazën e apelit në Hagë, u takua sot me Presidenten e Republikës së Kosovës, Justina Shiroka-Pula.\nNë një postim pas takimit, Çitaku tha se e ka falënderuar Presidenten për mbështetjen e parezervë dhe gatishmërinë për të kontribuar në përpjekjen e përbashkët për mbrojtjen e çlirimtarëve.\nShiroka Pula takoi Grupin Punues për Hartimin, Bashkërendimin dhe Harmonizimin e Strategjisë Shtetërore për procedurat e Apelit\n“Tani është koha që unitetin politik e institucional ta dëshmojmë me veprime dhe mbështetje konkrete për mbrojtjen e çlirimtarëve në apel”, shkroi Çitaku.\nAjo riafirmoi përkushtimin për të qëndruar pranë çlirimtarëve në betejën për drejtësi dhe për ta mbrojtur me vendosmëri të vërtetën për luftën e drejtë të UÇK-së.\n“Deri në kthimin e tyre të lirë në atdhe!”, përfundoi Çitaku. /Telegrafi/",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Ushtruesja e detyrës së kryetares së Partisë Demokratike të Kosovës, Vlora Çitaku, së bashku me grupin punues për mbrojtjen e çlirimtarëve në fazën e apelit në Hagë, u takua sot me Presidenten e Republikës së Kosovës, Justina Shiroka-Pula."
-      },
-      {
-        "type": "paragraph",
-        "text": "Në një postim pas takimit, Çitaku tha se e ka falënderuar Presidenten për mbështetjen e parezervë dhe gatishmërinë për të kontribuar në përpjekjen e përbashkët për mbrojtjen e çlirimtarëve."
-      },
-      {
-        "type": "heading",
-        "text": "Shiroka Pula takoi Grupin Punues për Hartimin, Bashkërendimin dhe Harmonizimin e Strategjisë Shtetërore për procedurat e Apelit"
-      },
-      {
-        "type": "image",
-        "url": "https://telegrafi.com/media-library/image.jpg?id=68708050&width=300",
-        "alt": "",
-        "caption": ""
-      },
-      {
-        "type": "paragraph",
-        "text": "“Tani është koha që unitetin politik e institucional ta dëshmojmë me veprime dhe mbështetje konkrete për mbrojtjen e çlirimtarëve në apel”, shkroi Çitaku."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ajo riafirmoi përkushtimin për të qëndruar pranë çlirimtarëve në betejën për drejtësi dhe për ta mbrojtur me vendosmëri të vërtetën për luftën e drejtë të UÇK-së."
-      },
-      {
-        "type": "paragraph",
-        "text": "“Deri në kthimin e tyre të lirë në atdhe!”, përfundoi Çitaku. /Telegrafi/"
-      }
-    ],
-    "kategoria": "Politikë",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68708080&width=980",
-    "koha": "18/11/2026 15:17",
-    "published_at": "2026-11-18T15:17:14.754422+01:00",
-    "source_published_at": "2026-11-18T13:57:21Z",
-    "link_origjinal": "https://telegrafi.com/citaku-pas-takimit-me-presidenten-shiroka-pula-eshte-koha-qe-unitetin-per-mbrojtjen-e-clirimtareve-ta-deshmojme-me-veprime-konkrete/",
-    "slug": "citaku-pas-takimit-me-presidenten-shiroka-pula-eshte-koha-qe-unitetin-per-mbrojtjen-e-clirimtareve-ta-deshmojme-me-veprime-konkrete",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/citaku-pas-takimit-me-presidenten-shiroka-pula-eshte-koha-qe-unitetin-per-mbrojtjen-e-clirimtareve-ta-deshmojme-me-veprime-konkrete/",
-        "titulli": "Çitaku pas takimit me Presidenten Shiroka-Pula: Është koha që unitetin për mbrojtjen e çlirimtarëve ta dëshmojmë me veprime konkrete"
       }
     ],
     "source_count": 1,
