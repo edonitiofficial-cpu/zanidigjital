@@ -440,10 +440,11 @@
         "status": "none"
       }
     ],
-    "status": "ok",
+    "status": "error",
     "collected_on": "2026-12-09",
     "updated_at": "2026-12-09T21:32:36.176395+01:00",
-    "checked_at": "2026-12-09T21:32:36.176395+01:00"
+    "checked_at": "2026-12-10T21:33:34.769658+01:00",
+    "error_type": "HTTPError"
   },
   "weather": {
     "source_url": "https://www.meteokosova.com/",
@@ -453,7 +454,7 @@
         "date": "2026-12-10",
         "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-enjten-10-12-2026/",
         "published_at": "2026-12-09T18:23:36+00:00",
-        "excerpt": "PARALAJMËRIM: MUNDËSI PËR SHI TË NGRIRË (FREEZING RAIN)\nGjatë orëve të para të 24-orëshit dhe deri në orët e mëngjesit të së enjtes, pritet të depërtojë një masë e lagësht ajrore nga veriperëndimi i kontinentit, e cila do të sjellë reshje lokale shiu dhe bore, si dhe mundësi për shi të ngrirë në disa zona. Ky fenomen mund të shkaktojë formimin e një shtrese…"
+        "excerpt": "PARALAJMËRIM: MUNDËSI PËR SHI TË NGRIRË (FREEZING RAIN)\nTë enjten parashikohet që gjatë orëve të para të 24-orëshit dhe deri në orët e mëngjesit, të depërtojë një masë e lagësht ajrore nga veriperëndimi i kontinentit, e cila do të sjellë reshje lokale shiu dhe bore, si dhe mundësi për shi të ngrirë në disa zona. Ky fenomen mund të shkaktojë formimin e një…"
       },
       {
         "title": "Parashikimi i motit për të mërkurën, 09.12.2026",
@@ -485,8 +486,8 @@
       }
     ],
     "status": "ok",
-    "collected_on": "2026-12-09",
-    "updated_at": "2026-12-09T21:32:36.176395+01:00",
-    "checked_at": "2026-12-09T21:32:36.176395+01:00"
+    "collected_on": "2026-12-10",
+    "updated_at": "2026-12-10T21:33:34.769658+01:00",
+    "checked_at": "2026-12-10T21:33:34.769658+01:00"
   }
 }
