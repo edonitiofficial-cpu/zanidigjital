@@ -443,7 +443,7 @@
     "status": "error",
     "collected_on": "2026-12-09",
     "updated_at": "2026-12-09T21:32:36.176395+01:00",
-    "checked_at": "2026-12-11T23:18:06.202050+01:00",
+    "checked_at": "2026-12-11T23:33:14.511383+01:00",
     "error_type": "HTTPError"
   },
   "weather": {
