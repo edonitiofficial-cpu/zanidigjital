@@ -443,12 +443,19 @@
     "status": "error",
     "collected_on": "2026-12-09",
     "updated_at": "2026-12-09T21:32:36.176395+01:00",
-    "checked_at": "2026-12-10T23:48:37.722036+01:00",
+    "checked_at": "2026-12-11T21:34:08.326677+01:00",
     "error_type": "HTTPError"
   },
   "weather": {
     "source_url": "https://www.meteokosova.com/",
     "forecasts": [
+      {
+        "title": "Parashikimi i motit për të premten, 11.12.2026",
+        "date": "2026-12-11",
+        "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-premten-11-12-2026/",
+        "published_at": "2026-12-10T21:49:58+00:00",
+        "excerpt": "Të premten parashikohet që gjatë orëve të para të 24-orëshit dhe deri në orët e mëngjesit të mbizotërojnë vranësirat e ulëta, si dhe lokalisht mjegulla në lugina dhe ultësira. Në orët vijuese, këto kushte pritet të tërhiqen, duke u pasuar nga shtimi i vranësirave të shtresave të ndryshme, të cilat lokalisht mund të sjellin edhe ndonjë reshje të izoluar,…"
+      },
       {
         "title": "Parashikimi i motit për të enjten, 10.12.2026",
         "date": "2026-12-10",
@@ -476,18 +483,11 @@
         "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-henen-07-12-2026/",
         "published_at": "2026-12-06T21:35:36+00:00",
         "excerpt": "Të hënën parashikohet mot me diell dhe vranësira, të cilat pritet të jenë më të pranishme kryesisht në Rrafshin e Kosovës. Ka mundësi të ketë ndonjë reshje të izoluar bore."
-      },
-      {
-        "title": "Parashikimi i motit për të dielën, 06.12.2026",
-        "date": "2026-12-06",
-        "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-dielen-06-12-2026/",
-        "published_at": "2026-12-05T21:29:19+00:00",
-        "excerpt": "Të dielën parashikohet mot me vranësira dhe intervale kthjellimesh. Vranësirat më të përqëndruara pritet të jenë në Rrafshin e Kosovës."
       }
     ],
     "status": "ok",
-    "collected_on": "2026-12-10",
-    "updated_at": "2026-12-10T21:33:34.769658+01:00",
-    "checked_at": "2026-12-10T21:33:34.769658+01:00"
+    "collected_on": "2026-12-11",
+    "updated_at": "2026-12-11T21:34:08.326677+01:00",
+    "checked_at": "2026-12-11T21:34:08.326677+01:00"
   }
 }
