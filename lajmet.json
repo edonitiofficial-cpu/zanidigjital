@@ -1,5 +1,413 @@
 [
   {
+    "titulli": "Shumë kalori dhe pak vlera ushqyese, rreziqet e ushqimeve të përpunuara për shëndetin e fëmijëve",
+    "permbajtja": "Ushqimet e paketuara janë bërë pjesë e përditshmërisë për shkak të lehtësisë së përdorimit, ruajtjes më të gjatë dhe qasjes së shpejtë në treg.\nMegjithatë, konsumimi i shpeshtë i këtyre produkteve mund të ketë ndikime negative në shëndetin e njeriut, posaçërisht te fëmijët, e veçanërisht kur ato përmbajnë sasi të larta të sheqerit, kripës, yndyrave të ngopura dhe aditivëve të ndryshëm.\nNjë nga shqetësimet kryesore që lidhet me ushqimet e paketuara është përmbajtja e lartë e përbërësve që mund të dëmtojnë organizmin nëse konsumohen në sasi të tepërta.\nShumë prej këtyre produkteve janë të përpunuara industrialisht dhe kanë vlera të ulëta ushqyese, pasi përmbajnë pak fibra, vitamina dhe minerale.\nSi rrjedhojë konsumimi i tyre i shpeshtë mund të ndikojë negativisht në funksionimin normal të organizmit dhe në ruajtjen e një ushqyerjeje të ekuilibruar.\nNga pagjumësia te ankthi - nutricistja Grainca paralajmëron për rreziqet e konsumimit të pijeve energjike nga fëmijët\nPërveç kësaj, konsumimi i vazhdueshëm i ushqimeve të paketuara, veçanërisht i atyre me përmbajtje të lartë të sheqerit, kripës dhe yndyrave jo të shëndetshme, mund të rrisë rrezikun për zhvillimin e problemeve të ndryshme shëndetësore, si mbipesha, diabeti i tipit 2 dhe sëmundjet kardiovaskulare.\nNutricistja Aurora Grainca në një intervistë për Telegrafin ka shpjeguar ndikimin negativ që mund të ketë përdorimi i ushqimeve të paketuara dhe çipsave, veçanërisht te fëmijët.\nTelegrafi: Çfarë ndikimi kanë çipsat dhe ushqimet e tjera të paketuara në shëndetin e fëmijëve?\nGrainca: Këto produkte janë të projektuara për të qenë shumë të shijshme, por nga ana ushqyese janë thuajse boshe. Ato përmbajnë shumë kripë, yndyra të pashëndetshme dhe kalori, ndërsa u mungojnë fibrat, vitaminat dhe proteinat. Problemi kryesor është se i ngopin fëmijët shpejt dhe ju largojnë oreksin për vaktet kryesore të shtëpisë.\nTelegrafi: A mund të ndikojë konsumimi i tepërt i çipsave në mbipeshën e fëmijëve dhe në shëndetin e tyre afatgjatë?\nGrainca: Po, pa dyshim. Një qese e vogël çipsa ka shumë kalori në një volum të vogël, prandaj konsumimi i rregullt i tyre çon lehtësisht drejt mbipeshës. Përtej peshës, marrja e vazhdueshme e sasive të mëdha të kripës dhe yndyrave të përpunuara që në fëmijëri rrit rrezikun që më vonë në jetë të shfaqen probleme me tensionin e gjakut, kolesterolin dhe çrregullimet metabolike.\nTelegrafi: Pse fëmijët krijojnë kaq lehtë varësi nga shijet e forta, të kripura dhe ushqimet e përpunuara?\nGrainca: Sepse kombinimi i kripës, yndyrës dhe aromave artificiale stimulon fort qendrat e kënaqësisë në tru. Shijet e fëmijëve janë ende duke u formuar dhe, kur ata mësohen me këtë intensitet artificial shijeje, ushqimet natyrale si perimet apo supat e shtëpisë u duken të zbehta. Është një lloj “edukimi” i shijes që mund të kthehet mbrapsht, por kërkon durim. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Ushqimet e paketuara janë bërë pjesë e përditshmërisë për shkak të lehtësisë së përdorimit, ruajtjes më të gjatë dhe qasjes së shpejtë në treg."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, konsumimi i shpeshtë i këtyre produkteve mund të ketë ndikime negative në shëndetin e njeriut, posaçërisht te fëmijët, e veçanërisht kur ato përmbajnë sasi të larta të sheqerit, kripës, yndyrave të ngopura dhe aditivëve të ndryshëm."
+      },
+      {
+        "type": "paragraph",
+        "text": "Një nga shqetësimet kryesore që lidhet me ushqimet e paketuara është përmbajtja e lartë e përbërësve që mund të dëmtojnë organizmin nëse konsumohen në sasi të tepërta."
+      },
+      {
+        "type": "paragraph",
+        "text": "Shumë prej këtyre produkteve janë të përpunuara industrialisht dhe kanë vlera të ulëta ushqyese, pasi përmbajnë pak fibra, vitamina dhe minerale."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si rrjedhojë konsumimi i tyre i shpeshtë mund të ndikojë negativisht në funksionimin normal të organizmit dhe në ruajtjen e një ushqyerjeje të ekuilibruar."
+      },
+      {
+        "type": "heading",
+        "text": "Nga pagjumësia te ankthi - nutricistja Grainca paralajmëron për rreziqet e konsumimit të pijeve energjike nga fëmijët"
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/foto-ilustruese.jpg?id=68870023&width=300",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Përveç kësaj, konsumimi i vazhdueshëm i ushqimeve të paketuara, veçanërisht i atyre me përmbajtje të lartë të sheqerit, kripës dhe yndyrave jo të shëndetshme, mund të rrisë rrezikun për zhvillimin e problemeve të ndryshme shëndetësore, si mbipesha, diabeti i tipit 2 dhe sëmundjet kardiovaskulare."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nutricistja Aurora Grainca në një intervistë për Telegrafin ka shpjeguar ndikimin negativ që mund të ketë përdorimi i ushqimeve të paketuara dhe çipsave, veçanërisht te fëmijët."
+      },
+      {
+        "type": "paragraph",
+        "text": "Telegrafi: Çfarë ndikimi kanë çipsat dhe ushqimet e tjera të paketuara në shëndetin e fëmijëve?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Grainca: Këto produkte janë të projektuara për të qenë shumë të shijshme, por nga ana ushqyese janë thuajse boshe. Ato përmbajnë shumë kripë, yndyra të pashëndetshme dhe kalori, ndërsa u mungojnë fibrat, vitaminat dhe proteinat. Problemi kryesor është se i ngopin fëmijët shpejt dhe ju largojnë oreksin për vaktet kryesore të shtëpisë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Telegrafi: A mund të ndikojë konsumimi i tepërt i çipsave në mbipeshën e fëmijëve dhe në shëndetin e tyre afatgjatë?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Grainca: Po, pa dyshim. Një qese e vogël çipsa ka shumë kalori në një volum të vogël, prandaj konsumimi i rregullt i tyre çon lehtësisht drejt mbipeshës. Përtej peshës, marrja e vazhdueshme e sasive të mëdha të kripës dhe yndyrave të përpunuara që në fëmijëri rrit rrezikun që më vonë në jetë të shfaqen probleme me tensionin e gjakut, kolesterolin dhe çrregullimet metabolike."
+      },
+      {
+        "type": "paragraph",
+        "text": "Telegrafi: Pse fëmijët krijojnë kaq lehtë varësi nga shijet e forta, të kripura dhe ushqimet e përpunuara?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Grainca: Sepse kombinimi i kripës, yndyrës dhe aromave artificiale stimulon fort qendrat e kënaqësisë në tru. Shijet e fëmijëve janë ende duke u formuar dhe, kur ata mësohen me këtë intensitet artificial shijeje, ushqimet natyrale si perimet apo supat e shtëpisë u duken të zbehta. Është një lloj “edukimi” i shijes që mund të kthehet mbrapsht, por kërkon durim. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Lajme",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68906655&width=980",
+    "koha": "11/12/2026 08:18",
+    "published_at": "2026-12-11T08:18:05.835968+01:00",
+    "source_published_at": "2026-12-11T07:09:28Z",
+    "link_origjinal": "https://telegrafi.com/shume-kalori-dhe-pak-vlera-ushqyese-rreziqet-e-ushqimeve-te-perpunuara-per-shendetin-e-femijeve/",
+    "slug": "shume-kalori-dhe-pak-vlera-ushqyese-rreziqet-e-ushqimeve-te-perpunuara-per-shendetin-e-femijeve",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/shume-kalori-dhe-pak-vlera-ushqyese-rreziqet-e-ushqimeve-te-perpunuara-per-shendetin-e-femijeve/",
+        "titulli": "Shumë kalori dhe pak vlera ushqyese, rreziqet e ushqimeve të përpunuara për shëndetin e fëmijëve"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [],
+    "featured_rank": 1,
+    "selection_reasons": [
+      "Freskia: 39.75/40",
+      "Në ballinën e burimit: +12",
+      "Ndikim te qytetarët — Shëndetësi: +14",
+      "Tema: Shëndetësi",
+      "Larmi burimesh dhe temash"
+    ],
+    "hero_image": {
+      "source": "https://telegrafi.com/media-library/image.jpg?id=68906655&width=980",
+      "small": "/news-images/22c306c2b165e2f5-480.webp",
+      "large": "/news-images/22c306c2b165e2f5-1000.webp"
+    }
+  },
+  {
+    "titulli": "Ylli i Real Madridit nuk pret më, nis negociatat për largimin në janar",
+    "permbajtja": "Raul Asencio është i gatshëm të largohet nga Real Madridi gjatë afatit kalimtar të janarit, pasi ka nisur të dëgjojë ofertat për të vazhduar karrierën larg Santiago Bernabeut, raporton gazetari Ben Fernandes Santos.\nMbrojtësi spanjoll, i cili verën e kaluar kishte refuzuar largimin, ka ndryshuar qëndrim për shkak të mungesës së minutave në dispozicion. Kushti i vetëm që ai ka vendosur për t’u larguar është ruajtja e pagës aktuale, e cila arrin në rreth gjashtë milionë euro bruto në sezon.\nAsencio nuk ka luajtur ende asnjë minutë zyrtare në sezonin 2026/27, pasi iu nënshtrua një operacioni. Situata e tij është komplikuar edhe më shumë nga fakti se drejtuesit e klubit madrilen nuk e shohin atë si pjesë të planeve afatgjata.\nKështu, aventura e tij me ekipin e parë të Real Madridit ka mbetur te dy golat dhe tri asistimet e regjistruara gjatë sezoneve 2024/25 dhe 2025/26.\nSipas Fernandes Santos, interesimi i parë për mbrojtësin ka ardhur nga klubet e Lindjes së Mesme, të cilat janë të gatshme të bëjnë ofertë për transferimin e tij.\nMegjithatë, trajneri Jose Mourinho ka bërë të qartë se nuk dëshiron as afrime dhe as largime nga skuadra gjatë afatit kalimtar të janarit./Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Raul Asencio është i gatshëm të largohet nga Real Madridi gjatë afatit kalimtar të janarit, pasi ka nisur të dëgjojë ofertat për të vazhduar karrierën larg Santiago Bernabeut, raporton gazetari Ben Fernandes Santos."
+      },
+      {
+        "type": "paragraph",
+        "text": "Mbrojtësi spanjoll, i cili verën e kaluar kishte refuzuar largimin, ka ndryshuar qëndrim për shkak të mungesës së minutave në dispozicion. Kushti i vetëm që ai ka vendosur për t’u larguar është ruajtja e pagës aktuale, e cila arrin në rreth gjashtë milionë euro bruto në sezon."
+      },
+      {
+        "type": "paragraph",
+        "text": "Asencio nuk ka luajtur ende asnjë minutë zyrtare në sezonin 2026/27, pasi iu nënshtrua një operacioni. Situata e tij është komplikuar edhe më shumë nga fakti se drejtuesit e klubit madrilen nuk e shohin atë si pjesë të planeve afatgjata."
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.jpg?id=68906658&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Kështu, aventura e tij me ekipin e parë të Real Madridit ka mbetur te dy golat dhe tri asistimet e regjistruara gjatë sezoneve 2024/25 dhe 2025/26."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas Fernandes Santos, interesimi i parë për mbrojtësin ka ardhur nga klubet e Lindjes së Mesme, të cilat janë të gatshme të bëjnë ofertë për transferimin e tij."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, trajneri Jose Mourinho ka bërë të qartë se nuk dëshiron as afrime dhe as largime nga skuadra gjatë afatit kalimtar të janarit./Telegrafi/"
+      }
+    ],
+    "kategoria": "Sport",
+    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68906656&width=980",
+    "koha": "11/12/2026 08:18",
+    "published_at": "2026-12-11T08:18:09.863409+01:00",
+    "source_published_at": "2026-12-11T07:09:28Z",
+    "link_origjinal": "https://telegrafi.com/ylli-i-real-madridit-nuk-pret-me-nis-negociatat-per-largimin-ne-janar/",
+    "slug": "ylli-i-real-madridit-nuk-pret-me-nis-negociatat-per-largimin-ne-janar",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/ylli-i-real-madridit-nuk-pret-me-nis-negociatat-per-largimin-ne-janar/",
+        "titulli": "Ylli i Real Madridit nuk pret më, nis negociatat për largimin në janar"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [],
+    "featured_rank": 5,
+    "selection_reasons": [
+      "Freskia: 39.75/40",
+      "Në ballinën e burimit: +12",
+      "Tema: Sport",
+      "Larmi burimesh dhe temash"
+    ]
+  },
+  {
+    "titulli": "Pa aneksim, por edhe pa shtet palestinez - çfarë sjell qeveria e re e Izraelit?",
+    "permbajtja": "Kryeministri i ri i Izraelit, Gadi Eisenkot, synon të ndryshojë disa prej politikave të ndjekura nga paraardhësi i tij, Benjamin Netanyahu, në territoret palestineze, duke hequr dorë nga planet për aneksimin e Bregut Perëndimor dhe duke paralajmëruar masa kundër dhunës së kolonëve izraelitë.\nMegjithatë, ndryshimi i qasjes nuk nënkupton mbështetje për krijimin e një shteti të pavarur palestinez. Marrëveshja e koalicionit të ri nuk përmban një zotim të tillë dhe nuk parasheh përfundimin e zgjerimit të vendbanimeve izraelite në këtë territor.\nSipas marrëveshjes së publikuar nga koalicioni, politika e re do të synojë ruajtjen e karakterit hebraik dhe demokratik të Izraelit, duke shmangur krijimin e një shteti të vetëm dykombësh mes lumit Jordan dhe Detit Mesdhe, shkruan timesofisrael.\nNga komandant i ushtrisë te kryeministër - rrugëtimi politik i Gadi Eisenkotit\nNjë prej ndryshimeve kryesore lidhet me kompetencat që kishte marrë ministri i Financave në qeverinë e kaluar, Bezalel Smotrich, mbi administrimin civil të Bregut Perëndimor.\nQeveria e Eisenkotit synon t'ia rikthejë këto kompetenca Ministrisë së Mbrojtjes dhe strukturave ushtarake izraelite, duke shfuqizuar postin e ministrit shtesë në këtë ministri, të krijuar për Smotrichin, si dhe Administratën e Vendbanimeve.\nGjatë qeverisjes së Netanyahut, Smotrich kishte luajtur rol të rëndësishëm në zgjerimin e vendbanimeve izraelite dhe miratimin e projekteve të reja të ndërtimit. Kundërshtarët e kësaj politike e kishin cilësuar transferimin e kompetencave civile si aneksim faktik të territorit.\nMasa kundër dhunës së kolonëve\nNjë tjetër zotim i qeverisë së re është luftimi i dhunës së kolonëve izraelitë ndaj palestinezëve në Bregun Perëndimor.\nMarrëveshja e koalicionit parasheh masa të ashpra kundër asaj që e cilëson si “kriminalitet nacionalist”, term që përdoret për t'iu referuar akteve të dhunës nga ekstremistët izraelitë.\nPër këtë qëllim, kabineti i sigurisë do të krijojë një grup të posaçëm pune, i cili do të hartojë një strategji për trajtimin e këtij problemi. Zbatimi i masave do të mbikëqyret nga një forum i përhershëm i zyrtarëve të sigurisë.\nLiderët botërorë urojnë Eisenkotin, kërkojnë kapitull të ri në marrëdhëniet me Izraelin\nQeveria është zotuar gjithashtu të mbrojë jetën, sigurinë fizike dhe pronën e të gjithë banorëve të Bregut Perëndimor, pavarësisht përkatësisë së tyre.\nMegjithatë, marrëveshja nuk parasheh ndalimin e plotë të ndërtimeve në vendbanimet izraelite. Politika e re do të përqendrohet në forcimin e blloqeve ekzistuese të vendbanimeve dhe zonave të sigurisë, si dhe në kufizimin e zgjerimit të pakontrolluar.\nAutoriteti Palestinez do të vazhdojë të ekzistojë\nNdryshe nga qeveria e Netanyahut, e cila kishte ndërmarrë hapa që dobësonin Autoritetin Palestinez, koalicioni i Eisenkotit synon ruajtjen e stabilitetit të tij ekonomik dhe financiar, duke kërkuar njëkohësisht reforma të brendshme.\nMarrëveshja parasheh që Autoriteti Palestinez të mos ketë forcë të pavarur ushtarake, të ndërpritet nxitja e urrejtjes në sistemin arsimor dhe të ndalen pagesat për personat e dënuar për sulme terroriste, shkruan axios.\nEisenkot premton bashkimin e Izraelit, Netanyahu beson se do të rikthehet shumë shpejt në pushtet\nMegjithatë, qeveria e re nuk ka ofruar ndonjë perspektivë konkrete për rifillimin e negociatave që do të çonin drejt krijimit të një shteti palestinez.\nSipas analizës së publikuar nga Axios, qasja e Eisenkotit përfaqëson një largim nga politika e aneksimit të ndjekur nga Netanyahu, por nuk shkon deri te mbështetja e zgjidhjes me dy shtete.\nVazhdon politika e ashpër e sigurisë\nPavarësisht ndryshimeve në administrimin e Bregut Perëndimor, qeveria e re ka paralajmëruar se do të vazhdojë luftën kundër sulmeve palestineze dhe do të ruajë epërsinë ushtarake të Izraelit në këtë territor.\nNë lidhje me Gazën, koalicioni është zotuar të shkatërrojë kapacitetet ushtarake dhe qeverisëse të Hamasit përmes masave ushtarake dhe diplomatike, si dhe të zbatojë planin 20-pikësh të presidentit amerikan, Donald Trump, në koordinim me Shtetet e Bashkuara dhe Bordin e Paqes.\nNdryshimet e paralajmëruara nga Eisenkoti vijnë pas disa vjetësh gjatë të cilëve zgjerimi i vendbanimeve izraelite në Bregun Perëndimor ka shkaktuar kritika të vazhdueshme ndërkombëtare dhe masa ndëshkuese nga disa shtete.\nKështu, qeveria e re sinjalizon ndryshim në mënyrën e administrimit të territoreve palestineze dhe në trajtimin e dhunës së kolonëve, por pa ofruar një afat apo plan konkret për përfundimin e pushtimit dhe krijimin e shtetit palestinez. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Kryeministri i ri i Izraelit, Gadi Eisenkot, synon të ndryshojë disa prej politikave të ndjekura nga paraardhësi i tij, Benjamin Netanyahu, në territoret palestineze, duke hequr dorë nga planet për aneksimin e Bregut Perëndimor dhe duke paralajmëruar masa kundër dhunës së kolonëve izraelitë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, ndryshimi i qasjes nuk nënkupton mbështetje për krijimin e një shteti të pavarur palestinez. Marrëveshja e koalicionit të ri nuk përmban një zotim të tillë dhe nuk parasheh përfundimin e zgjerimit të vendbanimeve izraelite në këtë territor."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas marrëveshjes së publikuar nga koalicioni, politika e re do të synojë ruajtjen e karakterit hebraik dhe demokratik të Izraelit, duke shmangur krijimin e një shteti të vetëm dykombësh mes lumit Jordan dhe Detit Mesdhe, shkruan timesofisrael."
+      },
+      {
+        "type": "heading",
+        "text": "Nga komandant i ushtrisë te kryeministër - rrugëtimi politik i Gadi Eisenkotit"
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.png?id=68904739&width=300",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Një prej ndryshimeve kryesore lidhet me kompetencat që kishte marrë ministri i Financave në qeverinë e kaluar, Bezalel Smotrich, mbi administrimin civil të Bregut Perëndimor."
+      },
+      {
+        "type": "paragraph",
+        "text": "Qeveria e Eisenkotit synon t'ia rikthejë këto kompetenca Ministrisë së Mbrojtjes dhe strukturave ushtarake izraelite, duke shfuqizuar postin e ministrit shtesë në këtë ministri, të krijuar për Smotrichin, si dhe Administratën e Vendbanimeve."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjatë qeverisjes së Netanyahut, Smotrich kishte luajtur rol të rëndësishëm në zgjerimin e vendbanimeve izraelite dhe miratimin e projekteve të reja të ndërtimit. Kundërshtarët e kësaj politike e kishin cilësuar transferimin e kompetencave civile si aneksim faktik të territorit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Masa kundër dhunës së kolonëve"
+      },
+      {
+        "type": "paragraph",
+        "text": "Një tjetër zotim i qeverisë së re është luftimi i dhunës së kolonëve izraelitë ndaj palestinezëve në Bregun Perëndimor."
+      },
+      {
+        "type": "paragraph",
+        "text": "Marrëveshja e koalicionit parasheh masa të ashpra kundër asaj që e cilëson si “kriminalitet nacionalist”, term që përdoret për t'iu referuar akteve të dhunës nga ekstremistët izraelitë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Për këtë qëllim, kabineti i sigurisë do të krijojë një grup të posaçëm pune, i cili do të hartojë një strategji për trajtimin e këtij problemi. Zbatimi i masave do të mbikëqyret nga një forum i përhershëm i zyrtarëve të sigurisë."
+      },
+      {
+        "type": "heading",
+        "text": "Liderët botërorë urojnë Eisenkotin, kërkojnë kapitull të ri në marrëdhëniet me Izraelin"
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.webp?id=68904798&width=300",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Qeveria është zotuar gjithashtu të mbrojë jetën, sigurinë fizike dhe pronën e të gjithë banorëve të Bregut Perëndimor, pavarësisht përkatësisë së tyre."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, marrëveshja nuk parasheh ndalimin e plotë të ndërtimeve në vendbanimet izraelite. Politika e re do të përqendrohet në forcimin e blloqeve ekzistuese të vendbanimeve dhe zonave të sigurisë, si dhe në kufizimin e zgjerimit të pakontrolluar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Autoriteti Palestinez do të vazhdojë të ekzistojë"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndryshe nga qeveria e Netanyahut, e cila kishte ndërmarrë hapa që dobësonin Autoritetin Palestinez, koalicioni i Eisenkotit synon ruajtjen e stabilitetit të tij ekonomik dhe financiar, duke kërkuar njëkohësisht reforma të brendshme."
+      },
+      {
+        "type": "paragraph",
+        "text": "Marrëveshja parasheh që Autoriteti Palestinez të mos ketë forcë të pavarur ushtarake, të ndërpritet nxitja e urrejtjes në sistemin arsimor dhe të ndalen pagesat për personat e dënuar për sulme terroriste, shkruan axios."
+      },
+      {
+        "type": "heading",
+        "text": "Eisenkot premton bashkimin e Izraelit, Netanyahu beson se do të rikthehet shumë shpejt në pushtet"
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.jpg?id=68899584&width=300",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, qeveria e re nuk ka ofruar ndonjë perspektivë konkrete për rifillimin e negociatave që do të çonin drejt krijimit të një shteti palestinez."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas analizës së publikuar nga Axios, qasja e Eisenkotit përfaqëson një largim nga politika e aneksimit të ndjekur nga Netanyahu, por nuk shkon deri te mbështetja e zgjidhjes me dy shtete."
+      },
+      {
+        "type": "paragraph",
+        "text": "Vazhdon politika e ashpër e sigurisë"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pavarësisht ndryshimeve në administrimin e Bregut Perëndimor, qeveria e re ka paralajmëruar se do të vazhdojë luftën kundër sulmeve palestineze dhe do të ruajë epërsinë ushtarake të Izraelit në këtë territor."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në lidhje me Gazën, koalicioni është zotuar të shkatërrojë kapacitetet ushtarake dhe qeverisëse të Hamasit përmes masave ushtarake dhe diplomatike, si dhe të zbatojë planin 20-pikësh të presidentit amerikan, Donald Trump, në koordinim me Shtetet e Bashkuara dhe Bordin e Paqes."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndryshimet e paralajmëruara nga Eisenkoti vijnë pas disa vjetësh gjatë të cilëve zgjerimi i vendbanimeve izraelite në Bregun Perëndimor ka shkaktuar kritika të vazhdueshme ndërkombëtare dhe masa ndëshkuese nga disa shtete."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kështu, qeveria e re sinjalizon ndryshim në mënyrën e administrimit të territoreve palestineze dhe në trajtimin e dhunës së kolonëve, por pa ofruar një afat apo plan konkret për përfundimin e pushtimit dhe krijimin e shtetit palestinez. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68906647&width=980",
+    "koha": "11/12/2026 08:18",
+    "published_at": "2026-12-11T08:18:13.711562+01:00",
+    "source_published_at": "2026-12-11T07:03:14Z",
+    "link_origjinal": "https://telegrafi.com/pa-aneksim-por-edhe-pa-shtet-palestinez-cfare-sjell-qeveria-e-re-e-izraelit/",
+    "slug": "pa-aneksim-por-edhe-pa-shtet-palestinez-cfare-sjell-qeveria-e-re-e-izraelit",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/pa-aneksim-por-edhe-pa-shtet-palestinez-cfare-sjell-qeveria-e-re-e-izraelit/",
+        "titulli": "Pa aneksim, por edhe pa shtet palestinez - çfarë sjell qeveria e re e Izraelit?"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Moti në Kosovë, vende-vende ngrica e riga shiu",
+    "permbajtja": "Instituti Hidrometeorologjik bën të ditur se sot në Kosovë do të mbajë mot kryesisht i vranët dhe me kushte që vende-vende të ketë ngrica dhe riga të dobëta shiu.\nIHK njofton se temperaturat minimale do të lëvizin ndërmjet -2 deri 1 gradë Celsius, ndërkaq ato maksimale nga 4 deri 8 gradë.\nEra do të fryjë nga juglindja 1-5m/s. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Instituti Hidrometeorologjik bën të ditur se sot në Kosovë do të mbajë mot kryesisht i vranët dhe me kushte që vende-vende të ketë ngrica dhe riga të dobëta shiu."
+      },
+      {
+        "type": "paragraph",
+        "text": "IHK njofton se temperaturat minimale do të lëvizin ndërmjet -2 deri 1 gradë Celsius, ndërkaq ato maksimale nga 4 deri 8 gradë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Era do të fryjë nga juglindja 1-5m/s. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Lajme",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68906550&width=980",
+    "koha": "11/12/2026 08:18",
+    "published_at": "2026-12-11T08:18:21.449423+01:00",
+    "source_published_at": "2026-12-11T06:15:54Z",
+    "link_origjinal": "https://telegrafi.com/moti-ne-kosove-vende-vende-ngrica-e-riga-shiu/",
+    "slug": "moti-ne-kosove-vende-vende-ngrica-e-riga-shiu",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/moti-ne-kosove-vende-vende-ngrica-e-riga-shiu/",
+        "titulli": "Moti në Kosovë, vende-vende ngrica e riga shiu"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Sulm kibernetik ndaj hekurudhës në Zvicër, rreth 22 mijë klientë njoftohen për rrezikun e ekspozimit të të dhënave personale",
+    "permbajtja": "Një sulm kibernetik ka goditur Hekurudhën Rhetische Bahn (RhB) në Zvicër, duke ngritur shqetësime për sigurinë e të dhënave personale të mijëra klientëve.\nPas incidentit, rreth 22 mijë persona janë njoftuar nga kompania për mundësinë që informacionet e tyre personale të jenë ekspozuar, shkruan media zvicernae Watson.\nSipas njoftimit të kompanisë, persona të paautorizuar kanë arritur të kenë qasje në platformën online të rezervimeve, përmes së cilës klientët blinin bileta dhe rezervonin udhëtime.\nPërmes kësaj platforme shiten edhe shërbimet turistike të njohura Glacier Express, Bernina Express dhe Landwasserwelt, transmeton Telegrafi.\nSpecialistët e sigurisë kibernetike dyshojnë se gjatë sulmit mund të jenë qasur të dhëna personale të klientëve, përfshirë emrin, mbiemrin, gjininë, datëlindjen, adresën elektronike, numrin e telefonit, adresën e faturimit dhe adresën e dërgesës, si dhe informacionet për rezervimet dhe blerjet e kryera.\nMegjithatë, kompania ka bërë të ditur se të dhënat e kartelave bankare dhe fjalëkalimet nuk janë prekur nga sulmi.\nSi masë parandaluese, RhB ka njoftuar rreth 22 mijë klientë që kishin rezervuar udhëtime për një datë të ardhshme.\nDeri më tani, nuk ka dëshmi se informacionet janë keqpërdorur apo publikuar në internet, por specialistët po vazhdojnë monitorimin e situatës.\nPas zbulimit të incidentit, platforma e rezervimeve është çaktivizuar përkohësisht, ndërsa sistemet e tjera të kompanisë janë siguruar.\nHetimet po zhvillohen në bashkëpunim me ekspertë të jashtëm të sigurisë kibernetike.\nRasti është raportuar në Zyrën Federale për Sigurinë Kibernetike dhe te autoriteti federal për mbrojtjen e të dhënave.\nGjithashtu, kompania ka paraqitur kallëzim penal kundër personave të panjohur.\nPërderisa platforma e RhB-së mbetet jashtë funksionit, klientët mund të blejnë bileta dhe të kryejnë rezervime përmes faqes zyrtare ose aplikacionit të Hekurudhave Federale Zvicerane (SBB), si dhe në sportelet e stacioneve hekurudhore.\nKompania u ka bërë thirrje klientëve të jenë të kujdesshëm ndaj mesazheve, telefonatave dhe e-maileve të dyshimta, veçanërisht në rastet kur kërkohen informacione personale./Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Një sulm kibernetik ka goditur Hekurudhën Rhetische Bahn (RhB) në Zvicër, duke ngritur shqetësime për sigurinë e të dhënave personale të mijëra klientëve."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pas incidentit, rreth 22 mijë persona janë njoftuar nga kompania për mundësinë që informacionet e tyre personale të jenë ekspozuar, shkruan media zvicernae Watson."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas njoftimit të kompanisë, persona të paautorizuar kanë arritur të kenë qasje në platformën online të rezervimeve, përmes së cilës klientët blinin bileta dhe rezervonin udhëtime."
+      },
+      {
+        "type": "paragraph",
+        "text": "Përmes kësaj platforme shiten edhe shërbimet turistike të njohura Glacier Express, Bernina Express dhe Landwasserwelt, transmeton Telegrafi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Specialistët e sigurisë kibernetike dyshojnë se gjatë sulmit mund të jenë qasur të dhëna personale të klientëve, përfshirë emrin, mbiemrin, gjininë, datëlindjen, adresën elektronike, numrin e telefonit, adresën e faturimit dhe adresën e dërgesës, si dhe informacionet për rezervimet dhe blerjet e kryera."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, kompania ka bërë të ditur se të dhënat e kartelave bankare dhe fjalëkalimet nuk janë prekur nga sulmi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si masë parandaluese, RhB ka njoftuar rreth 22 mijë klientë që kishin rezervuar udhëtime për një datë të ardhshme."
+      },
+      {
+        "type": "paragraph",
+        "text": "Deri më tani, nuk ka dëshmi se informacionet janë keqpërdorur apo publikuar në internet, por specialistët po vazhdojnë monitorimin e situatës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pas zbulimit të incidentit, platforma e rezervimeve është çaktivizuar përkohësisht, ndërsa sistemet e tjera të kompanisë janë siguruar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Hetimet po zhvillohen në bashkëpunim me ekspertë të jashtëm të sigurisë kibernetike."
+      },
+      {
+        "type": "paragraph",
+        "text": "Rasti është raportuar në Zyrën Federale për Sigurinë Kibernetike dhe te autoriteti federal për mbrojtjen e të dhënave."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjithashtu, kompania ka paraqitur kallëzim penal kundër personave të panjohur."
+      },
+      {
+        "type": "paragraph",
+        "text": "Përderisa platforma e RhB-së mbetet jashtë funksionit, klientët mund të blejnë bileta dhe të kryejnë rezervime përmes faqes zyrtare ose aplikacionit të Hekurudhave Federale Zvicerane (SBB), si dhe në sportelet e stacioneve hekurudhore."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kompania u ka bërë thirrje klientëve të jenë të kujdesshëm ndaj mesazheve, telefonatave dhe e-maileve të dyshimta, veçanërisht në rastet kur kërkohen informacione personale./Telegrafi/"
+      }
+    ],
+    "kategoria": "Teknologji",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68904981&width=980",
+    "koha": "11/12/2026 08:18",
+    "published_at": "2026-12-11T08:18:25.266910+01:00",
+    "source_published_at": "2026-12-10T22:58:02Z",
+    "link_origjinal": "https://telegrafi.com/sulm-kibernetik-ndaj-hekurudhes-ne-zvicer-rreth-22-mije-kliente-njoftohen-per-rrezikun-e-ekspozimit-te-te-dhenave-personale/",
+    "slug": "sulm-kibernetik-ndaj-hekurudhes-ne-zvicer-rreth-22-mije-kliente-njoftohen-per-rrezikun-e-ekspozimit-te-te-dhenave-personale",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/sulm-kibernetik-ndaj-hekurudhes-ne-zvicer-rreth-22-mije-kliente-njoftohen-per-rrezikun-e-ekspozimit-te-te-dhenave-personale/",
+        "titulli": "Sulm kibernetik ndaj hekurudhës në Zvicër, rreth 22 mijë klientë njoftohen për rrezikun e ekspozimit të të dhënave personale"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
     "titulli": "Meloni kundër financimit të përhershëm të Ukrainës nga buxheti i BE-së",
     "permbajtja": "Kryeministrja italiane, Giorgia Meloni, ka kundërshtuar idenë që financimi i Ukrainës të bëhet pjesë e përhershme e buxhetit të Bashkimit Evropian, duke vlerësuar se një vendim i tillë do t’i shërbente propagandës së Moskës.\n“Do të ishte gabim që mbështetja për Ukrainën të shndërrohej në një zë strukturor të buxhetit të BE-së, me përjashtim të fondeve për rindërtimin e vendit. Kjo do të ishte e pakuptueshme për shumicën dhe një dhuratë për Moskën dhe propagandën e saj”, deklaroi Meloni në Dhomën e Përfaqësuesve të Parlamentit italian.\nAjo theksoi se qëndrimi i Italisë ndaj Ukrainës nuk ka ndryshuar dhe se Roma do të vazhdojë ta mbështesë Kievin, si në aspektin politik, ashtu edhe në atë humanitar.\nMegjithatë, qeveria italiane kërkon që çdo vendim për kredi të reja për Ukrainën të merret me miratimin unanim të shteteve anëtare, duke kundërshtuar përdorimin e buxhetit të BE-së si garanci për financim të pakufizuar.\nDeklaratat e Melonit vijnë në kohën kur shtetet anëtare po diskutojnë buxhetin afatgjatë të BE-së për periudhën 2028–2034, me vlerë rreth 1.6 trilion euro.\nNë një tjetër çështje që lidhet me luftën, Meloni ka paralajmëruar Ukrainën kundër zgjerimit të konfliktit në Mesdhe, pas sulmeve ndaj anijeve ruse në portin libian të Bengazit, më 22 nëntor.\nAjo bëri të ditur se këtë shqetësim ia kishte përcjellë drejtpërdrejt presidentit ukrainas, Volodymyr Zelensky, gjatë një bisede më 27 nëntor.\n“Nuk mund ta pranojmë që Libia të përfshihet në luftën mes Rusisë dhe Ukrainës. Këtë ia kam bërë të qartë Zelenskyt”, tha Meloni.\nSipas saj, presidenti ukrainas kishte pranuar se operacioni ishte kryer pa koordinim me partnerët evropianë dhe kishte premtuar komunikim më të mirë në të ardhmen.\nKryeministrja italiane theksoi se përfshirja e Libisë në konflikt do të përbënte një vijë të kuqe për Romën, duke pasur parasysh rëndësinë strategjike të rajonit për sigurinë italiane. /Telegrafi/",
     "content_blocks": [
@@ -60,19 +468,19 @@
     ],
     "source_count": 1,
     "komunat": [],
-    "featured_rank": 1,
-    "selection_reasons": [
-      "Freskia: 39.43/40",
-      "Në ballinën e burimit: +12",
-      "Ndikim te qytetarët — Ekonomia familjare: +14",
-      "Tema: Ekonomia familjare",
-      "Larmi burimesh dhe temash"
-    ],
     "hero_image": {
       "source": "https://telegrafi.com/media-library/image.jpg?id=68899482&width=980",
       "small": "/news-images/c9a874fdfdaf9b95-480.webp",
       "large": "/news-images/c9a874fdfdaf9b95-1000.webp"
-    }
+    },
+    "featured_rank": 3,
+    "selection_reasons": [
+      "Freskia: 39.03/40",
+      "Në ballinën e burimit: +12",
+      "Ndikim te qytetarët — Ekonomia familjare: +14",
+      "Tema: Ekonomia familjare",
+      "Larmi burimesh dhe temash"
+    ]
   },
   {
     "titulli": "Dështon zgjedhja e dy gjyqtarëve në Gjykatën Kushtetuese",
@@ -96,7 +504,7 @@
     "komunat": [],
     "featured_rank": 4,
     "selection_reasons": [
-      "Freskia: 39.89/40",
+      "Freskia: 39.48/40",
       "Ndikim te qytetarët — Vendime publike: +10",
       "Tema: Vendime publike",
       "Larmi burimesh dhe temash"
@@ -124,7 +532,7 @@
     "komunat": [],
     "featured_rank": 2,
     "selection_reasons": [
-      "Freskia: 39.61/40",
+      "Freskia: 39.2/40",
       "Ndikim te qytetarët — Shërbime publike: +18",
       "Tema: Shërbime publike",
       "Larmi burimesh dhe temash"
@@ -182,14 +590,7 @@
       }
     ],
     "source_count": 1,
-    "komunat": [],
-    "featured_rank": 3,
-    "selection_reasons": [
-      "Freskia: 38.97/40",
-      "Në ballinën e burimit: +12",
-      "Tema: Lajme",
-      "Larmi burimesh dhe temash"
-    ]
+    "komunat": []
   },
   {
     "titulli": "Amazon përgatit pajisje të reja inteligjente, Alexa do të jetë në qendër të tyre",
@@ -255,14 +656,7 @@
       }
     ],
     "source_count": 1,
-    "komunat": [],
-    "featured_rank": 5,
-    "selection_reasons": [
-      "Freskia: 38.78/40",
-      "Në ballinën e burimit: +12",
-      "Tema: Teknologji",
-      "Larmi burimesh dhe temash"
-    ]
+    "komunat": []
   },
   {
     "titulli": "Javë e zezë për klubet angleze në Europë, asnjë fitore në tri garat e UEFA-s",
@@ -338613,215 +339007,5 @@
     "komunat": [
       "Ferizaj"
     ]
-  },
-  {
-    "titulli": "Shiroka Pula priti në takim Sekretarin e Përgjithshëm të RCC-së, Amer Kapetanović",
-    "permbajtja": "Presidentja e Republikës së Kosovës, Justina Shiroka Pula, priti në takim Sekretarin e Përgjithshëm të Këshillit për Bashkëpunim Rajonal (RCC), Amer Kapetanović.\nGjatë takimit u diskutua për rëndësinë e bashkëpunimit rajonal, avancimin e marrëdhënieve ndërmjet vendeve të Ballkanit Perëndimor dhe procesin e integrimit evropian.\nPresidentja Shiroka Pula theksoi rëndësinë e bashkëpunimit të ndërsjellë dhe të nismave rajonale që kontribuojnë në zhvillimin ekonomik, forcimin e marrëdhënieve fqinjësore dhe perspektivën evropiane të rajonit. /Telegrafi/",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Presidentja e Republikës së Kosovës, Justina Shiroka Pula, priti në takim Sekretarin e Përgjithshëm të Këshillit për Bashkëpunim Rajonal (RCC), Amer Kapetanović."
-      },
-      {
-        "type": "paragraph",
-        "text": "Gjatë takimit u diskutua për rëndësinë e bashkëpunimit rajonal, avancimin e marrëdhënieve ndërmjet vendeve të Ballkanit Perëndimor dhe procesin e integrimit evropian."
-      },
-      {
-        "type": "paragraph",
-        "text": "Presidentja Shiroka Pula theksoi rëndësinë e bashkëpunimit të ndërsjellë dhe të nismave rajonale që kontribuojnë në zhvillimin ekonomik, forcimin e marrëdhënieve fqinjësore dhe perspektivën evropiane të rajonit. /Telegrafi/"
-      }
-    ],
-    "kategoria": "Politikë",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68708593&width=980",
-    "koha": "18/11/2026 16:02",
-    "published_at": "2026-11-18T16:02:17.831376+01:00",
-    "source_published_at": "2026-11-18T14:56:40Z",
-    "link_origjinal": "https://telegrafi.com/shiroka-pula-priti-ne-takim-sekretarin-e-pergjithshem-te-rcc-se-amer-kapetanovic/",
-    "slug": "shiroka-pula-priti-ne-takim-sekretarin-e-pergjithshem-te-rcc-se-amer-kapetanovi",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/shiroka-pula-priti-ne-takim-sekretarin-e-pergjithshem-te-rcc-se-amer-kapetanovic/",
-        "titulli": "Shiroka Pula priti në takim Sekretarin e Përgjithshëm të RCC-së, Amer Kapetanović"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Güler e zbulon ëndrrën pas vazhdimit të kontratës me Real Madridin",
-    "permbajtja": "Arda Güler ka shprehur emocionet e tij pas rinovimit të kontratës me Real Madridin deri më 30 qershor 2032.\nMesfushori turk e konsideron vazhdimin e aventurës në Santiago Bernabéu një nder të madh dhe synon të bëhet pjesë e historisë së klubit madrilen.\n“Kur vesha për herë të parë fanellën e Real Madridit, e dija se po bëhesha pjesë e një historie madhështore. Sot ndiej të njëjtën krenari dhe të njëjtin gëzim, por me një përgjegjësi edhe më të madhe”, shkroi Güler në mesazhin e tij, përcjell “Gazeta Express”.\nAi nuk e fshehu ambicien për të ndjekur gjurmët e legjendave që kanë kaluar nëpër klubin mbretëror.\n“Është një nder i madh të ndjekësh hapat e legjendave që kanë shkruar emrat e tyre në historinë e futbollit. Ëndrra ime është ta vesh këtë fanellë për shumë vite, të fitojmë trofe të rinj së bashku dhe një ditë të lë edhe unë gjurmët e mia në këtë histori unike”, deklaroi turku.\nNë fund, 21-vjeçari falënderoi presidentin Florentino Pérez, familjen, bashkëlojtarët, stafin teknik dhe trajnerët që e kanë ndihmuar gjatë rrugëtimit të tij.\nNjë falënderim të veçantë ua dedikoi tifozëve madrilenë në mbarë botën për mbështetjen e vazhdueshme. /Gazeta Express\nFluturime nga Baseli për në Prishtinë dhe anasjelltas me çmime shumë të volitshme Reisebüro Prishtina ofron sherbime të sigurta,...",
-    "content_blocks": [],
-    "kategoria": "Sport",
-    "imazhi": "https://www.gazetaexpress.com/wp-content/uploads/2026/11/G-7.jpg",
-    "koha": "18/11/2026 16:02",
-    "published_at": "2026-11-18T16:02:24.207923+01:00",
-    "source_published_at": "2026-11-18T14:59:00Z",
-    "link_origjinal": "https://www.gazetaexpress.com/guler-e-zbulon-endrren-pas-vazhdimit-te-kontrates-me-real-madridin/",
-    "slug": "gler-e-zbulon-endrren-pas-vazhdimit-te-kontrates-me-real-madridin",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://www.gazetaexpress.com/guler-e-zbulon-endrren-pas-vazhdimit-te-kontrates-me-real-madridin/",
-        "titulli": "Güler e zbulon ëndrrën pas vazhdimit të kontratës me Real Madridin"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Drejtuesit e Man Utd planifikojnë të mbështesin Pochettinon me tri përforcime në janar",
-    "permbajtja": "Manchester United është i vendosur të mbështesë trajnerin Mauricio Pochettino me investime të konsiderueshme në afatin kalimtar të janarit.\nSipas Sky Sports, Djajtë e Kuq planifikojnë të synojnë një mbrojtës të majtë, një qendërmbrojtës dhe një sulmues pas një fillimi të tmerrshëm të sezonit që i kushtoi Michael Carrickut punën e tij.\nTrajneri i ri pritet të thotë fjalën e tij për objektivat e mundshëm, me raportet e mëparshme që sugjeronin se ai mund të ketë një ndikim më të madh në rekrutimin sesa paraardhësit e tij.\nCalvin Bassey i Fulhamit dhe Jarrad Branthwaite i Evertonit janë dy qendërmbrojtës që United po i monitoron. Bassey mund të jetë një objektiv më i arritshëm, me kontratën e tij që skadon verën e ardhshme. Megjithatë, Alvaro Arbeloa ka konfirmuar se klubi planifikon t'i ofrojë atij një marrëveshje të re.\nE pyetën për problemin e madh të Man Utd nën drejtimin e Carrick, Pochettino dha një përgjigje interesante\nBranthwaite është një objektiv afatgjatë për United, por kontrata e tij është e vlefshme deri në vitin 2030, gjë që e bën qëndrimin negociues të Evertonit shumë më të fortë.\nNë pozicionin e mbrojtësit të majtë, Antonee Robinson i Fulhamit pritet të ribashkohet me Pochettinon, pasi ka punuar me argjentinasin në SHBA. Alejandro Balde i Barcelonës mund të jetë i disponueshëm pas lidhjeve të verës, por Rayan Ait-Nouri i Manchester Cityt nuk është një objektiv në këtë fazë.\nMegjithatë, në sulm, United nuk duket se ka një kandidat të spikatur, pasi Dominic Calvert-Lewin duket se do të qëndrojë te Leeds. Shumë gjëra do të varen nga e ardhmja e Joshua Zirkzee, me holandezin e hapur për t'u larguar nëse nuk luan rregullisht para afatit kalimtar. /Telegrafi/",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Manchester United është i vendosur të mbështesë trajnerin Mauricio Pochettino me investime të konsiderueshme në afatin kalimtar të janarit."
-      },
-      {
-        "type": "paragraph",
-        "text": "Sipas Sky Sports, Djajtë e Kuq planifikojnë të synojnë një mbrojtës të majtë, një qendërmbrojtës dhe një sulmues pas një fillimi të tmerrshëm të sezonit që i kushtoi Michael Carrickut punën e tij."
-      },
-      {
-        "type": "paragraph",
-        "text": "Trajneri i ri pritet të thotë fjalën e tij për objektivat e mundshëm, me raportet e mëparshme që sugjeronin se ai mund të ketë një ndikim më të madh në rekrutimin sesa paraardhësit e tij."
-      },
-      {
-        "type": "paragraph",
-        "text": "Calvin Bassey i Fulhamit dhe Jarrad Branthwaite i Evertonit janë dy qendërmbrojtës që United po i monitoron. Bassey mund të jetë një objektiv më i arritshëm, me kontratën e tij që skadon verën e ardhshme. Megjithatë, Alvaro Arbeloa ka konfirmuar se klubi planifikon t'i ofrojë atij një marrëveshje të re."
-      },
-      {
-        "type": "heading",
-        "text": "E pyetën për problemin e madh të Man Utd nën drejtimin e Carrick, Pochettino dha një përgjigje interesante"
-      },
-      {
-        "type": "image",
-        "url": "https://telegrafi.com/media-library/image.webp?id=68708033&width=300",
-        "alt": "",
-        "caption": ""
-      },
-      {
-        "type": "paragraph",
-        "text": "Branthwaite është një objektiv afatgjatë për United, por kontrata e tij është e vlefshme deri në vitin 2030, gjë që e bën qëndrimin negociues të Evertonit shumë më të fortë."
-      },
-      {
-        "type": "paragraph",
-        "text": "Në pozicionin e mbrojtësit të majtë, Antonee Robinson i Fulhamit pritet të ribashkohet me Pochettinon, pasi ka punuar me argjentinasin në SHBA. Alejandro Balde i Barcelonës mund të jetë i disponueshëm pas lidhjeve të verës, por Rayan Ait-Nouri i Manchester Cityt nuk është një objektiv në këtë fazë."
-      },
-      {
-        "type": "paragraph",
-        "text": "Megjithatë, në sulm, United nuk duket se ka një kandidat të spikatur, pasi Dominic Calvert-Lewin duket se do të qëndrojë te Leeds. Shumë gjëra do të varen nga e ardhmja e Joshua Zirkzee, me holandezin e hapur për t'u larguar nëse nuk luan rregullisht para afatit kalimtar. /Telegrafi/"
-      }
-    ],
-    "kategoria": "Sport",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68708587&width=980",
-    "koha": "18/11/2026 16:02",
-    "published_at": "2026-11-18T16:02:27.866512+01:00",
-    "source_published_at": "2026-11-18T14:56:35Z",
-    "link_origjinal": "https://telegrafi.com/drejtuesit-e-man-utd-planifikojne-te-mbeshtesin-pochettinon-me-tri-perforcime-ne-janar/",
-    "slug": "drejtuesit-e-man-utd-planifikojne-te-mbeshtesin-pochettinon-me-tri-perforcime-ne-janar",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/drejtuesit-e-man-utd-planifikojne-te-mbeshtesin-pochettinon-me-tri-perforcime-ne-janar/",
-        "titulli": "Drejtuesit e Man Utd planifikojnë të mbështesin Pochettinon me tri përforcime në janar"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Nesër Kuvendi nga ora 10:00 trajton ligjin për Specialen, 1 orë më vonë, në seancë tjetër, në rend dite është buxheti",
-    "permbajtja": "Kuvendi i Kosovës, ka njoftuar se të nesërmen do zhvillohen dy seanca.\nE para do nis nga ora 10:00, ku në rend dite është edhe votimi i Ligjit për Specialen.\n‘’Votimi i Propozim Rezolutës nga Interpelanca me ministrin e Ministrisë së Shëndetësisë, z. Arben Vitia, në lidhje me vdekjen e pacientes me kancer të gjirit që mbeti katër muaj pa terapi dhe mungesa e barnave onkologjike; 10. Votimi i Propozim Rezolutës nga Mocioni përmbajtjesor mbi gjendjen në planifikimin, çmimin dhe furnizimin me energji elektrike në Kosovë; 11. Rishqyrtimi i Ligjit nr. 11/L-001 për ndryshimin dhe plotësimin e Ligjit nr. 05/L-053 për Dhomat e Specializuara dhe Zyrën e Prokurorit të Specializuar, të rikthyer nga Presidentja e Republikës së Kosovës’’, thuhet në njoftim.\nNdërsa seanca e radhës pritet të nis nga ora 11:00, ku parashihen disa pika në rend dite, përfshirë këtu edhe çështjen e buxhetit.\nRendi i plotë i ditës në seancën e dytë:\nMiratimi i procesverbalit nga seanca e mëparshme,\nDeklarimet jashtë rendit të ditës,\nPyetjet parlamentare,\nShqyrtimi i Vendimit të Qeverisë së Republikës së Kosovës për masat e emergjencës për furnizimin e energjisë, nr. 03/11 datë 16.11.2026,\nShqyrtimi i parë i Projektligjit nr. 11/L-028 mbi ndarjet buxhetore për Buxhetin e Republikës së Kosovës për vitin 2027,\nShqyrtimi i parë i Projektligjit nr.11/L-020 për Efiçiencë të energjisë,\nShqyrtimi i parë i Projektligjit nr.11/L-023 për Inspektoratin Qendror të Trashëgimisë Kulturore,\nProcedimi i nismave legjislative të qytetarëve për hartimin e projektligjeve nga Kuvendi i Republikës së Kosovës,\nEmërimi i anëtarëve të Këshillit Kombëtar të Shkencës,\nZgjedhje e dy (2) anëtarëve nga komuniteti shqiptar, një (1) anëtar nga komuniteti serb dhe një (1) anëtar nga komunitetet jo shumicë në Bordin e Radiotelevizionit të Kosovës,\nRekomandimi i Komisionit për Administratë Publike, Digjitalizim, Pushtet Lokal, Media dhe Zhvillim Rajonal për shkarkimin e katër (4) anëtarëve të Këshillit të Pavarur Mbikëqyrës për Shërbimin Civil të Kosovës,\nPropozimi i GP të LDK-së për zëvendësimin e anëtarit në Komisionin Parlamentar Hetimor për veprimet dhe mosveprimet institucionale lidhur me vrasjen e Arlinda Zekajt dhe trajtimin e dhunës ndaj fëmijëve dhe grave në familje.\nFluturime nga Baseli për në Prishtinë dhe anasjelltas me çmime shumë të volitshme Reisebüro Prishtina ofron sherbime të sigurta,...",
-    "content_blocks": [],
-    "kategoria": "Politikë",
-    "imazhi": "https://www.gazetaexpress.com/wp-content/uploads/2026/11/904472541_1134754566038946_5072005973266963036_n.jpg",
-    "koha": "18/11/2026 16:02",
-    "published_at": "2026-11-18T16:02:32.287926+01:00",
-    "source_published_at": "2026-11-18T14:56:38Z",
-    "link_origjinal": "https://www.gazetaexpress.com/neser-kuvendi-nga-ora-1000-trajton-ligjin-per-specialen-1-ore-me-vone-ne-seance-tjeter-ne-rend-dite-eshte-buxheti/",
-    "slug": "neser-kuvendi-nga-ora-1000trajton-ligjin-per-specialen-1-ore-me-vone-ne-seance-tjeter-ne-rend-dite-eshte-buxheti",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://www.gazetaexpress.com/neser-kuvendi-nga-ora-1000-trajton-ligjin-per-specialen-1-ore-me-vone-ne-seance-tjeter-ne-rend-dite-eshte-buxheti/",
-        "titulli": "Nesër Kuvendi nga ora 10:00 trajton ligjin për Specialen, 1 orë më vonë, në seancë tjetër, në rend dite është buxheti"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Tregtia me shumicë në Zvicër shënon gjendjen më të mirë në tre vjet, përmirësohen kërkesa dhe fitimet",
-    "permbajtja": "Sektori i tregtisë me shumicë në Zvicër ka shënuar përmirësim të kushteve të biznesit, duke arritur nivelin më të mirë të tre viteve të fundit.\nSipas anketës së fundit ekonomike të Institutit Ekonomik Zviceran KOF në ETH Zurich, të publikuar të mërkurën, 37 për qind e kompanive të anketuara e vlerësojnë gjendjen e tyre të biznesit si të mirë, shkruan Watson.\nNdërkohë, 48 për qind e kompanive e konsiderojnë atë të kënaqshme, ndërsa 15 për qind e vlerësojnë si të dobët.\nPërmirësimi është vërejtur si në kërkesë, ashtu edhe në përfitueshmëri. Sipas Federatës Zvicerane të Tregtisë me Shumicë, kompanitë e këtij sektori presin që situata të përmirësohet edhe më tej gjatë gjashtë muajve të ardhshëm.\nShoqata përfaqëson 34 shoqata të industrive të ndryshme, me rreth 3.500 kompani që operojnë në fusha të tilla si tregtia e çelikut, vajrave minerale, verës dhe teknologjisë mjekësore.\nDallime mes sektorëve të ekonomisë\nMegjithatë, zhvillimet nuk janë të njëjta në të gjitha fushat. Tregtia e çelikut po përfiton nga aktiviteti i shtuar në ndërtim, ndërsa sektori i teknologjisë mjekësore ka shënuar rritje prej rreth pesë për qind, transmeton Telegrafi.\nNë anën tjetër, tregtia e drurit vazhdon të përballet me pasojat e rënies së çmimeve, ndërsa tregtia e automjeteve ende nuk ka arritur nivelet e regjistruara para pandemisë.\nNdryshe nga tregtia me shumicë, sektori i shitjes me pakicë ka shënuar dobësim të situatës së biznesit që nga vera. Ndërsa kompanitë e mëdha vazhdojnë ta vlerësojnë pozitivisht gjendjen e tyre, ndërmarrjet e vogla dhe të mesme e konsiderojnë atë tashmë të pafavorshme.\nPritshmëri për një vit sfidues në 2027\nPër vitin 2027, Federata Zvicerane e Tregtisë me Shumicë pret një periudhë përgjithësisht sfiduese.\nShumica e sektorëve të përfaqësuar në federatë parashikojnë rritje të pagave prej rreth një për qind.\nNë të njëjtën kohë, kompanitë kanë shprehur shqetësime për rritjen e presionit nga rregulloret./Telegrafi/",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Sektori i tregtisë me shumicë në Zvicër ka shënuar përmirësim të kushteve të biznesit, duke arritur nivelin më të mirë të tre viteve të fundit."
-      },
-      {
-        "type": "paragraph",
-        "text": "Sipas anketës së fundit ekonomike të Institutit Ekonomik Zviceran KOF në ETH Zurich, të publikuar të mërkurën, 37 për qind e kompanive të anketuara e vlerësojnë gjendjen e tyre të biznesit si të mirë, shkruan Watson."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ndërkohë, 48 për qind e kompanive e konsiderojnë atë të kënaqshme, ndërsa 15 për qind e vlerësojnë si të dobët."
-      },
-      {
-        "type": "paragraph",
-        "text": "Përmirësimi është vërejtur si në kërkesë, ashtu edhe në përfitueshmëri. Sipas Federatës Zvicerane të Tregtisë me Shumicë, kompanitë e këtij sektori presin që situata të përmirësohet edhe më tej gjatë gjashtë muajve të ardhshëm."
-      },
-      {
-        "type": "paragraph",
-        "text": "Shoqata përfaqëson 34 shoqata të industrive të ndryshme, me rreth 3.500 kompani që operojnë në fusha të tilla si tregtia e çelikut, vajrave minerale, verës dhe teknologjisë mjekësore."
-      },
-      {
-        "type": "paragraph",
-        "text": "Dallime mes sektorëve të ekonomisë"
-      },
-      {
-        "type": "paragraph",
-        "text": "Megjithatë, zhvillimet nuk janë të njëjta në të gjitha fushat. Tregtia e çelikut po përfiton nga aktiviteti i shtuar në ndërtim, ndërsa sektori i teknologjisë mjekësore ka shënuar rritje prej rreth pesë për qind, transmeton Telegrafi."
-      },
-      {
-        "type": "paragraph",
-        "text": "Në anën tjetër, tregtia e drurit vazhdon të përballet me pasojat e rënies së çmimeve, ndërsa tregtia e automjeteve ende nuk ka arritur nivelet e regjistruara para pandemisë."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ndryshe nga tregtia me shumicë, sektori i shitjes me pakicë ka shënuar dobësim të situatës së biznesit që nga vera. Ndërsa kompanitë e mëdha vazhdojnë ta vlerësojnë pozitivisht gjendjen e tyre, ndërmarrjet e vogla dhe të mesme e konsiderojnë atë tashmë të pafavorshme."
-      },
-      {
-        "type": "paragraph",
-        "text": "Pritshmëri për një vit sfidues në 2027"
-      },
-      {
-        "type": "paragraph",
-        "text": "Për vitin 2027, Federata Zvicerane e Tregtisë me Shumicë pret një periudhë përgjithësisht sfiduese."
-      },
-      {
-        "type": "paragraph",
-        "text": "Shumica e sektorëve të përfaqësuar në federatë parashikojnë rritje të pagave prej rreth një për qind."
-      },
-      {
-        "type": "paragraph",
-        "text": "Në të njëjtën kohë, kompanitë kanë shprehur shqetësime për rritjen e presionit nga rregulloret./Telegrafi/"
-      }
-    ],
-    "kategoria": "Ekonomi",
-    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68708584&width=980",
-    "koha": "18/11/2026 16:02",
-    "published_at": "2026-11-18T16:02:36.097685+01:00",
-    "source_published_at": "2026-11-18T14:55:26Z",
-    "link_origjinal": "https://telegrafi.com/tregtia-me-shumice-ne-zvicer-shenon-gjendjen-me-te-mire-ne-tre-vjet-permiresohen-kerkesa-dhe-fitimet/",
-    "slug": "tregtia-me-shumice-ne-zvicer-shenon-gjendjen-me-te-mire-ne-tre-vjet-permiresohen-kerkesa-dhe-fitimet",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/tregtia-me-shumice-ne-zvicer-shenon-gjendjen-me-te-mire-ne-tre-vjet-permiresohen-kerkesa-dhe-fitimet/",
-        "titulli": "Tregtia me shumicë në Zvicër shënon gjendjen më të mirë në tre vjet, përmirësohen kërkesa dhe fitimet"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
   }
 ]
