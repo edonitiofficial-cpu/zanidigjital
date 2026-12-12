@@ -1,5 +1,365 @@
 [
   {
+    "titulli": "Si t’i pastroni raftet e frigoriferit pa i gërvishtur apo dëmtuar",
+    "permbajtja": "Pastrimi i frigoriferit nuk ka të bëjë vetëm me higjienën, por edhe me jetëgjatësinë e tij.\nRaftet kërkojnë kujdes të veçantë, pasi sfungjerët e ashpër, detergjentët e papërshtatshëm dhe ndryshimet e menjëhershme të temperaturës mund të shkaktojnë gërvishtje ose çarje.\nShumica e rafteve të frigoriferëve janë prej qelqi të temperuar, ndërsa disa modele kanë rafte metalike të veshura me plastikë.\nPër këtë arsye, para pastrimit duhet të kontrolloni udhëzimet e prodhuesit dhe të shmangni zbardhuesin e paholluar, leshin e çelikut dhe sfungjerët gërryes. Gjithashtu, raftet me ndriçim LED ose pjesë elektrike të integruara nuk duhet të zhyten në ujë.\nFillimisht, zbrazni frigoriferin dhe largoni raftet me kujdes. Nëse ushqimet që prishen do të qëndrojnë jashtë frigoriferit për më shumë se 30 minuta, vendosini në një frigorifer portativ. Lërini raftet e qelqit të arrijnë temperaturën e dhomës përpara se t'i lani.\nMos i vendosni kurrë raftet e ftohta në ujë të nxehtë, pasi ndryshimi i menjëhershëm i temperaturës mund të shkaktojë çarjen e tyre.\nPër pastrim, mjafton një enë me ujë të ngrohtë dhe disa pika detergjent për larjen e enëve. Përdorni një leckë të butë mikrofibre ose sfungjer joabraziv dhe pastroni të dyja anët e raftit, duke u kushtuar vëmendje të veçantë qosheve ku grumbullohen mbetjet e ushqimit. Në fund, shpëlajini me ujë të pastër dhe thajini mirë.\nNëse raftet janë shumë të mëdha për t'u larë në lavaman, mund të përdorni një shishe spërkatëse me ujë dhe sapun ose një përzierje me pjesë të barabarta ujë dhe uthull të bardhë.\nGjatë pastrimit, mos harroni as sirtarët dhe pjesën e brendshme të frigoriferit. Lajini sirtarët me ujë dhe sapun, ndërsa sipërfaqet e brendshme pastrojini me një leckë të lagur.\nPër mbetjet e ushqimit që janë ngjitur, mund të përdorni një pastë me sodë buke dhe ujë. Në fund, fshijini të gjitha sipërfaqet me një leckë të pastër dhe thajini. Vëmendje të veçantë kushtojini edhe gomës rreth derës, pasi ajo ndihmon në mbylljen e duhur të frigoriferit.\nPër ta mbajtur frigoriferin të pastër për më gjatë, fshini kavanozët dhe enët përpara se t'i vendosni përsëri në rafte.\nMund të përdorni edhe mbrojtëse plastike ose silikoni që pastrohen lehtë. Një tjetër zgjidhje është vendosja e një mbrojtëseje në raftin e poshtëm, për të mbledhur lëngjet që mund të derdhen. Gjithashtu, pastroni menjëherë çdo derdhje dhe bëni një pastrim të lehtë të rafteve të përdorura më shpesh të paktën një herë në javë. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Pastrimi i frigoriferit nuk ka të bëjë vetëm me higjienën, por edhe me jetëgjatësinë e tij."
+      },
+      {
+        "type": "paragraph",
+        "text": "Raftet kërkojnë kujdes të veçantë, pasi sfungjerët e ashpër, detergjentët e papërshtatshëm dhe ndryshimet e menjëhershme të temperaturës mund të shkaktojnë gërvishtje ose çarje."
+      },
+      {
+        "type": "paragraph",
+        "text": "Shumica e rafteve të frigoriferëve janë prej qelqi të temperuar, ndërsa disa modele kanë rafte metalike të veshura me plastikë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Për këtë arsye, para pastrimit duhet të kontrolloni udhëzimet e prodhuesit dhe të shmangni zbardhuesin e paholluar, leshin e çelikut dhe sfungjerët gërryes. Gjithashtu, raftet me ndriçim LED ose pjesë elektrike të integruara nuk duhet të zhyten në ujë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Fillimisht, zbrazni frigoriferin dhe largoni raftet me kujdes. Nëse ushqimet që prishen do të qëndrojnë jashtë frigoriferit për më shumë se 30 minuta, vendosini në një frigorifer portativ. Lërini raftet e qelqit të arrijnë temperaturën e dhomës përpara se t'i lani."
+      },
+      {
+        "type": "paragraph",
+        "text": "Mos i vendosni kurrë raftet e ftohta në ujë të nxehtë, pasi ndryshimi i menjëhershëm i temperaturës mund të shkaktojë çarjen e tyre."
+      },
+      {
+        "type": "paragraph",
+        "text": "Për pastrim, mjafton një enë me ujë të ngrohtë dhe disa pika detergjent për larjen e enëve. Përdorni një leckë të butë mikrofibre ose sfungjer joabraziv dhe pastroni të dyja anët e raftit, duke u kushtuar vëmendje të veçantë qosheve ku grumbullohen mbetjet e ushqimit. Në fund, shpëlajini me ujë të pastër dhe thajini mirë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nëse raftet janë shumë të mëdha për t'u larë në lavaman, mund të përdorni një shishe spërkatëse me ujë dhe sapun ose një përzierje me pjesë të barabarta ujë dhe uthull të bardhë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjatë pastrimit, mos harroni as sirtarët dhe pjesën e brendshme të frigoriferit. Lajini sirtarët me ujë dhe sapun, ndërsa sipërfaqet e brendshme pastrojini me një leckë të lagur."
+      },
+      {
+        "type": "paragraph",
+        "text": "Për mbetjet e ushqimit që janë ngjitur, mund të përdorni një pastë me sodë buke dhe ujë. Në fund, fshijini të gjitha sipërfaqet me një leckë të pastër dhe thajini. Vëmendje të veçantë kushtojini edhe gomës rreth derës, pasi ajo ndihmon në mbylljen e duhur të frigoriferit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Për ta mbajtur frigoriferin të pastër për më gjatë, fshini kavanozët dhe enët përpara se t'i vendosni përsëri në rafte."
+      },
+      {
+        "type": "paragraph",
+        "text": "Mund të përdorni edhe mbrojtëse plastike ose silikoni që pastrohen lehtë. Një tjetër zgjidhje është vendosja e një mbrojtëseje në raftin e poshtëm, për të mbledhur lëngjet që mund të derdhen. Gjithashtu, pastroni menjëherë çdo derdhje dhe bëni një pastrim të lehtë të rafteve të përdorura më shpesh të paktën një herë në javë. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Lajme",
+    "imazhi": "https://telegrafi.com/media-library/image.png?id=68918432&width=980",
+    "koha": "12/12/2026 17:48",
+    "published_at": "2026-12-12T17:48:49.801228+01:00",
+    "source_published_at": "2026-12-12T16:47:45Z",
+    "link_origjinal": "https://telegrafi.com/si-ti-pastroni-raftet-e-frigoriferit-pa-i-gervishtur-apo-demtuar/",
+    "slug": "si-ti-pastroni-raftet-e-frigoriferit-pa-i-gervishtur-apo-demtuar",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/si-ti-pastroni-raftet-e-frigoriferit-pa-i-gervishtur-apo-demtuar/",
+        "titulli": "Si t’i pastroni raftet e frigoriferit pa i gërvishtur apo dëmtuar"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Dy vëllezër nga Peja hapën AVIANO-n në mes të pandemisë, sot një prej emrave të njohur të gastronomisë në qytet",
+    "permbajtja": "Në një kohë kur në të gjithë botën kishte dilema në mbijetesën e bizneseve dhe kompanive, dy vëllezër nga Peja vendosën të sjellin një shije të re në qytet.\nAVIANO u hap në mars të vitit 2021, në kohën e pandemisë së COVID-19, për t’u bërë një prej bizneseve më të njohura të gastronomisë pejane.\nNë qytetin e kulturës së ushqimit tradicional dhe kualitativ, AVIANO solli risi, duke u bërë zgjedhja e shumë familjeve, miqve e grupeve të ndryshme sociale.\nAgron dhe Blerim Qerkinaj janë dy vëllezërit që qëndrojnë prapa punës së vullnetshme, të pastër dhe cilësore.\nAVIANO fizikisht gjendet te lokacioni i njohur si “Te Dulia”, por në shtëpitë tuaja mund të vijë shpejt dhe freskët, nëse porositni në numrat për “delivery”.\nAVIANO – Një herë e provon, kurrë më nuk e ndërron.",
+    "content_blocks": [],
+    "kategoria": "Ekonomi",
+    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/12/cover-8-scaled.png",
+    "koha": "12/12/2026 17:48",
+    "published_at": "2026-12-12T17:48:54.478192+01:00",
+    "source_published_at": "2026-12-12T16:47:34Z",
+    "link_origjinal": "https://indeksonline.net/dy-vellezer-nga-peja-hapen-aviano-n-ne-mes-te-pandemise-sot-nje-prej-emrave-te-njohur-te-gastronomise-ne-qytet/",
+    "slug": "dy-vellezer-nga-peja-hapen-aviano-n-ne-mes-te-pandemise-sot-nje-prej-emrave-te-njohur-te-gastronomise-ne-qytet",
+    "eshte_balline": false,
+    "burime": [
+      {
+        "url": "https://indeksonline.net/dy-vellezer-nga-peja-hapen-aviano-n-ne-mes-te-pandemise-sot-nje-prej-emrave-te-njohur-te-gastronomise-ne-qytet/",
+        "titulli": "Dy vëllezër nga Peja hapën AVIANO-n në mes të pandemisë, sot një prej emrave të njohur të gastronomisë në qytet"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [
+      "Pejë"
+    ]
+  },
+  {
+    "titulli": "Pas Mattssonit, edhe Bamieh kritikon Specialen: Ngre alarmin për rrezikun e njëanshmërisë dhe ndërhyrjes politike në drejtësi",
+    "permbajtja": "Mënyra e themelimit të Gjykatës Speciale, mungesa e përfaqësimit të shqiptarëve në përbërjen e saj dhe mandati që nuk trajton në mënyrë të barabartë krimet e pretenduara të të dyja komuniteteve kanë qenë në fokus të kritikave të ish-prokurores britanike në EULEX, Maria Bamieh.\nNë një intervistë për Gazetën Express, Maria Bamieh ka ngritur shqetësime serioze lidhur me pavarësinë, paanshmërinë dhe legjitimitetin e Gjykatës Speciale, duke e cilësuar mosadresimin e këtyre çështjeve që në fazën e themelimit si një gabim serioz institucional.\nIsh-prokurorja britanike ka bërë të ditur se rezervat e saj ndaj këtij mekanizmi gjyqësor datojnë që nga viti 2014, kur po zhvillohej procesi për themelimin e gjykatës.\n“Kisha shqetësime për mungesën e gjyqtarëve dhe stafit shqiptarë, gjë që, sipas mendimit tim, krijonte rrezikun e njëanshmërisë reale ose të perceptuar”, ka deklaruar Bamieh.\nSipas saj, një mekanizëm gjyqësor që do të trajtonte krimet e lidhura me luftën në Kosovë do të duhej të përfshinte krimet e pretenduara të kryera si nga shqiptarët, ashtu edhe nga serbët, duke garantuar përfaqësimin e duhur të të dyja komuniteteve në administrimin e drejtësisë.\nRrethanat politike të themelimit të Speciales dhe pikëpyetjet mbi pavarësinë e saj\nBamieh ka ngritur shqetësime edhe për rrethanat politike dhe presionin ndërkombëtar që kanë shoqëruar procesin e themelimit të Gjykatës Speciale.\nSipas saj, pasojat që këto rrethana mund të kenë për pavarësinë e gjykatës dhe besimin e publikut nuk janë shqyrtuar në masën e duhur.\n“Është thelbësore që konsideratat politike të mos ndikojnë në vendimmarrjen gjyqësore”, ka theksuar ish-prokurorja britanike.\nAjo ka vlerësuar se mënyra e themelimit dhe përbërja e këtij mekanizmi gjyqësor kanë krijuar perceptimin e njëanshmërisë, pavarësisht provave të paraqitura në proceset individuale gjyqësore.\nBamieh rikthen në vëmendje denoncimet e Malcolm Simmonsit\nNë intervistën e saj, ish-prokurorja britanike ka rikthyer në vëmendje edhe pretendimet e ish-gjyqtarit të EULEX-it, Malcolm Simmons, lidhur me mënyrën e përzgjedhjes së gjyqtarëve për procese të caktuara gjyqësore.\nBamieh ka deklaruar se, bazuar në përvojën e saj personale, nuk ka arsye për t'i hedhur poshtë shqetësimet e ngritura nga Simmonsi.\nMegjithatë, ajo ka sqaruar se nuk është në pozitë të nxjerrë përfundime lidhur me sjelljen individuale të gjyqtarëve të përfshirë.\nSipas saj, këto pretendime ngrenë pikëpyetje të rëndësishme për besimin në institucionet e drejtësisë dhe perceptimin e paanshmërisë së tyre.\nMandati i Speciales, një gabim serioz institucional\nDuke kritikuar strukturën dhe fushëveprimin e Gjykatës Speciale, Bamieh ka argumentuar se krijimi i një mekanizmi ndërkombëtar më të balancuar, që do të trajtonte krimet e pretenduara të autorëve shqiptarë dhe serbë, do të kishte kontribuar në shmangien e perceptimit të trajtimit të pabarabartë.\n“Besoj se mosadresimi i këtyre shqetësimeve që në fillim ishte një gabim serioz institucional”, ka deklaruar ajo për Express.\nPozita politike apo ushtarake nuk përbën dëshmi të përgjegjësisë penale\nBamieh ka folur edhe për doktrinën e “Ndërmarrjes së Përbashkët Kriminale”, të përdorur nga Zyra e Prokurorit të Specializuar në procesin gjyqësor ndaj ish-krerëve të Ushtrisë Çlirimtare të Kosovës, Hashim Thaçit, Kadri Veselit, Rexhep Selimit dhe Jakup Krasniqit.\nNdonëse nuk ka shprehur kundërshtime në parim ndaj kësaj doktrine juridike, ajo ka theksuar se Prokuroria duhet të dëshmojë elementet konkrete të përgjegjësisë penale dhe përgjegjësinë individuale të secilit prej të akuzuarve.\n“Vetëm pozita politike apo ushtarake nuk është e mjaftueshme për të krijuar përgjegjësi penale”, ka deklaruar Bamieh.\nIsh-prokurorja ka bërë të ditur se nuk i ka studiuar në thellësi provat e paraqitura në gjykim, ndërsa kritikat e saj përqendrohen kryesisht në strukturën institucionale, pavarësinë dhe paanshmërinë e perceptuar të gjykatës.\nDuke iu referuar përvojës së saj në UNMIK dhe EULEX, Bamieh ka theksuar se asistenca ndërkombëtare duhet të forcojë pavarësinë e gjyqësorit, llogaridhënien dhe pronësinë vendore mbi proceset e drejtësisë, e jo të minojë besimin e qytetarëve në to.\nKritikat e Bamieh vijnë vetëm dy ditë pas deklaratave të ish-shefit të Divizionit Ekzekutiv të EULEX-it, Mats Mattsson, i cili ka ngritur pretendime për instrumentalizimin politik të Gjykatës Speciale.\nNë një intervistë për podcastin suedez “Spionpodden”, të gazetarit Mikael Hylin, një pjesë e së cilës është transmetuar ekskluzivisht në emisionin “Debat Plus” në Televizionin Dukagjini, Mattsson ka pretenduar se procesi në Hagë është përdorur për largimin e elitës politike të Kosovës.\nSipas tij, pas mosvërtetimit të pretendimeve për trafikim të organeve, hetimet ndryshuan drejtim, duke u përqendruar në ndjekjen penale të figurave të larta politike të Kosovës.\n“Kjo është një metodë ku i përdor rastet penale për të nxjerrë përfitime politike”, ka deklaruar Mattsson.\nAi ka vlerësuar se procesi në Hagë ka ndikuar në zhvillimet politike të Kosovës, ndërsa ka ngritur dyshime për motivet politike që mund ta kenë shoqëruar atë.\n“Por mua më duket shumë si një gjykim politik”, ka deklaruar ish-zyrtari i EULEX-it, duke pranuar se nuk është mjaftueshëm i informuar për të gjitha provat që po shqyrtohen në gjykim.\nZhdukja e raportit të Bamieh dhe dyshimet për tentimhelmimin e ish-zyrtarit të inteligjencës së EULEX-it\nNë të njëjtën intervistë, Mattsson ka ngritur pretendime serioze edhe për mënyrën se si ishin trajtuar dyshimet për korrupsion brenda misionit evropian për sundimin e ligjit në Kosovë.\nAi ka rrëfyer se ish-zyrtari i inteligjencës së EULEX-it, Michael Rawlinson, kishte zbuluar se një raport që lidhej me denoncimet e prokurores Maria Bamieh ishte zhdukur nga dokumentacioni i misionit.\n“Michael Rawlinson zbuloi se raporti i prokurores ishte zhdukur në mënyrë misterioze”, ka deklaruar Mattsson.\nSipas tij, ekzistonin gjurmë që dëshmonin se dokumenti kishte mbërritur në EULEX, por ai nuk ishte gjetur në dokumentacionin e misionit.\nMattsson ka përmendur gjithashtu pretendimet për transaksione bankare në vlerë prej rreth 200 milionë eurosh, duke kritikuar mungesën e hetimeve për pastrim parash apo mashtrim.\nKrahas këtyre denoncimeve, ish-zyrtari i EULEX-it ka zbuluar se Rawlinson kishte dyshuar se ishte mbajtur nën vëzhgim dhe se dikush kishte hyrë në banesën e tij, duke ngritur dyshime edhe për një tentimhelmim të mundshëm. Këto pretendime nuk janë konfirmuar në mënyrë të pavarur.",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Mënyra e themelimit të Gjykatës Speciale, mungesa e përfaqësimit të shqiptarëve në përbërjen e saj dhe mandati që nuk trajton në mënyrë të barabartë krimet e pretenduara të të dyja komuniteteve kanë qenë në fokus të kritikave të ish-prokurores britanike në EULEX, Maria Bamieh."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në një intervistë për Gazetën Express, Maria Bamieh ka ngritur shqetësime serioze lidhur me pavarësinë, paanshmërinë dhe legjitimitetin e Gjykatës Speciale, duke e cilësuar mosadresimin e këtyre çështjeve që në fazën e themelimit si një gabim serioz institucional."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ish-prokurorja britanike ka bërë të ditur se rezervat e saj ndaj këtij mekanizmi gjyqësor datojnë që nga viti 2014, kur po zhvillohej procesi për themelimin e gjykatës."
+      },
+      {
+        "type": "image",
+        "url": "https://ads.overstack.app/delivery/lg.php?bannerid=31&campaignid=30&zoneid=13&loc=https%3A%2F%2Fwww.dukagjini.com%2Fsq%2F2026%2F12%2Fpas-mattssonit-bamieh-kritikon-specialen-ngre-alarmin-rrezikun-njeanshmerise-nderhyrjes-politike-drejtesi%2F&referer=https%3A%2F%2Fwww.dukagjini.com%2Fsq&cb=2579c8c60b",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "“Kisha shqetësime për mungesën e gjyqtarëve dhe stafit shqiptarë, gjë që, sipas mendimit tim, krijonte rrezikun e njëanshmërisë reale ose të perceptuar”, ka deklaruar Bamieh."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas saj, një mekanizëm gjyqësor që do të trajtonte krimet e lidhura me luftën në Kosovë do të duhej të përfshinte krimet e pretenduara të kryera si nga shqiptarët, ashtu edhe nga serbët, duke garantuar përfaqësimin e duhur të të dyja komuniteteve në administrimin e drejtësisë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Rrethanat politike të themelimit të Speciales dhe pikëpyetjet mbi pavarësinë e saj"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bamieh ka ngritur shqetësime edhe për rrethanat politike dhe presionin ndërkombëtar që kanë shoqëruar procesin e themelimit të Gjykatës Speciale."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas saj, pasojat që këto rrethana mund të kenë për pavarësinë e gjykatës dhe besimin e publikut nuk janë shqyrtuar në masën e duhur."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Është thelbësore që konsideratat politike të mos ndikojnë në vendimmarrjen gjyqësore”, ka theksuar ish-prokurorja britanike."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ajo ka vlerësuar se mënyra e themelimit dhe përbërja e këtij mekanizmi gjyqësor kanë krijuar perceptimin e njëanshmërisë, pavarësisht provave të paraqitura në proceset individuale gjyqësore."
+      },
+      {
+        "type": "paragraph",
+        "text": "Bamieh rikthen në vëmendje denoncimet e Malcolm Simmonsit"
+      },
+      {
+        "type": "paragraph",
+        "text": "Në intervistën e saj, ish-prokurorja britanike ka rikthyer në vëmendje edhe pretendimet e ish-gjyqtarit të EULEX-it, Malcolm Simmons, lidhur me mënyrën e përzgjedhjes së gjyqtarëve për procese të caktuara gjyqësore."
+      },
+      {
+        "type": "paragraph",
+        "text": "Bamieh ka deklaruar se, bazuar në përvojën e saj personale, nuk ka arsye për t'i hedhur poshtë shqetësimet e ngritura nga Simmonsi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, ajo ka sqaruar se nuk është në pozitë të nxjerrë përfundime lidhur me sjelljen individuale të gjyqtarëve të përfshirë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas saj, këto pretendime ngrenë pikëpyetje të rëndësishme për besimin në institucionet e drejtësisë dhe perceptimin e paanshmërisë së tyre."
+      },
+      {
+        "type": "paragraph",
+        "text": "Mandati i Speciales, një gabim serioz institucional"
+      },
+      {
+        "type": "paragraph",
+        "text": "Duke kritikuar strukturën dhe fushëveprimin e Gjykatës Speciale, Bamieh ka argumentuar se krijimi i një mekanizmi ndërkombëtar më të balancuar, që do të trajtonte krimet e pretenduara të autorëve shqiptarë dhe serbë, do të kishte kontribuar në shmangien e perceptimit të trajtimit të pabarabartë."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Besoj se mosadresimi i këtyre shqetësimeve që në fillim ishte një gabim serioz institucional”, ka deklaruar ajo për Express."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pozita politike apo ushtarake nuk përbën dëshmi të përgjegjësisë penale"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bamieh ka folur edhe për doktrinën e “Ndërmarrjes së Përbashkët Kriminale”, të përdorur nga Zyra e Prokurorit të Specializuar në procesin gjyqësor ndaj ish-krerëve të Ushtrisë Çlirimtare të Kosovës, Hashim Thaçit, Kadri Veselit, Rexhep Selimit dhe Jakup Krasniqit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndonëse nuk ka shprehur kundërshtime në parim ndaj kësaj doktrine juridike, ajo ka theksuar se Prokuroria duhet të dëshmojë elementet konkrete të përgjegjësisë penale dhe përgjegjësinë individuale të secilit prej të akuzuarve."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Vetëm pozita politike apo ushtarake nuk është e mjaftueshme për të krijuar përgjegjësi penale”, ka deklaruar Bamieh."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ish-prokurorja ka bërë të ditur se nuk i ka studiuar në thellësi provat e paraqitura në gjykim, ndërsa kritikat e saj përqendrohen kryesisht në strukturën institucionale, pavarësinë dhe paanshmërinë e perceptuar të gjykatës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Duke iu referuar përvojës së saj në UNMIK dhe EULEX, Bamieh ka theksuar se asistenca ndërkombëtare duhet të forcojë pavarësinë e gjyqësorit, llogaridhënien dhe pronësinë vendore mbi proceset e drejtësisë, e jo të minojë besimin e qytetarëve në to."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kritikat e Bamieh vijnë vetëm dy ditë pas deklaratave të ish-shefit të Divizionit Ekzekutiv të EULEX-it, Mats Mattsson, i cili ka ngritur pretendime për instrumentalizimin politik të Gjykatës Speciale."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në një intervistë për podcastin suedez “Spionpodden”, të gazetarit Mikael Hylin, një pjesë e së cilës është transmetuar ekskluzivisht në emisionin “Debat Plus” në Televizionin Dukagjini, Mattsson ka pretenduar se procesi në Hagë është përdorur për largimin e elitës politike të Kosovës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas tij, pas mosvërtetimit të pretendimeve për trafikim të organeve, hetimet ndryshuan drejtim, duke u përqendruar në ndjekjen penale të figurave të larta politike të Kosovës."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Kjo është një metodë ku i përdor rastet penale për të nxjerrë përfitime politike”, ka deklaruar Mattsson."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ai ka vlerësuar se procesi në Hagë ka ndikuar në zhvillimet politike të Kosovës, ndërsa ka ngritur dyshime për motivet politike që mund ta kenë shoqëruar atë."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Por mua më duket shumë si një gjykim politik”, ka deklaruar ish-zyrtari i EULEX-it, duke pranuar se nuk është mjaftueshëm i informuar për të gjitha provat që po shqyrtohen në gjykim."
+      },
+      {
+        "type": "paragraph",
+        "text": "Zhdukja e raportit të Bamieh dhe dyshimet për tentimhelmimin e ish-zyrtarit të inteligjencës së EULEX-it"
+      },
+      {
+        "type": "paragraph",
+        "text": "Në të njëjtën intervistë, Mattsson ka ngritur pretendime serioze edhe për mënyrën se si ishin trajtuar dyshimet për korrupsion brenda misionit evropian për sundimin e ligjit në Kosovë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ai ka rrëfyer se ish-zyrtari i inteligjencës së EULEX-it, Michael Rawlinson, kishte zbuluar se një raport që lidhej me denoncimet e prokurores Maria Bamieh ishte zhdukur nga dokumentacioni i misionit."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Michael Rawlinson zbuloi se raporti i prokurores ishte zhdukur në mënyrë misterioze”, ka deklaruar Mattsson."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas tij, ekzistonin gjurmë që dëshmonin se dokumenti kishte mbërritur në EULEX, por ai nuk ishte gjetur në dokumentacionin e misionit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Mattsson ka përmendur gjithashtu pretendimet për transaksione bankare në vlerë prej rreth 200 milionë eurosh, duke kritikuar mungesën e hetimeve për pastrim parash apo mashtrim."
+      },
+      {
+        "type": "paragraph",
+        "text": "Krahas këtyre denoncimeve, ish-zyrtari i EULEX-it ka zbuluar se Rawlinson kishte dyshuar se ishte mbajtur nën vëzhgim dhe se dikush kishte hyrë në banesën e tij, duke ngritur dyshime edhe për një tentimhelmim të mundshëm. Këto pretendime nuk janë konfirmuar në mënyrë të pavarur."
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68918430&width=980",
+    "koha": "12/12/2026 17:49",
+    "published_at": "2026-12-12T17:49:00.661404+01:00",
+    "source_published_at": "2026-12-12T16:46:27Z",
+    "link_origjinal": "https://telegrafi.com/pas-mattssonit-edhe-bamieh-kritikon-specialen-ngre-alarmin-per-rrezikun-e-njeanshmerise-dhe-nderhyrjes-politike-ne-drejtesi/",
+    "slug": "pas-mattssonit-edhe-bamieh-kritikon-specialen-ngre-alarmin-per-rrezikun-e-njeanshmerise-dhe-nderhyrjes-politike-ne-drejtesi",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/pas-mattssonit-edhe-bamieh-kritikon-specialen-ngre-alarmin-per-rrezikun-e-njeanshmerise-dhe-nderhyrjes-politike-ne-drejtesi/",
+        "titulli": "Pas Mattssonit, edhe Bamieh kritikon Specialen: Ngre alarmin për rrezikun e njëanshmërisë dhe ndërhyrjes politike në drejtësi"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Ministria e Shëndetësisë liron hapësirat e uzurpuara në QKUK, Qeveria del me njoftim!",
+    "permbajtja": "Ministria e Shëndetësisë, në bashkëpunim me Ministrinë e Mjedisit dhe Planifikimit Hapësinor, inspektoratet përkatëse dhe Policinë e Kosovës, ka nisur lirimin e hapësirave publike të uzurpuara në Qendrën Klinike Universitare të Kosovës.\nSipas njoftimit, këto hapësira kanë qenë të uzurpuara për vite me radhë, ndërsa aksioni po zhvillohet me qëllim të rikthimit të tyre në pronësi dhe shërbim të institucioneve publike, transmeton IndeksOnline.\nNdërkohë, nga Qeveria kanë theksuar se zbatimi i ligjit dhe mbrojtja e pronës publike mbeten prioritete, duke bërë të ditur se në këtë proces nuk do të ketë kompromise.\n“Hapësirat e QKUK-së duhet t’u shërbejnë pacientëve dhe tash e tutje janë në shërbim të tyre”, thuhet në mesazhin e Ministrisë së Shëndetësisë.",
+    "content_blocks": [],
+    "kategoria": "Politikë",
+    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/12/foto-nga-qeveria.jpg",
+    "koha": "12/12/2026 17:49",
+    "published_at": "2026-12-12T17:49:05.205023+01:00",
+    "source_published_at": "2026-12-12T16:45:56Z",
+    "link_origjinal": "https://indeksonline.net/ministria-e-shendetesise-liron-hapesirat-e-uzurpuara-ne-qkuk-qeveria-del-me-njoftim/",
+    "slug": "ministria-e-shendetesise-liron-hapesirat-e-uzurpuara-ne-qkuk-qeveria-del-me-njoftim",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://indeksonline.net/ministria-e-shendetesise-liron-hapesirat-e-uzurpuara-ne-qkuk-qeveria-del-me-njoftim/",
+        "titulli": "Ministria e Shëndetësisë liron hapësirat e uzurpuara në QKUK, Qeveria del me njoftim!"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [],
+    "featured_rank": 3,
+    "selection_reasons": [
+      "Freskia: 39.91/40",
+      "Në ballinën e burimit: +12",
+      "Ndikim te qytetarët — Shëndetësi: +14",
+      "Tema: Shëndetësi",
+      "Larmi burimesh dhe temash"
+    ]
+  },
+  {
+    "titulli": "Elvana Shala në Malajzi, flet për diplomacinë publike dhe rolin e të rinjve në ndërtimin e paqes",
+    "permbajtja": "Ambasadorja e Vullnetit të Mirë për Kosovën në IHRC, Elvana Shala, po qëndron në Kuala Lumpur të Malajzisë, ku po merr pjesë në Forumin Global të Diplomatëve të Rinj, me ftesë të organizatës Youth Peace and Leadership Organization.\nForumi ka nisur punimet sot dhe ka mbledhur 50 Ambasadorë të Vullnetit të Mirë nga vende të ndryshme të botës, diplomatë dhe përfaqësues të sektorëve të biznesit dhe shoqërisë civile.\nGjatë forumit, Shala ka folur për rolin e diplomacisë publike përballë konflikteve globale dhe kontributin që mund të japin liderët e rinj në ndërtimin e paqes dhe avancimin e bashkëpunimit ndërkombëtar, duke marrë si shembull përvojën e Kosovës, si vend që ka kaluar nëpër konflikt dhe proces të gjatë të rindërtimit.\nNë fjalën e saj para të pranishmëve, ajo ka theksuar se ndërtimi i paqes nuk fillon vetëm në tryezat e negociatave apo brenda institucioneve ndërkombëtare, por edhe përmes arsimit, dialogut, respektit të ndërsjellë dhe mirëkuptimit të këndvështrimeve të ndryshme.\nShala ka identifikuar pesë mënyra përmes të cilave diplomacia publike mund të ndikojë në ndërtimin e paqes: krijimin e urave lidhëse ndërmjet kulturave dhe shteteve, avancimin e arsimit gjithëpërfshirës, përfshirjen kuptimplotë të diplomatëve në proceset vendimmarrëse, shndërrimin e solidaritetit në veprime konkrete dhe forcimin e përgjegjësisë përtej kufijve kombëtarë.\nDuke folur për përvojën e Kosovës, Shala ka thënë se paqja nuk nënkupton vetëm mungesën e luftës, por edhe qasjen në arsim, mundësitë e barabarta, përfshirjen shoqërore dhe dinjitetin për secilin individ.\n“Duke ardhur nga Kosova, një shoqëri me përvojën e saj të konfliktit dhe procesin e gjatë të rindërtimit, kam mësuar se paqja nuk është thjesht mungesa e luftës. Paqja nënkupton gjithashtu qasje në arsim, mundësi të barabarta, përfshirje shoqërore, dinjitet dhe mundësinë që çdo individ të jetojë pa diskriminim”, ka deklaruar ajo.\nShala ka theksuar gjithashtu rëndësinë e dialogut ndërkombëtar, njohjes dhe solidaritetit për shoqëritë me histori komplekse, duke shtuar se diplomacia nuk duhet t'i lidhë vetëm qeveritë, por edhe njerëzit.\nE pyetur nëse diplomacia publike mund të sjellë ndryshime konkrete në situatat kur përpjekjet tradicionale diplomatike përballen me sfida, Shala është shprehur se kjo është e mundur, veçanërisht kur ekzistojnë ndjeshmëri politike, mospajtime historike apo mungesë besimi.\n“Diplomacia tradicionale mbetet thelbësore, por ndonjëherë kufizohet nga interesat politike, protokollet formale dhe qëndrimet shtetërore. Diplomacia publike mund të krijojë hapësira shtesë për dialog, ku të rinjtë lidhen përtej dallimeve politike dhe ndërtojnë marrëdhënie mbi bazën e vlerave të përbashkëta, mirëkuptimit të ndërsjellë dhe dinjitetit njerëzor”, ka thënë Shala.",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Ambasadorja e Vullnetit të Mirë për Kosovën në IHRC, Elvana Shala, po qëndron në Kuala Lumpur të Malajzisë, ku po merr pjesë në Forumin Global të Diplomatëve të Rinj, me ftesë të organizatës Youth Peace and Leadership Organization."
+      },
+      {
+        "type": "paragraph",
+        "text": "Forumi ka nisur punimet sot dhe ka mbledhur 50 Ambasadorë të Vullnetit të Mirë nga vende të ndryshme të botës, diplomatë dhe përfaqësues të sektorëve të biznesit dhe shoqërisë civile."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjatë forumit, Shala ka folur për rolin e diplomacisë publike përballë konflikteve globale dhe kontributin që mund të japin liderët e rinj në ndërtimin e paqes dhe avancimin e bashkëpunimit ndërkombëtar, duke marrë si shembull përvojën e Kosovës, si vend që ka kaluar nëpër konflikt dhe proces të gjatë të rindërtimit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në fjalën e saj para të pranishmëve, ajo ka theksuar se ndërtimi i paqes nuk fillon vetëm në tryezat e negociatave apo brenda institucioneve ndërkombëtare, por edhe përmes arsimit, dialogut, respektit të ndërsjellë dhe mirëkuptimit të këndvështrimeve të ndryshme."
+      },
+      {
+        "type": "paragraph",
+        "text": "Shala ka identifikuar pesë mënyra përmes të cilave diplomacia publike mund të ndikojë në ndërtimin e paqes: krijimin e urave lidhëse ndërmjet kulturave dhe shteteve, avancimin e arsimit gjithëpërfshirës, përfshirjen kuptimplotë të diplomatëve në proceset vendimmarrëse, shndërrimin e solidaritetit në veprime konkrete dhe forcimin e përgjegjësisë përtej kufijve kombëtarë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Duke folur për përvojën e Kosovës, Shala ka thënë se paqja nuk nënkupton vetëm mungesën e luftës, por edhe qasjen në arsim, mundësitë e barabarta, përfshirjen shoqërore dhe dinjitetin për secilin individ."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Duke ardhur nga Kosova, një shoqëri me përvojën e saj të konfliktit dhe procesin e gjatë të rindërtimit, kam mësuar se paqja nuk është thjesht mungesa e luftës. Paqja nënkupton gjithashtu qasje në arsim, mundësi të barabarta, përfshirje shoqërore, dinjitet dhe mundësinë që çdo individ të jetojë pa diskriminim”, ka deklaruar ajo."
+      },
+      {
+        "type": "paragraph",
+        "text": "Shala ka theksuar gjithashtu rëndësinë e dialogut ndërkombëtar, njohjes dhe solidaritetit për shoqëritë me histori komplekse, duke shtuar se diplomacia nuk duhet t'i lidhë vetëm qeveritë, por edhe njerëzit."
+      },
+      {
+        "type": "paragraph",
+        "text": "E pyetur nëse diplomacia publike mund të sjellë ndryshime konkrete në situatat kur përpjekjet tradicionale diplomatike përballen me sfida, Shala është shprehur se kjo është e mundur, veçanërisht kur ekzistojnë ndjeshmëri politike, mospajtime historike apo mungesë besimi."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Diplomacia tradicionale mbetet thelbësore, por ndonjëherë kufizohet nga interesat politike, protokollet formale dhe qëndrimet shtetërore. Diplomacia publike mund të krijojë hapësira shtesë për dialog, ku të rinjtë lidhen përtej dallimeve politike dhe ndërtojnë marrëdhënie mbi bazën e vlerave të përbashkëta, mirëkuptimit të ndërsjellë dhe dinjitetit njerëzor”, ka thënë Shala."
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68918390&width=980",
+    "koha": "12/12/2026 17:49",
+    "published_at": "2026-12-12T17:49:09.356573+01:00",
+    "source_published_at": "2026-12-12T16:43:50Z",
+    "link_origjinal": "https://telegrafi.com/elvana-shala-ne-malajzi-flet-per-diplomacine-publike-dhe-rolin-e-te-rinjve-ne-ndertimin-e-paqes/",
+    "slug": "elvana-shala-ne-malajzi-flet-per-diplomacine-publike-dhe-rolin-e-te-rinjve-ne-ndertimin-e-paqes",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/elvana-shala-ne-malajzi-flet-per-diplomacine-publike-dhe-rolin-e-te-rinjve-ne-ndertimin-e-paqes/",
+        "titulli": "Elvana Shala në Malajzi, flet për diplomacinë publike dhe rolin e të rinjve në ndërtimin e paqes"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
     "titulli": "“Na përplasi nëpër dhomë si kukulla prej lecke”- rrëfimet e banorëve pas shpërthimeve në Serbi",
     "permbajtja": "Andrija Llukiq, një student 23-vjeçar nga Bariqi, tha se u zgjua nga një shpërthim i fuqishëm në orët e hershme të mëngjesit.\nAi ndodhej në shtëpi me familjen e ngushtë, pranë fabrikës “Prva Iskra”.\n“Përmes dritares pashë zjarrin dhe tymin që po përhapeshin. Pastaj i telefonuam zjarrfikësit. Ata na thanë se ishin njoftuar. Më pas u dëgjuan disa shpërthime më të vogla, por nuk dukej diçka e veçantë”, kujton Llukiq.\n“Pastaj ndodhi një shpërthim i madh. U zgjova në shtrat, me dritaren pranë meje. Kur u ngrita, pashë se pjesa tjetër e familjes ishte në korridor, ndërsa babai im ishte i shtrirë pa ndjenja pranë shtratit tim”, shtoi ai.\nSipas Llukiqit, babai i tij shpejt e mori veten dhe familja u largua nga shtëpia.\n“Të gjitha kornizat në shtëpi kishin rënë nga vendet e tyre. Kur dolëm jashtë, e kuptuam menjëherë se diçka kishte ndodhur në ‘Prva Iskra’. Dy veturat tona ishin shkatërruar, ndërsa e treta mezi mund të lëvizte. U nisëm drejt familjarëve tanë në Sremqicë, përmes rrugëve dhe fshatrave përreth”, tha ai.\nAi shtoi se të gjithë anëtarët e familjes së tij ishin evakuuar nga Bariqi. Babai i tij ishte kontrolluar në Qendrën Emergjente dhe jeta e tij nuk ishte në rrezik.\nNenad Jevdenoviq, 59 vjeç, nga Bariçi, i tha Radios Evropa e Lirë se ajo që ndodhi në fabrikën “Prva Iskra” ishte një tragjedi kombëtare.\nAi dhe bashkëshortja e tij jetojnë në një shtëpi rreth 500 metra larg vendit ku ndodhën shpërthimet.\n“Rreth orës tre pati një shpërthim të lehtë. Nuk dukej i tmerrshëm, por ishte më i fuqishëm se një bombë e zakonshme. Në atë moment menduam se dikush kishte hedhur një koktej molotovi apo diçka të ngjashme. Nga dritarja pamë një shkëlqim të kuq në qiell, në anën ku ndodhet fabrika. Bashkëshortja ime dhe unë u përpoqëm të lëviznim, por në atë moment ndodhi shpërthimi i dytë. Ishte i tmerrshëm. Na përplasi nëpër dhomë si kukulla prej lecke”, tha Jevdenoviq.\nSipas tij, nga fuqia e shpërthimit u thyen të gjitha dritaret dhe dyert e shtëpisë.\n“Gjithçka u shkatërrua, ndërsa ne pësuam lëndime të lehta. Teksa po përpiqeshim të dilnim nga shtëpia, ndodhi shpërthimi i tretë. Ishte i tmerrshëm, shumë i fuqishëm. Çatia e shtëpisë u dëmtua, tjegullat ranë dhe të gjitha veturat u shkatërruan”, tha ai.\nNë kohën kur dha deklaratën për media, bashkëshortja e tij ndodhej ende në Qendrën Emergjente, por jeta e saj nuk ishte në rrezik.",
     "content_blocks": [
@@ -258,14 +618,7 @@
       }
     ],
     "source_count": 1,
-    "komunat": [],
-    "featured_rank": 5,
-    "selection_reasons": [
-      "Freskia: 39.52/40",
-      "Në ballinën e burimit: +12",
-      "Tema: Sport",
-      "Larmi burimesh dhe temash"
-    ]
+    "komunat": []
   },
   {
     "titulli": "Rrëfimi i Zojës për vëllain në Amerikë përlot Gjakun: E kuptoj dhimbjen e nënës së saj",
@@ -350,9 +703,9 @@
     ],
     "source_count": 1,
     "komunat": [],
-    "featured_rank": 3,
+    "featured_rank": 5,
     "selection_reasons": [
-      "Freskia: 39.34/40",
+      "Freskia: 38.91/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Arsim: +14",
       "Tema: Arsim",
@@ -2285,7 +2638,15 @@
       }
     ],
     "source_count": 1,
-    "komunat": []
+    "komunat": [],
+    "featured_rank": 4,
+    "selection_reasons": [
+      "Freskia: 35.91/40",
+      "Në ballinën e burimit: +12",
+      "Ndikim te qytetarët — Shërbime publike: +18",
+      "Tema: Shërbime publike",
+      "Larmi burimesh dhe temash"
+    ]
   },
   {
     "titulli": "Mustafa: Kosova po përballet me krizë të rëndë energjetike, raporti i ZRRE-së u mbajt i fshehur për afro dhjetë muaj",
@@ -2309,7 +2670,7 @@
     "komunat": [],
     "featured_rank": 1,
     "selection_reasons": [
-      "Freskia: 36.39/40",
+      "Freskia: 35.96/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shërbime publike: +18",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -4906,7 +5267,7 @@
     "komunat": [],
     "featured_rank": 2,
     "selection_reasons": [
-      "Freskia: 32.28/40",
+      "Freskia: 31.85/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Siguri dhe emergjenca: +16",
       "Tema: Siguri dhe emergjenca",
@@ -5960,15 +6321,6 @@
     "source_count": 1,
     "komunat": [
       "Deçan"
-    ],
-    "featured_rank": 4,
-    "selection_reasons": [
-      "Freskia: 30.29/40",
-      "Në ballinën e burimit: +12",
-      "Ndikim te qytetarët — Shërbime publike: +18",
-      "Referencë e qartë në Kosovë/komunë: +6",
-      "Tema: Shërbime publike",
-      "Larmi burimesh dhe temash"
     ]
   },
   {
@@ -342889,169 +343241,5 @@
     ],
     "source_count": 1,
     "komunat": []
-  },
-  {
-    "titulli": "Era e fortë shkakton dëme në Prishtinë",
-    "permbajtja": "Era e fortë që ka përfshirë Prishtinën ka shkaktuar dëme në disa pjesë të qytetit.\nIndeksonline ka siguruar pamje nga rruga ”Muharrem Fejza” në Prishtinë ku shihet një veturë e dëmtuar nga rënia e një lisi.\nDëme nga era janë raportuar edhe në lagjen Mati dhe Ulpiana. Në vendin e ngjarjes kanë dalë ekipet e Policisë së Kosovës dhe zjarrfikësit, të cilët po merren me situatën. Deri më tani nuk ka informacione për persona të lënduar.\nPamje:",
-    "content_blocks": [],
-    "kategoria": "Lajme",
-    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/11/AQOlo-J-wamowWfiWLLmCtmMShm88nBIL3xPc3prY3PIkYm1HyL8YFUyzjSsdR6PEKnrS5VjnXaFn4id6kKJdu5AVtZP8iLljNB-6GLb5g.mp4",
-    "koha": "20/11/2026 08:02",
-    "published_at": "2026-11-20T08:02:16.778329+01:00",
-    "source_published_at": "2026-11-20T07:00:06Z",
-    "link_origjinal": "https://indeksonline.net/era-e-forte-shkakton-deme-ne-prishtine/",
-    "slug": "era-e-forte-shkakton-deme-ne-prishtine",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://indeksonline.net/era-e-forte-shkakton-deme-ne-prishtine/",
-        "titulli": "Era e fortë shkakton dëme në Prishtinë"
-      }
-    ],
-    "source_count": 1,
-    "komunat": [
-      "Prishtinë"
-    ]
-  },
-  {
-    "titulli": "Alarm për dronë në aeroportin e Xhenovas në Itali, mbyllet për dy orë",
-    "permbajtja": "Një alarm për dron u lëshua në Aeroportin e Xhenovës mbrëmjen e djeshme, duke detyruar aeroportin Cristoforo Colombo të mbyllej për dy orë.\nNë orën 20:10, u lëshua një ndalim fluturimesh për hapësirën ajrore përreth aeroportit, i cili u hoq pak pas orës 22:00 pasi u kryen të gjitha kontrollet.\nSipas mediave italiane, stafi i kullës së kontrollit të trafikut ajror vuri re dy dronë dhe ndaloi ngritjen e një avioni të ITA Airways që fluturonte për në Romë. Ai u bllokua në pistë pa leje për ngritje, ku pasagjerët u zbritën dhe më pas hipën përsëri në bord. Më pas edhe fluturime të tjera u vonuan.\nPrania e mundshme e dronëve u raportua në lindje dhe perëndim të pistës.\nPolicia dhe Autoriteti Kombëtar i Aviacionit Civil i Italisë po hetojnë origjinën e mjeteve ajrore pa pilot, të cilat më vonë u zhdukën nga radari.",
-    "content_blocks": [],
-    "kategoria": "Lajme",
-    "imazhi": "https://www.gazetaexpress.com/wp-content/uploads/2026/11/ae.webp",
-    "koha": "20/11/2026 08:02",
-    "published_at": "2026-11-20T08:02:21.230231+01:00",
-    "source_published_at": "2026-11-20T06:59:02Z",
-    "link_origjinal": "https://www.gazetaexpress.com/alarm-per-drone-ne-aeroportin-e-xhenovas-ne-itali-mbyllet-per-dy-ore/",
-    "slug": "alarm-per-drone-ne-aeroportin-e-xhenovas-ne-itali-mbyllet-per-dy-ore",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://www.gazetaexpress.com/alarm-per-drone-ne-aeroportin-e-xhenovas-ne-itali-mbyllet-per-dy-ore/",
-        "titulli": "Alarm për dronë në aeroportin e Xhenovas në Itali, mbyllet për dy orë"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Trump: Putini po sprapset paksa në luftën e Ukrainës, ka mundur të jetë shumë më i ashpër",
-    "permbajtja": "Presidenti i Shteteve të Bashkuara, Donald Trump, tha para gazetarëve të hënën se ai mendon që homologu i tij rus, Vladimir Putin, “është duke u sprapsur” në luftën e Ukrainës.\n“Putini është duke u sprapsur paksa sa i përket Ukrainës. Ka mundur të jetë shumë më i ashpër, sinqerisht” – tha kreu i Shtëpisë së Bardhë, raporton gazeta “The Independent”.\nKomenti i tij vjen vetëm një muaj pasi Zyra për të Drejtat e Njeriut e Kombeve të Bashkuara vërtetoi se më shumë se 15 mijë civilë ishin vrarë ose lënduar në Ukrainë gjatë tetë muajve të parë të këtij viti.\nKjo zyrë vlerësoi se mesatarisht mbi 400 civilë ishin vrarë ose lënduar për çdo javë – 55 për qind më shumë se në periudhën e njëjtë të vitit 2025.",
-    "content_blocks": [],
-    "kategoria": "Politikë",
-    "imazhi": "https://www.gazetaexpress.com/wp-content/uploads/2026/11/2026-10-17t012836z-455791147-rc2r7gacnkd8-rtrmadp-3-usa-trump-sanctions.webp",
-    "koha": "20/11/2026 08:02",
-    "published_at": "2026-11-20T08:02:33.896196+01:00",
-    "source_published_at": "2026-11-20T06:54:07Z",
-    "link_origjinal": "https://www.gazetaexpress.com/trump-putini-po-sprapset-paksa-ne-luften-e-ukraines-ka-mundur-te-jete-shume-me-i-ashper/",
-    "slug": "trump-putini-po-sprapset-paksa-ne-luften-e-ukraines-ka-mundur-te-jete-shume-me-i-ashper",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://www.gazetaexpress.com/trump-putini-po-sprapset-paksa-ne-luften-e-ukraines-ka-mundur-te-jete-shume-me-i-ashper/",
-        "titulli": "Trump: Putini po sprapset paksa në luftën e Ukrainës, ka mundur të jetë shumë më i ashpër"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Një person i lënduar nga erërat e forta në Ferizaj, dëme në biznese, ndërtesa e automjete",
-    "permbajtja": "Erërat e fuqishme që kanë përfshirë mbrëmjen e sotme territorin e Ferizajt, përfshirë edhe rrugët magjistrale, kanë shkaktuar dëme materiale në biznese, ndërtesa publike dhe automjete. Po ashtu, është raportuar për një person të lënduar në Ferizaj.\nKështu bën të ditur Policia e Kosovës, në një njoftim të publikuar të enjten në orët e vona.\nNdryshe, Policia Rajonale e Ferizajt kishte apeluar te të gjithë qytetarët që të shmangin daljet dhe lëvizjet e panevojshme, për të parandaluar rreziqet e mundshme nga kjo situatë.\nNdërkaq, si pasojë e erërave të forta dëme dhe avari është shkaktuar edhe në infrastrukturën energjetike.\nKEDS-i mbrëmë kishte njoftuar se me kërkesë të Policisë së Kosovës ishte ndërprerë energjia elektrike në Ferizaj.\n“Kjo ndërprerje është si masë preventive me qëllim sigurinë e përgjithshme të qytetarëve”, thuhej në njoftimin e KEDS-it. /Telegrafi/",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Erërat e fuqishme që kanë përfshirë mbrëmjen e sotme territorin e Ferizajt, përfshirë edhe rrugët magjistrale, kanë shkaktuar dëme materiale në biznese, ndërtesa publike dhe automjete. Po ashtu, është raportuar për një person të lënduar në Ferizaj."
-      },
-      {
-        "type": "paragraph",
-        "text": "Kështu bën të ditur Policia e Kosovës, në një njoftim të publikuar të enjten në orët e vona."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ndryshe, Policia Rajonale e Ferizajt kishte apeluar te të gjithë qytetarët që të shmangin daljet dhe lëvizjet e panevojshme, për të parandaluar rreziqet e mundshme nga kjo situatë."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ndërkaq, si pasojë e erërave të forta dëme dhe avari është shkaktuar edhe në infrastrukturën energjetike."
-      },
-      {
-        "type": "paragraph",
-        "text": "KEDS-i mbrëmë kishte njoftuar se me kërkesë të Policisë së Kosovës ishte ndërprerë energjia elektrike në Ferizaj."
-      },
-      {
-        "type": "paragraph",
-        "text": "“Kjo ndërprerje është si masë preventive me qëllim sigurinë e përgjithshme të qytetarëve”, thuhej në njoftimin e KEDS-it. /Telegrafi/"
-      },
-      {
-        "type": "embed",
-        "url": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FKosovoPolice%2Fposts%2Fpfbid0pU5VHHVYre5L1cKbrx4hwCe3RtsEiSt2sDj3jVRbxAWwYrDRrmaDjMZTPPswCyjml&show_text=true&width=500",
-        "label": "Shiko videon te burimi"
-      }
-    ],
-    "kategoria": "Lajme",
-    "imazhi": "https://telegrafi.com/media-library/image.png?id=68726285&width=980",
-    "koha": "20/11/2026 08:02",
-    "published_at": "2026-11-20T08:02:37.506118+01:00",
-    "source_published_at": "2026-11-20T06:22:08Z",
-    "link_origjinal": "https://telegrafi.com/nje-person-i-lenduar-nga-ererat-e-forta-te-enjten-mbrema-ne-ferizaj/",
-    "slug": "nje-person-i-lenduar-nga-ererat-e-forta-ne-ferizaj-deme-ne-biznese-ndertesa-e-automjete",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/nje-person-i-lenduar-nga-ererat-e-forta-te-enjten-mbrema-ne-ferizaj/",
-        "titulli": "Një person i lënduar nga erërat e forta në Ferizaj, dëme në biznese, ndërtesa e automjete"
-      }
-    ],
-    "source_count": 1,
-    "komunat": [
-      "Ferizaj"
-    ]
-  },
-  {
-    "titulli": "Një 77-vjeçar humb jetën në aksidentin në rrugën Prishtinë-Podujevë",
-    "permbajtja": "Një person i moshës 77-vjeçare ka humbur jetën si pasojë e një aksidenti të trafikut që ka ndodhur në rrugën Prishtinë-Podujevë.\nViktima, me inicialet I.Ll., dyshohet se në momentin e aksidentit ndodhej në një karrocë invalidore, kur është goditur nga një automjet.\nLajmin për vdekjen e tij e ka konfirmuar Flora Ahmeti, zëdhënëse e Policisë së Kosovës.\nAjo ka bërë të ditur se lidhur me rastin po merret njësia rajonale e trafikut, e cila është duke i zhvilluar procedurat hetimore për zbardhjen e rrethanave të aksidentit.",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Një person i moshës 77-vjeçare ka humbur jetën si pasojë e një aksidenti të trafikut që ka ndodhur në rrugën Prishtinë-Podujevë."
-      },
-      {
-        "type": "paragraph",
-        "text": "Viktima, me inicialet I.Ll., dyshohet se në momentin e aksidentit ndodhej në një karrocë invalidore, kur është goditur nga një automjet."
-      },
-      {
-        "type": "paragraph",
-        "text": "Lajmin për vdekjen e tij e ka konfirmuar Flora Ahmeti, zëdhënëse e Policisë së Kosovës."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ajo ka bërë të ditur se lidhur me rastin po merret njësia rajonale e trafikut, e cila është duke i zhvilluar procedurat hetimore për zbardhjen e rrethanave të aksidentit."
-      }
-    ],
-    "kategoria": "Lajme",
-    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68725186&width=980",
-    "koha": "19/11/2026 23:47",
-    "published_at": "2026-11-19T23:47:10.266140+01:00",
-    "source_published_at": "2026-11-19T22:42:05Z",
-    "link_origjinal": "https://telegrafi.com/nje-77-vjecar-humb-jeten-ne-aksidentin-ne-rrugen-prishtine-podujeve/",
-    "slug": "nje-77-vjecar-humb-jeten-ne-aksidentin-ne-rrugen-prishtine-podujeve",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/nje-77-vjecar-humb-jeten-ne-aksidentin-ne-rrugen-prishtine-podujeve/",
-        "titulli": "Një 77-vjeçar humb jetën në aksidentin në rrugën Prishtinë-Podujevë"
-      }
-    ],
-    "source_count": 1,
-    "komunat": [
-      "Podujevë",
-      "Prishtinë"
-    ],
-    "hero_image": {
-      "source": "https://telegrafi.com/media-library/image.webp?id=68725186&width=980",
-      "small": "/news-images/e6eb1a52b8fa5f29-480.webp",
-      "large": "/news-images/e6eb1a52b8fa5f29-1000.webp"
-    }
   }
 ]
