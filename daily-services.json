@@ -485,9 +485,10 @@
         "excerpt": "Të martën parashikohet mot kryesisht me diell, por me acar të fortë gjatë mëngjesit. Gjithashtu, në lugina dhe ultësira mund të krijohen kushte për mjegull të ngrirë."
       }
     ],
-    "status": "ok",
+    "status": "error",
     "collected_on": "2026-12-12",
     "updated_at": "2026-12-12T21:33:16.581167+01:00",
-    "checked_at": "2026-12-12T21:33:16.581167+01:00"
+    "checked_at": "2026-12-13T11:48:02.766851+01:00",
+    "error_type": "HTTPError"
   }
 }
