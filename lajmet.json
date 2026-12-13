@@ -1,5 +1,353 @@
 [
   {
+    "titulli": "Samsung do t'ju lejojë të regjistroni telefonatat në WhatsApp dhe t'i përktheni me AI",
+    "permbajtja": "Samsung po përgatit një funksion të ri për telefonat e saj Galaxy, i cili do t'u mundësojë përdoruesve të regjistrojnë telefonatat zanore edhe në aplikacione të palëve të treta, si WhatsApp, Telegram dhe Messenger.\nPër këtë risi ishte raportuar muajin e kaluar, kur u zbulua se funksioni mund të përfshihej në versionin One UI 9.5. Samsung tashmë ka publikuar dy versione beta të këtij sistemi për serinë Galaxy S26, por asnjëri prej tyre nuk e përmban ende këtë mundësi, pasi ajo vazhdon të jetë në zhvillim.\nMegjithatë, publikimi teknologjik SammyGuru ka arritur ta aktivizojë funksionin në një Galaxy S26 Ultra, duke zbuluar edhe mënyrën se si do të funksionojë.\nOpsioni për aktivizimin e tij gjendet në aplikacionin standard Phone, te Settings, Call recording and transcripts dhe më pas Record calls in other apps. Aty shfaqen aplikacionet e instaluara që mbështesin regjistrimin e telefonatave.\nGjatë testimit janë identifikuar WhatsApp, Google Meet, Facebook Messenger, Telegram dhe Instagram, transmeton Telegrafi.\nSipas SammyGuru, gjatë një telefonate zanore në WhatsApp në ekran shfaqet një buton lundrues me mbishkrimin “Record call”. Kur përdoruesi e prek atë, shfaqet një njoftim që sqaron se regjistrimet do të ruhen në historikun e telefonatave në aplikacionin Phone ose në aplikacionin Voice Recorder.\nNjë detaj i rëndësishëm është se personi në anën tjetër të telefonatës do të njoftohet se biseda po regjistrohet. Para fillimit të regjistrimit, ai do të dëgjojë mesazhin zanor: “This call is being recorded”.\nPas konfirmimit, fillon një numërim mbrapsht dhe përdoruesi mund ta anulojë procesin përmes opsionit “Cancel recording”. Kur regjistrimi aktivizohet, butoni në ekran shfaq kohëzgjatjen e tij dhe mundësinë për ta ndërprerë.\nMegjithatë, ekzistojnë disa kufizime. Personat që i bashkohen telefonatës pasi regjistrimi ka filluar nuk do ta dëgjojnë njoftimin automatik. E njëjta gjë mund të ndodhë edhe në disa aplikacione kur mikrofoni i përdoruesit është i çaktivizuar.\nPasi telefonata përfundon ose regjistrimi ndalet manualisht, skedari ruhet në aplikacionin Samsung Voice Recorder. Regjistrimet e telefonatave në WhatsApp do të kenë emrin e këtij aplikacioni në fillim të skedarit, ndërsa ato nga aplikacionet e tjera pritet të identifikohen në mënyrë të ngjashme.\nNjë tjetër veçori interesante është integrimi me inteligjencën artificiale. Voice Recorder do të mundësojë transkriptimin e bisedave, ndërsa Galaxy AI do të ofrojë përkthimin e transkripteve në gjuhët e mbështetura.\nTranskriptet do të përmbajnë edhe identifikimin e folësve dhe shënimin e kohës për secilën pjesë të bisedës. Përdoruesit do të mund t'i përmbledhin ato përmes një funksioni të veçantë.\nSamsung ende nuk ka konfirmuar se kur do ta lansojë zyrtarisht këtë mundësi. Megjithatë, ekziston mundësia që ajo të debutojë fillimisht me serinë Galaxy S27 dhe më pas të shpërndahet edhe në modele të tjera të kompanisë. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Samsung po përgatit një funksion të ri për telefonat e saj Galaxy, i cili do t'u mundësojë përdoruesve të regjistrojnë telefonatat zanore edhe në aplikacione të palëve të treta, si WhatsApp, Telegram dhe Messenger."
+      },
+      {
+        "type": "paragraph",
+        "text": "Për këtë risi ishte raportuar muajin e kaluar, kur u zbulua se funksioni mund të përfshihej në versionin One UI 9.5. Samsung tashmë ka publikuar dy versione beta të këtij sistemi për serinë Galaxy S26, por asnjëri prej tyre nuk e përmban ende këtë mundësi, pasi ajo vazhdon të jetë në zhvillim."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, publikimi teknologjik SammyGuru ka arritur ta aktivizojë funksionin në një Galaxy S26 Ultra, duke zbuluar edhe mënyrën se si do të funksionojë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Opsioni për aktivizimin e tij gjendet në aplikacionin standard Phone, te Settings, Call recording and transcripts dhe më pas Record calls in other apps. Aty shfaqen aplikacionet e instaluara që mbështesin regjistrimin e telefonatave."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjatë testimit janë identifikuar WhatsApp, Google Meet, Facebook Messenger, Telegram dhe Instagram, transmeton Telegrafi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas SammyGuru, gjatë një telefonate zanore në WhatsApp në ekran shfaqet një buton lundrues me mbishkrimin “Record call”. Kur përdoruesi e prek atë, shfaqet një njoftim që sqaron se regjistrimet do të ruhen në historikun e telefonatave në aplikacionin Phone ose në aplikacionin Voice Recorder."
+      },
+      {
+        "type": "paragraph",
+        "text": "Një detaj i rëndësishëm është se personi në anën tjetër të telefonatës do të njoftohet se biseda po regjistrohet. Para fillimit të regjistrimit, ai do të dëgjojë mesazhin zanor: “This call is being recorded”."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pas konfirmimit, fillon një numërim mbrapsht dhe përdoruesi mund ta anulojë procesin përmes opsionit “Cancel recording”. Kur regjistrimi aktivizohet, butoni në ekran shfaq kohëzgjatjen e tij dhe mundësinë për ta ndërprerë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, ekzistojnë disa kufizime. Personat që i bashkohen telefonatës pasi regjistrimi ka filluar nuk do ta dëgjojnë njoftimin automatik. E njëjta gjë mund të ndodhë edhe në disa aplikacione kur mikrofoni i përdoruesit është i çaktivizuar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pasi telefonata përfundon ose regjistrimi ndalet manualisht, skedari ruhet në aplikacionin Samsung Voice Recorder. Regjistrimet e telefonatave në WhatsApp do të kenë emrin e këtij aplikacioni në fillim të skedarit, ndërsa ato nga aplikacionet e tjera pritet të identifikohen në mënyrë të ngjashme."
+      },
+      {
+        "type": "paragraph",
+        "text": "Një tjetër veçori interesante është integrimi me inteligjencën artificiale. Voice Recorder do të mundësojë transkriptimin e bisedave, ndërsa Galaxy AI do të ofrojë përkthimin e transkripteve në gjuhët e mbështetura."
+      },
+      {
+        "type": "paragraph",
+        "text": "Transkriptet do të përmbajnë edhe identifikimin e folësve dhe shënimin e kohës për secilën pjesë të bisedës. Përdoruesit do të mund t'i përmbledhin ato përmes një funksioni të veçantë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Samsung ende nuk ka konfirmuar se kur do ta lansojë zyrtarisht këtë mundësi. Megjithatë, ekziston mundësia që ajo të debutojë fillimisht me serinë Galaxy S27 dhe më pas të shpërndahet edhe në modele të tjera të kompanisë. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Teknologji",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68921524&width=980",
+    "koha": "13/12/2026 21:48",
+    "published_at": "2026-12-13T21:48:57.385445+01:00",
+    "source_published_at": "2026-12-13T20:35:02Z",
+    "link_origjinal": "https://telegrafi.com/samsung-do-t-ju-lejoje-te-regjistroni-telefonatat-ne-whatsapp-dhe-t-i-perktheni-me-ai/",
+    "slug": "samsung-do-tju-lejoje-te-regjistroni-telefonatat-ne-whatsapp-dhe-ti-perktheni-me-ai",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/samsung-do-t-ju-lejoje-te-regjistroni-telefonatat-ne-whatsapp-dhe-t-i-perktheni-me-ai/",
+        "titulli": "Samsung do t'ju lejojë të regjistroni telefonatat në WhatsApp dhe t'i përktheni me AI"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "As akull, as mjegull: Kjo është gjendja e rrugëve në Kosovë",
+    "permbajtja": "Të gjitha rrugët që shpien drejt pikave të kalimit kufitar në Kosovë janë të kalueshme, sipas të dhënave të Qendrës Kombëtare për Menaxhim Kufitar.\nNë përditësimin e publikuar të dielën në mbrëmje, bëhet e ditur se në asnjërën nga rrugët e evidentuara nuk ka akull, mjegull apo rrëshqitje dheu, transmeton IndeksOnline.\nGjendja paraqitet e mirë në të gjitha drejtimet, përfshirë rrugët Mitrovicë-Bërnjak, Gjakovë-Qafë Morinë, Pejë-Kullë, Prishtinë-Mutivodë, Podujevë-Merdarë dhe Prizren-Vërmicë.\nSipas Qendrës Kombëtare për Menaxhim Kufitar, të gjitha këto rrugë vlerësohen si të kalueshme.",
+    "content_blocks": [],
+    "kategoria": "Lajme",
+    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/01/autostrada_bore-e1732307276262.jpg",
+    "koha": "13/12/2026 21:49",
+    "published_at": "2026-12-13T21:49:02.471516+01:00",
+    "source_published_at": "2026-12-13T20:46:15Z",
+    "link_origjinal": "https://indeksonline.net/as-akull-as-mjegull-kjo-eshte-gjendja-e-rrugeve-ne-kosove/",
+    "slug": "as-akull-as-mjegull-kjo-eshte-gjendja-e-rrugeve-ne-kosove",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://indeksonline.net/as-akull-as-mjegull-kjo-eshte-gjendja-e-rrugeve-ne-kosove/",
+        "titulli": "As akull, as mjegull: Kjo është gjendja e rrugëve në Kosovë"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [],
+    "featured_rank": 1,
+    "selection_reasons": [
+      "Freskia: 39.91/40",
+      "Në ballinën e burimit: +12",
+      "Ndikim te qytetarët — Shërbime publike: +18",
+      "Referencë e qartë në Kosovë/komunë: +6",
+      "Tema: Shërbime publike",
+      "Larmi burimesh dhe temash"
+    ]
+  },
+  {
+    "titulli": "Dikush ju ka lënduar dhe nuk ju del nga mendja? Ky ushtrim i thjeshtë mund t’ju çlirojë nga inati",
+    "permbajtja": "Sa herë e riktheni në mendje atë që ju kanë thënë, zemëroheni sikur gjithçka të kishte ndodhur pak çaste më parë. Por, a e dini çfarë fshihet pas këtij reagimi?\n“Duhej t’ia kisha thënë edhe këtë!”\nJu vjen ndër mend pikërisht kur po bëheni gati për gjumë. Kanë kaluar orë, ndoshta edhe ditë nga biseda që ju lëndoi, por tani e dini saktësisht çfarë do të thoshit po të kishit edhe një mundësi.\nPërfytyroni si do t’ju përgjigjej personi tjetër. Pastaj mendoni çfarë do t’i thoshit ju. Pa e kuptuar, po e vazhdoni grindjen vetëm.\nMadje, edhe pasi e keni gjetur përgjigjen e përkryer, vazhdoni të ndiheni po aq të zemëruar sa në fillim.\nPërse e kemi kaq të vështirë të çlirohemi nga një ndjenjë që na konsumon emocionalisht?\nÇfarë fshihet pas zemërimit që nuk kalon?\nDisa njerëz e kanë të vështirë ta pranojnë se janë zemëruar. Thonë “s’ka gjë”, buzëqeshin dhe vazhdojnë sikur asgjë të mos kishte ndodhur, ndonëse përbrenda ndihen të lënduar.\nTë tjerët e ushqejnë zemërimin, sepse ai u jep një ndjesi kontrolli mbi një situatë në të cilën janë ndier të pafuqishëm.\nNdonjëherë është më e lehtë të thuash “jam shumë i zemëruar me të”, sesa të pranosh se të ka lënduar pikërisht personi tek i cili kishe më shumë besim.\nPër disa njerëz, heqja dorë nga inati mund të krijojë përshtypjen se po e falin padrejtësinë ose po e lejojnë tjetrin të dalë pa pasoja.\nMegjithatë, mund të rifitoni qetësinë tuaj dhe njëkohësisht të kërkoni një shpjegim, një ndjesë apo një ndryshim në mënyrën se si ju trajton dikush.\nKu e ndieni zemërimin në trup?\nHerën tjetër kur të kujtoni diçka që ju ka zemëruar, kushtojini vëmendje trupit tuaj.\nA i keni shtrënguar dhëmbët? A ndieni një lëmsh në fyt, rëndesë në kraharor apo shtrëngim në stomak? Ndoshta i keni mbledhur duart grusht pa e kuptuar.\nPikërisht këto ndjesi mund të shërbejnë si pikënisje për një ushtrim të thjeshtë meditimi, të cilin mund ta praktikoni në shtëpi, transmeton Telegrafi.\niStock\nPesë hapa për t’u çliruar nga tensioni emocional\n1. Përqendrohuni te frymëmarrja\nUluni rehat, mbështetini këmbët në dysheme dhe mbyllini sytë, nëse ndiheni mirë. Ndiqni ritmin natyror të frymëmarrjes, pa u përpjekur ta ndryshoni atë.\n2. Kujtoni situatën që ju ka shqetësuar\nPër fillim, zgjidhni një ngjarje që ju ka zemëruar, por që mund ta kujtoni pa u tronditur emocionalisht. Vëreni reagimin e trupit, pa analizuar se kush kishte të drejtë.\n3. Jepuni emër ndjesive\nKalojeni vëmendjen ngadalë nga fytyra te fyti, kraharori dhe barku. Përpiquni të identifikoni atë që ndieni, qoftë nxehtësi, tension, presion, rëndesë apo dridhje.\nPranojeni praninë e këtyre ndjesive, pa e gjykuar veten që po i përjetoni.\n4. Vëzhgoni si ndryshon emocioni\nNdoshta shtrëngimi në fyt fillon të zbutet, ndërsa nxehtësia në fytyrë vazhdon. Relaksoni nofullën, ulni shpatullat dhe hapni pëllëmbët.\nMos u impononi vetes që patjetër të qetësoheni. Jepini emocionit kohë të humbasë gradualisht intensitetin.\n5. Kthejeni vëmendjen tek ajo që ju rrethon\nNdieni mbështetësen e karriges pas shpinës, dëgjoni tingujt përreth dhe hapini ngadalë sytë. Nëse kujtimi ju shqetëson gjithnjë e më shumë, ndërpriteni ushtrimin.\nNjë pyetje që ia vlen t’ia bëni vetes\nPasi të jeni qetësuar disi, pyeteni veten: “Çfarë më ka lënduar në të vërtetë dhe çfarë do të doja të ndryshonte?”\nPërgjigjja mund t’ju zbulojë se pas zemërimit fshihet një zhgënjim, një pritshmëri e papërmbushur, një ndjenjë poshtërimi apo mungesë respekti.\nTë çlirohesh nga inati nuk do të thotë ta shfajësosh atë që të ka lënduar. Do të thotë të mos e përjetosh të njëjtën padrejtësi sa herë që e kujton. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Sa herë e riktheni në mendje atë që ju kanë thënë, zemëroheni sikur gjithçka të kishte ndodhur pak çaste më parë. Por, a e dini çfarë fshihet pas këtij reagimi?"
+      },
+      {
+        "type": "paragraph",
+        "text": "“Duhej t’ia kisha thënë edhe këtë!”"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ju vjen ndër mend pikërisht kur po bëheni gati për gjumë. Kanë kaluar orë, ndoshta edhe ditë nga biseda që ju lëndoi, por tani e dini saktësisht çfarë do të thoshit po të kishit edhe një mundësi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Përfytyroni si do t’ju përgjigjej personi tjetër. Pastaj mendoni çfarë do t’i thoshit ju. Pa e kuptuar, po e vazhdoni grindjen vetëm."
+      },
+      {
+        "type": "paragraph",
+        "text": "Madje, edhe pasi e keni gjetur përgjigjen e përkryer, vazhdoni të ndiheni po aq të zemëruar sa në fillim."
+      },
+      {
+        "type": "paragraph",
+        "text": "Përse e kemi kaq të vështirë të çlirohemi nga një ndjenjë që na konsumon emocionalisht?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Çfarë fshihet pas zemërimit që nuk kalon?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Disa njerëz e kanë të vështirë ta pranojnë se janë zemëruar. Thonë “s’ka gjë”, buzëqeshin dhe vazhdojnë sikur asgjë të mos kishte ndodhur, ndonëse përbrenda ndihen të lënduar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Të tjerët e ushqejnë zemërimin, sepse ai u jep një ndjesi kontrolli mbi një situatë në të cilën janë ndier të pafuqishëm."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndonjëherë është më e lehtë të thuash “jam shumë i zemëruar me të”, sesa të pranosh se të ka lënduar pikërisht personi tek i cili kishe më shumë besim."
+      },
+      {
+        "type": "paragraph",
+        "text": "Për disa njerëz, heqja dorë nga inati mund të krijojë përshtypjen se po e falin padrejtësinë ose po e lejojnë tjetrin të dalë pa pasoja."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, mund të rifitoni qetësinë tuaj dhe njëkohësisht të kërkoni një shpjegim, një ndjesë apo një ndryshim në mënyrën se si ju trajton dikush."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ku e ndieni zemërimin në trup?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Herën tjetër kur të kujtoni diçka që ju ka zemëruar, kushtojini vëmendje trupit tuaj."
+      },
+      {
+        "type": "paragraph",
+        "text": "A i keni shtrënguar dhëmbët? A ndieni një lëmsh në fyt, rëndesë në kraharor apo shtrëngim në stomak? Ndoshta i keni mbledhur duart grusht pa e kuptuar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pikërisht këto ndjesi mund të shërbejnë si pikënisje për një ushtrim të thjeshtë meditimi, të cilin mund ta praktikoni në shtëpi, transmeton Telegrafi."
+      },
+      {
+        "type": "paragraph",
+        "text": "iStock"
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.jpg?id=68921979&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Pesë hapa për t’u çliruar nga tensioni emocional"
+      },
+      {
+        "type": "paragraph",
+        "text": "1. Përqendrohuni te frymëmarrja"
+      },
+      {
+        "type": "paragraph",
+        "text": "Uluni rehat, mbështetini këmbët në dysheme dhe mbyllini sytë, nëse ndiheni mirë. Ndiqni ritmin natyror të frymëmarrjes, pa u përpjekur ta ndryshoni atë."
+      },
+      {
+        "type": "paragraph",
+        "text": "2. Kujtoni situatën që ju ka shqetësuar"
+      },
+      {
+        "type": "paragraph",
+        "text": "Për fillim, zgjidhni një ngjarje që ju ka zemëruar, por që mund ta kujtoni pa u tronditur emocionalisht. Vëreni reagimin e trupit, pa analizuar se kush kishte të drejtë."
+      },
+      {
+        "type": "paragraph",
+        "text": "3. Jepuni emër ndjesive"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kalojeni vëmendjen ngadalë nga fytyra te fyti, kraharori dhe barku. Përpiquni të identifikoni atë që ndieni, qoftë nxehtësi, tension, presion, rëndesë apo dridhje."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pranojeni praninë e këtyre ndjesive, pa e gjykuar veten që po i përjetoni."
+      },
+      {
+        "type": "paragraph",
+        "text": "4. Vëzhgoni si ndryshon emocioni"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndoshta shtrëngimi në fyt fillon të zbutet, ndërsa nxehtësia në fytyrë vazhdon. Relaksoni nofullën, ulni shpatullat dhe hapni pëllëmbët."
+      },
+      {
+        "type": "paragraph",
+        "text": "Mos u impononi vetes që patjetër të qetësoheni. Jepini emocionit kohë të humbasë gradualisht intensitetin."
+      },
+      {
+        "type": "paragraph",
+        "text": "5. Kthejeni vëmendjen tek ajo që ju rrethon"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndieni mbështetësen e karriges pas shpinës, dëgjoni tingujt përreth dhe hapini ngadalë sytë. Nëse kujtimi ju shqetëson gjithnjë e më shumë, ndërpriteni ushtrimin."
+      },
+      {
+        "type": "paragraph",
+        "text": "Një pyetje që ia vlen t’ia bëni vetes"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pasi të jeni qetësuar disi, pyeteni veten: “Çfarë më ka lënduar në të vërtetë dhe çfarë do të doja të ndryshonte?”"
+      },
+      {
+        "type": "paragraph",
+        "text": "Përgjigjja mund t’ju zbulojë se pas zemërimit fshihet një zhgënjim, një pritshmëri e papërmbushur, një ndjenjë poshtërimi apo mungesë respekti."
+      },
+      {
+        "type": "paragraph",
+        "text": "Të çlirohesh nga inati nuk do të thotë ta shfajësosh atë që të ka lënduar. Do të thotë të mos e përjetosh të njëjtën padrejtësi sa herë që e kujton. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Lajme",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68921976&width=980",
+    "koha": "13/12/2026 21:49",
+    "published_at": "2026-12-13T21:49:06.806479+01:00",
+    "source_published_at": "2026-12-13T20:35:00Z",
+    "link_origjinal": "https://telegrafi.com/ky-ushtrim-thjeshte-meditimi-mund-tju-ndihmoje-te-hiqni-dore-nga-inati-dhe-te-gjeni-paqen-e-brendshme/",
+    "slug": "dikush-ju-ka-lenduar-dhe-nuk-ju-del-nga-mendja-ky-ushtrim-i-thjeshte-mund-tju-cliroje-nga-inati",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/ky-ushtrim-thjeshte-meditimi-mund-tju-ndihmoje-te-hiqni-dore-nga-inati-dhe-te-gjeni-paqen-e-brendshme/",
+        "titulli": "Dikush ju ka lënduar dhe nuk ju del nga mendja? Ky ushtrim i thjeshtë mund t’ju çlirojë nga inati"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Përshkallëzohet protesta kundër qeverisë së re në Izrael, Netanyahu: Sapo kemi filluar",
+    "permbajtja": "Tensionet politike në Izrael janë shoqëruar me protesta masive në Tel Aviv, ku mijëra qytetarë kanë dalë në rrugë për të kundërshtuar qeverinë e re të kryeministrit Gadi Eisenkot.\nSipas raportimeve, protesta u organizua pas thirrjes së ish-kryeministrit Benjamin Netanyahu, i cili ka kërkuar nga mbështetësit e tij të vazhdojnë kundërshtimin ndaj koalicionit të ri qeverisës.\nSituata u përshkallëzua kur demonstruesit bllokuan një autostradë, duke nxitur ndërhyrjen e policisë me ujë për shpërndarjen e turmës.\nSipas autoriteteve, pesë policë mbetën të lënduar, ndërsa 30 protestues u arrestuan.\nNetanyahu, i cili humbi pushtetin pasi koalicioni i Eisenkot siguroi shumicën parlamentare, u bëri thirrje qytetarëve që të mos ndalen në kundërshtimin e tyre.\n“Sapo kemi filluar”, deklaroi ai në një mesazh të publikuar në Telegram, duke përgëzuar pjesëmarrësit në protestë.\nIsh-kryeministri ka akuzuar qeverinë e re për shkelje të premtimeve elektorale, veçanërisht për bashkëpunimin me partitë arabe për sigurimin e mbështetjes në parlament.\nNdërkaq, kryeministri Eisenkot ka mbrojtur përfshirjen e qytetarëve arabë në jetën politike dhe shoqërore të Izraelit, duke dënuar sulmet ndaj tyre.",
+    "content_blocks": [],
+    "kategoria": "Politikë",
+    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/12/protesta-ne-izrael.jpg",
+    "koha": "13/12/2026 21:49",
+    "published_at": "2026-12-13T21:49:15.461578+01:00",
+    "source_published_at": "2026-12-13T20:37:15Z",
+    "link_origjinal": "https://indeksonline.net/pershkallezohet-protesta-kunder-qeverise-se-re-ne-izrael-netanyahu-sapo-kemi-filluar/",
+    "slug": "pershkallezohet-protesta-kunder-qeverise-se-re-ne-izrael-netanyahu-sapo-kemi-filluar",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://indeksonline.net/pershkallezohet-protesta-kunder-qeverise-se-re-ne-izrael-netanyahu-sapo-kemi-filluar/",
+        "titulli": "Përshkallëzohet protesta kundër qeverisë së re në Izrael, Netanyahu: Sapo kemi filluar"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Ushtria e Shqipërisë pajiset me 52 automjete të reja",
+    "permbajtja": "Komanda Mbështetëse e Forcave të Armatosura të Shqipërisë do të kenë në dispozicion një flotë të re prej 52 automjetesh për përballimin e emergjencave civile, të prodhuara nga kompania shqiptare “Timak Defence”.\nGjatë një vizite në Bazën e Mbështetjes dhe Emergjencave Civile, në Komandën Mbështetëse, ministri i Mbrojtjes, Ermal Nufi bëri të ditur se mjetet e reja kanë mbërritur dhe janë në procesin e marrjes në dorëzim.\nFlota e re përfshin 35 mjete 4+1, dy vinça, dy autobotë, 5 mjete vetëshkarkuese dhe 8 automjete zjarrfikëse.\nKëto kapacitete do të jenë në dispozicion të Forcave të Armatosura për ndërhyrje në të gjithë territorin e vendit, në funksion të përballimit të situatave të ndryshme emergjente.\nNufi theksoi se pajisja me mjete të reja përbën një tjetër hap në forcimin e gatishmërisë operacionale të Forcave të Armatosura dhe në rritjen e kapaciteteve për përmbushjen e misionit kushtetues në mbështetje të autoriteteve civile.\nDuke iu referuar angazhimit të Forcave të Armatosura gjatë sezonit të verës, Nufi vlerësoi punën e bërë nga efektivët në përballimin e situatave emergjente, duke nënvizuar se institucionet janë të përgatitura për të vijuar këtë mision edhe me kapacitetet e reja.\n“Me këto mjete të reja tregojmë gatishmërinë tonë për të shpëtuar jetët e qytetarëve, për të mbrojtur bizneset e tyre dhe për të qenë kurdoherë gati për të përmbushur misionin tonë”, u shpreh Nufi.\nFuqizimi i kapaciteteve logjistike dhe operacionale të Forcave të Armatosura mbetet një prioritet, me synimin për të garantuar reagim sa më të shpejtë dhe efektiv në mbrojtje të jetës, pronës dhe sigurisë së qytetarëve në çdo situatë emergjente./ATSH",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Komanda Mbështetëse e Forcave të Armatosura të Shqipërisë do të kenë në dispozicion një flotë të re prej 52 automjetesh për përballimin e emergjencave civile, të prodhuara nga kompania shqiptare “Timak Defence”."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjatë një vizite në Bazën e Mbështetjes dhe Emergjencave Civile, në Komandën Mbështetëse, ministri i Mbrojtjes, Ermal Nufi bëri të ditur se mjetet e reja kanë mbërritur dhe janë në procesin e marrjes në dorëzim."
+      },
+      {
+        "type": "paragraph",
+        "text": "Flota e re përfshin 35 mjete 4+1, dy vinça, dy autobotë, 5 mjete vetëshkarkuese dhe 8 automjete zjarrfikëse."
+      },
+      {
+        "type": "paragraph",
+        "text": "Këto kapacitete do të jenë në dispozicion të Forcave të Armatosura për ndërhyrje në të gjithë territorin e vendit, në funksion të përballimit të situatave të ndryshme emergjente."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nufi theksoi se pajisja me mjete të reja përbën një tjetër hap në forcimin e gatishmërisë operacionale të Forcave të Armatosura dhe në rritjen e kapaciteteve për përmbushjen e misionit kushtetues në mbështetje të autoriteteve civile."
+      },
+      {
+        "type": "paragraph",
+        "text": "Duke iu referuar angazhimit të Forcave të Armatosura gjatë sezonit të verës, Nufi vlerësoi punën e bërë nga efektivët në përballimin e situatave emergjente, duke nënvizuar se institucionet janë të përgatitura për të vijuar këtë mision edhe me kapacitetet e reja."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Me këto mjete të reja tregojmë gatishmërinë tonë për të shpëtuar jetët e qytetarëve, për të mbrojtur bizneset e tyre dhe për të qenë kurdoherë gati për të përmbushur misionin tonë”, u shpreh Nufi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Fuqizimi i kapaciteteve logjistike dhe operacionale të Forcave të Armatosura mbetet një prioritet, me synimin për të garantuar reagim sa më të shpejtë dhe efektiv në mbrojtje të jetës, pronës dhe sigurisë së qytetarëve në çdo situatë emergjente./ATSH"
+      },
+      {
+        "type": "embed",
+        "url": "https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1184090057369458%2F&show_text=false&width=267&t=0",
+        "label": "Shiko videon te burimi"
+      }
+    ],
+    "kategoria": "Lajme",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68921974&width=980",
+    "koha": "13/12/2026 21:49",
+    "published_at": "2026-12-13T21:49:19.536053+01:00",
+    "source_published_at": "2026-12-13T20:32:03Z",
+    "link_origjinal": "https://telegrafi.com/ushtria-e-shqiperise-pajiset-me-52-automjete-te-reja/",
+    "slug": "ushtria-e-shqiperise-pajiset-me-52-automjete-te-reja",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/ushtria-e-shqiperise-pajiset-me-52-automjete-te-reja/",
+        "titulli": "Ushtria e Shqipërisë pajiset me 52 automjete të reja"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
     "titulli": "120 vrapues garojnë në një maratonë të pazakontë brenda dyqanit IKEA në Londër",
     "permbajtja": "Një vizitë në IKEA shpesh mund të duket si maratonë, por për 120 persona kjo shprehje do të bëhet realitet. Të dielën, ata do të vrapojnë një maratonë të plotë brenda një prej dyqaneve gjigante të kompanisë suedeze në Londër.\nPjesëmarrësit do të përshkojnë 34 xhiro nëpër ambientet e dyqanit, duke kaluar mes dhomave të ndenjjes, dhomave të gjumit dhe kuzhinave të ekspozuara. Gara do të zhvillohet pa ndërprerje dhe pa mundësi për të bërë blerje.\nNë fund, vrapuesit do të kenë përshkuar 42.2 kilometra dhe do të marrin medalje të veçanta, të cilat do të duhet t’i montojnë vetë, transmeton Telegrafi.\nIdeja për këtë garë të pazakontë i përket Jay McCardle, bashkëthemelues i grupit Sussex Trail Events, i cili organizon gara me koncepte të pazakonta.\nGrupi ka organizuar më parë gara në një stadium të Premier League, në një mol të gjatë dy kilometra, në një parking shumëkatësh dhe madje edhe në një burg viktorian të braktisur.\nKësaj radhe, McCardle vendosi të shfrytëzojë hapësirat gjigante të ekspozitës dhe magazinës së IKEA-s, ku rruga e garës është tashmë e shënuar me shigjeta në dysheme.\n“Gjithçka ishte e përkryer për një garë. I ke shigjetat dhe ke hapësirën”, tha ai.\nMenaxherja e dyqanit në Croydon, në jug të Londrës, Kim Chin-Sung, fillimisht u befasua nga propozimi. Megjithatë, pasi u njoh me garat e tjera të organizuara nga McCardle, ajo dhe ekipi i saj e mbështetën idenë.\n“Kur e dëgjuam për herë të parë, reagimi ynë ishte pak a shumë: ‘Çfarë?’ Por, sa më shumë që ai na tregonte për aktivitetet e mëparshme, aq më shumë na pëlqente ideja. Mund të jetë diçka e çmendur, por edhe shumë argëtuese dhe fantastike”, tha ajo.\nPjesëmarrja ishte e kufizuar në 120 persona, përfshirë 20 punonjës të IKEA-s. Të gjitha vendet u rezervuan brenda pak minutash në qershor, ndërsa afro 1.000 persona u regjistruan në listën e pritjes.\nNjë pjesë e tarifës së regjistrimit prej 80 funtesh (rreth 103 dollarë) do t'i dhurohet organizatës bamirëse Shelter, e cila ndihmon personat e pastrehë.\nVrapuesit vijnë nga Mbretëria e Bashkuar, Irlanda, Belgjika, Holanda dhe Polonia. Për zhvillimin e garës, dyqani do të mbyllet gjatë natës.\nDisa mobilie janë zhvendosur për të krijuar më shumë hapësirë, ndërsa pjesëmarrësit duhet ta përfundojnë garën deri në orën 01:00 të së hënës, në mënyrë që punonjësit të përgatisin dyqanin për hapjen e zakonshme.\nGara do të nisë nga hyrja e dyqanit. Vrapuesit do të ngjiten shkallëve drejt hapësirës së ekspozimit dhe më pas do të ndjekin itinerarin që përdorin zakonisht klientët, duke kaluar pranë divaneve, tavolinave, shtretërve, pajisjeve të banjës dhe ndriçimit.\nRruga vazhdon përmes një korridori të pjerrët drejt magazinës, ku klientët zakonisht marrin kutitë me mobiliet që duhet t'i montojnë vetë. Më pas, pjesëmarrësit do të kalojnë pranë arkave dhe do të kthehen në pikën e nisjes. Çdo xhiro do të regjistrohet me anë të një çipi elektronik.\nAta që lodhen mund të pushojnë në divanet, karriget apo shtretërit e ekspozuar në dyqan, i cili ka një sipërfaqe prej 25 mijë metrash katrorë.\nPër shumicën e pjesëmarrësve, gara është menduar si një aktivitet argëtues. Megjithatë, ata që synojnë fitoren apo një rekord personal do të duhet të respektojnë një rregull të veçantë: nuk do të lejohet parakalimi i rivalëve në sektorin e enëve të kuzhinës, për të shmangur përplasjen me pjata dhe gota.\n“Nuk duam që dikush të sillet si elefant në dyqan porcelani”, tha McCardle.\nNë vijën e finishit, vrapuesit do të shpërblehen me qofte tradicionale suedeze të IKEA-s dhe medalje të veçanta, të cilat, ashtu si mobiliet e kompanisë, do të duhet t'i montojnë vetë. /Telegrafi/",
     "content_blocks": [
@@ -167,9 +515,9 @@
     ],
     "source_count": 1,
     "komunat": [],
-    "featured_rank": 3,
+    "featured_rank": 2,
     "selection_reasons": [
-      "Freskia: 39.83/40",
+      "Freskia: 39.43/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Siguri dhe emergjenca: +16",
       "Tema: Siguri dhe emergjenca",
@@ -431,9 +779,9 @@
     ],
     "source_count": 1,
     "komunat": [],
-    "featured_rank": 2,
+    "featured_rank": 3,
     "selection_reasons": [
-      "Freskia: 39.15/40",
+      "Freskia: 38.75/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Ekonomia familjare: +14",
       "Tema: Ekonomia familjare",
@@ -1466,16 +1814,7 @@
       "source": "https://telegrafi.com/media-library/image.jpg?id=68921668&width=980",
       "small": "/news-images/4509db764a501ef4-480.webp",
       "large": "/news-images/4509db764a501ef4-1000.webp"
-    },
-    "featured_rank": 1,
-    "selection_reasons": [
-      "Freskia: 36.62/40",
-      "Në ballinën e burimit: +12",
-      "Ndikim te qytetarët — Shërbime publike: +18",
-      "Referencë e qartë në Kosovë/komunë: +6",
-      "Tema: Shërbime publike",
-      "Larmi burimesh dhe temash"
-    ]
+    }
   },
   {
     "titulli": "Tretmani më i veçantë i lëkurës, vjen me 30% zbritje tek AL’THEA në Prishtinë",
@@ -2015,9 +2354,9 @@
     "source_count": 2,
     "komunat": [],
     "last_seen_at": "2026-12-13T20:04:26.721452+01:00",
-    "featured_rank": 4,
+    "featured_rank": 5,
     "selection_reasons": [
-      "Freskia: 35.94/40",
+      "Freskia: 35.54/40",
       "Në ballinën e burimit: +12",
       "Burime të ndryshme: +8",
       "Tema: Sport",
@@ -3628,9 +3967,9 @@
     ],
     "source_count": 1,
     "komunat": [],
-    "featured_rank": 5,
+    "featured_rank": 4,
     "selection_reasons": [
-      "Freskia: 32.35/40",
+      "Freskia: 31.95/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Arsim: +14",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -345961,123 +346300,5 @@
     ],
     "source_count": 1,
     "komunat": []
-  },
-  {
-    "titulli": "Jakup Krasniqi mbërrin në shtëpinë e tij në Velani në ditën e katërt të vizitës",
-    "permbajtja": "Ish-kryetari i Kuvendit të Kosovës, Jakup Krasniqi, ka mbërritur sërish në shtëpinë e tij në lagjen Velania të Prishtinës, në ditën e katërt të vizitës së tij humanitare në Kosovë.\nEdhe në mëngjesin e së shtunës, Krasniqi është shoqëruar nga pjesëtarë të EULEX-it, ndërsa në zonën përreth shtëpisë janë të pranishme forca të shtuara të policisë.\nKrasniqi u kthye në Kosovë të mërkurën, pasi Dhomat e Specializuara të Kosovës në Hagë ia lejuan një vizitë familjare për arsye bindëse humanitare.\nGjatë tri ditëve të para, ai ka qëndruar për disa orë në shtëpinë e tij, pranë familjarëve, ndërsa në mbrëmje është dërguar në objektet e EULEX-it në Fushë Kosovë, ku e ka kaluar natën nën mbikëqyrje.\nVizita iu mundësua pas përkeqësimit të gjendjes shëndetësore të bashkëshortes së tij.",
-    "content_blocks": [],
-    "kategoria": "Politikë",
-    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/11/739413-M2ROfKyjrL.jpg",
-    "koha": "21/11/2026 09:32",
-    "published_at": "2026-11-21T09:32:24.834326+01:00",
-    "source_published_at": "2026-11-21T08:23:22Z",
-    "link_origjinal": "https://indeksonline.net/jakup-krasniqi-mberrin-ne-shtepine-e-tij-ne-velani-ne-diten-e-katert-te-vizites/",
-    "slug": "jakup-krasniqi-mberrin-ne-shtepine-e-tij-ne-velani-ne-diten-e-katert-te-vizites",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://indeksonline.net/jakup-krasniqi-mberrin-ne-shtepine-e-tij-ne-velani-ne-diten-e-katert-te-vizites/",
-        "titulli": "Jakup Krasniqi mbërrin në shtëpinë e tij në Velani në ditën e katërt të vizitës"
-      }
-    ],
-    "source_count": 1,
-    "komunat": [
-      "Prishtinë"
-    ]
-  },
-  {
-    "titulli": "Dy ndeshje interesante sot në Superligë, Malisheva pret Dukagjinin dhe Llapi sfidon Vushtrrinë",
-    "permbajtja": "Sot (e shtunë) janë në program dy ndeshje në kuadër të xhiros së 14-të të Superligës së Kosovës në futboll, ku skuadrat do të zbresin në fushë me objektiva të ndryshme, por me rëndësi të madhe për renditjen tabelare.\nNga ora 13:00, Malisheva do të jetë nikoqire e Dukagjinit, skuadra vendase hyn në këtë takim nga pozita e dytë në tabelë me 27 pikë të grumbulluara dhe synon fitoren e radhës për të mbajtur hapin në pjesën e epërme të klasifikimit, transmeton IndeksOnline.\nNë krahun tjetër, Dukagjini gjendet në vendin e gjashtë me 18 pikë dhe do të kërkojë rezultat pozitiv për t’iu afruar më shumë zonës së kryesuesve.\nNë të njëjtin orar, Llapi do të përballet me Vushtrrinë në një duel ku të dyja skuadrat kanë nevojë maksimale për pikë.\nLlapi mban pozitën e nëntë me vetëm 8 pikë dhe kërkon të rikthehet te rezultatet pozitive për t’u këndellur, ndërsa Vushtrria mbyll tabelën në vendin e fundit me vetëm 3 pikë dhe synon të shmangë thellimin e mëtejshëm të krizës në kampionat.\nOrari i ndeshjeve të sotme (13:00):\n- Malisheva – Dukagjini\n- Llapi – Vushtrria",
-    "content_blocks": [],
-    "kategoria": "Sport",
-    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/11/ffk-2.jpg",
-    "koha": "21/11/2026 09:32",
-    "published_at": "2026-11-21T09:32:30.463561+01:00",
-    "source_published_at": "2026-11-21T08:17:08Z",
-    "link_origjinal": "https://indeksonline.net/dy-ndeshje-interesante-sot-ne-superlige-malisheva-pret-dukagjinin-dhe-llapi-sfidon-vushtrrine/",
-    "slug": "dy-ndeshje-interesante-sot-ne-superlige-malisheva-pret-dukagjinin-dhe-llapi-sfidon-vushtrrine",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://indeksonline.net/dy-ndeshje-interesante-sot-ne-superlige-malisheva-pret-dukagjinin-dhe-llapi-sfidon-vushtrrine/",
-        "titulli": "Dy ndeshje interesante sot në Superligë, Malisheva pret Dukagjinin dhe Llapi sfidon Vushtrrinë"
-      }
-    ],
-    "source_count": 1,
-    "komunat": [
-      "Malishevë",
-      "Vushtrri"
-    ]
-  },
-  {
-    "titulli": "Raportohet e zhdukur një vajzë në Prizren",
-    "permbajtja": "Një vajzë është raportuar e zhdukur në Prizren.\nSipas raportit 24-orësh të Policisë së Kosovës, rasti është raportuar më 20 nëntor, nga një grua e cila ka bërë të ditur se vajza e saj ka dalë nga shtëpia dhe nuk dihet vendndodhja e saj.\nRasti ka ndodhur në rrugën “Tahir Sinani”, ndërsa Policia ka bërë të ditur se është duke u hetuar.\n“Rr. Tahir Sinani, Prizren 19.11.2026 – 13:30. Ankuesja më 20.11.2026 ka raportuar se vajza e saj, ka dalë nga shtëpia dhe nuk dihet vend ndodhja e saj. Rasti është duke u hetuar”, thuhet në raport 24-orësh të policisë./IndeksOnline/",
-    "content_blocks": [],
-    "kategoria": "Lajme",
-    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/10/policia-e-kosoves.png",
-    "koha": "21/11/2026 09:32",
-    "published_at": "2026-11-21T09:32:39.251387+01:00",
-    "source_published_at": "2026-11-21T07:52:14Z",
-    "link_origjinal": "https://indeksonline.net/raportohet-e-zhdukur-nje-vajze-ne-prizren/",
-    "slug": "raportohet-e-zhdukur-nje-vajze-ne-prizren",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://indeksonline.net/raportohet-e-zhdukur-nje-vajze-ne-prizren/",
-        "titulli": "Raportohet e zhdukur një vajzë në Prizren"
-      }
-    ],
-    "source_count": 1,
-    "komunat": [
-      "Prizren"
-    ]
-  },
-  {
-    "titulli": "Policia konfiskon mbi 14 kilogramë marihuanë, arrestohen katër persona në tri lokacione",
-    "permbajtja": "Katër persona janë arrestuar nga Policia e Kosovës nën dyshimin për përfshirje në veprimtari penale që lidhen me narkotikët.\nSipas raportit 24-orësh të Policisë, aksioni është zhvilluar në tri lokacione të ndryshme, në Prishtinë, Gjakovë dhe në Pikëkalimin Kufitar në Mutivodë.\nGjatë këtij operacioni, zyrtarët policorë kanë gjetur dhe konfiskuar gjithsej 14 kilogramë e 815 gramë substancë narkotike të llojit marihuanë.\nJanë sekuestruar katër telefona celularë, dy pistoleta, 62 fishekë, si dhe 9 mijë e 120 euro dhe 350 franga zvicerane para të gatshme.\n“Rr. Isa Kastrati, Prishtinë 20.11.2026 – 12:00. Nën dyshimin për përfshirje në veprimtari penale, njësitë relevante të policisë, në tri vende të ndryshme: Prishtinë, Gjakovë dhe PKK Mutivodë, kanë arrestuar katër të dyshuar meshkuj kosovarë. Policia ka gjetur dhe konfiskuar 14 kg e 815 gram substanca narkotike të llojit marihuanë, 4 celularë, dy pistoleta, 62 fishek, para të gatshme 9120 € dhe 350 franga zvicerane. Të dyshuarit pas intervistimit me vendim të prokurorit janë dërguar në mbajtje”, thuhe në raportin 24-orësh të policisë./IndeksOnline/",
-    "content_blocks": [],
-    "kategoria": "Lajme",
-    "imazhi": "https://indeksonline.net/wp-content/uploads/2025/04/policia-njesia-speciale-aksion.jpg",
-    "koha": "21/11/2026 09:16",
-    "published_at": "2026-11-21T09:16:52.793045+01:00",
-    "source_published_at": "2026-11-21T08:05:45Z",
-    "link_origjinal": "https://indeksonline.net/policia-konfiskon-mbi-14-kilograme-marihuane-arrestohen-kater-persona-ne-tri-lokacione/",
-    "slug": "policia-konfiskon-mbi-14-kilograme-marihuane-arrestohen-kater-persona-ne-tri-lokacione",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://indeksonline.net/policia-konfiskon-mbi-14-kilograme-marihuane-arrestohen-kater-persona-ne-tri-lokacione/",
-        "titulli": "Policia konfiskon mbi 14 kilogramë marihuanë, arrestohen katër persona në tri lokacione"
-      }
-    ],
-    "source_count": 1,
-    "komunat": [
-      "Gjakovë",
-      "Prishtinë"
-    ]
-  },
-  {
-    "titulli": "Katër persona arrestohen për narkotikë në Prishtinë, Gjakovë dhe pikën kufitare të Mutivodës – konfiskohen mbi 14 kilogramë marihuanë",
-    "permbajtja": "Katër persona janë arrestuar në tri lokacione të ndryshme në Kosovë, nën dyshimin për përfshirje në veprimtari penale që lidhen me narkotikët.\nSipas njoftimit të Policisë së Kosovës u zhvillua dje në mesditë në Prishtinë, Gjakovë dhe në pikën e kufitare në Mutivodë.\nGjatë operacionit, policia ka arrestuar katër persona, shtetas të Kosovës, ndërsa gjatë kontrolleve ka gjetur dhe konfiskuar 14 kilogramë e 815 gramë marihuanë.\nPërveç substancave narkotike, policia ka sekuestruar edhe katër telefona celularë, dy pistoleta, 62 fishekë, si dhe 9 mijë e 120 euro dhe 350 franga zvicerane.\nTë dyshuarit pas intervistimit me vendim të prokurorit janë dërguar në mbajtje.",
-    "content_blocks": [],
-    "kategoria": "Lajme",
-    "imazhi": "https://www.gazetaexpress.com/wp-content/uploads/2026/07/policia-e-kosoves-3.jpg",
-    "koha": "21/11/2026 09:16",
-    "published_at": "2026-11-21T09:16:57.362038+01:00",
-    "source_published_at": "2026-11-21T08:13:23Z",
-    "link_origjinal": "https://www.gazetaexpress.com/kater-persona-arrestohen-per-narkotike-ne-prishtine-gjakove-dhe-piken-kufitare-te-mutivodes-konfiskohen-mbi-14-kilograme-marihuane/",
-    "slug": "kater-persona-arrestohen-per-narkotike-ne-prishtine-gjakove-dhe-piken-kufitare-te-mutivodes-konfiskohen-mbi-14-kilograme-marihuane",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://www.gazetaexpress.com/kater-persona-arrestohen-per-narkotike-ne-prishtine-gjakove-dhe-piken-kufitare-te-mutivodes-konfiskohen-mbi-14-kilograme-marihuane/",
-        "titulli": "Katër persona arrestohen për narkotikë në Prishtinë, Gjakovë dhe pikën kufitare të Mutivodës – konfiskohen mbi 14 kilogramë marihuanë"
-      }
-    ],
-    "source_count": 1,
-    "komunat": [
-      "Gjakovë",
-      "Prishtinë"
-    ]
   }
 ]
