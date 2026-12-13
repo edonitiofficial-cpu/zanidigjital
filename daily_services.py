@@ -1,4 +1,4 @@
-"""Evening public-service collection, independent of AI and news publication."""
+"""Daily public-service collection, independent of AI and news publication."""
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta
@@ -89,8 +89,10 @@ def collect_weather(now, fetch=request):
         published = parsedate_to_datetime(item.findtext('pubDate', '')).isoformat()
         description = plain_text(item.findtext('{http://purl.org/rss/1.0/modules/content/}encoded') or item.findtext('description', '')).split('The post ')[0].strip()
         sentences=re.split(r'(?<=[.!?])\s+(?=[A-ZÇË])',description)
-        excerpt=' '.join(sentences[:2])
+        excerpt=' '.join(sentences[:3])
         if len(excerpt)>360:excerpt=excerpt[:360].rsplit(' ',1)[0].rstrip(' .…')+'…'
+        if not excerpt:
+            continue
         forecasts.append(dict(title=title, date=date.isoformat(), url=link,
                               published_at=published, excerpt=excerpt))
     if not forecasts:
@@ -102,20 +104,38 @@ def collect_weather(now, fetch=request):
 def update_services(now=None, path=DATA_FILE, force=False, fetch=request):
     now = (now or news_now()).astimezone(NEWS_TIMEZONE)
     evening = (now.hour, now.minute) >= (21, 30)
-    if not force and not evening:
-        return False
+    today = now.date().isoformat()
+    tomorrow = (now.date() + timedelta(days=1)).isoformat()
     path = Path(path)
     # A corrupt snapshot must not silently become an empty one.
     data = json.loads(path.read_text(encoding='utf-8')) if path.exists() else {'version': 1}
     changed = False
     for key, collector in [('keds', collect_keds), ('weather', collect_weather)]:
         previous = data.get(key, {})
-        if not force and previous.get('collected_on') == now.date().isoformat():
-            continue
+        if not force:
+            if key == 'keds':
+                if not evening or previous.get('collected_on') == today:
+                    continue
+            else:
+                dates = {f['date'] for f in previous.get('forecasts', []) if f.get('excerpt')}
+                morning_due = now.hour >= 6 and previous.get('verified_on') != today
+                evening_due = evening and (tomorrow not in dates or previous.get('collected_on') != today)
+                if today in dates and not morning_due and not evening_due:
+                    continue
         try:
             # A daytime bootstrap must not suppress tonight's scheduled collection.
             collected_on = now.date().isoformat() if evening else None
-            data[key] = dict(collector(now, fetch), status='ok', collected_on=collected_on,
+            result = collector(now, fetch)
+            if key == 'weather':
+                fresh = {f['date']: f for f in result['forecasts']}
+                saved = {f['date']: f for f in previous.get('forecasts', [])
+                         if f['date'] in (today, tomorrow) and f.get('excerpt')}
+                saved.update(fresh)
+                result['forecasts'] = [saved[d] for d in sorted(saved, reverse=True)[:5]]
+                result['verified_on'] = today if now.hour >= 6 and today in fresh else previous.get('verified_on')
+                if tomorrow not in fresh:
+                    collected_on = None
+            data[key] = dict(result, status='ok', collected_on=collected_on,
                              updated_at=now.isoformat(), checked_at=now.isoformat())
         except Exception as error:
             data[key] = dict(previous, status='error', checked_at=now.isoformat(), error_type=type(error).__name__)

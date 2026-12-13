@@ -26,12 +26,12 @@
         status('weather-status');
         const content = document.getElementById('weather-content');
         content.replaceChildren();
-        const forecast = source.forecasts?.find(item => /^\d{4}-\d{2}-\d{2}$/.test(item.date) && item.date >= today());
+        const forecast = source.forecasts?.find(item => /^\d{4}-\d{2}-\d{2}$/.test(item.date) && item.date === today());
         const sourceLink = document.getElementById('weather-source');
         sourceLink.href = 'https://www.meteokosova.com/';
         sourceLink.textContent = 'Shiko parashikimin te Meteo Kosova ↗';
         if (!forecast) {
-            content.append(node('h4', 'Çfarë moti na pret?'), node('p', 'Parashikimet ditore dhe zhvillimet e motit në Kosovë, nga Meteo Kosova.', 'weather-excerpt'));
+            content.append(node('h4', 'Çfarë moti na pret sot?'), node('p', 'Përmbledhja ditore do të shfaqet sapo të publikohet parashikimi i sotëm nga Meteo Kosova.', 'weather-excerpt'));
             return;
         }
         const date = node('time', dateLabel(forecast.date), 'weather-date');
@@ -107,18 +107,33 @@
     document.addEventListener('DOMContentLoaded', async () => {
         if (!document.getElementById('daily-services')) return;
         renderWeather({});renderKeds({});
-        async function load(attempt=0){
+        let weather = {};
+        let day = today();
+        async function load(attempt=0, weatherOnly=false){
             try {
                 const response=await fetch('/daily-services.json',{cache:'no-store',signal:AbortSignal.timeout(12000)});
                 if(!response.ok)throw new Error('Snapshot unavailable');
                 const data=await response.json();
-                try{renderWeather(data.weather||{});}catch{renderWeather({});}
+                weather = data.weather || {};
+                renderWeather(weather);
+                if (weatherOnly) return;
                 try{renderKeds(data.keds||{});}catch{renderKeds({});}
                 if((!data.weather?.forecasts?.length||!data.keds?.notices?.length)&&attempt<4)setTimeout(()=>load(attempt+1),15000*Math.min(attempt+1,2));
             }catch{
-                if(attempt<4)setTimeout(()=>load(attempt+1),15000*Math.min(attempt+1,2));
+                if(!weatherOnly && attempt<4)setTimeout(()=>load(attempt+1),15000*Math.min(attempt+1,2));
             }
         }
+        function checkDay() {
+            if (day === today()) return;
+            day = today();
+            renderWeather(weather);
+            load(0, true);
+        }
+        setInterval(checkDay, 30000);
+        document.addEventListener('visibilitychange', checkDay);
+        setInterval(() => {
+            if (!document.hidden) load(0, true);
+        }, 15 * 60 * 1000);
         await load();
     });
 })();

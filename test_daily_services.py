@@ -19,18 +19,35 @@ class DailyServiceTests(unittest.TestCase):
                     datetime(2026, 7, 14, 19, 30, tzinfo=timezone.utc)]:
             with self.subTest(now=now), tempfile.TemporaryDirectory() as folder:
                 target = Path(folder) / 'daily.json'
-                with patch.object(daily, 'collect_keds', return_value={'notices': []}) as keds, patch.object(daily, 'collect_weather', return_value={'forecasts': []}) as weather:
+                with patch.object(daily, 'collect_keds', return_value={'notices': []}) as keds, patch.object(daily, 'collect_weather', return_value={'forecasts': [{'date': local(month=now.month, day=d).date().isoformat(), 'excerpt':'Mot'} for d in (14,15)]}) as weather:
                     self.assertTrue(daily.update_services(now, target))
                     self.assertFalse(daily.update_services(now, target))
                     keds.assert_called_once(); weather.assert_called_once()
                     self.assertEqual(json.loads(target.read_text())['keds']['collected_on'], now.date().isoformat())
         with tempfile.TemporaryDirectory() as folder:
-            self.assertFalse(daily.update_services(local(hour=21, minute=29), Path(folder) / 'none.json'))
+            target = Path(folder) / 'daily.json'
+            with patch.object(daily, 'collect_weather', return_value={'forecasts': [{'date':'2026-11-14','excerpt':'Shi'}]}), patch.object(daily, 'collect_keds') as keds:
+                self.assertTrue(daily.update_services(local(hour=21, minute=29), target))
+                keds.assert_not_called()
+
+    def test_late_forecast_and_morning_verification(self):
+        today = {'date':'2026-11-14','excerpt':'Shi'}
+        tomorrow = {'date':'2026-11-15','excerpt':'Diell'}
+        with tempfile.TemporaryDirectory() as folder, patch.object(daily, 'collect_keds', return_value={}), patch.object(daily, 'collect_weather') as weather:
+            target = Path(folder) / 'daily.json'
+            weather.side_effect = [{'forecasts':[today]}, {'forecasts':[tomorrow]}, {'forecasts':[dict(tomorrow, excerpt='Mjegull')]}]
+            for hour in (21,22):
+                self.assertTrue(daily.update_services(local(hour=hour), target))
+            self.assertEqual(json.loads(target.read_text())['weather']['forecasts'], [tomorrow,today])
+            self.assertFalse(daily.update_services(local(day=15,hour=2), target))
+            self.assertTrue(daily.update_services(local(day=15,hour=6), target))
+            self.assertFalse(daily.update_services(local(day=15,hour=7), target))
+            self.assertEqual(json.loads(target.read_text())['weather']['forecasts'][0]['excerpt'], 'Mjegull')
 
     def test_daytime_refresh_does_not_suppress_evening_run(self):
         with tempfile.TemporaryDirectory() as folder:
             target = Path(folder) / 'daily.json'
-            with patch.object(daily, 'collect_keds', return_value={}) as keds, patch.object(daily, 'collect_weather', return_value={}):
+            with patch.object(daily, 'collect_keds', return_value={}) as keds, patch.object(daily, 'collect_weather', return_value={'forecasts': []}):
                 self.assertTrue(daily.update_services(local(hour=12), target, force=True))
                 self.assertIsNone(json.loads(target.read_text())['keds']['collected_on'])
                 self.assertTrue(daily.update_services(local(), target))
@@ -39,8 +56,9 @@ class DailyServiceTests(unittest.TestCase):
     def test_failure_preserves_last_good_data_and_retries_only_failed_source(self):
         with tempfile.TemporaryDirectory() as folder:
             target = Path(folder) / 'daily.json'
+            now = local()
             target.write_text(json.dumps({'keds': {'collected_on': '2026-11-13', 'notices': ['kept']}}))
-            with patch.object(daily, 'collect_keds', side_effect=TimeoutError('private details')), patch.object(daily, 'collect_weather', return_value={'forecasts': []}):
+            with patch.object(daily, 'collect_keds', side_effect=TimeoutError('private details')), patch.object(daily, 'collect_weather', return_value={'forecasts': [{'date': local(month=now.month, day=d).date().isoformat(), 'excerpt':'Mot'} for d in (14,15)]}):
                 daily.update_services(local(), target)
             data = json.loads(target.read_text())
             self.assertEqual(data['keds']['notices'], ['kept'])

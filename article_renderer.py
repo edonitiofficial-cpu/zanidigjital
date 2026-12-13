@@ -29,7 +29,7 @@ def editorial_content(article,esc):
             text=str(block.get('text','')).strip()
             if not text:continue
             tag='h2' if kind=='heading' else 'p'
-            lead=not lead_used and kind=='paragraph' and len(text.split())>=25
+            lead=not lead_used and kind=='paragraph'
             if lead:lead_used=True
             pieces.append(f'<{tag} class="{"article-lead" if lead else "article-paragraph"}">{esc(text)}</{tag}>')
         elif kind=='image':
@@ -95,7 +95,7 @@ def render_article(article, suggestions):
     url = f"https://zanidigjital.com/lajme/{article.get('duplicate_of') or slug}/"
     paragraphs=[p.strip() for p in clean_text.splitlines() if p.strip()]
     credit=lambda p: bool(re.match(r'^(?:nga|perkthimi|përkthimi|burimi|foto)\s*:',p,re.I))
-    lead=next((i for i,p in enumerate(paragraphs) if len(p.split())>=25 and not credit(p)),None)
+    lead=next((i for i,p in enumerate(paragraphs) if not credit(p)),None)
     content=''.join(f'<p class="{"article-credit" if credit(p) else "article-lead" if i==lead else "article-paragraph"}">{esc(p)}</p>' for i,p in enumerate(paragraphs))
     content=editorial_content(article,esc) or content
     description = esc(article.get('permbajtja', '')[:160])
