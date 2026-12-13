@@ -450,6 +450,13 @@
     "source_url": "https://www.meteokosova.com/",
     "forecasts": [
       {
+        "title": "Parashikimi i motit për të dielën, 13.12.2026",
+        "date": "2026-12-13",
+        "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-dielen-13-12-2026/",
+        "published_at": "2026-12-12T21:37:25+00:00",
+        "excerpt": "Të dielën parashikohet të mbajë mot kryesisht me diell, ndërsa gjatë orëve të pasditës pritet gradualisht shtim i vranësirave. Mëngjesi do të jetë me acar. Era do të fryjë nga drejtime të ndryshme, me shpejtësi prej 5-27 km/h."
+      },
+      {
         "title": "Parashikimi i motit për të shtunën, 12.12.2026",
         "date": "2026-12-12",
         "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-shtunen-12-12-2026/",
@@ -475,20 +482,13 @@
         "date": "2026-12-09",
         "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-merkuren-09-12-2026/",
         "published_at": "2026-12-08T20:43:39+00:00",
-        "excerpt": "Të mërkurën parashikohet që gjatë orëve të para të 24-orëshit e deri në mëngjes, nga veriu i rajonit të arrijë një sistem i dobësuar atmosferik, i cili në zona të caktuara pritet të sjellë reshje të izoluara bore. Dita do të vijojë me vranësira dhe intervale me diell."
-      },
-      {
-        "title": "Parashikimi i motit për të martën, 08.12.2026",
-        "date": "2026-12-08",
-        "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-marten-08-12-2026/",
-        "published_at": "2026-12-07T22:00:34+00:00",
-        "excerpt": "Të martën parashikohet mot kryesisht me diell, por me acar të fortë gjatë mëngjesit. Gjithashtu, në lugina dhe ultësira mund të krijohen kushte për mjegull të ngrirë."
+        "excerpt": "Të mërkurën parashikohet që gjatë orëve të para të 24-orëshit e deri në mëngjes, nga veriu i rajonit të arrijë një sistem i dobësuar atmosferik, i cili në zona të caktuara pritet të sjellë reshje të izoluara bore. Dita do të vijojë me vranësira dhe intervale me diell. Ndërkohë, masat e ftohta do të zbuten."
       }
     ],
-    "status": "error",
-    "collected_on": "2026-12-12",
-    "updated_at": "2026-12-12T21:33:16.581167+01:00",
-    "checked_at": "2026-12-13T11:48:02.766851+01:00",
-    "error_type": "HTTPError"
+    "verified_on": "2026-12-13",
+    "status": "ok",
+    "collected_on": null,
+    "updated_at": "2026-12-13T12:03:25.471788+01:00",
+    "checked_at": "2026-12-13T12:03:25.471788+01:00"
   }
 }
