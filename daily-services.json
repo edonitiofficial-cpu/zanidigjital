@@ -443,12 +443,19 @@
     "status": "error",
     "collected_on": "2026-12-09",
     "updated_at": "2026-12-09T21:32:36.176395+01:00",
-    "checked_at": "2026-12-14T23:03:20.231378+01:00",
+    "checked_at": "2026-12-14T23:18:53.055394+01:00",
     "error_type": "HTTPError"
   },
   "weather": {
     "source_url": "https://www.meteokosova.com/",
     "forecasts": [
+      {
+        "title": "Parashikimi i motit për të martën, 15.12.2026",
+        "date": "2026-12-15",
+        "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-marten-15-12-2026/",
+        "published_at": "2026-12-14T22:11:48+00:00",
+        "excerpt": "Të martën parashikohet që gjatë orëve të para të 24-orëshit e deri në orët e mëngjesit, të ketë herë pas here reshje të izoluara bore dhe shi të ngrirë me karakter lokal. Dita do të vijojë me diell dhe vranësira të pakta. Era do të fryjë kryesisht nga drejtimi i veriut, me shpejtësi prej 10-36 km/h."
+      },
       {
         "title": "Parashikimi i motit për të hënën, 14.12.2026",
         "date": "2026-12-14",
@@ -476,19 +483,12 @@
         "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-premten-11-12-2026/",
         "published_at": "2026-12-10T21:49:58+00:00",
         "excerpt": "Të premten parashikohet që gjatë orëve të para të 24-orëshit dhe deri në orët e mëngjesit të mbizotërojnë vranësirat e ulëta, si dhe lokalisht mjegulla në lugina dhe ultësira. Në orët vijuese, këto kushte pritet të tërhiqen, duke u pasuar nga shtimi i vranësirave të shtresave të ndryshme, të cilat lokalisht mund të sjellin edhe ndonjë reshje të izoluar,…"
-      },
-      {
-        "title": "Parashikimi i motit për të enjten, 10.12.2026",
-        "date": "2026-12-10",
-        "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-enjten-10-12-2026/",
-        "published_at": "2026-12-09T18:23:36+00:00",
-        "excerpt": "PARALAJMËRIM: MUNDËSI PËR SHI TË NGRIRË (FREEZING RAIN)\nTë enjten parashikohet që gjatë orëve të para të 24-orëshit dhe deri në orët e mëngjesit, të depërtojë një masë e lagësht ajrore nga veriperëndimi i kontinentit, e cila do të sjellë reshje lokale shiu dhe bore, si dhe mundësi për shi të ngrirë në disa zona. Ky fenomen mund të shkaktojë formimin e një…"
       }
     ],
     "verified_on": "2026-12-14",
     "status": "ok",
-    "collected_on": null,
-    "updated_at": "2026-12-14T23:03:20.231378+01:00",
-    "checked_at": "2026-12-14T23:03:20.231378+01:00"
+    "collected_on": "2026-12-14",
+    "updated_at": "2026-12-14T23:18:53.055394+01:00",
+    "checked_at": "2026-12-14T23:18:53.055394+01:00"
   }
 }
