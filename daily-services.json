@@ -477,6 +477,13 @@
     "source_url": "https://www.meteokosova.com/",
     "forecasts": [
       {
+        "title": "Parashikimi i motit për të mërkurën, 16.12.2026",
+        "date": "2026-12-16",
+        "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-merkuren-16-12-2026/",
+        "published_at": "2026-12-15T21:43:59+00:00",
+        "excerpt": "Të mërkurën parashikohet të mbajë mot kryesisht me diell, megjithatë orët e mëngjesit do të jenë me acar dhe me mundësi për mjegull lokalisht nëpër lugina dhe ultësira. Era do të fryjë nga drejtimesh të ndryshme dhe e lehtë, me shpejtësi prej 4-16 km/h. Temperaturat do të shënojnë ngritje të lehtë."
+      },
+      {
         "title": "Parashikimi i motit për të martën, 15.12.2026",
         "date": "2026-12-15",
         "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-marten-15-12-2026/",
@@ -503,19 +510,12 @@
         "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-shtunen-12-12-2026/",
         "published_at": "2026-12-11T21:25:06+00:00",
         "excerpt": "Të shtunën parashikohet që gjatë orëve të para të 24-orëshit e deri në orët e mëngjesit të ketë reshje bore në pjesën më të madhe të vendit, me përjashtim të disa zonave në Rrafshin e Dukagjinit, ku reshjet do të vazhdojnë në formë të shiut. Reshjet lokalisht do të jenë të dendura, ndërsa trashësia e borës së re në rang vendi pritet të variojë nga 0 deri në…"
-      },
-      {
-        "title": "Parashikimi i motit për të premten, 11.12.2026",
-        "date": "2026-12-11",
-        "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-premten-11-12-2026/",
-        "published_at": "2026-12-10T21:49:58+00:00",
-        "excerpt": "Të premten parashikohet që gjatë orëve të para të 24-orëshit dhe deri në orët e mëngjesit të mbizotërojnë vranësirat e ulëta, si dhe lokalisht mjegulla në lugina dhe ultësira. Në orët vijuese, këto kushte pritet të tërhiqen, duke u pasuar nga shtimi i vranësirave të shtresave të ndryshme, të cilat lokalisht mund të sjellin edhe ndonjë reshje të izoluar,…"
       }
     ],
     "verified_on": "2026-12-15",
     "status": "ok",
-    "collected_on": null,
-    "updated_at": "2026-12-15T22:34:07.990264+01:00",
-    "checked_at": "2026-12-15T22:34:07.990264+01:00"
+    "collected_on": "2026-12-15",
+    "updated_at": "2026-12-15T22:48:15.872745+01:00",
+    "checked_at": "2026-12-15T22:48:15.872745+01:00"
   }
 }
