@@ -513,10 +513,9 @@
       }
     ],
     "verified_on": "2026-12-15",
-    "status": "error",
+    "status": "ok",
     "collected_on": null,
-    "updated_at": "2026-12-15T08:03:43.349143+01:00",
-    "checked_at": "2026-12-15T21:33:32.067590+01:00",
-    "error_type": "HTTPError"
+    "updated_at": "2026-12-15T21:48:22.750666+01:00",
+    "checked_at": "2026-12-15T21:48:22.750666+01:00"
   }
 }
