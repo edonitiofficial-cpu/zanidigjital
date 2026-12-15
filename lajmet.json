@@ -1,5 +1,178 @@
 [
   {
+    "titulli": "Singulariteti tashmë ka filluar!",
+    "permbajtja": "Singulariteti teknologjik, momenti kur teknologjia bëhet më inteligjente se njeriu, tashmë ka filluar, pretendon Jack Clark, bashkëthemelues i kompanisë së inteligjencës artificiale Anthropic.\nAi e prezantoi këtë qëndrim gjatë një konference në Londër, të organizuar nga kompania e tij.\n“Gjithë kohën time në Anthropic tani po ia kushtoj përgatitjeve për singularitetin, për të cilin mendojmë se në të vërtetë ka filluar këtë verë”, deklaroi Clark.\nDëshmi nga matematika\nClark e mbështet pretendimin e tij në përparimet e fundit në matematikë, të arritura me ndihmën e inteligjencës artificiale.\nMuajin e kaluar, një matematikan pretendoi se kishte zgjidhur hipotezën e Riemann-it duke përdorur modelin Claude të kompanisë Anthropic. Ky problem matematikor i ka sfiduar ekspertët për rreth 170 vjet, shkruan bbc.\nKy zhvillim ka nxitur diskutime për të ardhmen e matematikës, por edhe shqetësime lidhur me sigurinë e sistemeve të enkriptimit, të cilat mbështeten në probleme matematikore që deri më tani njerëzit nuk kanë arritur t'i zgjidhin.\nClark beson se zbulime të ngjashme do të fillojnë të shfaqen me shpejtësi edhe në fusha të tjera shkencore.\n“Matematika si shkencë papritur po përparon shumë më shpejt sesa njerëzit mund t'i përcjellin dhe kuptojnë këto zhvillime”, tha ai.\nEkspertët kanë mendime të ndara\nEdhe Sam Altman, drejtuesi i kompanisë rivale OpenAI, ka deklaruar se beson që singulariteti është shumë afër. Megjithatë, pretendimet e Clarkut janë pritur me skepticizëm nga ekspertë të tjerë, të cilët i kanë cilësuar ato si një përpjekje marketingu për promovimin e produkteve të kompanive teknologjike.\nGina Neff, profesoreshë në Universitetin Queen Mary, e konsideron termin singularitet si diçka që i përket fantashkencës.\nAjo theksoi se në vend të pretendimeve të tilla, nevojitet transparencë dhe përgjegjësi nga kompanitë që zhvillojnë këtë teknologji, si dhe kontroll më i gjerë demokratik mbi vendimet që do të ndikojnë në të ardhmen e përbashkët.\nTë njëjtin qëndrim e ndan edhe autorja dhe prezantuesja Stephanie Hare.\n“Inteligjenca artificiale padyshim po bën gjëra që njerëzit nuk i kuptojnë, dhe kjo ka ndodhur prej vitesh. Por, sipas përkufizimit tim, singulariteti nënkupton që inteligjenca artificiale t'i tejkalojë të gjithë njerëzit në të gjitha detyrat. Jemi ende larg kësaj pike”, tha ajo.\nFrika nga zhvillimi i pakontrolluar\nPërkufizimi i singularitetit zakonisht përfshin edhe shfaqjen e vetëpërmirësimit të përsëritur (RSI), që nënkupton modele të inteligjencës artificiale të afta të zhvillojnë dhe përmirësojnë vetveten pa ndërhyrjen e njerëzve.\nKy proces ende nuk ka ndodhur, por ekziston frika se, nëse realizohet, teknologjia mund të bëhet shumë e vështirë për t'u kontrolluar.\nShqetësimet për këtë zhvillim janë pjesë e debatit më të gjerë në industrinë e teknologjisë gjatë vitit 2026. Drejtues të kompanive të mëdha kanë kërkuar rregullim më të rreptë të inteligjencës artificiale.\nNë këtë drejtim është angazhuar edhe kryeministri britanik, Andy Burnham, i cili ka premtuar se do ta shfrytëzojë kryesimin britanik të G20-s për të nxitur krijimin e rregullave globale për inteligjencën artificiale gjatë vitit të ardhshëm. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Singulariteti teknologjik, momenti kur teknologjia bëhet më inteligjente se njeriu, tashmë ka filluar, pretendon Jack Clark, bashkëthemelues i kompanisë së inteligjencës artificiale Anthropic."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ai e prezantoi këtë qëndrim gjatë një konference në Londër, të organizuar nga kompania e tij."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Gjithë kohën time në Anthropic tani po ia kushtoj përgatitjeve për singularitetin, për të cilin mendojmë se në të vërtetë ka filluar këtë verë”, deklaroi Clark."
+      },
+      {
+        "type": "paragraph",
+        "text": "Dëshmi nga matematika"
+      },
+      {
+        "type": "paragraph",
+        "text": "Clark e mbështet pretendimin e tij në përparimet e fundit në matematikë, të arritura me ndihmën e inteligjencës artificiale."
+      },
+      {
+        "type": "paragraph",
+        "text": "Muajin e kaluar, një matematikan pretendoi se kishte zgjidhur hipotezën e Riemann-it duke përdorur modelin Claude të kompanisë Anthropic. Ky problem matematikor i ka sfiduar ekspertët për rreth 170 vjet, shkruan bbc."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ky zhvillim ka nxitur diskutime për të ardhmen e matematikës, por edhe shqetësime lidhur me sigurinë e sistemeve të enkriptimit, të cilat mbështeten në probleme matematikore që deri më tani njerëzit nuk kanë arritur t'i zgjidhin."
+      },
+      {
+        "type": "paragraph",
+        "text": "Clark beson se zbulime të ngjashme do të fillojnë të shfaqen me shpejtësi edhe në fusha të tjera shkencore."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Matematika si shkencë papritur po përparon shumë më shpejt sesa njerëzit mund t'i përcjellin dhe kuptojnë këto zhvillime”, tha ai."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ekspertët kanë mendime të ndara"
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.jpg?id=68935827&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Edhe Sam Altman, drejtuesi i kompanisë rivale OpenAI, ka deklaruar se beson që singulariteti është shumë afër. Megjithatë, pretendimet e Clarkut janë pritur me skepticizëm nga ekspertë të tjerë, të cilët i kanë cilësuar ato si një përpjekje marketingu për promovimin e produkteve të kompanive teknologjike."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gina Neff, profesoreshë në Universitetin Queen Mary, e konsideron termin singularitet si diçka që i përket fantashkencës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ajo theksoi se në vend të pretendimeve të tilla, nevojitet transparencë dhe përgjegjësi nga kompanitë që zhvillojnë këtë teknologji, si dhe kontroll më i gjerë demokratik mbi vendimet që do të ndikojnë në të ardhmen e përbashkët."
+      },
+      {
+        "type": "paragraph",
+        "text": "Të njëjtin qëndrim e ndan edhe autorja dhe prezantuesja Stephanie Hare."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Inteligjenca artificiale padyshim po bën gjëra që njerëzit nuk i kuptojnë, dhe kjo ka ndodhur prej vitesh. Por, sipas përkufizimit tim, singulariteti nënkupton që inteligjenca artificiale t'i tejkalojë të gjithë njerëzit në të gjitha detyrat. Jemi ende larg kësaj pike”, tha ajo."
+      },
+      {
+        "type": "paragraph",
+        "text": "Frika nga zhvillimi i pakontrolluar"
+      },
+      {
+        "type": "paragraph",
+        "text": "Përkufizimi i singularitetit zakonisht përfshin edhe shfaqjen e vetëpërmirësimit të përsëritur (RSI), që nënkupton modele të inteligjencës artificiale të afta të zhvillojnë dhe përmirësojnë vetveten pa ndërhyrjen e njerëzve."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ky proces ende nuk ka ndodhur, por ekziston frika se, nëse realizohet, teknologjia mund të bëhet shumë e vështirë për t'u kontrolluar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Shqetësimet për këtë zhvillim janë pjesë e debatit më të gjerë në industrinë e teknologjisë gjatë vitit 2026. Drejtues të kompanive të mëdha kanë kërkuar rregullim më të rreptë të inteligjencës artificiale."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në këtë drejtim është angazhuar edhe kryeministri britanik, Andy Burnham, i cili ka premtuar se do ta shfrytëzojë kryesimin britanik të G20-s për të nxitur krijimin e rregullave globale për inteligjencën artificiale gjatë vitit të ardhshëm. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Teknologji",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68935830&width=980",
+    "koha": "15/12/2026 22:34",
+    "published_at": "2026-12-15T22:34:14.297204+01:00",
+    "source_published_at": "2026-12-15T21:28:39Z",
+    "link_origjinal": "https://telegrafi.com/singulariteti-tashme-ka-filluar/",
+    "slug": "singulariteti-tashme-ka-filluar",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/singulariteti-tashme-ka-filluar/",
+        "titulli": "Singulariteti tashmë ka filluar!"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [],
+    "featured_rank": 4,
+    "selection_reasons": [
+      "Freskia: 39.83/40",
+      "Në ballinën e burimit: +12",
+      "Tema: Teknologji",
+      "Plotësim me kandidatët e mbetur"
+    ]
+  },
+  {
+    "titulli": "Osmani kundërshton interpretimet për rolin e LDK-së në aktgjykimin e Speciales",
+    "permbajtja": "Deputetja e Lidhjes Demokratike të Kosovës, Vjosa Osmani, ka deklaruar se aktgjykimi i redaktuar prej rreth 2 mijë faqesh i Gjykatës Speciale e përmend LDK-në në disa pjesë, si në kontekstin historik, ashtu edhe në pjesët e tjera të dokumentit.\nOsmani, e ftuar në \"Debat Plus\" u shpreh se aktgjykimi duhet të analizohet me kujdes për shkak të ndikimit historik që, sipas saj, ka për Republikën e Kosovës.\nAjo ka kundërshtuar interpretimet se në aktgjykim LDK-ja paraqitet si parti politike apo lëvizje që kishte kërkuar autonomi brenda Serbisë.\nSipas Osmanit, në pjesën ku përmendet autonomia politike nuk bëhet fjalë për LDK-në, por për kontekstin historik të përpjekjeve të shqiptarëve për të drejtat e tyre.\n“Përvecse është një dokument voluminoz, është një dokument që ka impakt historik në Republikën e Kosovës prandaj duhet të analizohet me shumë kujdes. Nuk besoj që ka njeri që ka arritur ti analizoj këto 2000 faqe megjithatë për aq sa kam arritur ta shoh keni plotësisht të drejtë që LDK-ja përmendet në masë të madhe, pothuasje në secilën pjesë të aktgjykimit edhe tek konteksti historik edhe tek pjesët e tjera. Përkundër faktit që ka pasur një tendencë dje se kinse LDK-ja në atë aktgjykim është paraqitur si një parti politike, një lëvizje që ka kërkuar autonomi brenda Serbisë – kjo absolutisht nuk është e vërtetë. Ai paragraf ku përmendet autonomia politike, por asesi autonomia brenda Serbisë\", tha ajo.\nOsmani theksoi se këtu nuk përmendet fare LDK-ja por një kontekst historik, përpjekjet e shqiptarëve për të drejtat e veta kanë nisur shumë herët, në të 60-tat e 70-tat edhe para themelimit të LDK-së mund të ketë pasur mendime politike që kanë folur për autonomi.\n\"LDK-ja, në mënyrën se si pasqyrohet në këtë aktvendim është shumë e qartë. LDK-ja ka bërë rezistencë paqësore dhe këtë e kam thënë vazhdimësisht, LDK-ja dhe presidenti Rugova i kanë ndertuar edhe celulatat e para të rezistencës së armatosur të Republikës së Kosovës edhe para se të themelohet Ushtria Clirimtare të Kosovës janë themeluar celulat e para nëpërmjet Ministrisë së Mbrotjes”, u shpreh Osmani.\nAjo ka përsëritur se roli i LDK-së nuk duhet të shihet vetëm në kuadër të rezistencës paqësore, duke theksuar se kjo parti kishte kontribuar edhe në krijimin e strukturave të para të rezistencës së armatosur.\n“LDK-ja nuk ka qenë vetëm rezistencë paqësore, LDK-ja i ka ndërtuar themelet e para të asaj që pastaj njihet si ushtri e republikës”, u shpreh Osmani. /Dukagjini/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Deputetja e Lidhjes Demokratike të Kosovës, Vjosa Osmani, ka deklaruar se aktgjykimi i redaktuar prej rreth 2 mijë faqesh i Gjykatës Speciale e përmend LDK-në në disa pjesë, si në kontekstin historik, ashtu edhe në pjesët e tjera të dokumentit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Osmani, e ftuar në \"Debat Plus\" u shpreh se aktgjykimi duhet të analizohet me kujdes për shkak të ndikimit historik që, sipas saj, ka për Republikën e Kosovës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ajo ka kundërshtuar interpretimet se në aktgjykim LDK-ja paraqitet si parti politike apo lëvizje që kishte kërkuar autonomi brenda Serbisë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas Osmanit, në pjesën ku përmendet autonomia politike nuk bëhet fjalë për LDK-në, por për kontekstin historik të përpjekjeve të shqiptarëve për të drejtat e tyre."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Përvecse është një dokument voluminoz, është një dokument që ka impakt historik në Republikën e Kosovës prandaj duhet të analizohet me shumë kujdes. Nuk besoj që ka njeri që ka arritur ti analizoj këto 2000 faqe megjithatë për aq sa kam arritur ta shoh keni plotësisht të drejtë që LDK-ja përmendet në masë të madhe, pothuasje në secilën pjesë të aktgjykimit edhe tek konteksti historik edhe tek pjesët e tjera. Përkundër faktit që ka pasur një tendencë dje se kinse LDK-ja në atë aktgjykim është paraqitur si një parti politike, një lëvizje që ka kërkuar autonomi brenda Serbisë – kjo absolutisht nuk është e vërtetë. Ai paragraf ku përmendet autonomia politike, por asesi autonomia brenda Serbisë\", tha ajo."
+      },
+      {
+        "type": "paragraph",
+        "text": "Osmani theksoi se këtu nuk përmendet fare LDK-ja por një kontekst historik, përpjekjet e shqiptarëve për të drejtat e veta kanë nisur shumë herët, në të 60-tat e 70-tat edhe para themelimit të LDK-së mund të ketë pasur mendime politike që kanë folur për autonomi."
+      },
+      {
+        "type": "paragraph",
+        "text": "\"LDK-ja, në mënyrën se si pasqyrohet në këtë aktvendim është shumë e qartë. LDK-ja ka bërë rezistencë paqësore dhe këtë e kam thënë vazhdimësisht, LDK-ja dhe presidenti Rugova i kanë ndertuar edhe celulatat e para të rezistencës së armatosur të Republikës së Kosovës edhe para se të themelohet Ushtria Clirimtare të Kosovës janë themeluar celulat e para nëpërmjet Ministrisë së Mbrotjes”, u shpreh Osmani."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ajo ka përsëritur se roli i LDK-së nuk duhet të shihet vetëm në kuadër të rezistencës paqësore, duke theksuar se kjo parti kishte kontribuar edhe në krijimin e strukturave të para të rezistencës së armatosur."
+      },
+      {
+        "type": "paragraph",
+        "text": "“LDK-ja nuk ka qenë vetëm rezistencë paqësore, LDK-ja i ka ndërtuar themelet e para të asaj që pastaj njihet si ushtri e republikës”, u shpreh Osmani. /Dukagjini/"
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68936373&width=980",
+    "koha": "15/12/2026 22:34",
+    "published_at": "2026-12-15T22:34:20.139752+01:00",
+    "source_published_at": "2026-12-15T21:19:37Z",
+    "link_origjinal": "https://telegrafi.com/osmani-kundershton-interpretimet-per-rolin-e-ldk-se-ne-aktgjykimin-e-speciales/",
+    "slug": "osmani-kundershton-interpretimet-per-rolin-e-ldk-se-ne-aktgjykimin-e-speciales",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/osmani-kundershton-interpretimet-per-rolin-e-ldk-se-ne-aktgjykimin-e-speciales/",
+        "titulli": "Osmani kundërshton interpretimet për rolin e LDK-së në aktgjykimin e Speciales"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
     "titulli": "​Shkodra nderon presidenten Shiroka Pula, ajo rrëfen historinë e rrënjëve të saj familjare",
     "permbajtja": "Presidentja e Kosovës, Justina Shiroka Pula, është nderuar me titullin “Mirënjohja e Qytetit” nga Bashkia e Shkodrës.\nNë ditën e dytë të vizitës shtetërore në Shqipëri, Shiroka Pula, e shoqëruar nga presidenti shqiptar Bajram Begaj, është pritur në Shkodër nga kryetari i Bashkisë, Benet Beci.\nNë ceremoninë e ndarjes së mirënjohjes, presidentja ka theksuar se ky vlerësim ka një domethënie të veçantë për të, pasi lidhet drejtpërdrejt me historinë dhe prejardhjen e familjes së saj.\nShiroka Pula është shprehur krenare që është edhe kosovare, edhe shkodrane, duke theksuar se, ndonëse ka prejardhje nga Prizreni, rrënjët e saj familjare e lidhin ngushtë me Shkodrën.\n“Të dyja i kam në zemër”, ka thënë presidentja, duke shtuar se Shkodra, Gjakova dhe Prizreni ndajnë të njëjtin shpirt dhe një afërsi të veçantë.\nAjo ka rrëfyer edhe historinë e familjes së saj, duke përmendur babanë, Simon Shirokën, mjeshtër të njohur të filigranit, një zeje që përbën pjesë të rëndësishme të trashëgimisë familjare dhe kulturore.\nPresidentja ka vlerësuar marrëdhëniet e veçanta ndërmjet qyteteve të Kosovës dhe Shqipërisë, duke kërkuar forcimin e tyre përmes projekteve konkrete që sjellin përfitime për qytetarët.\nGjatë qëndrimit në Shkodër, dy presidentët janë mirëpritur edhe me një koncert festiv të përgatitur nga fëmijët shkodranë, ndërsa kanë zhvilluar një shëtitje në pedonalen e qytetit, ku kanë bashkëbiseduar me qytetarët dhe i kanë uruar për festat e fundvitit./kp/",
     "content_blocks": [
@@ -310,9 +483,9 @@
     ],
     "source_count": 1,
     "komunat": [],
-    "featured_rank": 4,
+    "featured_rank": 5,
     "selection_reasons": [
-      "Freskia: 39.26/40",
+      "Freskia: 38.83/40",
       "Në ballinën e burimit: +12",
       "Tema: Sport",
       "Plotësim me kandidatët e mbetur"
@@ -478,14 +651,7 @@
       }
     ],
     "source_count": 1,
-    "komunat": [],
-    "featured_rank": 5,
-    "selection_reasons": [
-      "Freskia: 38.63/40",
-      "Në ballinën e burimit: +12",
-      "Tema: Teknologji",
-      "Plotësim me kandidatët e mbetur"
-    ]
+    "komunat": []
   },
   {
     "titulli": "Trumpi i thotë Erdoganit se aeroplanët F-35 dhe F-16 janë gati për t'u dorëzuar Turqisë",
@@ -770,7 +936,7 @@
     },
     "featured_rank": 1,
     "selection_reasons": [
-      "Freskia: 37.03/40",
+      "Freskia: 36.6/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shërbime publike: +18",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -2236,7 +2402,7 @@
     "komunat": [],
     "featured_rank": 2,
     "selection_reasons": [
-      "Freskia: 34.48/40",
+      "Freskia: 34.05/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Ekonomia familjare: +14",
       "Tema: Ekonomia familjare",
@@ -2546,7 +2712,7 @@
     "komunat": [],
     "featured_rank": 3,
     "selection_reasons": [
-      "Freskia: 34.48/40",
+      "Freskia: 34.05/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Siguri dhe emergjenca: +16",
       "Tema: Siguri dhe emergjenca",
@@ -357364,171 +357530,6 @@
       {
         "url": "https://indeksonline.net/imami-kosovar-kunder-lojes-virale-gta-6-eshte-haram/",
         "titulli": "Imami kosovar kundër lojës virale GTA 6: Është haram!"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "A po paralajmëron Irani thyerjen e bllokadës amerikane pasi të ardhurat nga nafta po i shterohen?",
-    "permbajtja": "Komentatorët e linjës së ashpër dhe mediat pranë Gardës Revolucionare Islamike të Iranit (IRGC) po bëjnë gjithnjë e më shumë thirrje që Irani ta sfidojë bllokadën detare amerikane ndaj porteve dhe ujërave iraniane, për shkak se të ardhurat nga eksporti i naftës së papërpunuar dhe kondensatit parashikohet të bjerë në zero kah mesi i dhjetorit.\nAta propozojnë që një “grup cisternash nafte” të lundrojë përmes bllokadës, si dhe të bëhen kërcënime për ta goditur infrastrukturën e naftës të vendeve fqinje të Iranit në Gjirin Persik, nëse forcat amerikane i sulmojnë anijet iraniane.\nForcat iraniane kanë tentuar tashmë t’i sulmojnë caqet amerikane në Bahrejn dhe Kuvajt gjatë kësaj jave.\nFushata për promovimin e idesë së thyerjes së bllokadës mori hov më 19 nëntor, kur agjencia e lajmeve Fars, e lidhur me Gardën Revolucionare Islamike, publikoi një koment ku argumentonte në favor të dërgimit të një “konvoji cisternash nafte”.\nPo atë ditë, shërbimi për gjurmimin e anijeve, TankerTrackers.com, publikoi një mesazh të shkurtër në rrjetin social X, duke thënë se “Irani duket se po përgatitet ta rifillojë eksportin e naftës”.\nAsnjë institucion zyrtar iranian nuk ka njoftuar formalisht për ndonjë plan të tillë, por diskutimet tregojnë se sa shumë po e ndien Teherani ndikimin e bllokadës amerikane.\nSinjali më i afërt me një qëndrim zyrtar erdhi nga zëdhënësi i Gardës Revolucionare, Hossein Mohebbi. Më 19 nëntor, gjatë një tubimi në Teheran, ai tha: “Nuk do ta lejojmë vazhdimin e bllokadës detare, tokësore dhe ajrore, të vendosur ndaj vendit tonë”.\nEnde vetëm një ide\nPër ta mbështetur argumentin e vet, agjencia Fars iu referua Shahnamesë, eposit kombëtar të Iranit. Në këtë vepër, kur heroi mitik Fereydun mbërrin te lumi Arvand, gjatë rrugës për të rrëzuar tiranin Zahhak, roja e lumit refuzojnë t’i japë anije. Fereyduni nuk pret. Ai dhe njerëzit e tij futen në ujë me kuajt dhe e kalojnë lumin.\n“Ne nuk do të presim lejen e Amerikës”, argumentoi Fars. “Ne e hapim rrugën dhe e rrisim aq shumë koston e mbylljes së saj, saqë pala tjetër do të arrijë në përfundimin se është më mirë ta lërë të hapur”.\nFars paralajmëroi se çdo sulm ndaj ndonjë cisterne iraniane mund ta shtyjë Teheranin të hakmerret duke goditur objektet e naftës në gjithë Gjirin Persik. Veçmas, ai përmendi objektet në Katar, Arabinë Saudite dhe Emiratet e Bashkuara Arabe.\nPropozimi gjeti shpejt mbështetje te figurat e linjës së ashpër, disa prej të cilave e paraqitën si një vendim që pritet të merret së shpejti, e jo thjesht si një sugjerim.\nDeputeti Ebrahim Azizi, kryetar i Komisionit të rëndësishëm parlamentar për Sigurinë Kombëtare dhe Politikën e Jashtme, deklaroi në gjuhën angleze në X se Irani “nuk mund të bllokohet”. Në fund të postimit, ai vendosi edhe një simbol të orës së rërës.\nKomentatori i linjës së ashpër, Ruhollah Jomei, shkroi për “vendimin e Republikës Islamike për të ngarkuar naftë bruto dhe për të dërguar një cisternë drejt Kinës”, blerësit më të madh të naftës iraniane.\nMojtaba Najafi, për të cilin disa media iraniane pretendojnë se ka lidhje me qarqet e pushtetit, shkroi: “Me sa duket, Teherani nuk dëshiron më të qëndrojë duarkryq përballë bllokadës dhe kërcënimeve”.\nNëse raportimet janë të vërteta, Irani po përpiqet “ta sfidojë aktivisht bllokadën”, tha Hamidreza Azizi, analist në Grupin Ndërkombëtar të Krizave.\nNë një postim në X, ai argumentoi se nëse ndonjë cisternë arrin të kalojë, bllokada humb besueshmërinë. Nëse forcat amerikane e ndalojnë ose e sulmojnë atë, Teherani fiton një arsye të drejtpërdrejtë për hakmarrje.\nAzizi shtoi se Irani po përpiqet “të marrë nismën ushtarake, duke ia lënë Uashingtonit përgjegjësinë për nxitjen e përshkallëzimit të radhës”.\nPragu kritik i mesit të dhjetorit\nSipas kompanisë së inteligjencës energjetike Kpler, të ardhurat e Iranit nga eksporti i naftës bruto dhe kondensatit mund të bien në zero deri në mesin e dhjetorit. Kjo do të ishte hera e parë në historinë e vendit që ndodh diçka e tillë.\nPasojat e bllokadës tashmë janë të dukshme në transportin e naftës iraniane. Të dhënat e Kpler tregojnë se sasia e naftës iraniane që ndodhej në anije jashtë zonës së bllokadës arriti kulmin prej 88.8 milionë fuçish më 14 korrik, kur bllokada u rivendos. Deri në mesin e tetorit, kjo sasi kishte rënë në zero, pasi ngarkesat e fundit ishin shkarkuar në Kinë.\nNdërkohë, 43 milionë fuçi të tjera nafte kanë mbetur të bllokuara brenda zonës së bllokadës, duke bërë që Teherani të ketë gjithnjë e më pak rezerva nafte që mund t’ua dërgojë blerësve.\nNë një intervistë për Radion Farda të Radios Evropa e Lirë, Homayoun Falakshahi, analist i lartë i tregjeve të mallrave në Kpler, paralajmëroi se zhvillimet e fundit nuk duhet të interpretohen si dëshmi se Irani po përgatit një përpjekje të organizuar për ta thyer bllokadën.\n“Pikëpamja jonë është se ende është herët të thuhet se Irani ka ndërmarrë hapa seriozë për ta thyer bllokadën detare”, tha ai.\nKpler ka identifikuar rreth 20 cisterna pranë ishullit Harg, terminalit kryesor të eksportit të naftës së Iranit, tha Falakshahi. Shumica e tyre tashmë i kanë ngarkuar ngarkesat me naftë, por kanë mbetur të palëvizshme, me sa duket, duke pritur heqjen e bllokadës para se të tentojnë të lundrojnë. Deri më tani, Kpler ka vërejtur vetëm një cisternë që ka lëvizur.\nMegjithatë, është regjistruar të paktën një zhvillim i rëndësishëm. Më 17 nëntor, Kpler zbuloi se një cisternë iraniane me naftë bruto po transferonte ngarkesën e saj në një anije tjetër. Cisterna që pranoi ngarkesën është një anije që zakonisht përdoret për transportimin e mazutit rus, tha Falakshahi.\nMegjithatë, ai paralajmëroi se këtij transferimi nuk duhet t’i jepet rëndësi e tepruar. Sipas tij, ai mund të jetë shkaktuar nga një problem teknik në anijen e parë dhe jo domosdo të jetë pjesë e një përpjekjeje më të gjerë për t’iu shmangur bllokadës.\nFalakshahi shtoi se Irani zakonisht kryen transferime të naftës nga një anije në tjetrën pranë Malajzisë ose në brigjet e Omanit, e jo afër ishullit Harg.\n“Besoj se duhet të presim edhe disa ditë për të parë nëse do të tentojnë të lëvizin më shumë cisterna”, tha Falakshahi.\nBllokadë e kushtueshme\nShtetet e Bashkuara vendosën për herë të parë bllokadën ndaj porteve iraniane më 13 prill, pasi dështuan bisedimet mes SHBA-së dhe Iranit në Islamabad. Bllokada u hoq më 18 qershor, në bazë të një memorandumi mirëkuptimi të nënshkruar një ditë më parë.\nPasi kjo marrëveshje dështoi, Uashingtoni e rivendosi bllokadën më 14 korrik dhe ajo ka mbetur në fuqi që atëherë. Në total, portet iraniane kanë qenë nën bllokadë për rreth 195 ditë, përfshirë 129 ditët e fundit pa ndërprerje.\nMegjithatë, bllokada po i kushton shtrenjtë edhe Uashingtonit, si financiarisht, ashtu edhe për sa u përket burimeve ushtarake.\nGjatë një seance dëgjimore në Senat këtë javë, senatorja demokrate Elizabeth Warren iu referua vlerësimeve të pavarura, sipas të cilave bllokada kushton rreth 32.5 milionë dollarë në ditë. Këtë shifër e konfirmoi edhe Hung Cao, sekretari në detyrë i marinës amerikane.\nBloomberg, që publikoi shifrën e cituar nga Warren, ka raportuar gjithashtu se ky operacion angazhon më shumë se 30 për qind të anijeve luftarake të marinës amerikane.\nPentagoni e ka vlerësuar koston e përgjithshme të luftës me Iranin në 48.3 miliardë dollarë deri më 13 nëntor. Kjo shifër nuk përfshin dëmet e shkaktuara në bazat amerikane në rajon.\nMegjithatë, kjo shumë është vetëm një pjesë e të ardhurave që Irani rrezikon t’i humbë. Kpler kishte vlerësuar më herët se bllokada po i shkaktonte Teheranit humbje prej 200 deri në 250 milionë dollarësh në ditë nga të ardhurat e parealizuara prej shitjes së naftës. /REL",
-    "content_blocks": [],
-    "kategoria": "Politikë",
-    "imazhi": "https://www.gazetaexpress.com/wp-content/uploads/2026/11/IMG_8039.jpeg",
-    "koha": "22/11/2026 16:47",
-    "published_at": "2026-11-22T16:47:10.473385+01:00",
-    "source_published_at": "2026-11-22T15:40:10Z",
-    "link_origjinal": "https://www.gazetaexpress.com/a-po-paralajmeron-irani-thyerjen-e-bllokades-amerikane-pasi-te-ardhurat-nga-nafta-po-i-shterohen/",
-    "slug": "a-po-paralajmeron-irani-thyerjen-e-bllokades-amerikane-pasi-te-ardhurat-nga-nafta-po-i-shterohen",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://www.gazetaexpress.com/a-po-paralajmeron-irani-thyerjen-e-bllokades-amerikane-pasi-te-ardhurat-nga-nafta-po-i-shterohen/",
-        "titulli": "A po paralajmëron Irani thyerjen e bllokadës amerikane pasi të ardhurat nga nafta po i shterohen?"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Të lodhin pa e kuptuar: Këto shenja të horoskopit mund ta kthejnë edhe një bisedë të thjeshtë në debat",
-    "permbajtja": "Disa këmbëngulin se kanë gjithmonë të drejtë, të tjerat grumbullojnë pakënaqësi derisa shpërthejnë. Astrologët veçojnë gjashtë shenja që mund t'ua vënë durimin në provë njerëzve përreth\nTë gjithë kemi takuar të paktën një person që duket sikur na shteron energjinë. Një bisedë e zakonshme me të mund të përfundojë në debat, ndërsa përpjekjet për të shprehur një mendim ndryshe shpesh hasin në kundërshtime, kritika apo pakënaqësi.\nNë astrologji, njerëz të tillë përshkruhen ndonjëherë si “vampirë energjetikë”, sepse pretendohet se sjellja e tyre mund të jetë emocionalisht rraskapitëse për të tjerët.\nSipas interpretimeve astrologjike, disa shenja të zodiakut janë më të prirura ndaj këmbënguljes së tepruar, kontrollit dhe reagimeve të forta emocionale.\nMegjithatë, këto përshkrime janë përgjithësime astrologjike dhe nuk mbështeten në prova shkencore që lidhin shenjën e horoskopit me sjelljen apo personalitetin e njeriut.\nDashi\nDashi përshkruhet si një ndër shenjat me të cilat komunikimi mund të bëhet veçanërisht i vështirë.\nPersonat e lindur nën këtë shenjë, sipas astrologëve, shpesh janë aq të bindur në mendimet e tyre, saqë nuk tregojnë durim për të dëgjuar argumentet e të tjerëve.\nPërpjekjet për t'ua ndryshuar qëndrimin mund të kthehen në debate të gjata, sepse këmbëngulin të mbrojnë pikëpamjet e tyre edhe kur përballen me argumente bindëse.\nAkrepi\nAkrepi njihet në astrologji për vendosmërinë dhe natyrën e tij të fshehtë, por edhe për vështirësinë për të pranuar mendime të kundërta.\nSipas këtyre interpretimeve, Akrepat mund t'i mbajnë mend gjatë konfliktet dhe pakënaqësitë. Madje, në situata të tensionuara, mund t'i përdorin informacionet personale që u janë besuar për të goditur emocionalisht bashkëbiseduesin.\nPrirja për hakmarrje dhe dëshira për të pasur kontroll mbi marrëdhëniet përmenden si tipare që mund ta bëjnë komunikimin me ta të lodhshëm.\nBricjapi\nBricjapi përshkruhet si shenjë që u përmbahet me përpikëri rregullave dhe parimeve të veta.\nProblemi, sipas astrologëve, shfaqet kur kjo vendosmëri shndërrohet në ngurtësi dhe mungesë gatishmërie për kompromis.\nNë marrëdhëniet personale, Bricjapët mund të kërkojnë që edhe njerëzit përreth të ndjekin standardet e tyre, duke ua imponuar mënyrën se si duhet të veprojnë.\nEdhe kur synimet janë të mira, këmbëngulja e vazhdueshme mund të krijojë tensione.\nDemi\nDemi konsiderohet një nga shenjat më të durueshme të zodiakut. Megjithatë, astrologët i atribuojnë edhe reagime të papritura emocionale.\nSipas tyre, personat e kësaj shenje mund t'i grumbullojnë pakënaqësitë për një kohë të gjatë, pa i shprehur hapur.\nKur tensioni arrin kulmin, reagimi mund të jetë shumë më i fortë sesa pritet.\nPavarësisht kësaj, Demi përshkruhet gjithashtu si i përgjegjshëm, mikpritës dhe i përkushtuar ndaj familjes.\nVirgjëresha dhe Gaforrja\nVendin e fundit në këtë renditje astrologjike e ndajnë Virgjëresha dhe Gaforrja, dy shenja që, sipas interpretimeve, mund ta vënë në provë durimin e partnerëve.\nVirgjëresha përshkruhet si kërkuese dhe tepër e vëmendshme ndaj hollësive. Ajo mund të presë që partneri të jetë i organizuar, i kujdesshëm dhe pothuajse i përsosur në përmbushjen e përgjegjësive të përditshme.\nGaforrja, ndërkaq, paraqitet si më e ndjeshme emocionalisht dhe me nevojë të vazhdueshme për vëmendje, përkujdesje dhe siguri.\nKur pritshmëritë nuk përmbushen, të dyja shenjat mund të shfaqin pakënaqësi për gjëra të vogla, duke krijuar tension në marrëdhënie.\nNë fund, pavarësisht përshkrimeve astrologjike, aftësia për të komunikuar, për të respektuar kufijtë e të tjerëve dhe për të zgjidhur mosmarrëveshjet nuk përcaktohet nga data e lindjes. /Telegrafi/",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Disa këmbëngulin se kanë gjithmonë të drejtë, të tjerat grumbullojnë pakënaqësi derisa shpërthejnë. Astrologët veçojnë gjashtë shenja që mund t'ua vënë durimin në provë njerëzve përreth"
-      },
-      {
-        "type": "paragraph",
-        "text": "Të gjithë kemi takuar të paktën një person që duket sikur na shteron energjinë. Një bisedë e zakonshme me të mund të përfundojë në debat, ndërsa përpjekjet për të shprehur një mendim ndryshe shpesh hasin në kundërshtime, kritika apo pakënaqësi."
-      },
-      {
-        "type": "paragraph",
-        "text": "Në astrologji, njerëz të tillë përshkruhen ndonjëherë si “vampirë energjetikë”, sepse pretendohet se sjellja e tyre mund të jetë emocionalisht rraskapitëse për të tjerët."
-      },
-      {
-        "type": "paragraph",
-        "text": "Sipas interpretimeve astrologjike, disa shenja të zodiakut janë më të prirura ndaj këmbënguljes së tepruar, kontrollit dhe reagimeve të forta emocionale."
-      },
-      {
-        "type": "paragraph",
-        "text": "Megjithatë, këto përshkrime janë përgjithësime astrologjike dhe nuk mbështeten në prova shkencore që lidhin shenjën e horoskopit me sjelljen apo personalitetin e njeriut."
-      },
-      {
-        "type": "paragraph",
-        "text": "Dashi"
-      },
-      {
-        "type": "paragraph",
-        "text": "Dashi përshkruhet si një ndër shenjat me të cilat komunikimi mund të bëhet veçanërisht i vështirë."
-      },
-      {
-        "type": "paragraph",
-        "text": "Personat e lindur nën këtë shenjë, sipas astrologëve, shpesh janë aq të bindur në mendimet e tyre, saqë nuk tregojnë durim për të dëgjuar argumentet e të tjerëve."
-      },
-      {
-        "type": "paragraph",
-        "text": "Përpjekjet për t'ua ndryshuar qëndrimin mund të kthehen në debate të gjata, sepse këmbëngulin të mbrojnë pikëpamjet e tyre edhe kur përballen me argumente bindëse."
-      },
-      {
-        "type": "paragraph",
-        "text": "Akrepi"
-      },
-      {
-        "type": "paragraph",
-        "text": "Akrepi njihet në astrologji për vendosmërinë dhe natyrën e tij të fshehtë, por edhe për vështirësinë për të pranuar mendime të kundërta."
-      },
-      {
-        "type": "paragraph",
-        "text": "Sipas këtyre interpretimeve, Akrepat mund t'i mbajnë mend gjatë konfliktet dhe pakënaqësitë. Madje, në situata të tensionuara, mund t'i përdorin informacionet personale që u janë besuar për të goditur emocionalisht bashkëbiseduesin."
-      },
-      {
-        "type": "paragraph",
-        "text": "Prirja për hakmarrje dhe dëshira për të pasur kontroll mbi marrëdhëniet përmenden si tipare që mund ta bëjnë komunikimin me ta të lodhshëm."
-      },
-      {
-        "type": "paragraph",
-        "text": "Bricjapi"
-      },
-      {
-        "type": "paragraph",
-        "text": "Bricjapi përshkruhet si shenjë që u përmbahet me përpikëri rregullave dhe parimeve të veta."
-      },
-      {
-        "type": "paragraph",
-        "text": "Problemi, sipas astrologëve, shfaqet kur kjo vendosmëri shndërrohet në ngurtësi dhe mungesë gatishmërie për kompromis."
-      },
-      {
-        "type": "paragraph",
-        "text": "Në marrëdhëniet personale, Bricjapët mund të kërkojnë që edhe njerëzit përreth të ndjekin standardet e tyre, duke ua imponuar mënyrën se si duhet të veprojnë."
-      },
-      {
-        "type": "paragraph",
-        "text": "Edhe kur synimet janë të mira, këmbëngulja e vazhdueshme mund të krijojë tensione."
-      },
-      {
-        "type": "image",
-        "url": "https://telegrafi.com/media-library/image.jpg?id=68744900&width=980",
-        "alt": "",
-        "caption": ""
-      },
-      {
-        "type": "paragraph",
-        "text": "Demi"
-      },
-      {
-        "type": "paragraph",
-        "text": "Demi konsiderohet një nga shenjat më të durueshme të zodiakut. Megjithatë, astrologët i atribuojnë edhe reagime të papritura emocionale."
-      },
-      {
-        "type": "paragraph",
-        "text": "Sipas tyre, personat e kësaj shenje mund t'i grumbullojnë pakënaqësitë për një kohë të gjatë, pa i shprehur hapur."
-      },
-      {
-        "type": "paragraph",
-        "text": "Kur tensioni arrin kulmin, reagimi mund të jetë shumë më i fortë sesa pritet."
-      },
-      {
-        "type": "paragraph",
-        "text": "Pavarësisht kësaj, Demi përshkruhet gjithashtu si i përgjegjshëm, mikpritës dhe i përkushtuar ndaj familjes."
-      },
-      {
-        "type": "paragraph",
-        "text": "Virgjëresha dhe Gaforrja"
-      },
-      {
-        "type": "paragraph",
-        "text": "Vendin e fundit në këtë renditje astrologjike e ndajnë Virgjëresha dhe Gaforrja, dy shenja që, sipas interpretimeve, mund ta vënë në provë durimin e partnerëve."
-      },
-      {
-        "type": "paragraph",
-        "text": "Virgjëresha përshkruhet si kërkuese dhe tepër e vëmendshme ndaj hollësive. Ajo mund të presë që partneri të jetë i organizuar, i kujdesshëm dhe pothuajse i përsosur në përmbushjen e përgjegjësive të përditshme."
-      },
-      {
-        "type": "paragraph",
-        "text": "Gaforrja, ndërkaq, paraqitet si më e ndjeshme emocionalisht dhe me nevojë të vazhdueshme për vëmendje, përkujdesje dhe siguri."
-      },
-      {
-        "type": "paragraph",
-        "text": "Kur pritshmëritë nuk përmbushen, të dyja shenjat mund të shfaqin pakënaqësi për gjëra të vogla, duke krijuar tension në marrëdhënie."
-      },
-      {
-        "type": "paragraph",
-        "text": "Në fund, pavarësisht përshkrimeve astrologjike, aftësia për të komunikuar, për të respektuar kufijtë e të tjerëve dhe për të zgjidhur mosmarrëveshjet nuk përcaktohet nga data e lindjes. /Telegrafi/"
-      }
-    ],
-    "kategoria": "Lajme",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68744899&width=980",
-    "koha": "22/11/2026 16:47",
-    "published_at": "2026-11-22T16:47:16.390298+01:00",
-    "source_published_at": "2026-11-22T15:36:13Z",
-    "link_origjinal": "https://telegrafi.com/te-lodhin-pa-e-kuptuar-keto-shenja-te-horoskopit-mund-ta-kthejne-edhe-nje-bisede-te-thjeshte-ne-debat/",
-    "slug": "te-lodhin-pa-e-kuptuar-keto-shenja-te-horoskopit-mund-ta-kthejne-edhe-nje-bisede-te-thjeshte-ne-debat",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/te-lodhin-pa-e-kuptuar-keto-shenja-te-horoskopit-mund-ta-kthejne-edhe-nje-bisede-te-thjeshte-ne-debat/",
-        "titulli": "Të lodhin pa e kuptuar: Këto shenja të horoskopit mund ta kthejnë edhe një bisedë të thjeshtë në debat"
       }
     ],
     "source_count": 1,
