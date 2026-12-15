@@ -1,5 +1,462 @@
 [
   {
+    "titulli": "Zvicra drejt ndryshimit të orarit të punës nga distanca, më shumë fleksibilitet dhe më pak pushim",
+    "permbajtja": "Këshilli i Shteteve në Zvicër ka miratuar një projektligj që synon të rrisë fleksibilitetin e orarit për punonjësit që punojnë nga distanca, duke zgjeruar intervalin ditor të punës nga 14 në 17 orë dhe duke reduktuar periudhën minimale të pushimit nga 11 në nëntë orë.\nPropozimi është miratuar me 29 vota pro dhe 11 kundër, pasi edhe Këshilli Kombëtar kishte mbështetur reformën në shtator të vitit 2025, raporton 24 Heures, transmeton Telegrafi.\nReforma buron nga një iniciativë e vitit 2016 e politikanit të Partisë Liberale-Radikale (FDP), Thierry Burkart, dhe synon t'u mundësojë punonjësve organizim më fleksibil të orarit të punës.\nMe ndryshimet e propozuara, një punonjës që punon nga distanca mund ta organizojë punën ndërmjet orës 06:00 dhe 23:00, ndërsa të nesërmen mund të rifillojë punën në orën 08:00.\nKjo nuk nënkupton 17 orë punë efektive, por zgjerimin e intervalit kohor brenda të cilit punonjësit mund t'i kryejnë detyrat e tyre.\nPeriudha e pushimit ditor mund të ndërpritet edhe në raste urgjente, me kusht që të respektohet kohëzgjatja e përgjithshme minimale e pushimit.\nSipas Burkart, rregullat aktuale nuk i mundësojnë një punonjësi që e fillon punën në orën 07:00 t'u përgjigjet disa email-eve urgjente pas orës 21:00, për shembull, pasi t'i ketë vënë fëmijët në gjumë.\nMospajtime për të drejtën për t'u shkëputur nga puna\nMegjithatë, Këshilli i Shteteve ka marrë disa vendime që dallojnë nga ato të Këshillit Kombëtar.\nSenatorët kanë kundërshtuar përfshirjen në ligj të së drejtës për t'u shkëputur nga puna jashtë orarit, duke vlerësuar se kjo e drejtë mund të zbatohet edhe pa dispozita të veçanta ligjore.\nAta gjithashtu kanë refuzuar mundësinë që punonjësit të punojnë deri në pesë orë të dielave, maksimumi nëntë herë në vit, si dhe rregullimin e punës nga distanca në Kodin Zviceran të Detyrimeve.\nMbrojtja e shëndetit ndan politikanët zviceranë\nSenatori socialist Carlo Sommaruga ka kundërshtuar reformën, duke iu referuar një studimi sipas të cilit 57 për qind e punonjësve në Zvicër tashmë i përcaktojnë vetë oraret e tyre të punës.\n“Nuk ka asnjë justifikim që ky fleksibilitet i shtuar të shoqërohet me uljen e standardeve minimale të mbrojtjes së shëndetit”, ka deklaruar Sommaruga.\nNë anën tjetër, Këshilli Federal ka mbështetur projektligjin.\nSipas Guy Parmelin, ndryshimet e propozuara mund të përmirësojnë ekuilibrin ndërmjet jetës profesionale dhe asaj private, duke garantuar njëkohësisht mbrojtjen e shëndetit të punonjësve.\nPër shkak të dallimeve ndërmjet dy dhomave të Parlamentit zviceran, reforma ende nuk ka marrë formën e saj përfundimtare./Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Këshilli i Shteteve në Zvicër ka miratuar një projektligj që synon të rrisë fleksibilitetin e orarit për punonjësit që punojnë nga distanca, duke zgjeruar intervalin ditor të punës nga 14 në 17 orë dhe duke reduktuar periudhën minimale të pushimit nga 11 në nëntë orë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Propozimi është miratuar me 29 vota pro dhe 11 kundër, pasi edhe Këshilli Kombëtar kishte mbështetur reformën në shtator të vitit 2025, raporton 24 Heures, transmeton Telegrafi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Reforma buron nga një iniciativë e vitit 2016 e politikanit të Partisë Liberale-Radikale (FDP), Thierry Burkart, dhe synon t'u mundësojë punonjësve organizim më fleksibil të orarit të punës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Me ndryshimet e propozuara, një punonjës që punon nga distanca mund ta organizojë punën ndërmjet orës 06:00 dhe 23:00, ndërsa të nesërmen mund të rifillojë punën në orën 08:00."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kjo nuk nënkupton 17 orë punë efektive, por zgjerimin e intervalit kohor brenda të cilit punonjësit mund t'i kryejnë detyrat e tyre."
+      },
+      {
+        "type": "paragraph",
+        "text": "Periudha e pushimit ditor mund të ndërpritet edhe në raste urgjente, me kusht që të respektohet kohëzgjatja e përgjithshme minimale e pushimit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas Burkart, rregullat aktuale nuk i mundësojnë një punonjësi që e fillon punën në orën 07:00 t'u përgjigjet disa email-eve urgjente pas orës 21:00, për shembull, pasi t'i ketë vënë fëmijët në gjumë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Mospajtime për të drejtën për t'u shkëputur nga puna"
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, Këshilli i Shteteve ka marrë disa vendime që dallojnë nga ato të Këshillit Kombëtar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Senatorët kanë kundërshtuar përfshirjen në ligj të së drejtës për t'u shkëputur nga puna jashtë orarit, duke vlerësuar se kjo e drejtë mund të zbatohet edhe pa dispozita të veçanta ligjore."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ata gjithashtu kanë refuzuar mundësinë që punonjësit të punojnë deri në pesë orë të dielave, maksimumi nëntë herë në vit, si dhe rregullimin e punës nga distanca në Kodin Zviceran të Detyrimeve."
+      },
+      {
+        "type": "paragraph",
+        "text": "Mbrojtja e shëndetit ndan politikanët zviceranë"
+      },
+      {
+        "type": "paragraph",
+        "text": "Senatori socialist Carlo Sommaruga ka kundërshtuar reformën, duke iu referuar një studimi sipas të cilit 57 për qind e punonjësve në Zvicër tashmë i përcaktojnë vetë oraret e tyre të punës."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Nuk ka asnjë justifikim që ky fleksibilitet i shtuar të shoqërohet me uljen e standardeve minimale të mbrojtjes së shëndetit”, ka deklaruar Sommaruga."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në anën tjetër, Këshilli Federal ka mbështetur projektligjin."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas Guy Parmelin, ndryshimet e propozuara mund të përmirësojnë ekuilibrin ndërmjet jetës profesionale dhe asaj private, duke garantuar njëkohësisht mbrojtjen e shëndetit të punonjësve."
+      },
+      {
+        "type": "paragraph",
+        "text": "Për shkak të dallimeve ndërmjet dy dhomave të Parlamentit zviceran, reforma ende nuk ka marrë formën e saj përfundimtare./Telegrafi/"
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68934322&width=980",
+    "koha": "15/12/2026 16:03",
+    "published_at": "2026-12-15T16:03:37.598708+01:00",
+    "source_published_at": "2026-12-15T14:55:27Z",
+    "link_origjinal": "https://telegrafi.com/zvicra-drejt-ndryshimit-te-orarit-te-punes-nga-distanca-me-shume-fleksibilitet-dhe-me-pak-pushim/",
+    "slug": "zvicra-drejt-ndryshimit-te-orarit-te-punes-nga-distanca-me-shume-fleksibilitet-dhe-me-pak-pushim",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/zvicra-drejt-ndryshimit-te-orarit-te-punes-nga-distanca-me-shume-fleksibilitet-dhe-me-pak-pushim/",
+        "titulli": "Zvicra drejt ndryshimit të orarit të punës nga distanca, më shumë fleksibilitet dhe më pak pushim"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Besim Hoda tregon arsyet pse nuk u bashkua me partitë tjera dhe pse themeloi Lëvizjen Një",
+    "permbajtja": "Kryetari i Lëvizjes Një Besim Hoda, është i ftuari i radhës në emisionin PodGo në Telegrafi Maqedoni, me të cilin kemi diskutuar për pozitën e shqiptarëve në përgjithësi, partinë e tij të re, si dhe partitë që janë aktuale në skenën politike në vend.\nHoda tha se ka ardhur momenti që shqiptarët të zgjohen, pasi asnjëherë më parë nuk kanë qenë më të pasigurt. Ai tha se Lëvizja Një ka ardhur si pasojë e gjendjes së shqiptarëve, ndërsa tregoi edhe prioritetet që do të kenë gjatë angazhimit të tyre politik.\n\"Shqiptarët kanë fjetur shumë. Nuk jemi fëmijë më, duhet të zgjohemi më shumë. Besoj që shqiptarët asnjëher nuk kanë qenë më të pasur se tani, por asnjëherë nuk kanë qenë më të pasigurt se tani. Nëse dikur njerëzit iknin për bukën e gojës, sot shqiptarët ikin nga vendi i tyre për të siguruar jetë më të sigurt për familjet e tyre. Tani është duke u shkatërruar institucioni i familjes, e cila e ka mbajtur me dekada dinjitetin e shqiptarëve. Shqiptarët fatkeqësisht bashkohen në ditë të këqij, dhe përçahen në ditë të mira\".\n\"Arsyeja e daljes së Lëvizjes Një është që strukturat tona nuk kanë mbi vete të kaluar të hidhur, por janë të gatshëm që duke u bazuar në historikun tonë, ta kthejmë nderin dhe të orientojmë të rijnë në këtë vend. Lëvizja Një e ka ilaçin për këtë gjendje në të cilën jemi si shqiptarë. Çdo parti dhe politikan nuk duan ta përmirësojnë këtë gjendje nëse u lëkundet karrigia e tyre. Qëllimi ynë është që të krijojmë mekanizma ligjore që partia fituese te shqiptarët të jetë pjesë e Qeverisë, mirëpo të kushtëzohet me 3-4 pika thelbësore që determinojnë shqiptarët si shtetformues, qoftë me Marrëveshjen e Ohrit ose marrëveshje të re politike dhe kjo të bëhet me afatizime\", tha Hoda.\nDuke folur për të kaluarën dhe për arsyet se pse vendosi që të mos përfshihet në partitë tjera politike, Hoda tha se pas vitit 2001, lufta në paqe ka qenë më e rëndë për shqiptarët.\n\"Kur ishte çështja e kombit dhe iu bashkova kauzës që besova se ishte e drejtë. Pas përfundimit të kësaj kauze, u munduam natë e ditë që ta ndërrojmë gjendjen reale dhe të ndërtojmë struktura për të ardhmen e asaj që krijohet pas luftës. Pas 2001 kishim kërkesa për ta vazhduar luftën në paqe. Lufta në paqe është më e rëndë se ajo me armë. Nuk u bëmë pjesë e politikës atëherë, por asnjëherë nuk kemi heshtur. Mendoj se na duhet mentalitet i ri politik, i cili nuk do të burojë nga inatet\", tha Hoda./Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Kryetari i Lëvizjes Një Besim Hoda, është i ftuari i radhës në emisionin PodGo në Telegrafi Maqedoni, me të cilin kemi diskutuar për pozitën e shqiptarëve në përgjithësi, partinë e tij të re, si dhe partitë që janë aktuale në skenën politike në vend."
+      },
+      {
+        "type": "paragraph",
+        "text": "Hoda tha se ka ardhur momenti që shqiptarët të zgjohen, pasi asnjëherë më parë nuk kanë qenë më të pasigurt. Ai tha se Lëvizja Një ka ardhur si pasojë e gjendjes së shqiptarëve, ndërsa tregoi edhe prioritetet që do të kenë gjatë angazhimit të tyre politik."
+      },
+      {
+        "type": "embed",
+        "url": "https://www.youtube.com/embed/MVcH2L_u2Iw",
+        "label": "Shiko videon te burimi"
+      },
+      {
+        "type": "paragraph",
+        "text": "\"Shqiptarët kanë fjetur shumë. Nuk jemi fëmijë më, duhet të zgjohemi më shumë. Besoj që shqiptarët asnjëher nuk kanë qenë më të pasur se tani, por asnjëherë nuk kanë qenë më të pasigurt se tani. Nëse dikur njerëzit iknin për bukën e gojës, sot shqiptarët ikin nga vendi i tyre për të siguruar jetë më të sigurt për familjet e tyre. Tani është duke u shkatërruar institucioni i familjes, e cila e ka mbajtur me dekada dinjitetin e shqiptarëve. Shqiptarët fatkeqësisht bashkohen në ditë të këqij, dhe përçahen në ditë të mira\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "\"Arsyeja e daljes së Lëvizjes Një është që strukturat tona nuk kanë mbi vete të kaluar të hidhur, por janë të gatshëm që duke u bazuar në historikun tonë, ta kthejmë nderin dhe të orientojmë të rijnë në këtë vend. Lëvizja Një e ka ilaçin për këtë gjendje në të cilën jemi si shqiptarë. Çdo parti dhe politikan nuk duan ta përmirësojnë këtë gjendje nëse u lëkundet karrigia e tyre. Qëllimi ynë është që të krijojmë mekanizma ligjore që partia fituese te shqiptarët të jetë pjesë e Qeverisë, mirëpo të kushtëzohet me 3-4 pika thelbësore që determinojnë shqiptarët si shtetformues, qoftë me Marrëveshjen e Ohrit ose marrëveshje të re politike dhe kjo të bëhet me afatizime\", tha Hoda."
+      },
+      {
+        "type": "paragraph",
+        "text": "Duke folur për të kaluarën dhe për arsyet se pse vendosi që të mos përfshihet në partitë tjera politike, Hoda tha se pas vitit 2001, lufta në paqe ka qenë më e rëndë për shqiptarët."
+      },
+      {
+        "type": "paragraph",
+        "text": "\"Kur ishte çështja e kombit dhe iu bashkova kauzës që besova se ishte e drejtë. Pas përfundimit të kësaj kauze, u munduam natë e ditë që ta ndërrojmë gjendjen reale dhe të ndërtojmë struktura për të ardhmen e asaj që krijohet pas luftës. Pas 2001 kishim kërkesa për ta vazhduar luftën në paqe. Lufta në paqe është më e rëndë se ajo me armë. Nuk u bëmë pjesë e politikës atëherë, por asnjëherë nuk kemi heshtur. Mendoj se na duhet mentalitet i ri politik, i cili nuk do të burojë nga inatet\", tha Hoda./Telegrafi/"
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68934289&width=980",
+    "koha": "15/12/2026 16:03",
+    "published_at": "2026-12-15T16:03:49.307710+01:00",
+    "source_published_at": "2026-12-15T14:53:45Z",
+    "link_origjinal": "https://telegrafi.com/besim-hoda-tregon-arsyet-pse-nuk-u-bashkua-me-partite-tjera-dhe-pse-themeloi-levizjen-nje/",
+    "slug": "besim-hoda-tregon-arsyet-pse-nuk-u-bashkua-me-partite-tjera-dhe-pse-themeloi-levizjen-nje",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/besim-hoda-tregon-arsyet-pse-nuk-u-bashkua-me-partite-tjera-dhe-pse-themeloi-levizjen-nje/",
+        "titulli": "Besim Hoda tregon arsyet pse nuk u bashkua me partitë tjera dhe pse themeloi Lëvizjen Një"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "​“Na ke lodhur…”, ja si përgjigjet polici Faruk Muçolli përball pyetjeve të deputetëve për rastin e Arlinda Zekaj",
+    "permbajtja": "Komisioni Hetimor Parlamentar për veprimet dhe mosveprimet institucionale në lidhje me vrasjen e Arlinda Zekajt ka intervistuar Faruk Muçollin, shef i Sektorit të Hetimeve në Stacionin Policor në Pejë, i cili aktualisht është i suspenduar.\nGjatë intervistimit, Muqolli ka folur për përgjegjësitë e tij në mbikëqyrjen e hetuesve, mënyrën e trajtimit dhe shpërndarjes së rasteve, si dhe për përfshirjen e tij në rastin e Arlinda Zekajt.\nNë përgjigje të pyetjeve të kryetarit të Komisionit, Burim Ramadani, Muçolli ka treguar se përgjegjësitë e tij përfshinin mbikëqyrjen e stafit, disiplinën, kontrollin, pranimin dhe shpërndarjen e rasteve.\n“Sidoqoftë nëse mundeni të na përshkruani sa më konciz përgjegjësitë tuaja si shef i sektorit të hetimeve, në stacionin policor, veçanërisht nën mbikëqyrje të punës së hetuesve që keni”, Ramadani.\n“Domethënë, unë jam Faruk Muçolli, shefi i Njësisë së Hetimeve në Stacionin Policor të Pejës. Detyra ime është mbikëqyrja e stafit menaxhues, domethënë përgjegjës që i kam në mbikëqyrje, që do të thotë përfshirë në mbikëqyrje përfshihet fillimisht disiplina, kontrolli i rasteve, pranimi i rasteve, shpërndarja e rasteve, shumë detyra të tjera”, ka thënë Muqolli.\nI pyetur nga Ramadani nëse ishte njoftuar që nga dita e parë për rastin e Arlinda Zekajt, Muqolli është përgjigjur shkurt se po.\n“Tek rasti konkret i të ndjerës, tashmë Arlinda Zekaj. A keni qenë të njoftuar nga dita e parë kur është raportuar rasti, nga vetë korriku?”, Ramadani.\n“Po”, tha Muqolli.\nNdërsa, në pyetjen nëse ai e bënte ndarjen e lëndës tek hetuesit, Muqolli ka konfirmuar se kjo ishte përgjegjësi e tij.\nRamadani e ka pyetur gjithashtu nëse kishte qenë vazhdimisht i konsultuar apo kishte dhënë udhëzime për hetuesin konkret që e kishte trajtuar rastin.\n“A keni qenë në vazhdimësi i konsultuar apo duke dhënë udhëzime për hetuesin konkret që e ka pasur rastin?”, Ramadani.\n“Po, sikur çdo rast tjetër edhe për rastin konkret tashmë nuk mundem me qenë i sigurt në detaje çka janë njoftuar, po megjithatë sikur çdo rast tjetër edhe për rastin konkret gjithmonë si zakonisht e raportojmë planin”, është përgjigjur Muçolli.\nNë vijim, Ramadani e ka pyetur nëse, sipas vlerësimit të tij profesional, në rastin e Arlinda Zekajt kishte pasur elemente të rrezikshmërisë së lartë për viktimën.\nMuqolli ka thënë se, sipas të dhënave që kishte në dispozicion, Arlinda Zekaj ishte paraqitur vetëm dy herë me ankesa në Stacionin Policor në Pejë.\n“Në vlerësimin tuaj profesional pra jo bindjen por vlerësimin profesional në këtë rast a ka pasur elemente të rrezikshmërisë së lartë për Arlinda Zekajn?”, Ramadani.\n“Po, varësisht deri sa tash, për shembull, nëse e bëjmë një përmbledhje të përgjithshme, Arlinda Zekaj në Stacionin Policor në Pejë është paraqitur vetëm dy herë me ankesë. Ankesa e rastit të parë, domethënë, ka qenë më datë 19.07., kur e njëjta edhe është iniciuar rasti edhe është proceduar në Prokurorinë Themelore dhe ankesa ka qenë më datë, ka mundësi 22.09., kur me autorizim, domethënë, në koordinim me prokuroren ka mbetur shënim zyrtar...”, ka deklaruar Muçolli.\nPo ashtu, Ramadani e ka pyetur nëse policia kishte pasur të dhëna paraprake për të dyshuarit në rast, Albert Sylajn dhe bashkëshortin e të ndjerës, lidhur me përfshirjen e mundshme të tyre në vepra ilegale ose kriminalitet.\nMuqolli ka thënë se në raste të tilla zakonisht bëhen verifikime në bazën e të dhënave të Policisë, por ka theksuar se nuk mund të jetë i sigurt se çfarë informacionesh konkrete ishin siguruar në këtë rast.\n“Në lidhje me të dyshuarit po flasim edhe për të dyshuarin për vrasje Albert Sylajn dhe të dyshuarin tjetër bashkëshortin e të ndjerës a keni pasur të dhëna paraprake për përfshirje të tyre në vepra ilegale ose kriminalitet?”, Ramadani.\n“Po, zakonisht bëhet në çdo rast kur është i përfshirë një person i dyshuar, bëhet edhe një verifikim në databazën e Policisë, domethënë hetuesi e ka bërë, por megjithatë, për shkak të volumit të madh të rastit, unë nuk mundem me ditë konkretisht për çka ka me qenë i njoftuar konkretisht”, ka thënë ai.\nGjatë seancës, deputeti Adnan Rrustemi e ka pyetur Muqollin se kush ishte përgjegjës për përcjelljen e historikut të plotë të rastit, duke qenë se raportimet e viktimës Arlinda Zekaj ishin trajtuar nga hetues të ndryshëm.\nMuqolli ka deklaruar se secili hetues ishte përgjegjës për trajtimin e rastit, ndërsa përgjegjësia për mbikëqyrjen e tyre i takonte drejtpërdrejt atij.\n“Kush ishte përgjegjës për përcjelljen e historikut të plotë të rastit duke qenë se raportimet e viktimës Arlinda Zekaj ishin trajtuar nga hetues të ndryshëm?”, Rrustemi.\n“Po, varësisht çdo hetues është përgjegjës për trajtimin e rastit, por megjithatë përgjegjës për mbikëqyrjen e tyre jam unë drejtpërdrejt, në mungesë të stafit të mjaftueshëm”, ka deklaruar Muqolli.\nI pyetur nga Rrustemi se kur kishte qenë kontakti i tij i parë me rastin e raportuar nga Arlinda Zekaj, Muqolli ka shpjeguar mënyrën se si funksiononte procedura e trajtimit të rasteve në Stacionin Policor.\n“Ku ka qenë kontakti i juaj i parë domethënë me rastin e raportuar nga Arlinda Zekaj?”, Rrustemi.\n“Kontakti i parë, domethënë, me rastin është kur zakonisht kur të raportohet një rast, fillimisht trajtohet nga ekipet reaguese, patrullat reaguese, duke e përfshirë edhe hetuesin në atë moment. Sapo njoftohet, iniciohet rasti nga ekipi reagues dhe atëherë vjen tek shefi i njësitit të hetimit dhe shefi i njësitit të hetimit e analizon atë situatë dhe e shpërndan te hetuesit”, ka thënë Muqolli.\nDeputeti i LDK-së, Paris Guri, e ka pyetur Muqollin lidhur me gjuhën e përdorur në komunikimin me viktimën, konkretisht nëse shprehja “jam lodhur, na ke lodhur”, e përdorur ndaj një viktime të dhunës në familje që kërkonte ndihmë në institucionet përkatëse, ishte në përputhje me kodin etik.\nNë përgjigjen e tij, Muqolli ka thënë se deklarata duhet të analizohet në kontekstin e bisedës dhe të dinamikës së punës në polici, duke shtuar se në atë periudhë kishin pasur numër të madh rastesh.\n“Ju po thoni që nuk është në kundërshtim me kodin etik gjuha juaj që e keni pasur me viktimën, domethënë, s'po i bie që me i thënë një viktime të dhunës në familje, viktimë e cila po kërkon ndihmë në institucionin ku duhet me kërku ndihmë edhe është duke e bërë pikërisht atë që ia themi edhe ne si qytetarë edhe ju si policë përmes fushatave edhe shteti, që me raportu dhunën, me i thënë ‘jam lodhur, na ke lodhur’, është pjesë e kodit të etikës, nuk bie ndesh me kodin e etikës kjo fjalë?”, ka pyetur Guri.\n“Po, tash nëse e analizoni video-incizimin, fillimisht unë them disa herë ‘jam lodhur, jam lodhur, jam lodhur’, ka qenë në momentin e fundit edhe unë kam thënë ‘edhe na jena lodh’, për faktin se përveç rastit të saj, ne kemi pasur edhe numër shumë të madh të rasteve, domethënë, definitivisht dinamika e punës”, ka deklaruar Muqolli.\nNë këtë seancë të Komisionit Hetimor Parlamentar, krahas Muqollit, ishte paraparë intervistimi edhe i Faik Jahmuratajt, komandant i Stacionit Policor në Pejë, Nue Nikollës, shef i Hetimeve Rajonale në DRP-Pejë, dhe Armend Qorrajt, ushtrues detyre i shefit të Sektorit Operativ në Stacionin Policor në Pejë. Të gjithë janë aktualisht të suspenduar. /KP/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Komisioni Hetimor Parlamentar për veprimet dhe mosveprimet institucionale në lidhje me vrasjen e Arlinda Zekajt ka intervistuar Faruk Muçollin, shef i Sektorit të Hetimeve në Stacionin Policor në Pejë, i cili aktualisht është i suspenduar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjatë intervistimit, Muqolli ka folur për përgjegjësitë e tij në mbikëqyrjen e hetuesve, mënyrën e trajtimit dhe shpërndarjes së rasteve, si dhe për përfshirjen e tij në rastin e Arlinda Zekajt."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në përgjigje të pyetjeve të kryetarit të Komisionit, Burim Ramadani, Muçolli ka treguar se përgjegjësitë e tij përfshinin mbikëqyrjen e stafit, disiplinën, kontrollin, pranimin dhe shpërndarjen e rasteve."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Sidoqoftë nëse mundeni të na përshkruani sa më konciz përgjegjësitë tuaja si shef i sektorit të hetimeve, në stacionin policor, veçanërisht nën mbikëqyrje të punës së hetuesve që keni”, Ramadani."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Domethënë, unë jam Faruk Muçolli, shefi i Njësisë së Hetimeve në Stacionin Policor të Pejës. Detyra ime është mbikëqyrja e stafit menaxhues, domethënë përgjegjës që i kam në mbikëqyrje, që do të thotë përfshirë në mbikëqyrje përfshihet fillimisht disiplina, kontrolli i rasteve, pranimi i rasteve, shpërndarja e rasteve, shumë detyra të tjera”, ka thënë Muqolli."
+      },
+      {
+        "type": "paragraph",
+        "text": "I pyetur nga Ramadani nëse ishte njoftuar që nga dita e parë për rastin e Arlinda Zekajt, Muqolli është përgjigjur shkurt se po."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Tek rasti konkret i të ndjerës, tashmë Arlinda Zekaj. A keni qenë të njoftuar nga dita e parë kur është raportuar rasti, nga vetë korriku?”, Ramadani."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Po”, tha Muqolli."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndërsa, në pyetjen nëse ai e bënte ndarjen e lëndës tek hetuesit, Muqolli ka konfirmuar se kjo ishte përgjegjësi e tij."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ramadani e ka pyetur gjithashtu nëse kishte qenë vazhdimisht i konsultuar apo kishte dhënë udhëzime për hetuesin konkret që e kishte trajtuar rastin."
+      },
+      {
+        "type": "paragraph",
+        "text": "“A keni qenë në vazhdimësi i konsultuar apo duke dhënë udhëzime për hetuesin konkret që e ka pasur rastin?”, Ramadani."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Po, sikur çdo rast tjetër edhe për rastin konkret tashmë nuk mundem me qenë i sigurt në detaje çka janë njoftuar, po megjithatë sikur çdo rast tjetër edhe për rastin konkret gjithmonë si zakonisht e raportojmë planin”, është përgjigjur Muçolli."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në vijim, Ramadani e ka pyetur nëse, sipas vlerësimit të tij profesional, në rastin e Arlinda Zekajt kishte pasur elemente të rrezikshmërisë së lartë për viktimën."
+      },
+      {
+        "type": "paragraph",
+        "text": "Muqolli ka thënë se, sipas të dhënave që kishte në dispozicion, Arlinda Zekaj ishte paraqitur vetëm dy herë me ankesa në Stacionin Policor në Pejë."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Në vlerësimin tuaj profesional pra jo bindjen por vlerësimin profesional në këtë rast a ka pasur elemente të rrezikshmërisë së lartë për Arlinda Zekajn?”, Ramadani."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Po, varësisht deri sa tash, për shembull, nëse e bëjmë një përmbledhje të përgjithshme, Arlinda Zekaj në Stacionin Policor në Pejë është paraqitur vetëm dy herë me ankesë. Ankesa e rastit të parë, domethënë, ka qenë më datë 19.07., kur e njëjta edhe është iniciuar rasti edhe është proceduar në Prokurorinë Themelore dhe ankesa ka qenë më datë, ka mundësi 22.09., kur me autorizim, domethënë, në koordinim me prokuroren ka mbetur shënim zyrtar...”, ka deklaruar Muçolli."
+      },
+      {
+        "type": "paragraph",
+        "text": "Po ashtu, Ramadani e ka pyetur nëse policia kishte pasur të dhëna paraprake për të dyshuarit në rast, Albert Sylajn dhe bashkëshortin e të ndjerës, lidhur me përfshirjen e mundshme të tyre në vepra ilegale ose kriminalitet."
+      },
+      {
+        "type": "paragraph",
+        "text": "Muqolli ka thënë se në raste të tilla zakonisht bëhen verifikime në bazën e të dhënave të Policisë, por ka theksuar se nuk mund të jetë i sigurt se çfarë informacionesh konkrete ishin siguruar në këtë rast."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Në lidhje me të dyshuarit po flasim edhe për të dyshuarin për vrasje Albert Sylajn dhe të dyshuarin tjetër bashkëshortin e të ndjerës a keni pasur të dhëna paraprake për përfshirje të tyre në vepra ilegale ose kriminalitet?”, Ramadani."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Po, zakonisht bëhet në çdo rast kur është i përfshirë një person i dyshuar, bëhet edhe një verifikim në databazën e Policisë, domethënë hetuesi e ka bërë, por megjithatë, për shkak të volumit të madh të rastit, unë nuk mundem me ditë konkretisht për çka ka me qenë i njoftuar konkretisht”, ka thënë ai."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjatë seancës, deputeti Adnan Rrustemi e ka pyetur Muqollin se kush ishte përgjegjës për përcjelljen e historikut të plotë të rastit, duke qenë se raportimet e viktimës Arlinda Zekaj ishin trajtuar nga hetues të ndryshëm."
+      },
+      {
+        "type": "paragraph",
+        "text": "Muqolli ka deklaruar se secili hetues ishte përgjegjës për trajtimin e rastit, ndërsa përgjegjësia për mbikëqyrjen e tyre i takonte drejtpërdrejt atij."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Kush ishte përgjegjës për përcjelljen e historikut të plotë të rastit duke qenë se raportimet e viktimës Arlinda Zekaj ishin trajtuar nga hetues të ndryshëm?”, Rrustemi."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Po, varësisht çdo hetues është përgjegjës për trajtimin e rastit, por megjithatë përgjegjës për mbikëqyrjen e tyre jam unë drejtpërdrejt, në mungesë të stafit të mjaftueshëm”, ka deklaruar Muqolli."
+      },
+      {
+        "type": "paragraph",
+        "text": "I pyetur nga Rrustemi se kur kishte qenë kontakti i tij i parë me rastin e raportuar nga Arlinda Zekaj, Muqolli ka shpjeguar mënyrën se si funksiononte procedura e trajtimit të rasteve në Stacionin Policor."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Ku ka qenë kontakti i juaj i parë domethënë me rastin e raportuar nga Arlinda Zekaj?”, Rrustemi."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Kontakti i parë, domethënë, me rastin është kur zakonisht kur të raportohet një rast, fillimisht trajtohet nga ekipet reaguese, patrullat reaguese, duke e përfshirë edhe hetuesin në atë moment. Sapo njoftohet, iniciohet rasti nga ekipi reagues dhe atëherë vjen tek shefi i njësitit të hetimit dhe shefi i njësitit të hetimit e analizon atë situatë dhe e shpërndan te hetuesit”, ka thënë Muqolli."
+      },
+      {
+        "type": "paragraph",
+        "text": "Deputeti i LDK-së, Paris Guri, e ka pyetur Muqollin lidhur me gjuhën e përdorur në komunikimin me viktimën, konkretisht nëse shprehja “jam lodhur, na ke lodhur”, e përdorur ndaj një viktime të dhunës në familje që kërkonte ndihmë në institucionet përkatëse, ishte në përputhje me kodin etik."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në përgjigjen e tij, Muqolli ka thënë se deklarata duhet të analizohet në kontekstin e bisedës dhe të dinamikës së punës në polici, duke shtuar se në atë periudhë kishin pasur numër të madh rastesh."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Ju po thoni që nuk është në kundërshtim me kodin etik gjuha juaj që e keni pasur me viktimën, domethënë, s'po i bie që me i thënë një viktime të dhunës në familje, viktimë e cila po kërkon ndihmë në institucionin ku duhet me kërku ndihmë edhe është duke e bërë pikërisht atë që ia themi edhe ne si qytetarë edhe ju si policë përmes fushatave edhe shteti, që me raportu dhunën, me i thënë ‘jam lodhur, na ke lodhur’, është pjesë e kodit të etikës, nuk bie ndesh me kodin e etikës kjo fjalë?”, ka pyetur Guri."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Po, tash nëse e analizoni video-incizimin, fillimisht unë them disa herë ‘jam lodhur, jam lodhur, jam lodhur’, ka qenë në momentin e fundit edhe unë kam thënë ‘edhe na jena lodh’, për faktin se përveç rastit të saj, ne kemi pasur edhe numër shumë të madh të rasteve, domethënë, definitivisht dinamika e punës”, ka deklaruar Muqolli."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në këtë seancë të Komisionit Hetimor Parlamentar, krahas Muqollit, ishte paraparë intervistimi edhe i Faik Jahmuratajt, komandant i Stacionit Policor në Pejë, Nue Nikollës, shef i Hetimeve Rajonale në DRP-Pejë, dhe Armend Qorrajt, ushtrues detyre i shefit të Sektorit Operativ në Stacionin Policor në Pejë. Të gjithë janë aktualisht të suspenduar. /KP/"
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68934275&width=980",
+    "koha": "15/12/2026 16:03",
+    "published_at": "2026-12-15T16:03:53.001527+01:00",
+    "source_published_at": "2026-12-15T14:51:22Z",
+    "link_origjinal": "https://telegrafi.com/na-ke-lodhur-ja-si-pergjigjet-polici-faruk-mucolli-perball-pyetjeve-te-deputeteve-per-rastin-e-arlinda-zekaj/",
+    "slug": "na-ke-lodhur-ja-si-pergjigjet-polici-faruk-mucolli-perball-pyetjeve-te-deputeteve-per-rastin-e-arlinda-zekaj",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/na-ke-lodhur-ja-si-pergjigjet-polici-faruk-mucolli-perball-pyetjeve-te-deputeteve-per-rastin-e-arlinda-zekaj/",
+        "titulli": "​“Na ke lodhur…”, ja si përgjigjet polici Faruk Muçolli përball pyetjeve të deputetëve për rastin e Arlinda Zekaj"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [
+      "Pejë"
+    ]
+  },
+  {
+    "titulli": "Merrni çdo ditë ilaçe për hollimin e gjakut? Ja pse mund të pësoni infarkt edhe nëse nuk e harroni asnjë dozë",
+    "permbajtja": "Shumë pacientë besojnë se kjo terapi i mbron plotësisht nga sulmi në zemër, por ekzistojnë disa mekanizma që ilaçet kundër mpiksjes së gjakut nuk mund t’i parandalojnë\nEdhe personat që prej vitesh marrin rregullisht ilaçe për hollimin e gjakut mund të pësojnë infarkt. Kjo shpesh i befason pacientët dhe familjarët e tyre, duke ngritur pikëpyetje për efektin e terapisë.\nMegjithatë, shpjegimi qëndron te mënyra se si zhvillohet infarkti. Formimi i mpiksjes së gjakut është vetëm një hallkë e një procesi shumë më kompleks që çon në dëmtimin e muskulit të zemrës.\nPër më tepër, jo të gjitha ilaçet që pengojnë mpiksjen e gjakut veprojnë njësoj dhe kanë të njëjtin rol në parandalimin e sëmundjeve kardiovaskulare.\nProcesi që çon në infarkt mund të fillojë dekada më herët\nTe shumica e pacientëve, ndryshimet që çojnë në infarkt zhvillohen gradualisht, gjatë shumë viteve, madje edhe dekadave.\nBëhet fjalë për aterosklerozën, një proces gjatë të cilit kolesteroli, yndyrat dhe substancat e tjera grumbullohen në muret e arterieve, duke formuar të ashtuquajturat pllaka aterosklerotike.\nKëto depozitime mund t’i ngushtojnë gradualisht arteriet, por edhe të bëhen të paqëndrueshme. Kur një pllakë çahet ose pëson erozion, aktivizohen trombocitet dhe mekanizmat e mpiksjes së gjakut, duke favorizuar formimin e trombit.\nNëse trombi e zvogëlon ndjeshëm ose e ndërpret plotësisht furnizimin me gjak të një pjese të muskulit të zemrës, qelizat fillojnë të vdesin dhe ndodh infarkti.\nIlaçet kundër mpiksjes së gjakut zvogëlojnë mundësinë e formimit të trombit, por nuk e parandalojnë drejtpërdrejt zhvillimin e aterosklerozës apo çarjen e pllakës, transmeton Telegrafi.\nAspirina dhe antikoagulantët kanë role të ndryshme\nShprehja «ilaçe për hollimin e gjakut» nuk është plotësisht e saktë nga pikëpamja mjekësore, pasi këto barna nuk e ndryshojnë dendësinë e gjakut.\nAto ndahen në dy grupe kryesore.\n▪ Antikoagulantët (varfarina, apiksabani, rivaroksabani dhe dabigatrani) veprojnë mbi faktorët e koagulimit. Përdoren shpesh te pacientët me fibrilacion atrial për parandalimin e goditjes në tru, si dhe për trajtimin e trombozës së venave të thella dhe embolisë pulmonare.\n▪ Antiagregantët (aspirina, klopidogreli dhe tikagrelori) pengojnë bashkimin e trombociteve. Kanë rol veçanërisht të rëndësishëm në trajtimin e sëmundjes koronare, pas infarktit dhe vendosjes së stentit.\nPikërisht për këtë arsye, një person që merr antikoagulantë për fibrilacion atrial mund të mos ketë të njëjtën shkallë mbrojtjeje nga tromboza e arterieve koronare si nga goditja në tru e shkaktuar nga një tromb i formuar në zemër.\nA ofron mbrojtje më të madhe dyfishimi i dozës?\nMpiksja e gjakut është një mekanizëm natyror mbrojtës që na ruan nga humbja e tepërt e gjakut kur lëndohemi.\nQëllimi i terapisë është të zvogëlojë mundësinë e formimit të trombeve të rrezikshme, duke ruajtur njëkohësisht aftësinë e organizmit për të ndalur gjakderdhjen.\nRritja e dozës apo kombinimi i antikoagulantëve me aspirinën pa udhëzimin e mjekut mund të shkaktojë gjakderdhje serioze, madje edhe kërcënuese për jetën.\nInfarkti mund të ndodhë edhe pa formimin e trombit\nSipas klasifikimit bashkëkohor kardiologjik, infarkti i miokardit i tipit 2 ndodh kur muskuli i zemrës nuk furnizohet me aq oksigjen sa i nevojitet.\nKjo gjendje mund të shkaktohet nga:\n▪ anemia e rëndë ▪ infeksionet e rënda ▪ rrahjet jashtëzakonisht të shpejta të zemrës ▪ rënia e theksuar e tensionit arterial ▪ ulja e ndjeshme e nivelit të oksigjenit në gjak.\nShkaqe më të rralla janë edhe spazma e arterieve koronare dhe diseksioni spontan koronar, një gjendje gjatë së cilës ndahen shtresat e murit të arteries, duke penguar qarkullimin e gjakut.\nÇfarë tjetër e mbron zemrën?\nIlaçet kundër mpiksjes së gjakut nuk e ulin kolesterolin LDL, nuk e rregullojnë tensionin arterial apo sheqerin në gjak dhe nuk i neutralizojnë pasojat e duhanpirjes.\nPrandaj, parandalimi i infarktit kërkon kontrollin e këtyre faktorëve, aktivitet fizik të rregullt, ushqyerje të ekuilibruar dhe ruajtjen e peshës së shëndetshme trupore.\nRol të veçantë te pacientët me sëmundje aterosklerotike kanë statinat, të cilat ulin kolesterolin LDL dhe ndihmojnë në stabilizimin e pllakave aterosklerotike.\nMos i shpërfillni këto simptoma, edhe nëse merrni terapi\nDhimbja, presioni apo shtrëngimi në gjoks, dhimbja që përhapet drejt krahut, nofullës, qafës apo shpinës, vështirësitë në frymëmarrje, djersët e ftohta, të përzierat dhe dobësia e papritur mund të paralajmërojnë infarktin.\nTe të moshuarit dhe personat me diabet, infarkti mund të shfaqet edhe pa dhimbje të theksuar në gjoks.\nFakti që e keni marrë dozën e zakonshme të ilaçit nuk e përjashton mundësinë e infarktit.\nNëse dyshoni për infarkt, telefononi menjëherë Urgjencën Mjekësore në numrin 194 ose 112, pa pritur që shqetësimet të kalojnë dhe pa marrë doza shtesë ilaçesh me iniciativën tuaj. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Shumë pacientë besojnë se kjo terapi i mbron plotësisht nga sulmi në zemër, por ekzistojnë disa mekanizma që ilaçet kundër mpiksjes së gjakut nuk mund t’i parandalojnë"
+      },
+      {
+        "type": "paragraph",
+        "text": "Edhe personat që prej vitesh marrin rregullisht ilaçe për hollimin e gjakut mund të pësojnë infarkt. Kjo shpesh i befason pacientët dhe familjarët e tyre, duke ngritur pikëpyetje për efektin e terapisë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, shpjegimi qëndron te mënyra se si zhvillohet infarkti. Formimi i mpiksjes së gjakut është vetëm një hallkë e një procesi shumë më kompleks që çon në dëmtimin e muskulit të zemrës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Për më tepër, jo të gjitha ilaçet që pengojnë mpiksjen e gjakut veprojnë njësoj dhe kanë të njëjtin rol në parandalimin e sëmundjeve kardiovaskulare."
+      },
+      {
+        "type": "paragraph",
+        "text": "Procesi që çon në infarkt mund të fillojë dekada më herët"
+      },
+      {
+        "type": "paragraph",
+        "text": "Te shumica e pacientëve, ndryshimet që çojnë në infarkt zhvillohen gradualisht, gjatë shumë viteve, madje edhe dekadave."
+      },
+      {
+        "type": "paragraph",
+        "text": "Bëhet fjalë për aterosklerozën, një proces gjatë të cilit kolesteroli, yndyrat dhe substancat e tjera grumbullohen në muret e arterieve, duke formuar të ashtuquajturat pllaka aterosklerotike."
+      },
+      {
+        "type": "paragraph",
+        "text": "Këto depozitime mund t’i ngushtojnë gradualisht arteriet, por edhe të bëhen të paqëndrueshme. Kur një pllakë çahet ose pëson erozion, aktivizohen trombocitet dhe mekanizmat e mpiksjes së gjakut, duke favorizuar formimin e trombit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nëse trombi e zvogëlon ndjeshëm ose e ndërpret plotësisht furnizimin me gjak të një pjese të muskulit të zemrës, qelizat fillojnë të vdesin dhe ndodh infarkti."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ilaçet kundër mpiksjes së gjakut zvogëlojnë mundësinë e formimit të trombit, por nuk e parandalojnë drejtpërdrejt zhvillimin e aterosklerozës apo çarjen e pllakës, transmeton Telegrafi."
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.jpg?id=68934256&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Aspirina dhe antikoagulantët kanë role të ndryshme"
+      },
+      {
+        "type": "paragraph",
+        "text": "Shprehja «ilaçe për hollimin e gjakut» nuk është plotësisht e saktë nga pikëpamja mjekësore, pasi këto barna nuk e ndryshojnë dendësinë e gjakut."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ato ndahen në dy grupe kryesore."
+      },
+      {
+        "type": "paragraph",
+        "text": "▪ Antikoagulantët (varfarina, apiksabani, rivaroksabani dhe dabigatrani) veprojnë mbi faktorët e koagulimit. Përdoren shpesh te pacientët me fibrilacion atrial për parandalimin e goditjes në tru, si dhe për trajtimin e trombozës së venave të thella dhe embolisë pulmonare."
+      },
+      {
+        "type": "paragraph",
+        "text": "▪ Antiagregantët (aspirina, klopidogreli dhe tikagrelori) pengojnë bashkimin e trombociteve. Kanë rol veçanërisht të rëndësishëm në trajtimin e sëmundjes koronare, pas infarktit dhe vendosjes së stentit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pikërisht për këtë arsye, një person që merr antikoagulantë për fibrilacion atrial mund të mos ketë të njëjtën shkallë mbrojtjeje nga tromboza e arterieve koronare si nga goditja në tru e shkaktuar nga një tromb i formuar në zemër."
+      },
+      {
+        "type": "paragraph",
+        "text": "A ofron mbrojtje më të madhe dyfishimi i dozës?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mpiksja e gjakut është një mekanizëm natyror mbrojtës që na ruan nga humbja e tepërt e gjakut kur lëndohemi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Qëllimi i terapisë është të zvogëlojë mundësinë e formimit të trombeve të rrezikshme, duke ruajtur njëkohësisht aftësinë e organizmit për të ndalur gjakderdhjen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Rritja e dozës apo kombinimi i antikoagulantëve me aspirinën pa udhëzimin e mjekut mund të shkaktojë gjakderdhje serioze, madje edhe kërcënuese për jetën."
+      },
+      {
+        "type": "paragraph",
+        "text": "Infarkti mund të ndodhë edhe pa formimin e trombit"
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas klasifikimit bashkëkohor kardiologjik, infarkti i miokardit i tipit 2 ndodh kur muskuli i zemrës nuk furnizohet me aq oksigjen sa i nevojitet."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kjo gjendje mund të shkaktohet nga:"
+      },
+      {
+        "type": "paragraph",
+        "text": "▪ anemia e rëndë ▪ infeksionet e rënda ▪ rrahjet jashtëzakonisht të shpejta të zemrës ▪ rënia e theksuar e tensionit arterial ▪ ulja e ndjeshme e nivelit të oksigjenit në gjak."
+      },
+      {
+        "type": "paragraph",
+        "text": "Shkaqe më të rralla janë edhe spazma e arterieve koronare dhe diseksioni spontan koronar, një gjendje gjatë së cilës ndahen shtresat e murit të arteries, duke penguar qarkullimin e gjakut."
+      },
+      {
+        "type": "paragraph",
+        "text": "Çfarë tjetër e mbron zemrën?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ilaçet kundër mpiksjes së gjakut nuk e ulin kolesterolin LDL, nuk e rregullojnë tensionin arterial apo sheqerin në gjak dhe nuk i neutralizojnë pasojat e duhanpirjes."
+      },
+      {
+        "type": "paragraph",
+        "text": "Prandaj, parandalimi i infarktit kërkon kontrollin e këtyre faktorëve, aktivitet fizik të rregullt, ushqyerje të ekuilibruar dhe ruajtjen e peshës së shëndetshme trupore."
+      },
+      {
+        "type": "paragraph",
+        "text": "Rol të veçantë te pacientët me sëmundje aterosklerotike kanë statinat, të cilat ulin kolesterolin LDL dhe ndihmojnë në stabilizimin e pllakave aterosklerotike."
+      },
+      {
+        "type": "paragraph",
+        "text": "Mos i shpërfillni këto simptoma, edhe nëse merrni terapi"
+      },
+      {
+        "type": "paragraph",
+        "text": "Dhimbja, presioni apo shtrëngimi në gjoks, dhimbja që përhapet drejt krahut, nofullës, qafës apo shpinës, vështirësitë në frymëmarrje, djersët e ftohta, të përzierat dhe dobësia e papritur mund të paralajmërojnë infarktin."
+      },
+      {
+        "type": "paragraph",
+        "text": "Te të moshuarit dhe personat me diabet, infarkti mund të shfaqet edhe pa dhimbje të theksuar në gjoks."
+      },
+      {
+        "type": "paragraph",
+        "text": "Fakti që e keni marrë dozën e zakonshme të ilaçit nuk e përjashton mundësinë e infarktit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nëse dyshoni për infarkt, telefononi menjëherë Urgjencën Mjekësore në numrin 194 ose 112, pa pritur që shqetësimet të kalojnë dhe pa marrë doza shtesë ilaçesh me iniciativën tuaj. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Lajme",
+    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68933963&width=980",
+    "koha": "15/12/2026 16:03",
+    "published_at": "2026-12-15T16:03:56.556461+01:00",
+    "source_published_at": "2026-12-15T14:43:52Z",
+    "link_origjinal": "https://telegrafi.com/merrni-cdo-dite-ilace-per-hollimin-e-gjakut-ja-pse-mund-te-pesoni-infarkt-edhe-nese-nuk-e-harroni-asnje-doze/",
+    "slug": "merrni-cdo-dite-ilace-per-hollimin-e-gjakut-ja-pse-mund-te-pesoni-infarkt-edhe-nese-nuk-e-harroni-asnje-doze",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/merrni-cdo-dite-ilace-per-hollimin-e-gjakut-ja-pse-mund-te-pesoni-infarkt-edhe-nese-nuk-e-harroni-asnje-doze/",
+        "titulli": "Merrni çdo ditë ilaçe për hollimin e gjakut? Ja pse mund të pësoni infarkt edhe nëse nuk e harroni asnjë dozë"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
     "titulli": "Dogana në Vërmicë kap sasi të mëdha serumi fiziologjik të padeklaruar, vlera mbi 22 mijë euro",
     "permbajtja": "Zyrtarët doganorë të Doganës së Kosovës, gjatë kontrolleve të rregullta në Zyrën e Brendshme Doganore (ZBD) në Vërmicë, kanë zbuluar mallra të padeklaruara gjatë ekzaminimit fizik të një dërgese.\nSipas një njoftimi për media thuhet se fillimisht, zyrtarët e ekzaminimit pranë ZBD-së në Prizren kanë bërë harmonizimin e dokumentacionit përcjellës, pas së cilës është vazhduar me ekzaminimin fizik të mallit.\n“Dërgesa është kontrolluar në mënyrë të detajuar, duke verifikuar origjinën, sasinë, përshkrimin dhe karakteristikat e tjera të mallrave. Gjatë ekzaminimit është konstatuar se gjendja faktike e mallit nuk përputhej me atë të deklaruar”.\nTutje në njoftim thuhet se janë evidentuar këto produkte: NACL Infusion Sodium Chloride 500 ml: 1,722 paketime × 25 copë, NACL Infusion Sodium Chloride 100 ml: 198 paketime × 100 copë.\nNdërkaq në njoftim thuhet se për sasinë e produktit Sodium Chloride 100 ml, pala nuk posedonte dokumentacionin përkatës mbulues (L04).\n“Vlera fakturale e sasisë së padeklaruar të produktit NACL Sodium Chloride 100 ml mbi 22 mijë euro”, thuhet në njoftim.\nPo ashtu siç bëhet e ditur në njoftim në bazë të konstatimeve të evidentuara, rasti përbën kundërvajtje doganore për mallra të padeklaruara, në pajtim me KodiN Nr. 08/L-247 Doganor dhe të Akcizave. /Telegrafi/",
     "content_blocks": [
@@ -1204,7 +1661,7 @@
     "komunat": [],
     "featured_rank": 4,
     "selection_reasons": [
-      "Freskia: 38.51/40",
+      "Freskia: 38.09/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Vendime publike: +10",
       "Tema: Vendime publike",
@@ -1294,7 +1751,7 @@
     "komunat": [],
     "featured_rank": 2,
     "selection_reasons": [
-      "Freskia: 38.5/40",
+      "Freskia: 38.08/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Siguri dhe emergjenca: +16",
       "Tema: Siguri dhe emergjenca",
@@ -3162,7 +3619,7 @@
     },
     "featured_rank": 1,
     "selection_reasons": [
-      "Freskia: 35.61/40",
+      "Freskia: 35.19/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shërbime publike: +18",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -3370,7 +3827,7 @@
     "komunat": [],
     "featured_rank": 3,
     "selection_reasons": [
-      "Freskia: 34.97/40",
+      "Freskia: 34.55/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Ekonomia familjare: +14",
       "Tema: Ekonomia familjare",
@@ -5097,7 +5554,7 @@
     "komunat": [],
     "featured_rank": 5,
     "selection_reasons": [
-      "Freskia: 32.72/40",
+      "Freskia: 32.3/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shëndetësi: +14",
       "Tema: Shëndetësi",
@@ -355200,138 +355657,6 @@
       {
         "url": "https://telegrafi.com/jakup-krasniqi-qendroi-ne-kosove-per-arsye-humanitare-gjykata-speciale-konfirmon-kthimin-e-tij-ne-hage/",
         "titulli": "Jakup Krasniqi qëndroi në Kosovë për arsye humanitare, Gjykata Speciale konfirmon kthimin e tij në Hagë"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Sulmohet me dronë anija ruse në Gjirin e Finlandës",
-    "permbajtja": "Një anije mallrash ruse, e cila ishte nisur drejt enklavës ruse të Kaliningradit, është goditur nga një sulm me dronë në pjesën lindore të Gjirit të Finlandës.\nBëhet fjalë për anijen “Sparta II”, e cila është përfshirë nga zjarri pas sulmit të ndodhur të shtunën në mëngjes. Pas goditjes, anija ka humbur kontrollin dhe ka përfunduar duke lëvizur drejt ujërave territoriale finlandeze, raporton BBC, transmeton IndeksOnline.\nAutoritetet e Mbrojtjes në Finlandë kanë deklaruar se Ukraina dyshohet të jetë përgjegjëse për sulmin, ndërsa Kievi ende nuk ka reaguar zyrtarisht lidhur me ngjarjen.\nKryeministri finlandez, Petteri Orpo, ka shprehur shqetësimin për përhapjen e konfliktit pranë kufijve të vendit të tij.\n“Lufta po përhapet në afërsinë tonë të menjëhershme. Ukraina ka të drejtë të kundërpërgjigjet ndaj agresorit”, deklaroi Orpo.\nNdërkohë, guvernatori i Kaliningradit, Alexei Besprozvannykh, bëri të ditur se, sipas informacioneve paraprake, në sulm janë përdorur dy dronë. Ai shtoi se furnizimi i enklavës ruse nuk është në rrezik.\nAnija “Sparta II” është në listën e sanksioneve të Shteteve të Bashkuara që nga viti 2022, ndërsa Ukraina e ka sanksionuar atë edhe këtë vit. Anija operohet nga një kompani ruse, e cila, sipas autoriteteve ukrainase dhe amerikane, është e lidhur me strukturat e Ministrisë së Mbrojtjes së Rusisë.\nNë faqen e saj zyrtare, kompania deklaron se është themeluar në vitin 2011 në kuadër të Ministrisë së Mbrojtjes së Rusisë dhe që nga viti 2015 operon në sektorin e ndërtimit ushtarak.",
-    "content_blocks": [],
-    "kategoria": "Politikë",
-    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/11/Foto-nga-BBC.webp",
-    "koha": "22/11/2026 13:02",
-    "published_at": "2026-11-22T13:02:23.766595+01:00",
-    "source_published_at": "2026-11-22T11:59:08Z",
-    "link_origjinal": "https://indeksonline.net/sulmohet-me-drone-anija-ruse-ne-gjirin-e-finlandes/",
-    "slug": "sulmohet-me-drone-anija-ruse-ne-gjirin-e-finlandes",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://indeksonline.net/sulmohet-me-drone-anija-ruse-ne-gjirin-e-finlandes/",
-        "titulli": "Sulmohet me dronë anija ruse në Gjirin e Finlandës"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "“Prishtina Parking” rikthehet me çmime më të larta, qytetarët kundërshtojnë rritjen e tarifave",
-    "permbajtja": "Rikthimi i ndërmarrjes “Prishtina Parking” në kryeqytet pritet të bëhet me rregulla të reja për menaxhimin e hapësirave publike të parkimit, pas miratimit të Rregullores së re në Kuvendin Komunal të Prishtinës.\nRregullorja parasheh ndryshime në organizimin dhe menaxhimin e parkingjeve, mënyrën e pagesës dhe trajtimin e banorëve rezidentë.\nDrejtori i Shërbimeve Publike në Komunën e Prishtinës, Leutrim Retkoceri, thekson se rregullorja e re është hartuar pas vendimit të Gjykatës Supreme, me të cilin ishin evidentuar dispozita që binin ndesh me legjislacionin në fuqi dhe Kushtetutën e Kosovës.\nSipas Retkocerit, banorët rezidentë do të kenë një taksë vjetore, ndërsa për qytetarët e tjerë do të aplikohen tarifa sipas zonave dhe kohës së parkimit.\n“Drejtoria e Shërbimeve Publike ka dërguar në Kuvend votimin e draft-rregullores për menaxhimin e parkingjeve në kryeqytet. Kjo rregullore ka kaluar në Kuvendin Komunal dhe ka ardhur si arsye e vendimit të Gjykatës Supreme, i cili është marrë në gusht të vitit 2025, për shkak të ligjshmërisë, pasi rregullorja ka rënë ndesh me disa dispozita ligjore në fuqi dhe me Kushtetutën e Republikës së Kosovës. Ka taksë dhe tarifë. Qytetarët që janë banorë rezidentë do të kenë një taksë vjetore, ndërsa do të jenë të liruar dhe pa pagesë të tarifave. Ndërsa për qytetarët të cilët parkohen në zona të caktuara me kohë, me biletë njëorëshe, për ta do të ketë tarifë. Kjo tarifë është vendosur në bazë të kërkesës së ndërmarrjes dhe kushteve të cilat janë analizuar nga komisioni, të cilat janë dërguar si propozime në Kuvend dhe Kuvendi i ka miratuar si të tilla”, deklaron ai.\nAi ka bërë të ditur se kërkesa fillestare e ndërmarrjes kishte qenë për rritje prej 100 për qind të taksave, por komisioni kishte aprovuar rritje rreth 40 për qind.\nSipas tij, një nga risitë e rregullores është se “Prishtina Parking” nuk do të ketë më kompetencë të vendosë gjoba. Këtë do ta bëjnë Inspektorati dhe Policia e Kosovës, varësisht nga shkeljet. Përparësi do të kenë banorët rezidentë, të cilët do të lirohen nga tarifa për veturën e parë.\nMegjithatë, rikthimi i ndërmarrjes dhe ndryshimi i tarifave nuk po priten njësoj nga qytetarët. Disa prej tyre shprehin pakënaqësi për gjendjen e parkingjeve, mungesën e hapësirave dhe pagesat, për të cilat thonë se nuk përcillen me investime të mjaftueshme në infrastrukturë.\nRaif Ibrahimi thotë se rikthimi i “Prishtina Parking” nuk është zgjidhje e mirë, duke iu referuar gjendjes së parkingjeve në kryeqytet.\n“Mendoj që nuk është punë e mirë rikthimi i tyre (Prishtina Parkingut), për shkak se ata nuk po bëjnë investime, ata veç po marrin para kot pa bërë asnjë investim. Shikojeni gjendjen e këtij parkingu këtu, gropa prej fillimit deri në fund të parkingut, dëmtimi i gomave të kerrit. Duhet me notuar për me shkuar deri te kerri, kështu që nuk po mendoj që është punë e mirë…Në bazë të kësaj që po shihet, s’ka nevojë as me rritë çmimin, as me marrë para hiç.”, theksoi Ibrahimi.\nEdhe Fidaim Konjuhi kundërshton shtrenjtimin e tarifave, duke thënë se qytetarët paguajnë për parkim, por nuk e kanë të garantuar gjetjen e një vendparkimi.\n“Për shtrenjtimin që e kish bërë, për pagesën boll keq. S’jemi të pajtimit asnjëri për këtë punë…E paguan parkingun edhe nuk e ke parkingun të siguruar. Endesh, endesh gjysmë ore, një orë dhe nuk ka parking…Prishtina Parkingu le të hiqet krejt, le të mbyllet, çka po na duhet? Ashtu kështu nuk na sigurojnë parkingun për kerr, pagesën po e bëjmë, atëherë s’ka nevojë hiç, pse me ia bërë pagesën?”\nNdërkaq, qytetari Yll Vuthi thotë se ndërmarrja duhet të rikthehet me çmimet e mëparshme, pasi banorët rezidentë përballen me mungesë të hapësirave për parkim në lagjet e tyre.\n“Sa i përket Prishtina Parkingut, mendoj që nëse kthehet prapë, duhet të kthehet me çmimet që ka qenë, jo më të shtrenjta, për shkak se është bërë shumë ngarkesë e madhe e veturave nëpër lagje dhe ne si banorë rezidentë nuk kemi mundësi ku me parku veturën. Prandaj duhet me kqyrë me ba një zgjidhje sa më të mirë, edhe ne si banorë rezidentë, edhe kur shkojmë në ndonjë lagje tjetër, të paguajmë me një çmim më të arsyeshëm.”\nKosovaPress ka kontaktuar ndërmarrjen “Prishtina Parking”, nga ku kanë bërë të ditur se rregullorja është miratuar në Kuvendin Komunal, por është ende në pritje të miratimit nga ministria përkatëse.",
-    "content_blocks": [],
-    "kategoria": "Politikë",
-    "imazhi": "https://www.gazetaexpress.com/wp-content/uploads/2026/11/f252a512-9c75-4dac-ae92-8bb53f92c10c.webp",
-    "koha": "22/11/2026 13:02",
-    "published_at": "2026-11-22T13:02:29.109002+01:00",
-    "source_published_at": "2026-11-22T12:01:34Z",
-    "link_origjinal": "https://www.gazetaexpress.com/prishtina-parking-rikthehet-me-cmime-me-te-larta-qytetaret-kundershtojne-rritjen-e-tarifave/",
-    "slug": "prishtina-parking-rikthehet-me-cmime-me-te-larta-qytetaret-kundershtojne-rritjen-e-tarifave",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://www.gazetaexpress.com/prishtina-parking-rikthehet-me-cmime-me-te-larta-qytetaret-kundershtojne-rritjen-e-tarifave/",
-        "titulli": "“Prishtina Parking” rikthehet me çmime më të larta, qytetarët kundërshtojnë rritjen e tarifave"
-      },
-      {
-        "url": "https://telegrafi.com/prishtina-parking-rikthehet-me-cmime-me-te-larta-qytetaret-kundershtojne-rritjen-e-tarifave/",
-        "titulli": "​“Prishtina Parking\" rikthehet me çmime më të larta, qytetarët kundërshtojnë rritjen e tarifave"
-      },
-      {
-        "url": "https://indeksonline.net/rikthimi-i-prishtina-parking-pritet-te-behet-me-rregulla-te-reja/",
-        "titulli": "Rikthimi i “Prishtina Parking” pritet të bëhet me rregulla të reja"
-      }
-    ],
-    "source_count": 3,
-    "komunat": [
-      "Prishtinë"
-    ],
-    "last_seen_at": "2026-11-22T14:32:44.850225+01:00"
-  },
-  {
-    "titulli": "Pas protestave për vrasjen e Arlindës, aktivistët paralajmërojnë aksione të drejtpërdrejta ndaj institucioneve",
-    "permbajtja": "Aktivistët që organizuan protestat pas vrasjes së Arlinda Zekajt kanë vendosur të ndryshojnë formën e reagimit, duke kaluar nga protestat në aksione të drejtpërdrejta që synojnë zinxhirin institucional përgjegjës për trajtimin e rastit.\nAktivistja Liridona Sijarina ka bërë të ditur se nga 7 nëntori kanë vendosur të ndryshojnë metodat e protestës, duke paralajmëruar veprime që do të targetojnë sistemin e drejtësisë, si dhe nivelin qendror dhe lokal të qeverisjes.\nAjo ka thënë se aksionet e ardhshme nuk do të kenë intensitet të lartë, pasi bëhet fjalë për një proces afatgjatë, të cilin aktivistët synojnë ta përcjellin në vazhdimësi, veçanërisht në momentet kritike të hetimeve dhe vendimmarrjes institucionale.\n“Në ditët në vijim do të ketë aksione të veçanta, por që nuk do të jenë me intensitet të lartë, duke qenë se ky është një proces që po e shohim se do të jetë i gjatë. Do ta përcjellim dhe do të sigurohemi që në pikat kritike të jemi aty, për t’u siguruar që vendimet që merren, sidomos nga hetuesia dhe prokuroria, të jenë vendime të drejta për Arlindën. Gjithashtu, do të sigurohemi që shteti të mos i mbrojë ata që e kanë çuar Arlindën drejt vrasjes”, ka deklaruar Sijarina.\nAjo ka thënë se, përveç komunikimit me kryeprokurorin, nuk kanë pasur kontakte të tjera me institucionet dhe as zhvillime që, sipas saj, tregojnë se kërkesat e tyre po merren seriozisht.\n“Përveç kryeprokurorit, nuk kemi pasur komunikim me institucione dhe nuk kemi pasur asnjë zhvillim nga ana e tyre. Përveç punës që po vazhdon Komisioni Hetimor në Parlament, i cili i ka takimet e hapura deri në një pikë dhe që janë të dukshme për publikun, nuk kemi pasur ndonjë komunikim që tregon se ky shtet po i merr seriozisht kërkesat tona. Pavarësisht se suspendimet janë një lëvizje e parë, ne nuk mjaftohemi me aq dhe do t’i qëndrojmë këtij procesi deri në fund. Kjo nuk nënkupton se do të kemi prezencë të përditshme, duke qenë se puna jonë për momentin është duke u ristrukturuar në një mënyrë që strategjikisht t’i kapë disa momente të rëndësishme politike, por edhe t’i prekë nervat e shtetit, për t’u siguruar që aksionet tona të shkaktojnë një parehati institucionale të tillë, që ne e shohim se duhet ta ketë ky shtet, përderisa dështon t’i mbrojë gratë”, ka thënë ajo.\nSijarina ka theksuar se përveç kërkesave për shkarkimin dhe ndjekjen penale të zinxhirit institucional që, sipas aktivistëve, dështoi ta mbrojë Arlindën, ekzistojnë edhe kërkesa të tjera për të cilat ata po angazhohen prej vitesh.\n“Ne, si grup i aktivistëve, kemi për qëllim që shteti të mos vazhdojë normalisht dhe pikërisht këtu po përqendrohemi. Protestat kanë qenë të suksesshme në atë që kanë mobilizuar. Tash puna jonë është të sigurohemi që të ketë vazhdimësi dhe insistim që kërkesat të përmbushen... Përveç këtyre kërkesave që janë për shkarkimin dhe ndjekjen penale të zinxhirit që ka dështuar ta mbrojë Arlindën, ka edhe kërkesa të tjera, të cilat kërkojnë më shumë kohë, por për të cilat ne po luftojmë tash e sa vjet dhe do të vazhdojmë të bëjmë të njëjtën luftë edhe më tutje”, ka përfunduar ajo.\nArlinda Zekaj, 49-vjeçare nga Peja, u vra më 25 tetor 2026 në Vitomiricë, nga ish-kunati i saj, Albert Sylaj, i cili u arrestua disa ditë më vonë. Para vrasjes, Arlinda kishte kërkuar ndihmë nga institucionet dhe kishte pasur urdhër mbrojtës, ndërsa tri ditë para se të vritej i ishte drejtuar edhe kryeprokurores së Pejës për të shprehur shqetësimin për sigurinë e saj. Pas rastit u suspenduan kryeprokurorja dhe prokurorja e rastit, si dhe 11 zyrtarë policorë. Vrasja nxiti protesta, me kërkesa për drejtësi dhe përgjegjësi institucionale, ndërsa Kuvendi i Kosovës themeloi Komisionin Hetimor Parlamentar për këtë rast./kp/",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Aktivistët që organizuan protestat pas vrasjes së Arlinda Zekajt kanë vendosur të ndryshojnë formën e reagimit, duke kaluar nga protestat në aksione të drejtpërdrejta që synojnë zinxhirin institucional përgjegjës për trajtimin e rastit."
-      },
-      {
-        "type": "paragraph",
-        "text": "Aktivistja Liridona Sijarina ka bërë të ditur se nga 7 nëntori kanë vendosur të ndryshojnë metodat e protestës, duke paralajmëruar veprime që do të targetojnë sistemin e drejtësisë, si dhe nivelin qendror dhe lokal të qeverisjes."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ajo ka thënë se aksionet e ardhshme nuk do të kenë intensitet të lartë, pasi bëhet fjalë për një proces afatgjatë, të cilin aktivistët synojnë ta përcjellin në vazhdimësi, veçanërisht në momentet kritike të hetimeve dhe vendimmarrjes institucionale."
-      },
-      {
-        "type": "paragraph",
-        "text": "“Në ditët në vijim do të ketë aksione të veçanta, por që nuk do të jenë me intensitet të lartë, duke qenë se ky është një proces që po e shohim se do të jetë i gjatë. Do ta përcjellim dhe do të sigurohemi që në pikat kritike të jemi aty, për t’u siguruar që vendimet që merren, sidomos nga hetuesia dhe prokuroria, të jenë vendime të drejta për Arlindën. Gjithashtu, do të sigurohemi që shteti të mos i mbrojë ata që e kanë çuar Arlindën drejt vrasjes”, ka deklaruar Sijarina."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ajo ka thënë se, përveç komunikimit me kryeprokurorin, nuk kanë pasur kontakte të tjera me institucionet dhe as zhvillime që, sipas saj, tregojnë se kërkesat e tyre po merren seriozisht."
-      },
-      {
-        "type": "paragraph",
-        "text": "“Përveç kryeprokurorit, nuk kemi pasur komunikim me institucione dhe nuk kemi pasur asnjë zhvillim nga ana e tyre. Përveç punës që po vazhdon Komisioni Hetimor në Parlament, i cili i ka takimet e hapura deri në një pikë dhe që janë të dukshme për publikun, nuk kemi pasur ndonjë komunikim që tregon se ky shtet po i merr seriozisht kërkesat tona. Pavarësisht se suspendimet janë një lëvizje e parë, ne nuk mjaftohemi me aq dhe do t’i qëndrojmë këtij procesi deri në fund. Kjo nuk nënkupton se do të kemi prezencë të përditshme, duke qenë se puna jonë për momentin është duke u ristrukturuar në një mënyrë që strategjikisht t’i kapë disa momente të rëndësishme politike, por edhe t’i prekë nervat e shtetit, për t’u siguruar që aksionet tona të shkaktojnë një parehati institucionale të tillë, që ne e shohim se duhet ta ketë ky shtet, përderisa dështon t’i mbrojë gratë”, ka thënë ajo."
-      },
-      {
-        "type": "paragraph",
-        "text": "Sijarina ka theksuar se përveç kërkesave për shkarkimin dhe ndjekjen penale të zinxhirit institucional që, sipas aktivistëve, dështoi ta mbrojë Arlindën, ekzistojnë edhe kërkesa të tjera për të cilat ata po angazhohen prej vitesh."
-      },
-      {
-        "type": "paragraph",
-        "text": "“Ne, si grup i aktivistëve, kemi për qëllim që shteti të mos vazhdojë normalisht dhe pikërisht këtu po përqendrohemi. Protestat kanë qenë të suksesshme në atë që kanë mobilizuar. Tash puna jonë është të sigurohemi që të ketë vazhdimësi dhe insistim që kërkesat të përmbushen... Përveç këtyre kërkesave që janë për shkarkimin dhe ndjekjen penale të zinxhirit që ka dështuar ta mbrojë Arlindën, ka edhe kërkesa të tjera, të cilat kërkojnë më shumë kohë, por për të cilat ne po luftojmë tash e sa vjet dhe do të vazhdojmë të bëjmë të njëjtën luftë edhe më tutje”, ka përfunduar ajo."
-      },
-      {
-        "type": "paragraph",
-        "text": "Arlinda Zekaj, 49-vjeçare nga Peja, u vra më 25 tetor 2026 në Vitomiricë, nga ish-kunati i saj, Albert Sylaj, i cili u arrestua disa ditë më vonë. Para vrasjes, Arlinda kishte kërkuar ndihmë nga institucionet dhe kishte pasur urdhër mbrojtës, ndërsa tri ditë para se të vritej i ishte drejtuar edhe kryeprokurores së Pejës për të shprehur shqetësimin për sigurinë e saj. Pas rastit u suspenduan kryeprokurorja dhe prokurorja e rastit, si dhe 11 zyrtarë policorë. Vrasja nxiti protesta, me kërkesa për drejtësi dhe përgjegjësi institucionale, ndërsa Kuvendi i Kosovës themeloi Komisionin Hetimor Parlamentar për këtë rast./kp/"
-      }
-    ],
-    "kategoria": "Politikë",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68604180&width=980",
-    "koha": "22/11/2026 13:02",
-    "published_at": "2026-11-22T13:02:32.739450+01:00",
-    "source_published_at": "2026-11-22T11:43:22Z",
-    "link_origjinal": "https://telegrafi.com/pas-protestave-per-vrasjen-e-arlindes-aktivistet-paralajmerojne-aksione-te-drejtperdrejta-ndaj-institucioneve/",
-    "slug": "pas-protestave-per-vrasjen-e-arlindes-aktivistet-paralajmerojne-aksione-te-drejtperdrejta-ndaj-institucioneve",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/pas-protestave-per-vrasjen-e-arlindes-aktivistet-paralajmerojne-aksione-te-drejtperdrejta-ndaj-institucioneve/",
-        "titulli": "Pas protestave për vrasjen e Arlindës, aktivistët paralajmërojnë aksione të drejtpërdrejta ndaj institucioneve"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Aksion para Qeverisë, profesionistët shëndetësorë ofrojnë kontrolle falas për qytetarët",
-    "permbajtja": "Në afërsi të objektit të Qeverisë së Kosovës, Iniciativa “Për dinjitetin e profesionistëve shëndetësorë” ka ndërmarrë një aksion në shërbim të qytetarëve, duke ofruar kontrolle shëndetësore falas.\nPërmes këtij aksioni, qytetarëve u mundësohet të përfitojnë nga shërbimet dhe kontrollet mjekësore pa pagesë, raporton IndeksOnline.\nKy aksion ka nisur me fillim nga ora 12:00. /IndeksOnline",
-    "content_blocks": [],
-    "kategoria": "Lajme",
-    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/11/Foto-nga-IndeksOnline-1.png",
-    "koha": "22/11/2026 13:02",
-    "published_at": "2026-11-22T13:02:38.017362+01:00",
-    "source_published_at": "2026-11-22T11:44:45Z",
-    "link_origjinal": "https://indeksonline.net/aksion-para-qeverise-profesionistet-shendetesore-ofrojne-kontrolle-falas-per-qytetaret/",
-    "slug": "aksion-para-qeverise-profesionistet-shendetesore-ofrojne-kontrolle-falas-per-qytetaret",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://indeksonline.net/aksion-para-qeverise-profesionistet-shendetesore-ofrojne-kontrolle-falas-per-qytetaret/",
-        "titulli": "Aksion para Qeverisë, profesionistët shëndetësorë ofrojnë kontrolle falas për qytetarët"
       }
     ],
     "source_count": 1,
