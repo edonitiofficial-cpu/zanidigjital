@@ -1,5 +1,118 @@
 [
   {
+    "titulli": "Aksident trafiku në Shtërpcë, vetura del nga rruga – lëndohet një person",
+    "permbajtja": "Një person ka mbetur i lënduar si pasojë e një aksidenti trafiku që ka ndodhur rreth orës 18:45 në aksin rrugor Biti–Shtërpcë.\nLajmin për Telegrafin e ka konfirmuar zëdhënësi i Policisë për rajonin e Ferizajt, Kanun Veseli.\nAi ka bërë të ditur se në këtë aksident është përfshirë një veturë, e cila ka dalë nga rruga.\nPersoni i lënduar është dërguar për trajtim mjekësor në Qendrën e Mjekësisë Familjare në Shtërpcë.\nNdërkohë, njësia e trafikut ka dalë në vendin e ngjarjes për të hetuar dhe dokumentuar rrethanat e aksidentit.",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Një person ka mbetur i lënduar si pasojë e një aksidenti trafiku që ka ndodhur rreth orës 18:45 në aksin rrugor Biti–Shtërpcë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Lajmin për Telegrafin e ka konfirmuar zëdhënësi i Policisë për rajonin e Ferizajt, Kanun Veseli."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ai ka bërë të ditur se në këtë aksident është përfshirë një veturë, e cila ka dalë nga rruga."
+      },
+      {
+        "type": "paragraph",
+        "text": "Personi i lënduar është dërguar për trajtim mjekësor në Qendrën e Mjekësisë Familjare në Shtërpcë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndërkohë, njësia e trafikut ka dalë në vendin e ngjarjes për të hetuar dhe dokumentuar rrethanat e aksidentit."
+      }
+    ],
+    "kategoria": "Lajme",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68610824&width=980",
+    "koha": "15/12/2026 21:18",
+    "published_at": "2026-12-15T21:18:54.025356+01:00",
+    "source_published_at": "2026-12-15T19:32:31Z",
+    "link_origjinal": "https://telegrafi.com/aksident-trafiku-ne-shterpce-vetura-del-nga-rruga-lendohet-nje-person/",
+    "slug": "aksident-trafiku-ne-shterpce-vetura-del-nga-rruga-lendohet-nje-person",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/aksident-trafiku-ne-shterpce-vetura-del-nga-rruga-lendohet-nje-person/",
+        "titulli": "Aksident trafiku në Shtërpcë, vetura del nga rruga – lëndohet një person"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [
+      "Ferizaj",
+      "Shtërpcë"
+    ],
+    "featured_rank": 1,
+    "selection_reasons": [
+      "Freskia: 38.69/40",
+      "Në ballinën e burimit: +12",
+      "Ndikim te qytetarët — Shërbime publike: +18",
+      "Referencë e qartë në Kosovë/komunë: +6",
+      "Tema: Shërbime publike",
+      "Larmi burimesh dhe temash"
+    ],
+    "hero_image": {
+      "source": "https://telegrafi.com/media-library/image.jpg?id=68610824&width=980",
+      "small": "/news-images/150d99b74ef96de6-480.webp",
+      "large": "/news-images/150d99b74ef96de6-1000.webp"
+    }
+  },
+  {
+    "titulli": "Dy të rinj, njëri nga Kosova e tjetri nga Shqipëria arrestohen në Itali për vrasjen e 20-vjeçarit “Momo”",
+    "permbajtja": "Dy të rinjtë e dyshuar për vrasjen e 20-vjeçarit Mohamed Er-Rouchani, i njohur si “Momo”, në qytetin e Bra-s, në provincën e Cuneos, janë arrestuar nga policia kufitare italiane teksa po ktheheshin nga Sllovenia drejt Italisë.\nSipas raportimeve të mediave italiane, të dyshuarit janë një 19-vjeçar me inicialet A.S., me origjinë shqiptare, dhe një 22-vjeçar me inicialet K.Z., me origjinë nga Kosova.\nTë dy akuzohen për vrasje në bashkëpunim dhe janë vënë në pranga pasi ishin shpallur në kërkim nga autoritetet italiane.\nNgjarja e rëndë ndodhi gjatë natës mes 11 dhe 12 dhjetorit në qytetin e Bra-s, ku 20-vjeçari Momo humbi jetën pas plagëve të marra nga një sulm me thikë, Gazzetta Dalba.\nSipas hetimeve paraprake, dy të dyshuarit dyshohet se kanë marrë pjesë së bashku në sulmin ndaj viktimës.\nAutoritetet italiane po vijojnë hetimet për të zbardhur plotësisht rrethanat e ngjarjes dhe motivin e konfliktit, transmeton Telegrafi.\nNjë rol të rëndësishëm në përcaktimin e dinamikës së vrasjes pritet të ketë edhe ekspertiza mjekoligjore.\nDy të arrestuarit janë vënë në dispozicion të drejtësisë italiane, ndërsa hetimet për vrasjen e të riut vijojnë./Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Dy të rinjtë e dyshuar për vrasjen e 20-vjeçarit Mohamed Er-Rouchani, i njohur si “Momo”, në qytetin e Bra-s, në provincën e Cuneos, janë arrestuar nga policia kufitare italiane teksa po ktheheshin nga Sllovenia drejt Italisë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas raportimeve të mediave italiane, të dyshuarit janë një 19-vjeçar me inicialet A.S., me origjinë shqiptare, dhe një 22-vjeçar me inicialet K.Z., me origjinë nga Kosova."
+      },
+      {
+        "type": "paragraph",
+        "text": "Të dy akuzohen për vrasje në bashkëpunim dhe janë vënë në pranga pasi ishin shpallur në kërkim nga autoritetet italiane."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ngjarja e rëndë ndodhi gjatë natës mes 11 dhe 12 dhjetorit në qytetin e Bra-s, ku 20-vjeçari Momo humbi jetën pas plagëve të marra nga një sulm me thikë, Gazzetta Dalba."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas hetimeve paraprake, dy të dyshuarit dyshohet se kanë marrë pjesë së bashku në sulmin ndaj viktimës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Autoritetet italiane po vijojnë hetimet për të zbardhur plotësisht rrethanat e ngjarjes dhe motivin e konfliktit, transmeton Telegrafi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Një rol të rëndësishëm në përcaktimin e dinamikës së vrasjes pritet të ketë edhe ekspertiza mjekoligjore."
+      },
+      {
+        "type": "paragraph",
+        "text": "Dy të arrestuarit janë vënë në dispozicion të drejtësisë italiane, ndërsa hetimet për vrasjen e të riut vijojnë./Telegrafi/"
+      }
+    ],
+    "kategoria": "Lajme",
+    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68935797&width=980",
+    "koha": "15/12/2026 21:19",
+    "published_at": "2026-12-15T21:19:00.215296+01:00",
+    "source_published_at": "2026-12-15T19:19:55Z",
+    "link_origjinal": "https://telegrafi.com/dy-te-rinj-njeri-nga-kosova-e-tjetri-nga-shqiperia-arrestohen-ne-itali-per-vrasjen-e-20-vjecarit-momo/",
+    "slug": "dy-te-rinj-njeri-nga-kosova-e-tjetri-nga-shqiperia-arrestohen-ne-itali-per-vrasjen-e-20-vjecarit-momo",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/dy-te-rinj-njeri-nga-kosova-e-tjetri-nga-shqiperia-arrestohen-ne-itali-per-vrasjen-e-20-vjecarit-momo/",
+        "titulli": "Dy të rinj, njëri nga Kosova e tjetri nga Shqipëria arrestohen në Itali për vrasjen e 20-vjeçarit “Momo”"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
     "titulli": "Kurti takon zyrtarin e lartë amerikan, rithekson synimin e Kosovës për anëtarësim në NATO",
     "permbajtja": "Kryeministri i Kosovës, Albin Kurti, ka pritur të martën në takim Zëvendësndihmëssekretarin amerikan të Shtetit për Çështje Evropiane dhe Euroaziatike, Daniel J. Lawton, i cili shoqërohej nga e Ngarkuara me Punë në Ambasadën amerikane në Kosovë, Anu Prattipati.\nSipas njoftimit të Kryeministrisë, në takim është diskutuar për marrëdhëniet ndërmjet Kosovës dhe Shteteve të Bashkuara të Amerikës, bashkëpunimin strategjik dhe zhvillimet politike në rajon.\nGjatë takimit, Kurti ka theksuar rëndësinë e partneritetit me SHBA-në, duke e cilësuar atë si aleatin kyç të Kosovës.\n“Shtetet e Bashkuara të Amerikës janë aleati kyç i Republikës së Kosovës”, thuhet në njoftimin e Kryeministrisë, ku theksohet se kjo aleancë është forcuar ndër vite përmes besimit të ndërsjellë, vlerave demokratike dhe bashkëpunimit të përbashkët.\nKurti ka shprehur mirënjohjen për mbështetjen e vazhdueshme amerikane, ndërsa gjatë takimit ka folur edhe për rritjen ekonomike dhe përparimin demokratik të Kosovës në vitet e fundit.\nNjë nga temat e diskutimit ishte edhe aspirata e Kosovës për anëtarësim në NATO. Sipas njoftimit, Kurti ka ritheksuar gatishmërinë e Kosovës për të marrë përsipër përgjegjësitë që vijnë me anëtarësimin dhe për të kontribuar në mbrojtjen kolektive të Aleancës.\n“Kryeministri ritheksoi aspiratën e Kosovës për anëtarësim në NATO dhe gatishmërinë e saj për të marrë përsipër përgjegjësitë e anëtarësimit dhe për të kontribuar në mbrojtjen kolektive të Aleancës”, thuhet në komunikatë.\nNë takim është diskutuar edhe për të drejtat e komuniteteve joshumicë, me ç'rast Kurti ka vënë në pah masat afirmative të Qeverisë për të siguruar ushtrimin e plotë të të drejtave të garantuara me legjislacionin e Kosovës.\nPo ashtu, bashkëbiseduesit kanë shqyrtuar mundësi të reja bashkëpunimi në fusha me interes të përbashkët strategjik, me synim thellimin e marrëdhënieve ndërmjet dy vendeve.\nNë përmbyllje të takimit, është diskutuar edhe për zhvillimet e fundit politike në rajon dhe më gjerë. Kurti ka theksuar përkushtimin e Kosovës për ruajtjen e paqes dhe forcimin e stabilitetit në Ballkanin Perëndimor, në bashkëpunim me aleatët dhe partnerët.\nKryeministri e ka falënderuar zyrtarin amerikan për vizitën dhe shkëmbimin e pikëpamjeve, duke shprehur gatishmërinë për vazhdimin e bashkëpunimit në çështjet me interes të përbashkët. /Telegrafi/",
     "content_blocks": [
@@ -134,7 +247,7 @@
     "komunat": [],
     "featured_rank": 4,
     "selection_reasons": [
-      "Freskia: 39.79/40",
+      "Freskia: 39.4/40",
       "Në ballinën e burimit: +12",
       "Tema: Sport",
       "Plotësim me kandidatët e mbetur"
@@ -220,7 +333,7 @@
     "komunat": [],
     "featured_rank": 5,
     "selection_reasons": [
-      "Freskia: 39.4/40",
+      "Freskia: 39.01/40",
       "Në ballinën e burimit: +12",
       "Tema: Ekonomi",
       "Plotësim me kandidatët e mbetur"
@@ -1195,16 +1308,7 @@
       "source": "https://telegrafi.com/media-library/image.jpg?id=68935504&width=980",
       "small": "/news-images/0234616f0f3342e8-480.webp",
       "large": "/news-images/0234616f0f3342e8-1000.webp"
-    },
-    "featured_rank": 1,
-    "selection_reasons": [
-      "Freskia: 37.15/40",
-      "Në ballinën e burimit: +12",
-      "Ndikim te qytetarët — Shërbime publike: +18",
-      "Referencë e qartë në Kosovë/komunë: +6",
-      "Tema: Shërbime publike",
-      "Larmi burimesh dhe temash"
-    ]
+    }
   },
   {
     "titulli": "I krihni flokët sapo i drejtoni? Ja pse mund të këputen më lehtë",
@@ -1426,7 +1530,7 @@
     "komunat": [],
     "featured_rank": 2,
     "selection_reasons": [
-      "Freskia: 36.53/40",
+      "Freskia: 36.14/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Ekonomia familjare: +14",
       "Tema: Ekonomia familjare",
@@ -1736,7 +1840,7 @@
     "komunat": [],
     "featured_rank": 3,
     "selection_reasons": [
-      "Freskia: 36.53/40",
+      "Freskia: 36.14/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Siguri dhe emergjenca: +16",
       "Tema: Siguri dhe emergjenca",
@@ -357100,90 +357204,5 @@
     ],
     "source_count": 1,
     "komunat": []
-  },
-  {
-    "titulli": "Arrestohet një shtetas zviceran në Mauritius, iu gjet kanabis në valixhe",
-    "permbajtja": "Një shtetas zviceran është arrestuar në Mauritius, pasi autoritetet zbuluan rreth 20 kilogramë kanabis të fshehur në bagazhin e tij, me një vlerë të përllogaritur prej afro 650 mijë frangash zvicerane.\nSipas mediumit zviceran 20 Minutes, i cili i referohet gazetës mauritiane L’Express, burri u arrestua gjatë kësaj jave në Aeroportin Ndërkombëtar Sir Seewoosagur Ramgoolam.\nDroga, e cila ishte fshehur me kujdes mes sendeve personale të udhëtarit, vlerësohet të ketë një vlerë tregu prej 36 milionë rupish mauritiane, apo rreth 647 mijë frangash zvicerane, shkruan 24 heures.\nI dyshuari ishte tashmë nën mbikëqyrjen e autoriteteve dhe u ndalua menjëherë pas zbritjes nga aeroplani nga zyrtarët doganorë dhe pjesëtarët e njësisë lokale kundër drogës (ADSU).\nGjatë kontrollit të valixhes, autoritetet zbuluan sasinë e kanabisit, duke konfirmuar dyshimet e mëparshme dhe duke çuar në arrestimin e tij.\nPas arrestimit, policia organizoi një operacion për dorëzimin e kontrolluar të drogës, me qëllim identifikimin dhe arrestimin e personit që dyshohej se do ta pranonte atë në Mauritius, transmeton Telegrafi.\nMegjithatë, sipas raportimeve, marrësi i dyshuar nuk u paraqit në vendin e takimit të caktuar nga autoritetet.\nHetimet po vazhdojnë në aeroportin e Plaisance, me qëllim identifikimin e bashkëpunëtorëve të mundshëm, verifikimin nëse i arrestuari është pjesë e ndonjë organizate kriminale dhe zbardhjen e mënyrës se si droga ka arritur në ishull.\nDuke marrë parasysh legjislacionin e rreptë të Mauritiusit dhe politikën e tolerancës zero ndaj narkotikëve, shtetasi zviceran rrezikon një dënim të rëndë.\nNdërkohë, Departamenti Federal i Punëve të Jashtme i Zvicrës (FDFA), i kontaktuar nga mediat zvicerane, ka deklaruar se nuk ka qenë në dijeni të këtij rasti./Telegrafi/",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Një shtetas zviceran është arrestuar në Mauritius, pasi autoritetet zbuluan rreth 20 kilogramë kanabis të fshehur në bagazhin e tij, me një vlerë të përllogaritur prej afro 650 mijë frangash zvicerane."
-      },
-      {
-        "type": "paragraph",
-        "text": "Sipas mediumit zviceran 20 Minutes, i cili i referohet gazetës mauritiane L’Express, burri u arrestua gjatë kësaj jave në Aeroportin Ndërkombëtar Sir Seewoosagur Ramgoolam."
-      },
-      {
-        "type": "paragraph",
-        "text": "Droga, e cila ishte fshehur me kujdes mes sendeve personale të udhëtarit, vlerësohet të ketë një vlerë tregu prej 36 milionë rupish mauritiane, apo rreth 647 mijë frangash zvicerane, shkruan 24 heures."
-      },
-      {
-        "type": "paragraph",
-        "text": "I dyshuari ishte tashmë nën mbikëqyrjen e autoriteteve dhe u ndalua menjëherë pas zbritjes nga aeroplani nga zyrtarët doganorë dhe pjesëtarët e njësisë lokale kundër drogës (ADSU)."
-      },
-      {
-        "type": "paragraph",
-        "text": "Gjatë kontrollit të valixhes, autoritetet zbuluan sasinë e kanabisit, duke konfirmuar dyshimet e mëparshme dhe duke çuar në arrestimin e tij."
-      },
-      {
-        "type": "paragraph",
-        "text": "Pas arrestimit, policia organizoi një operacion për dorëzimin e kontrolluar të drogës, me qëllim identifikimin dhe arrestimin e personit që dyshohej se do ta pranonte atë në Mauritius, transmeton Telegrafi."
-      },
-      {
-        "type": "paragraph",
-        "text": "Megjithatë, sipas raportimeve, marrësi i dyshuar nuk u paraqit në vendin e takimit të caktuar nga autoritetet."
-      },
-      {
-        "type": "paragraph",
-        "text": "Hetimet po vazhdojnë në aeroportin e Plaisance, me qëllim identifikimin e bashkëpunëtorëve të mundshëm, verifikimin nëse i arrestuari është pjesë e ndonjë organizate kriminale dhe zbardhjen e mënyrës se si droga ka arritur në ishull."
-      },
-      {
-        "type": "paragraph",
-        "text": "Duke marrë parasysh legjislacionin e rreptë të Mauritiusit dhe politikën e tolerancës zero ndaj narkotikëve, shtetasi zviceran rrezikon një dënim të rëndë."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ndërkohë, Departamenti Federal i Punëve të Jashtme i Zvicrës (FDFA), i kontaktuar nga mediat zvicerane, ka deklaruar se nuk ka qenë në dijeni të këtij rasti./Telegrafi/"
-      }
-    ],
-    "kategoria": "Lajme",
-    "imazhi": "https://telegrafi.com/media-library/image.png?id=68744840&width=980",
-    "koha": "22/11/2026 16:02",
-    "published_at": "2026-11-22T16:02:05.363695+01:00",
-    "source_published_at": "2026-11-22T14:56:03Z",
-    "link_origjinal": "https://telegrafi.com/arrestohet-nje-shtetas-zviceran-ne-mauritius-iu-gjet-kanabis-ne-valixhe/",
-    "slug": "arrestohet-nje-shtetas-zviceran-ne-mauritius-iu-gjet-kanabis-ne-valixhe",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/arrestohet-nje-shtetas-zviceran-ne-mauritius-iu-gjet-kanabis-ne-valixhe/",
-        "titulli": "Arrestohet një shtetas zviceran në Mauritius, iu gjet kanabis në valixhe"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Vitia dhe ministrja e Shëndetësisë së Shqipërisë vizitojnë Spitalin e Gjakovës",
-    "permbajtja": "Ministri i Shëndetësisë i Kosovës, Arben Vitia, së bashku me ministren e Shëndetësisë së Shqipërisë, Klodiana Spahiu, kanë vizituar Spitalin e Përgjithshëm “Isa Grezda” në Gjakovë.\nPërmes një postimi në Facebook, Vitia ka bërë të ditur se gjatë vizitës janë takuar me profesionistët shëndetësorë dhe kanë vizituar disa nga repartet e spitalit.\nAi ka theksuar se ky spital ofron shërbime edhe për qytetarët e Shqipërisë, veçanërisht ata që jetojnë në zonat kufitare.\n“Bashkëpunimi ndërmjet Kosovës dhe Shqipërisë në shëndetësi është i rëndësishëm për ofrimin e shërbimeve sa më cilësore për qytetarët e të dy vendeve”, ka shkruar Vitia.",
-    "content_blocks": [],
-    "kategoria": "Politikë",
-    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/11/916088628_30122696177333385_7459385364752515005_n.jpg",
-    "koha": "22/11/2026 16:02",
-    "published_at": "2026-11-22T16:02:10.143934+01:00",
-    "source_published_at": "2026-11-22T14:50:19Z",
-    "link_origjinal": "https://indeksonline.net/vitia-dhe-ministrja-e-shendetesise-se-shqiperise-vizitojne-spitalin-e-gjakoves/",
-    "slug": "vitia-dhe-ministrja-e-shendetesise-se-shqiperise-vizitojne-spitalin-e-gjakoves",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://indeksonline.net/vitia-dhe-ministrja-e-shendetesise-se-shqiperise-vizitojne-spitalin-e-gjakoves/",
-        "titulli": "Vitia dhe ministrja e Shëndetësisë së Shqipërisë vizitojnë Spitalin e Gjakovës"
-      }
-    ],
-    "source_count": 1,
-    "komunat": [
-      "Gjakovë"
-    ]
   }
 ]
