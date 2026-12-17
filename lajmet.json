@@ -1,5 +1,420 @@
 [
   {
+    "titulli": "Sulm kibernetik ndaj Departamentit amerikan të Drejtësisë, nisin hetimet",
+    "permbajtja": "Departamenti amerikan i Drejtësisë (DOJ) konfirmoi se po heton një sulm kibernetik që ka prekur një nga sistemet e tij të vjetra, duke theksuar se incidenti nuk ka shkaktuar ndërprerje të konsiderueshme të shërbimeve.\nKompania izraelite e sigurisë kibernetike Gambit Security, në një raport të siguruar nga Politico, zbuloi se hakerët kishin shfrytëzuar një dobësi në një platformë të Microsoftit për të depërtuar në sistemin që përdoret për komunikime emergjente me punonjësit federalë.\nSipas raportit, sulmuesit përdorën Al për të analizuar dobësitë e sistemit dhe për të identifikuar objektiva të tjera të mundshme.\nMë 10 dhjetor, hakerët kopjuan skedarë nga bazat e të dhënave të sistemit, të cilët dyshohet se përmbajnë numra telefoni dhe komunikime me tekst.\n“Incidenti preku një sistem të vjetër që ishte në proces të nxjerrjes nga përdorimi. Sistemi është shkëputur nga rrjeti. Çështja është nën hetim dhe aktualisht nuk ka ndërprerje të konsiderueshme të shërbimeve”, deklaroi Departamenti i Drejtësisë.\nDobësia e zbuluar së fundmi në platformën e Microsoftit, e njohur si NemesIIS, është shfrytëzuar gjatë javëve të fundit për të shënjestruar mbi 80 institucione federale, shtetërore dhe komunale në SHBA.\nKompania britanike e inteligjencës kibernetike Infrawatch raportoi se hakerë që flasin gjuhën kineze kishin arritur të komprometonin faqet e internetit të të paktën shtatë agjencive federale, ndërsa kishin shënjestruar edhe gjykata dhe institucione të tjera amerikane.\nAgjencia amerikane për Sigurinë Kibernetike dhe të Infrastrukturës u ka bërë thirrje kompanive të instalojnë përditësimin e sigurisë që Microsoft publikoi javën e kaluar për eliminimin e kësaj dobësie. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Departamenti amerikan i Drejtësisë (DOJ) konfirmoi se po heton një sulm kibernetik që ka prekur një nga sistemet e tij të vjetra, duke theksuar se incidenti nuk ka shkaktuar ndërprerje të konsiderueshme të shërbimeve."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kompania izraelite e sigurisë kibernetike Gambit Security, në një raport të siguruar nga Politico, zbuloi se hakerët kishin shfrytëzuar një dobësi në një platformë të Microsoftit për të depërtuar në sistemin që përdoret për komunikime emergjente me punonjësit federalë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas raportit, sulmuesit përdorën Al për të analizuar dobësitë e sistemit dhe për të identifikuar objektiva të tjera të mundshme."
+      },
+      {
+        "type": "paragraph",
+        "text": "Më 10 dhjetor, hakerët kopjuan skedarë nga bazat e të dhënave të sistemit, të cilët dyshohet se përmbajnë numra telefoni dhe komunikime me tekst."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Incidenti preku një sistem të vjetër që ishte në proces të nxjerrjes nga përdorimi. Sistemi është shkëputur nga rrjeti. Çështja është nën hetim dhe aktualisht nuk ka ndërprerje të konsiderueshme të shërbimeve”, deklaroi Departamenti i Drejtësisë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Dobësia e zbuluar së fundmi në platformën e Microsoftit, e njohur si NemesIIS, është shfrytëzuar gjatë javëve të fundit për të shënjestruar mbi 80 institucione federale, shtetërore dhe komunale në SHBA."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kompania britanike e inteligjencës kibernetike Infrawatch raportoi se hakerë që flasin gjuhën kineze kishin arritur të komprometonin faqet e internetit të të paktën shtatë agjencive federale, ndërsa kishin shënjestruar edhe gjykata dhe institucione të tjera amerikane."
+      },
+      {
+        "type": "paragraph",
+        "text": "Agjencia amerikane për Sigurinë Kibernetike dhe të Infrastrukturës u ka bërë thirrje kompanive të instalojnë përditësimin e sigurisë që Microsoft publikoi javën e kaluar për eliminimin e kësaj dobësie. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Teknologji",
+    "imazhi": "https://telegrafi.com/media-library/image.png?id=68945452&width=980",
+    "koha": "17/12/2026 08:34",
+    "published_at": "2026-12-17T08:34:31.188960+01:00",
+    "source_published_at": "2026-12-17T07:28:30Z",
+    "link_origjinal": "https://telegrafi.com/sulm-kibernetik-ndaj-departamentit-amerikan-te-drejtesise-nisin-hetimet/",
+    "slug": "sulm-kibernetik-ndaj-departamentit-amerikan-te-drejtesise-nisin-hetimet",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/sulm-kibernetik-ndaj-departamentit-amerikan-te-drejtesise-nisin-hetimet/",
+        "titulli": "Sulm kibernetik ndaj Departamentit amerikan të Drejtësisë, nisin hetimet"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [],
+    "featured_rank": 4,
+    "selection_reasons": [
+      "Freskia: 39.82/40",
+      "Në ballinën e burimit: +12",
+      "Tema: Teknologji",
+      "Plotësim me kandidatët e mbetur"
+    ]
+  },
+  {
+    "titulli": "SHBA lëshon alarm shëndetësor për Kubën pas rritjes së rasteve me chikungunya",
+    "permbajtja": "Qendrat për Kontrollin dhe Parandalimin e Sëmundjeve në SHBA (CDC) kanë lëshuar një alarm shëndetësor të nivelit 2 nga 4 për Kubën, pas rritjes së rasteve me virusin chikungunya të raportuara te udhëtarët që janë kthyer nga ishulli.\nAutoritetet amerikane u rekomandojnë personave që planifikojnë të udhëtojnë drejt Kubës të vaksinohen kundër këtij virusi. Ndërkohë, Organizata Panamerikane e Shëndetësisë (PAHO) ende nuk ka konfirmuar ekzistencën e ndonjë shpërthimi të sëmundjes në vend, ndërsa qeveria kubaneze e udhëhequr nga Miguel Díaz-Canel nuk ka reaguar lidhur me njoftimin.\nKuba ndodhet në një rajon ku mushkonjat e gjinisë Aedes, përfshirë mushkonjën tigër, janë të përhapura. Ato e transmetojnë virusin përmes pickimit, transmeton Telegrafi.\nNë dhjetor të vitit 2025, autoritetet kubaneze pranuan se të paktën 33 persona, mes tyre 21 fëmijë, kishin vdekur që nga qershori i po atij viti nga chikungunya dhe dengue, një tjetër infeksion viral që transmetohet në të njëjtën mënyrë.\nZhvillimet e fundit vijnë në një periudhë të vështirë për sistemin shëndetësor të Kubës, i cili përballet me mungesë të furnizimeve dhe pajisjeve bazë mjekësore.\nQë në fund të vitit 2024, përpara se SHBA-ja të shtonte presionin ekonomik ndaj ishullit përmes sanksioneve, PAHO kishte paralajmëruar për gjendjen e rëndë të qendrave shëndetësore në vend.\nSipas disa analistëve, sanksionet e vendosura nga administrata e Donald Trumpit e kanë përkeqësuar më tej situatën. Ata kanë vënë në dukje mungesën e materialeve bazë, si garzat, vaksinat dhe anestetikët, si dhe vështirësitë me të cilat përballen institucionet shëndetësore për shkak të ndërprerjeve të vazhdueshme të energjisë elektrike.\nNë nivelin e dytë të alarmit, autoritetet amerikane u rekomandojnë grave shtatzëna të anulojnë udhëtimet që nuk janë të domosdoshme drejt Kubës. Për të gjithë udhëtarët e tjerë, këshillohet vaksinimi kundër chikungunya-s, një sëmundje për të cilën nuk ekziston trajtim specifik.\nSimptomat, përfshirë temperaturën, dhimbjet e kyçeve dhe të muskujve, zakonisht shfaqen tre deri në shtatë ditë pas pickimit nga mushkonja.\nShumica e të infektuarve shërohen brenda një jave, por rreziku për komplikime është më i lartë te personat mbi 65 vjeç dhe ata që kanë sëmundje të mëparshme, si diabeti apo problemet me zemrën. Vdekjet nga chikungunya janë të rralla. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Qendrat për Kontrollin dhe Parandalimin e Sëmundjeve në SHBA (CDC) kanë lëshuar një alarm shëndetësor të nivelit 2 nga 4 për Kubën, pas rritjes së rasteve me virusin chikungunya të raportuara te udhëtarët që janë kthyer nga ishulli."
+      },
+      {
+        "type": "paragraph",
+        "text": "Autoritetet amerikane u rekomandojnë personave që planifikojnë të udhëtojnë drejt Kubës të vaksinohen kundër këtij virusi. Ndërkohë, Organizata Panamerikane e Shëndetësisë (PAHO) ende nuk ka konfirmuar ekzistencën e ndonjë shpërthimi të sëmundjes në vend, ndërsa qeveria kubaneze e udhëhequr nga Miguel Díaz-Canel nuk ka reaguar lidhur me njoftimin."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kuba ndodhet në një rajon ku mushkonjat e gjinisë Aedes, përfshirë mushkonjën tigër, janë të përhapura. Ato e transmetojnë virusin përmes pickimit, transmeton Telegrafi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në dhjetor të vitit 2025, autoritetet kubaneze pranuan se të paktën 33 persona, mes tyre 21 fëmijë, kishin vdekur që nga qershori i po atij viti nga chikungunya dhe dengue, një tjetër infeksion viral që transmetohet në të njëjtën mënyrë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Zhvillimet e fundit vijnë në një periudhë të vështirë për sistemin shëndetësor të Kubës, i cili përballet me mungesë të furnizimeve dhe pajisjeve bazë mjekësore."
+      },
+      {
+        "type": "paragraph",
+        "text": "Që në fund të vitit 2024, përpara se SHBA-ja të shtonte presionin ekonomik ndaj ishullit përmes sanksioneve, PAHO kishte paralajmëruar për gjendjen e rëndë të qendrave shëndetësore në vend."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas disa analistëve, sanksionet e vendosura nga administrata e Donald Trumpit e kanë përkeqësuar më tej situatën. Ata kanë vënë në dukje mungesën e materialeve bazë, si garzat, vaksinat dhe anestetikët, si dhe vështirësitë me të cilat përballen institucionet shëndetësore për shkak të ndërprerjeve të vazhdueshme të energjisë elektrike."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në nivelin e dytë të alarmit, autoritetet amerikane u rekomandojnë grave shtatzëna të anulojnë udhëtimet që nuk janë të domosdoshme drejt Kubës. Për të gjithë udhëtarët e tjerë, këshillohet vaksinimi kundër chikungunya-s, një sëmundje për të cilën nuk ekziston trajtim specifik."
+      },
+      {
+        "type": "paragraph",
+        "text": "Simptomat, përfshirë temperaturën, dhimbjet e kyçeve dhe të muskujve, zakonisht shfaqen tre deri në shtatë ditë pas pickimit nga mushkonja."
+      },
+      {
+        "type": "paragraph",
+        "text": "Shumica e të infektuarve shërohen brenda një jave, por rreziku për komplikime është më i lartë te personat mbi 65 vjeç dhe ata që kanë sëmundje të mëparshme, si diabeti apo problemet me zemrën. Vdekjet nga chikungunya janë të rralla. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Lajme",
+    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68945449&width=980",
+    "koha": "17/12/2026 08:34",
+    "published_at": "2026-12-17T08:34:38.770243+01:00",
+    "source_published_at": "2026-12-17T07:24:31Z",
+    "link_origjinal": "https://telegrafi.com/shba-leshon-alarm-shendetesor-per-kuben-pas-rritjes-se-rasteve-me-chikungunya/",
+    "slug": "shba-leshon-alarm-shendetesor-per-kuben-pas-rritjes-se-rasteve-me-chikungunya",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/shba-leshon-alarm-shendetesor-per-kuben-pas-rritjes-se-rasteve-me-chikungunya/",
+        "titulli": "SHBA lëshon alarm shëndetësor për Kubën pas rritjes së rasteve me chikungunya"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [],
+    "featured_rank": 1,
+    "selection_reasons": [
+      "Freskia: 39.71/40",
+      "Në ballinën e burimit: +12",
+      "Ndikim te qytetarët — Shëndetësi: +14",
+      "Tema: Shëndetësi",
+      "Larmi burimesh dhe temash"
+    ],
+    "hero_image": {
+      "source": "https://telegrafi.com/media-library/image.webp?id=68945449&width=980",
+      "small": "/news-images/2bc47bed3b02cb53-480.webp",
+      "large": "/news-images/2bc47bed3b02cb53-1000.webp"
+    }
+  },
+  {
+    "titulli": "“Askush nuk dëshiron paqe më shumë se Ukraina” - udhëheqësit e BE-së i përgjigjen Trumpit",
+    "permbajtja": "Udhëheqësit e Bashkimit Evropian kanë kundërshtuar deklaratën e presidentit amerikan, Donald Trump, sipas së cilës Rusia është më e interesuar për paqe sesa Ukraina, vendi që u sulmua nga Moska.\nDeklaratat e Trumpit në samitin e G20-s në Florida u bënë temë kryesore edhe në takimin e nivelit të lartë të liderëve evropianë në Bruksel, ku morën pjesë përfaqësuesit e vendeve të BE-së.\nPresidenti i Këshillit Evropian, António Costa, tha pas takimit se ukrainasit janë ata që dëshirojnë më shumë se kushdo tjetër përfundimin e luftës.\n“Për ne është e qartë se askush nuk dëshiron paqe më shumë se populli ukrainas. E vetmja arsye pse nuk kemi arritur paqen është se Rusia vazhdon luftën”, deklaroi Costa.\nAi shtoi se arritja e paqes do të ishte e thjeshtë nëse Rusia do të ndalte luftimet, transmeton Telegrafi.\n“Rusia e ndal luftën dhe më pas mund të negociojmë për paqen dhe sigurinë”, tha ai.\nNë krah të Costas, presidentja e Komisionit Evropian, Ursula von der Leyen, tha se zëri i Ukrainës ishte i pranishëm gjatë gjithë samitit të G20-s, pavarësisht se deklarata përfundimtare e takimit përmendi “luftërat në vazhdim” në botë pa e përmendur Ukrainën me emër.\nAjo vuri në dukje se Rusia ishte e përfaqësuar në samit përmes ministrit të Jashtëm dhe një fjalimi virtual të presidentit Vladimir Putin.\nVon der Leyen tha se ishte mbresëlënëse të shihej se si liderët evropianë kishin mbrojtur qëndrimin e Ukrainës dhe kishin kundërshtuar pretendimet që, sipas saj, nuk pasqyronin realitetin.\nSipas saj, shumica dërrmuese e liderëve pjesëmarrës mbështetën Ukrainën, duke dërguar një mesazh të rëndësishëm edhe për pjesën tjetër të botës.\nPresidenti ukrainas, Volodymyr Zelensky, i cili iu bashkua për pak kohë takimit në Bruksel pasi nuk ishte ftuar në samitin e G20-s, reagoi më ashpër ndaj deklaratave të Trumpit.\nNë një intervistë për televizionin francez, ai i cilësoi ato si “marrëzi” dhe tha se krijojnë përshtypjen se presidenti amerikan po mban anën e Rusisë.\n“Kjo tregon se ai po merr anën e Rusisë”, deklaroi Zelensky.\nAi paralajmëroi se deklaratat e tilla nuk janë thjesht fjalë, por sinjale të rrezikshme që, sipas tij, nuk përputhen me rolin që duhet të ketë një ndërmjetësues në përpjekjet për arritjen e paqes. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Udhëheqësit e Bashkimit Evropian kanë kundërshtuar deklaratën e presidentit amerikan, Donald Trump, sipas së cilës Rusia është më e interesuar për paqe sesa Ukraina, vendi që u sulmua nga Moska."
+      },
+      {
+        "type": "paragraph",
+        "text": "Deklaratat e Trumpit në samitin e G20-s në Florida u bënë temë kryesore edhe në takimin e nivelit të lartë të liderëve evropianë në Bruksel, ku morën pjesë përfaqësuesit e vendeve të BE-së."
+      },
+      {
+        "type": "paragraph",
+        "text": "Presidenti i Këshillit Evropian, António Costa, tha pas takimit se ukrainasit janë ata që dëshirojnë më shumë se kushdo tjetër përfundimin e luftës."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Për ne është e qartë se askush nuk dëshiron paqe më shumë se populli ukrainas. E vetmja arsye pse nuk kemi arritur paqen është se Rusia vazhdon luftën”, deklaroi Costa."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ai shtoi se arritja e paqes do të ishte e thjeshtë nëse Rusia do të ndalte luftimet, transmeton Telegrafi."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Rusia e ndal luftën dhe më pas mund të negociojmë për paqen dhe sigurinë”, tha ai."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në krah të Costas, presidentja e Komisionit Evropian, Ursula von der Leyen, tha se zëri i Ukrainës ishte i pranishëm gjatë gjithë samitit të G20-s, pavarësisht se deklarata përfundimtare e takimit përmendi “luftërat në vazhdim” në botë pa e përmendur Ukrainën me emër."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ajo vuri në dukje se Rusia ishte e përfaqësuar në samit përmes ministrit të Jashtëm dhe një fjalimi virtual të presidentit Vladimir Putin."
+      },
+      {
+        "type": "paragraph",
+        "text": "Von der Leyen tha se ishte mbresëlënëse të shihej se si liderët evropianë kishin mbrojtur qëndrimin e Ukrainës dhe kishin kundërshtuar pretendimet që, sipas saj, nuk pasqyronin realitetin."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas saj, shumica dërrmuese e liderëve pjesëmarrës mbështetën Ukrainën, duke dërguar një mesazh të rëndësishëm edhe për pjesën tjetër të botës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Presidenti ukrainas, Volodymyr Zelensky, i cili iu bashkua për pak kohë takimit në Bruksel pasi nuk ishte ftuar në samitin e G20-s, reagoi më ashpër ndaj deklaratave të Trumpit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në një intervistë për televizionin francez, ai i cilësoi ato si “marrëzi” dhe tha se krijojnë përshtypjen se presidenti amerikan po mban anën e Rusisë."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Kjo tregon se ai po merr anën e Rusisë”, deklaroi Zelensky."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ai paralajmëroi se deklaratat e tilla nuk janë thjesht fjalë, por sinjale të rrezikshme që, sipas tij, nuk përputhen me rolin që duhet të ketë një ndërmjetësues në përpjekjet për arritjen e paqes. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68945445&width=980",
+    "koha": "17/12/2026 08:34",
+    "published_at": "2026-12-17T08:34:42.552357+01:00",
+    "source_published_at": "2026-12-17T07:16:35Z",
+    "link_origjinal": "https://telegrafi.com/askush-nuk-deshiron-paqe-me-shume-se-ukraina-udheheqesit-e-be-se-i-pergjigjen-trumpit/",
+    "slug": "askush-nuk-deshiron-paqe-me-shume-se-ukraina-udheheqesit-e-be-se-i-pergjigjen-trumpit",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/askush-nuk-deshiron-paqe-me-shume-se-ukraina-udheheqesit-e-be-se-i-pergjigjen-trumpit/",
+        "titulli": "“Askush nuk dëshiron paqe më shumë se Ukraina” - udhëheqësit e BE-së i përgjigjen Trumpit"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Kongresisti amerikan me mesazh për Serbinë: Kosova do të jetë e pavarur përgjithmonë",
+    "permbajtja": "Kongresisti amerikan Joe Wilson ka deklaruar se Kosova do të jetë e pavarur përgjithmonë, duke i kërkuar Serbisë ta pranojë këtë realitet.\nWilson, bashkëkryesues i Komisionit të Helsinkit në Kongresin amerikan, gjatë një brifingu për zhvillimet politike në Serbi dhe sfidat e Ballkanit Perëndimor, ka theksuar se Beogradi duhet të përballet me të kaluarën e tij, shkruan KosovaPress.\nWilson i ka kërkuar Serbisë të njohë pavarësinë e Kosovës, duke theksuar se ajo do të mbetet përgjithmonë shtet i pavarur dhe sovran.\n“Kosova është e pavarur sot dhe do të jetë e pavarur përgjithmonë. Serbia duhet ta pranojë këtë dhe të përballet me të kaluarën e saj”, ka deklaruar ai.\nKongresisti amerikan ka shprehur shqetësim për propozimet e disa përfaqësuesve politikë në Serbi për rishikimin e marrëveshjeve të arritura me Kosovën.\nAi ka kundërshtuar edhe idenë e zhvendosjes së dialogut nga ndërmjetësimi i Bashkimit Evropian në Kombet e Bashkuara, duke vlerësuar se një veprim i tillë mund t’i hapë rrugë ndikimit rus.\nWilson ka kërkuar që Uashingtoni dhe Brukseli t’ia bëjnë të qarta Beogradit pritshmëritë e tyre në raport me Kosovën.\nSerbia përballë zgjedhjes ndërmjet Perëndimit dhe ndikimit ruso-kinez\nWilson ka deklaruar se Serbia ndodhet përballë një zgjedhjeje të rëndësishme për të ardhmen e saj, ndërmjet integrimit në Bashkimin Evropian dhe vazhdimit të marrëdhënieve të ngushta me Moskën dhe Pekinin.\n“Serbia do të jetë e suksesshme në planin afatgjatë vetëm nëse i rrënjos fort themelet e saj në Evropë dhe në Bashkimin Evropian”, ka deklaruar Wilson.\nAi ka kërkuar që Shtetet e Bashkuara t’i përcjellin një mesazh të qartë lidershipit të ri serb për orientimin gjeopolitik të vendit.\n“Ne duhet t’ia bëjmë të qartë udhëheqjes së re se duhet të largohet nga Rusia dhe të orientohet drejt Perëndimit”, ka thënë kongresisti amerikan.\nWilson kundër armatimit kinez dhe varësisë energjetike nga Rusia\nKongresisti amerikan ka kritikuar bashkëpunimin ushtarak të Serbisë me Kinën, duke kërkuar që Beogradi të orientohet drejt partnerëve perëndimorë.\n“Serbia nuk duhet të jetë dera e hapur e Kinës drejt Evropës. Duhet t’i ndërpresë dërgesat e armatimit”, ka deklaruar ai.\nWilson ka kërkuar gjithashtu diversifikimin e burimeve energjetike të Serbisë dhe largimin e pronësisë ruse nga kompania serbe e naftës NIS.\nSipas tij, të ardhurat nga shitja e naftës dhe gazit kontribuojnë në financimin e luftës së Rusisë kundër Ukrainës.\nReformat demokratike, kusht për të ardhmen e Serbisë\nWilson ka nënvizuar rëndësinë e sundimit të ligjit, luftimit të korrupsionit, pavarësisë institucionale dhe pluralizmit mediatik.\n“Rivendosja e sundimit të ligjit dhe konkurrencës demokratike në Serbi do ta bëjë atë më të qëndrueshme dhe më të aftë për t’i rezistuar dezinformimit dhe ofertave të Partisë Komuniste Kineze dhe Vladimir Putinit”, ka deklaruar ai. /kp/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Kongresisti amerikan Joe Wilson ka deklaruar se Kosova do të jetë e pavarur përgjithmonë, duke i kërkuar Serbisë ta pranojë këtë realitet."
+      },
+      {
+        "type": "paragraph",
+        "text": "Wilson, bashkëkryesues i Komisionit të Helsinkit në Kongresin amerikan, gjatë një brifingu për zhvillimet politike në Serbi dhe sfidat e Ballkanit Perëndimor, ka theksuar se Beogradi duhet të përballet me të kaluarën e tij, shkruan KosovaPress."
+      },
+      {
+        "type": "paragraph",
+        "text": "Wilson i ka kërkuar Serbisë të njohë pavarësinë e Kosovës, duke theksuar se ajo do të mbetet përgjithmonë shtet i pavarur dhe sovran."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Kosova është e pavarur sot dhe do të jetë e pavarur përgjithmonë. Serbia duhet ta pranojë këtë dhe të përballet me të kaluarën e saj”, ka deklaruar ai."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kongresisti amerikan ka shprehur shqetësim për propozimet e disa përfaqësuesve politikë në Serbi për rishikimin e marrëveshjeve të arritura me Kosovën."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ai ka kundërshtuar edhe idenë e zhvendosjes së dialogut nga ndërmjetësimi i Bashkimit Evropian në Kombet e Bashkuara, duke vlerësuar se një veprim i tillë mund t’i hapë rrugë ndikimit rus."
+      },
+      {
+        "type": "paragraph",
+        "text": "Wilson ka kërkuar që Uashingtoni dhe Brukseli t’ia bëjnë të qarta Beogradit pritshmëritë e tyre në raport me Kosovën."
+      },
+      {
+        "type": "paragraph",
+        "text": "Serbia përballë zgjedhjes ndërmjet Perëndimit dhe ndikimit ruso-kinez"
+      },
+      {
+        "type": "paragraph",
+        "text": "Wilson ka deklaruar se Serbia ndodhet përballë një zgjedhjeje të rëndësishme për të ardhmen e saj, ndërmjet integrimit në Bashkimin Evropian dhe vazhdimit të marrëdhënieve të ngushta me Moskën dhe Pekinin."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Serbia do të jetë e suksesshme në planin afatgjatë vetëm nëse i rrënjos fort themelet e saj në Evropë dhe në Bashkimin Evropian”, ka deklaruar Wilson."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ai ka kërkuar që Shtetet e Bashkuara t’i përcjellin një mesazh të qartë lidershipit të ri serb për orientimin gjeopolitik të vendit."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Ne duhet t’ia bëjmë të qartë udhëheqjes së re se duhet të largohet nga Rusia dhe të orientohet drejt Perëndimit”, ka thënë kongresisti amerikan."
+      },
+      {
+        "type": "paragraph",
+        "text": "Wilson kundër armatimit kinez dhe varësisë energjetike nga Rusia"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kongresisti amerikan ka kritikuar bashkëpunimin ushtarak të Serbisë me Kinën, duke kërkuar që Beogradi të orientohet drejt partnerëve perëndimorë."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Serbia nuk duhet të jetë dera e hapur e Kinës drejt Evropës. Duhet t’i ndërpresë dërgesat e armatimit”, ka deklaruar ai."
+      },
+      {
+        "type": "paragraph",
+        "text": "Wilson ka kërkuar gjithashtu diversifikimin e burimeve energjetike të Serbisë dhe largimin e pronësisë ruse nga kompania serbe e naftës NIS."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas tij, të ardhurat nga shitja e naftës dhe gazit kontribuojnë në financimin e luftës së Rusisë kundër Ukrainës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Reformat demokratike, kusht për të ardhmen e Serbisë"
+      },
+      {
+        "type": "paragraph",
+        "text": "Wilson ka nënvizuar rëndësinë e sundimit të ligjit, luftimit të korrupsionit, pavarësisë institucionale dhe pluralizmit mediatik."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Rivendosja e sundimit të ligjit dhe konkurrencës demokratike në Serbi do ta bëjë atë më të qëndrueshme dhe më të aftë për t’i rezistuar dezinformimit dhe ofertave të Partisë Komuniste Kineze dhe Vladimir Putinit”, ka deklaruar ai. /kp/"
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.png?id=68945438&width=980",
+    "koha": "17/12/2026 08:34",
+    "published_at": "2026-12-17T08:34:46.403608+01:00",
+    "source_published_at": "2026-12-17T07:16:22Z",
+    "link_origjinal": "https://telegrafi.com/kongresisti-amerikan-me-mesazh-per-serbine-kosova-do-te-jete-e-pavarur-pergjithmone/",
+    "slug": "kongresisti-amerikan-me-mesazh-per-serbine-kosova-do-te-jete-e-pavarur-pergjithmone",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/kongresisti-amerikan-me-mesazh-per-serbine-kosova-do-te-jete-e-pavarur-pergjithmone/",
+        "titulli": "Kongresisti amerikan me mesazh për Serbinë: Kosova do të jetë e pavarur përgjithmonë"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Pochettino kërkon dy largime urgjente nga Manchester United",
+    "permbajtja": "Situata e vështirë e Manchester United, e zhytur në zonën e rënies nga Liga Premier, e ka detyruar trajnerin Mauricio Pochettino të marrë vendime drastike përpara afatit të transferimeve dimërore. Argjentinasi po shqyrton si nënshkrime të rëndësishme ashtu edhe largime të papritura.\nNë Old Trafford, ata e konsiderojnë thelbësore uljen e faturës së pagave dhe lirimin e numrave të skuadrës për të bërë tre nënshkrime për të forcuar ekipin në gjysmën e dytë të sezonit: një qendërsulmues, një mbrojtës të majtë dhe një qendërmbrojtës të nivelit të lartë. Djajtë e Kuq kanë nevojë për një rindërtim përpara gjysmës së dytë të sezonit dhe fazave të fundit të Ligës së Kampionëve.\nSipas informacioneve të fundit nga mediat angleze, trajneri argjentinas ka kërkuar shprehimisht largimin e dy lojtarëve nga skuadra e parë: sulmuesit holandez Joshua Zirkzee dhe mbrojtësit të ri anglez Ayden Heaven.\nPlani i menaxhimit sportiv të Manchester United përfshin mënyra të ndryshme për t'i shitur të dy lojtarët përpara se të nisin ofensivën e tyre në tregun e transferimeve\nPochettino kërkon tri transferime te Man Utd, zbulohen emrat që mund të zbarkojnë në ‘Old Trafford’\nJoshua Zirkzee (25 vjeç)\nKlubi anglez është i përgatitur të përballojë një humbje të konsiderueshme financiare për sulmuesin, i cili mbërriti nga Bologna në verën e vitit 2024 për rreth 40 milionë euro dhe vlera aktuale e të cilit në treg ka rënë në 20 milionë euro.\nMe një kontratë që vlen deri në verën e vitit 2029, Zirkzee ka arritur vetëm dy gola dhe një asistim në 560 minuta këtë sezon, një performancë e pamjaftueshme që e bën transferimin e tij çelësin për të nënshkruar një sulmues të ri.\nDisa emra po lidhen fort me një kalim te Djajtë e Kuq, përfshirë Ollie Watkins, Nicolo Tresoldi dhe Dominic Calvert-Lewin.\nAyden Heaven (20 vjeç)\nNë rastin e mbrojtësit të ri - i vlerësuar 30 milionë euro dhe gjithashtu nën kontratë deri në verën e vitit 2029, formula e zgjedhur është një huazim në mënyrë që ai të mund të grumbullojë minuta rregullisht larg presionit të Old Trafford.\nHeaven ka luajtur 12 ndeshje zyrtare, duke luajtur gjithsej 677 minuta këtë sezon, duke dhënë një performancë shumë të dobët që e detyron klubin të lirojë vendin e tij për të nënshkruar me një qendërmbrojtës të provuar të nivelit të lartë.\nLargimi i mundshëm i Lisandro Martinez gjithashtu hap derën për ardhjen e një qendërmbrojtësi të nivelit të lartë në aftin kalimtar dimëror. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Situata e vështirë e Manchester United, e zhytur në zonën e rënies nga Liga Premier, e ka detyruar trajnerin Mauricio Pochettino të marrë vendime drastike përpara afatit të transferimeve dimërore. Argjentinasi po shqyrton si nënshkrime të rëndësishme ashtu edhe largime të papritura."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në Old Trafford, ata e konsiderojnë thelbësore uljen e faturës së pagave dhe lirimin e numrave të skuadrës për të bërë tre nënshkrime për të forcuar ekipin në gjysmën e dytë të sezonit: një qendërsulmues, një mbrojtës të majtë dhe një qendërmbrojtës të nivelit të lartë. Djajtë e Kuq kanë nevojë për një rindërtim përpara gjysmës së dytë të sezonit dhe fazave të fundit të Ligës së Kampionëve."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas informacioneve të fundit nga mediat angleze, trajneri argjentinas ka kërkuar shprehimisht largimin e dy lojtarëve nga skuadra e parë: sulmuesit holandez Joshua Zirkzee dhe mbrojtësit të ri anglez Ayden Heaven."
+      },
+      {
+        "type": "paragraph",
+        "text": "Plani i menaxhimit sportiv të Manchester United përfshin mënyra të ndryshme për t'i shitur të dy lojtarët përpara se të nisin ofensivën e tyre në tregun e transferimeve"
+      },
+      {
+        "type": "heading",
+        "text": "Pochettino kërkon tri transferime te Man Utd, zbulohen emrat që mund të zbarkojnë në ‘Old Trafford’"
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.jpg?id=68920891&width=300",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Joshua Zirkzee (25 vjeç)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Klubi anglez është i përgatitur të përballojë një humbje të konsiderueshme financiare për sulmuesin, i cili mbërriti nga Bologna në verën e vitit 2024 për rreth 40 milionë euro dhe vlera aktuale e të cilit në treg ka rënë në 20 milionë euro."
+      },
+      {
+        "type": "paragraph",
+        "text": "Me një kontratë që vlen deri në verën e vitit 2029, Zirkzee ka arritur vetëm dy gola dhe një asistim në 560 minuta këtë sezon, një performancë e pamjaftueshme që e bën transferimin e tij çelësin për të nënshkruar një sulmues të ri."
+      },
+      {
+        "type": "paragraph",
+        "text": "Disa emra po lidhen fort me një kalim te Djajtë e Kuq, përfshirë Ollie Watkins, Nicolo Tresoldi dhe Dominic Calvert-Lewin."
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.webp?id=68945439&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Ayden Heaven (20 vjeç)"
+      },
+      {
+        "type": "paragraph",
+        "text": "Në rastin e mbrojtësit të ri - i vlerësuar 30 milionë euro dhe gjithashtu nën kontratë deri në verën e vitit 2029, formula e zgjedhur është një huazim në mënyrë që ai të mund të grumbullojë minuta rregullisht larg presionit të Old Trafford."
+      },
+      {
+        "type": "paragraph",
+        "text": "Heaven ka luajtur 12 ndeshje zyrtare, duke luajtur gjithsej 677 minuta këtë sezon, duke dhënë një performancë shumë të dobët që e detyron klubin të lirojë vendin e tij për të nënshkruar me një qendërmbrojtës të provuar të nivelit të lartë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Largimi i mundshëm i Lisandro Martinez gjithashtu hap derën për ardhjen e një qendërmbrojtësi të nivelit të lartë në aftin kalimtar dimëror. /Telegrafi/"
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.webp?id=68945440&width=980",
+        "alt": "",
+        "caption": ""
+      }
+    ],
+    "kategoria": "Sport",
+    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68945441&width=980",
+    "koha": "17/12/2026 08:34",
+    "published_at": "2026-12-17T08:34:50.289383+01:00",
+    "source_published_at": "2026-12-17T07:15:04Z",
+    "link_origjinal": "https://telegrafi.com/pochettino-kerkon-dy-largime-urgjente-nga-manchester-united/",
+    "slug": "pochettino-kerkon-dy-largime-urgjente-nga-manchester-united",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/pochettino-kerkon-dy-largime-urgjente-nga-manchester-united/",
+        "titulli": "Pochettino kërkon dy largime urgjente nga Manchester United"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [],
+    "featured_rank": 5,
+    "selection_reasons": [
+      "Freskia: 39.45/40",
+      "Në ballinën e burimit: +12",
+      "Tema: Sport",
+      "Plotësim me kandidatët e mbetur"
+    ]
+  },
+  {
     "titulli": "Parlamenti zviceran rrëzon iniciativën për kontrolle të përhershme kufitare dhe ashpërsimin e azilit",
     "permbajtja": "Këshilli i Shteteve në Zvicër ka refuzuar iniciativën e Partisë Popullore Zvicerane (SVP) për kontrolle të përhershme dhe sistematike në kufijtë e vendit, si dhe për shtrëngimin e rregullave të azilit.\nPropozimi u hodh poshtë me 38 vota kundër dhe vetëm pesë pro, pa asnjë abstenim, shkruan SRF.\nIniciativa e quajtur “Ndalimi i abuzimit me azilin” (Asylmissbrauch stoppen), e njohur edhe si iniciativa për mbrojtjen e kufijve, kërkonte vendosjen e kontrolleve të vazhdueshme në kufijtë zviceranë dhe kufizime të reja për personat që kërkojnë mbrojtje në këtë shtet.\nNdër kërkesat kryesore ishte refuzimi i hyrjes për personat që vijnë nga vende të treta të sigurta për të paraqitur kërkesë për azil, si dhe vendosja e një kufiri maksimal prej 5 mijë personash që mund të përfitonin azil brenda një viti, transmeton Telegrafi.\nShumica e anëtarëve të Këshillit të Shteteve u rreshtuan përkrah qëndrimit të Qeverisë Federale, e cila kishte rekomanduar refuzimin e iniciativës pa paraqitur një propozim alternativ.\nMinistri i Drejtësisë, Beat Jans, paralajmëroi se zbatimi i këtyre kërkesave mund të rrezikonte marrëveshjen e Zvicrës me sistemin Schengen dhe Dublin.\nSipas tij, një zhvillim i tillë do të sillte kontrolle shtesë në kufijtë e brendshëm dhe të jashtëm, pritje më të gjata për udhëtarët dhe pasoja të konsiderueshme ekonomike për vendin, veçanërisht për ekonominë dhe turizmin.\nNga ana tjetër, përfaqësuesit e SVP-së mbrojtën iniciativën, duke argumentuar se nevojiten masa më të forta për të adresuar problemet në sistemin e azilit dhe migracionin e parregullt.\nGjatë debatit parlamentar, kundërshtarët e iniciativës theksuan gjithashtu se propozimi bashkon kërkesa të ndryshme nga politikat e azilit, migracionit dhe sigurisë, pa marrë parasysh kompleksitetin e këtyre çështjeve.\nNjë përpjekje për të shpallur pjesërisht të pavlefshme iniciativën, për shkak të mospërputhjeve të mundshme me të drejtën ndërkombëtare, nuk mori mbështetjen e nevojshme në parlament.\nPas vendimit të Këshillit të Shteteve, iniciativa do të shqyrtohet nga Këshilli Kombëtar, dhoma tjetër e Parlamentit zviceran.\nKështu, procedura parlamentare për këtë çështje ende nuk ka përfunduar./Telegrafi/",
     "content_blocks": [
@@ -131,14 +546,7 @@
       }
     ],
     "source_count": 1,
-    "komunat": [],
-    "featured_rank": 4,
-    "selection_reasons": [
-      "Freskia: 39.63/40",
-      "Në ballinën e burimit: +12",
-      "Tema: Sport",
-      "Plotësim me kandidatët e mbetur"
-    ]
+    "komunat": []
   },
   {
     "titulli": "Fermin Lopez, mesfushori ofensivë më produktiv në Evropë – pjesë e 10-shes edhe shqiptari Brajan Gruda",
@@ -548,15 +956,7 @@
       }
     ],
     "source_count": 1,
-    "komunat": [],
-    "featured_rank": 5,
-    "selection_reasons": [
-      "Freskia: 25.72/40",
-      "Në ballinën e burimit: +12",
-      "Ndikim te qytetarët — Siguri dhe emergjenca: +16",
-      "Tema: Siguri dhe emergjenca",
-      "Plotësim me kandidatët e mbetur"
-    ]
+    "komunat": []
   },
   {
     "titulli": "Sot seancë plenare, në shqyrtim të dytë buxheti për vitin 2027",
@@ -628,9 +1028,9 @@
       "small": "/news-images/3a19556ce81d62c6-480.webp",
       "large": "/news-images/3a19556ce81d62c6-1000.webp"
     },
-    "featured_rank": 1,
+    "featured_rank": 2,
     "selection_reasons": [
-      "Freskia: 38.77/40",
+      "Freskia: 38.33/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Ekonomia familjare: +14",
       "Tema: Ekonomia familjare",
@@ -747,15 +1147,7 @@
       }
     ],
     "source_count": 1,
-    "komunat": [],
-    "featured_rank": 2,
-    "selection_reasons": [
-      "Freskia: 38.42/40",
-      "Në ballinën e burimit: +12",
-      "Ndikim te qytetarët — Shëndetësi: +14",
-      "Tema: Shëndetësi",
-      "Larmi burimesh dhe temash"
-    ]
+    "komunat": []
   },
   {
     "titulli": "Mot i vranët dhe me ngrica në mëngjes",
@@ -1668,7 +2060,7 @@
     },
     "featured_rank": 3,
     "selection_reasons": [
-      "Freskia: 22.66/40",
+      "Freskia: 22.22/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shërbime publike: +18",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -361887,168 +362279,5 @@
     ],
     "source_count": 1,
     "komunat": []
-  },
-  {
-    "titulli": "Assane Diatta, ylli i javës në Superligë",
-    "permbajtja": "Assane Diatta është zgjedhur “Ylli i Javës” në Superligën e Kosovës.\nFutbollisti i FC Prishtinës e fiton këtë çmim për herë të tretë në këtë edicion.\nDiatta shkëlqeu në përballjen kundër Drenicës, duke realizuar hat-trick, për ta konfirmuar edhe një herë formën e tij të shkëlqyer dhe rolin e rëndësishëm në repartin ofanziv të skuadrës kryeqytetase.\nVlerësimi për çmimin “Ylli i Javës” është bërë nga Komisioni i Veteranëve të Futbollit. /Gazeta Express",
-    "content_blocks": [],
-    "kategoria": "Sport",
-    "imazhi": "https://www.gazetaexpress.com/wp-content/uploads/2026/11/DA-1.jpg",
-    "koha": "23/11/2026 12:33",
-    "published_at": "2026-11-23T12:33:15.284602+01:00",
-    "source_published_at": "2026-11-23T11:29:09Z",
-    "link_origjinal": "https://www.gazetaexpress.com/assane-diatta-ylli-i-javes-ne-superlige/",
-    "slug": "assane-diatta-ylli-i-javes-ne-superlige",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://www.gazetaexpress.com/assane-diatta-ylli-i-javes-ne-superlige/",
-        "titulli": "Assane Diatta, ylli i javës në Superligë"
-      }
-    ],
-    "source_count": 1,
-    "komunat": [
-      "Prishtinë"
-    ]
-  },
-  {
-    "titulli": "Iskra Haxhi: Themelohet Komiteti Kombëtar për Mbrojtjen e Gazetarëve, sulmet ndaj tyre barazohen me ato ndaj zyrtarëve",
-    "permbajtja": "Kryetarja e Prokurorisë për Ndjekjen e Krimit të Organizuar dhe Korrupsionit, Iskra Haxhi sot njoftoi se është themeluar Komiteti Kombëtar për Mbrojtjen e Gazetarëve\nIskra Haxhi Vasileva theksoi rëndësinë e mbrojtjes institucionale dhe zbatimit të ligjit, duke nënvizuar se ndryshimet në Kodin Penal kanë forcuar pozitën juridike të gazetarëve.\n\"Jam këtu në emër të kryeprokurorit Nenad Saveski, cili është në udhëtim zyrtar dhe nuk mundi të merr pjesë, por sinqerisht e përshëndet iniciativën për themelimin e këtij Komiteti Kombëtar për Mbrojtjen e Gazetarëve.\nSot formimi i Komitetit Kombëtar për Mbrojtjen e Gazetarëve në Prokurorinë Publike do të marrë pjesë me përfaqësuesin e vet, e shikoj si një pikë të rëndësishme referimi. Liria e fjalës është standardi më i lartë që institucionet duhet ta mbrojnë\", tha Iska Haxhi.\nAjo tha se ato të cilët do të tentojnë të pengojnë fjalën e lirë duhet të dënohen.\n\"Me ndryshimet në Kodin Penal, sulmet ndaj gazetarëve dhe punonjësve të mediave në lidhje me detyrat e tyre të punës janë barazuar praktikisht me sulmet ndaj zyrtarëve publikë\", tha Haxhi./Telegrafi/",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Kryetarja e Prokurorisë për Ndjekjen e Krimit të Organizuar dhe Korrupsionit, Iskra Haxhi sot njoftoi se është themeluar Komiteti Kombëtar për Mbrojtjen e Gazetarëve"
-      },
-      {
-        "type": "paragraph",
-        "text": "Iskra Haxhi Vasileva theksoi rëndësinë e mbrojtjes institucionale dhe zbatimit të ligjit, duke nënvizuar se ndryshimet në Kodin Penal kanë forcuar pozitën juridike të gazetarëve."
-      },
-      {
-        "type": "paragraph",
-        "text": "\"Jam këtu në emër të kryeprokurorit Nenad Saveski, cili është në udhëtim zyrtar dhe nuk mundi të merr pjesë, por sinqerisht e përshëndet iniciativën për themelimin e këtij Komiteti Kombëtar për Mbrojtjen e Gazetarëve."
-      },
-      {
-        "type": "paragraph",
-        "text": "Sot formimi i Komitetit Kombëtar për Mbrojtjen e Gazetarëve në Prokurorinë Publike do të marrë pjesë me përfaqësuesin e vet, e shikoj si një pikë të rëndësishme referimi. Liria e fjalës është standardi më i lartë që institucionet duhet ta mbrojnë\", tha Iska Haxhi."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ajo tha se ato të cilët do të tentojnë të pengojnë fjalën e lirë duhet të dënohen."
-      },
-      {
-        "type": "paragraph",
-        "text": "\"Me ndryshimet në Kodin Penal, sulmet ndaj gazetarëve dhe punonjësve të mediave në lidhje me detyrat e tyre të punës janë barazuar praktikisht me sulmet ndaj zyrtarëve publikë\", tha Haxhi./Telegrafi/"
-      }
-    ],
-    "kategoria": "Politikë",
-    "imazhi": "https://telegrafi.com/media-library/image.png?id=68749658&width=980",
-    "koha": "23/11/2026 12:33",
-    "published_at": "2026-11-23T12:33:19.303287+01:00",
-    "source_published_at": "2026-11-23T11:19:58Z",
-    "link_origjinal": "https://telegrafi.com/iskra-haxhi-themelohet-komiteti-kombetar-per-mbrojtjen-e-gazetareve-sulmet-ndaj-tyre-barazohen-me-ato-ndaj-zyrtareve/",
-    "slug": "iskra-haxhi-themelohet-komiteti-kombetar-per-mbrojtjen-e-gazetareve-sulmet-ndaj-tyre-barazohen-me-ato-ndaj-zyrtareve",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/iskra-haxhi-themelohet-komiteti-kombetar-per-mbrojtjen-e-gazetareve-sulmet-ndaj-tyre-barazohen-me-ato-ndaj-zyrtareve/",
-        "titulli": "Iskra Haxhi: Themelohet Komiteti Kombëtar për Mbrojtjen e Gazetarëve, sulmet ndaj tyre barazohen me ato ndaj zyrtarëve"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Një mision i ri për Shkodran Mustafin në futbollin gjerman",
-    "permbajtja": "Ish-futbollisti shqiptar, Shkodran Mustafi, po vazhdon të jetë pjesë e futbollit gjerman, tashmë në një rol të ri jashtë fushës së lojës.\nFituesi i Kupës së Botës me Gjermaninë në vitin 2014 është pjesë e stafit teknik të Kombëtares U21 të Gjermanisë, ku ushtron detyrën e ndihmëstrajnerit, shkruan Indeksonline\nMe përvojën e tij të pasur në futbollin ndërkombëtar, Mustafi po kontribuon në zhvillimin dhe përgatitjen e gjeneratës së re të futbollistëve gjermanë.\nNjë kapitull i ri në karrierën e tij, këtë herë me synimin për të ndihmuar talentet e reja të bëjnë hapin drejt futbollit të nivelit të lartë./Indeksonline/",
-    "content_blocks": [],
-    "kategoria": "Sport",
-    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/11/32f.jpg",
-    "koha": "23/11/2026 12:33",
-    "published_at": "2026-11-23T12:33:24.314420+01:00",
-    "source_published_at": "2026-11-23T11:31:39Z",
-    "link_origjinal": "https://indeksonline.net/nje-mision-i-ri-per-shkodran-mustafin-ne-futbollin-gjerman/",
-    "slug": "nje-mision-i-ri-per-shkodran-mustafin-ne-futbollin-gjerman",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://indeksonline.net/nje-mision-i-ri-per-shkodran-mustafin-ne-futbollin-gjerman/",
-        "titulli": "Një mision i ri për Shkodran Mustafin në futbollin gjerman"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Gjermania kthen në Shqipëri 39-vjeçarin shqiptar, kishte tejkaluar me 150 ditë afatin e qëndrimit në zonën Schengen",
-    "permbajtja": "Një 39-vjeçar shtetas shqiptar është kthyer nga Gjermania në Shqipëri, pasi kishte tejkaluar me rreth 150 ditë afatin e lejuar të qëndrimit në zonën Schengen.\nSipas njoftimit të Policisë Federale Gjermane, rasti u zbulua më 19 nëntor në stacionin kryesor të trenit në Rostock, ku zyrtarët policorë ndaluan për kontroll 39-vjeçarin.\nGjatë kontrollit, ai paraqiti pasaportën, por nuk dispononte leje qëndrimi, shkruan News.de\nPas verifikimit të identitetit dhe statusit të tij, policia konstatoi se autoritetet hungareze kishin regjistruar hyrjen e tij në sistemin evropian të hyrje-daljeve (EES) në mars të vitit 2026.\nMeqenëse kishte tejkaluar me rreth 150 ditë afatin e qëndrimit të lejuar, ndaj tij ishte marrë vendim për largim nga territori gjerman, transmeton Telegrafi.\nMe kërkesë të Zyrës së Migracionit në Rostock, Policia Federale organizoi kthimin e tij në Shqipëri, i cili u realizua të premten, më 20 nëntor, përmes transportit ajror.\nNdaj 39-vjeçarit është iniciuar gjithashtu procedurë penale nën dyshimin për qëndrim të paligjshëm në Gjermani./Telegrafi/",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Një 39-vjeçar shtetas shqiptar është kthyer nga Gjermania në Shqipëri, pasi kishte tejkaluar me rreth 150 ditë afatin e lejuar të qëndrimit në zonën Schengen."
-      },
-      {
-        "type": "paragraph",
-        "text": "Sipas njoftimit të Policisë Federale Gjermane, rasti u zbulua më 19 nëntor në stacionin kryesor të trenit në Rostock, ku zyrtarët policorë ndaluan për kontroll 39-vjeçarin."
-      },
-      {
-        "type": "paragraph",
-        "text": "Gjatë kontrollit, ai paraqiti pasaportën, por nuk dispononte leje qëndrimi, shkruan News.de"
-      },
-      {
-        "type": "paragraph",
-        "text": "Pas verifikimit të identitetit dhe statusit të tij, policia konstatoi se autoritetet hungareze kishin regjistruar hyrjen e tij në sistemin evropian të hyrje-daljeve (EES) në mars të vitit 2026."
-      },
-      {
-        "type": "paragraph",
-        "text": "Meqenëse kishte tejkaluar me rreth 150 ditë afatin e qëndrimit të lejuar, ndaj tij ishte marrë vendim për largim nga territori gjerman, transmeton Telegrafi."
-      },
-      {
-        "type": "paragraph",
-        "text": "Me kërkesë të Zyrës së Migracionit në Rostock, Policia Federale organizoi kthimin e tij në Shqipëri, i cili u realizua të premten, më 20 nëntor, përmes transportit ajror."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ndaj 39-vjeçarit është iniciuar gjithashtu procedurë penale nën dyshimin për qëndrim të paligjshëm në Gjermani./Telegrafi/"
-      }
-    ],
-    "kategoria": "Politikë",
-    "imazhi": "https://telegrafi.com/media-library/image.png?id=68749639&width=980",
-    "koha": "23/11/2026 12:33",
-    "published_at": "2026-11-23T12:33:29.007151+01:00",
-    "source_published_at": "2026-11-23T11:12:06Z",
-    "link_origjinal": "https://telegrafi.com/gjermania-kthen-ne-shqiperi-39-vjecarin-shqiptar-kishte-tejkaluar-me-150-dite-afatin-e-qendrimit-ne-zonen-schengen/",
-    "slug": "gjermania-kthen-ne-shqiperi-39-vjecarin-shqiptar-kishte-tejkaluar-me-150-dite-afatin-e-qendrimit-ne-zonen-schengen",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/gjermania-kthen-ne-shqiperi-39-vjecarin-shqiptar-kishte-tejkaluar-me-150-dite-afatin-e-qendrimit-ne-zonen-schengen/",
-        "titulli": "Gjermania kthen në Shqipëri 39-vjeçarin shqiptar, kishte tejkaluar me 150 ditë afatin e qëndrimit në zonën Schengen"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Avokatja Majlinda Sadikaj-Xhemnica: Aktakuza ndaj të mbrojturit tim mbështetet në ngatërrim identiteti dhe prova të paqëndrueshme",
-    "permbajtja": "Gjykatën Themelore në Prishtinë, Departamenti Special, gjatë paraqitjes së fjalës hyrëse në rastin ndaj Kushtrim Sojevës, i akuzuar për veprën penale të mashtrimit, mbrojtësja e tij, avokatja Majlinda Sadikaj Xhemnica, kundërshtoi aktakuzën e Prokurorisë Speciale, duke pretenduar se ajo përmban gabime thelbësore në identifikimin e personave dhe atribuimin e veprimeve penale.\nSipas mbrojtjes, një nga pretendimet kryesore të aktakuzës mbështetet në identifikimin e gabuar të Kushtrim Sojevës me nofkëkë i përket një personi tjetër.\nAvokatja theksoi se mesazhet elektronike që Prokuroria ia atribuon Sojevës rezultojnë të jenë dërguar nga persona të tjerë. Po ashtu, ajo iu referua raportit të hetimit financiar, sipas të cilit nuk ka evidenca se Sojeva ka pranuar para nga transfertat ndërkombëtare apo nga personat e dëmtuar.\n“Asnjë i dëmtuar nuk e njeh Kushtrim Sojevën, asnjë transferim i të dëmtuarve nuk është lidhur me të dhe asnjë veprim konkret mashtrues nuk është individualizuar ndaj tij”, ishte qëndrimi i mbrojtjes.\nMbrojtja ngriti gjithashtu shqetësime për pranueshmërinë dhe besueshmërinë e provave elektronike, përgjimeve dhe deklaratave të administruara gjatë hetimeve.\nNë përfundim, avokatja Sadikaj Xhemnica theksoi se përgjegjësia penale është individuale dhe nuk mund të ndërtohet mbi lidhje familjare, shoqërore apo supozime, duke paralajmëruar se do të kërkojë lirimin e Kushtrim Sojevës nga akuza, për shkak të mungesës së provave që vërtetojnë fajësinë e tij.nofka “Bolla”, ndonëse dokumentet policore dhe deklaratat e dëshmitarëve, sipas saj, dëshmojnë se kjo është nofka e tjetërkujt dhe jo e Kushtrim Sojevës./Indeksonline/",
-    "content_blocks": [],
-    "kategoria": "Lajme",
-    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/11/5aeb8e63-813c-490d-98c3-91460f879f38.jpg",
-    "koha": "23/11/2026 12:33",
-    "published_at": "2026-11-23T12:33:33.881757+01:00",
-    "source_published_at": "2026-11-23T11:31:22Z",
-    "link_origjinal": "https://indeksonline.net/avokatja-majlinda-sadikaj-xhemnica-aktakuza-ndaj-te-mbrojturit-tim-mbeshtetet-ne-ngaterrim-identiteti-dhe-prova-te-paqendrueshme/",
-    "slug": "avokatja-majlinda-sadikaj-xhemnica-aktakuza-ndaj-te-mbrojturit-tim-mbeshtetet-ne-ngaterrim-identiteti-dhe-prova-te-paqendrueshme",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://indeksonline.net/avokatja-majlinda-sadikaj-xhemnica-aktakuza-ndaj-te-mbrojturit-tim-mbeshtetet-ne-ngaterrim-identiteti-dhe-prova-te-paqendrueshme/",
-        "titulli": "Avokatja Majlinda Sadikaj-Xhemnica: Aktakuza ndaj të mbrojturit tim mbështetet në ngatërrim identiteti dhe prova të paqëndrueshme"
-      }
-    ],
-    "source_count": 1,
-    "komunat": [
-      "Prishtinë"
-    ]
   }
 ]
