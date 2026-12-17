@@ -561,6 +561,13 @@
     "source_url": "https://www.meteokosova.com/",
     "forecasts": [
       {
+        "title": "Parashikimi i motit për të premten, 18.12.2026",
+        "date": "2026-12-18",
+        "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-premten-18-12-2026/",
+        "published_at": "2026-12-17T20:36:42+00:00",
+        "excerpt": "Të premten parashikohet të mbajë mot me diell dhe vranësira. Era do të fryjë nga drejtimesh të ndryshme, e cila në regjionin e Gjakovës mund të fuqizohet, me shpejtësi prej 10-39 km/h. Temperaturat minimale do të lëvizin prej -4 deri në -1°C, ndërsa maksimalet prej 6 deri në 10°C. /MeteoKosova/"
+      },
+      {
         "title": "Parashikimi i motit për të enjten, 17.12.2026",
         "date": "2026-12-17",
         "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-enjten-17-12-2026/",
@@ -587,20 +594,12 @@
         "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-henen-14-12-2026/",
         "published_at": "2026-12-13T21:10:45+00:00",
         "excerpt": "Të hënën parashikohet të mbajë mot kryesisht i vranët, me reshje të izoluara lokalisht, të cilat pritet të shfaqen gjatë pjesës së parë të ditës dhe në mbrëmje. Reshjet gjatë pjesës së parë të ditës pritet të jenë në formë të borës, ndërsa në mbrëmje në formë të borës, shiut të ngrirë dhe shiut. Era do të fryjë nga drejtime të ndryshme, me shpejtësi prej…"
-      },
-      {
-        "title": "Parashikimi i motit për të dielën, 13.12.2026",
-        "date": "2026-12-13",
-        "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-dielen-13-12-2026/",
-        "published_at": "2026-12-12T21:37:25+00:00",
-        "excerpt": "Të dielën parashikohet të mbajë mot kryesisht me diell, ndërsa gjatë orëve të pasditës pritet gradualisht shtim i vranësirave. Mëngjesi do të jetë me acar. Era do të fryjë nga drejtime të ndryshme, me shpejtësi prej 5-27 km/h."
       }
     ],
     "verified_on": "2026-12-17",
-    "status": "error",
-    "collected_on": null,
-    "updated_at": "2026-12-17T21:34:21.621583+01:00",
-    "checked_at": "2026-12-17T21:48:26.234886+01:00",
-    "error_type": "HTTPError"
+    "status": "ok",
+    "collected_on": "2026-12-17",
+    "updated_at": "2026-12-17T22:03:04.872790+01:00",
+    "checked_at": "2026-12-17T22:03:04.872790+01:00"
   }
 }
