@@ -1,5 +1,347 @@
 [
   {
+    "titulli": "Veturat elektrike arrijnë 40% të regjistrimeve të reja në Zvicër, por infrastruktura mbetet sfidë",
+    "permbajtja": "Veturat elektrike po fitojnë gjithnjë e më shumë terren në Zvicër, ku rreth katër në dhjetë vetura të reja të regjistruara gjatë vitit 2026 janë automjete që mund të karikohen me energji elektrike.\nMegjithatë, pavarësisht rritjes së kërkesës dhe zgjerimit të ofertës, infrastruktura e karikimit dhe transparenca e çmimeve mbeten ndër sfidat kryesore për zhvillimin e këtij sektori.\nSipas të dhënave të publikuara nga Klubi Turistik Zviceran (TCS), deri në fund të nëntorit në vend janë regjistruar rreth 58.800 vetura të reja plotësisht elektrike, më shumë sesa gjatë gjithë vitit paraprak, shkruan Watson.\nAutomjetet plotësisht elektrike përbëjnë rreth 28% të regjistrimeve të reja, ndërsa pjesa tjetër e automjeteve me mundësi karikimi përfshin kryesisht hibridet plug-in.\nSë bashku, këto dy kategori arrijnë rreth 40% të tregut të veturave të reja.\nMegjithatë, nëse merret parasysh i gjithë numri i veturave që qarkullojnë në rrugët zvicerane, automjetet me mundësi karikimi përbëjnë vetëm rreth 10% të flotës së përgjithshme.\nKjo shpjegohet me faktin se çdo vit vetëm një pjesë e vogël e automjeteve ekzistuese zëvendësohet me vetura të reja.\nDallime të konsiderueshme vërehen edhe ndërmjet kantoneve. Përqindjen më të lartë të veturave plotësisht elektrike e ka kantoni i Zugut, me afro 10% të flotës së automjeteve, i ndjekur nga Cyrihu dhe Nidëalden.\nNë fund të renditjes gjendet Gjeneva, me vetëm 4,6%, pasuar nga Ticino dhe Jura.\nNjë tjetër zhvillim pozitiv është zgjerimi i ofertës së automjeteve elektrike dhe ulja e çmimeve.\nNë vitin 2019, në tregun zviceran ishin në dispozicion vetëm 22 modele plotësisht elektrike, ndërsa deri në vitin 2026 numri i tyre ka kaluar 200. Nga këto, 33 modele kanë çmim blerjeje nën 30 mijë franga zvicerane.\nSipas TCS-së, çmimi mesatar fillestar i modeleve elektrike është ulur rreth 9% që nga viti 2023.\nPavarësisht këtyre zhvillimeve, TCS vlerëson se ka ende shumë hapësirë për përmirësim, veçanërisht në infrastrukturën e karikimit.\nProbleme të veçanta hasin banorët e ndërtesave me qira, të cilët shpesh nuk kanë mundësi të instalojnë pika private karikimi, si dhe drejtuesit e automjeteve që parkohen në hapësira publike në qytete.\nEdhe pse Zvicra ka një numër të konsiderueshëm stacionesh publike për karikim, transparenca e çmimeve mbetet problem.\nSipas TCS-së, përdoruesit duhet të kenë mundësi të informohen më qartë për kostot e karikimit, në mënyrë që kalimi drejt automjeteve elektrike të bëhet më i lehtë dhe më tërheqës për qytetarët./Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Veturat elektrike po fitojnë gjithnjë e më shumë terren në Zvicër, ku rreth katër në dhjetë vetura të reja të regjistruara gjatë vitit 2026 janë automjete që mund të karikohen me energji elektrike."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, pavarësisht rritjes së kërkesës dhe zgjerimit të ofertës, infrastruktura e karikimit dhe transparenca e çmimeve mbeten ndër sfidat kryesore për zhvillimin e këtij sektori."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas të dhënave të publikuara nga Klubi Turistik Zviceran (TCS), deri në fund të nëntorit në vend janë regjistruar rreth 58.800 vetura të reja plotësisht elektrike, më shumë sesa gjatë gjithë vitit paraprak, shkruan Watson."
+      },
+      {
+        "type": "paragraph",
+        "text": "Automjetet plotësisht elektrike përbëjnë rreth 28% të regjistrimeve të reja, ndërsa pjesa tjetër e automjeteve me mundësi karikimi përfshin kryesisht hibridet plug-in."
+      },
+      {
+        "type": "paragraph",
+        "text": "Së bashku, këto dy kategori arrijnë rreth 40% të tregut të veturave të reja."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, nëse merret parasysh i gjithë numri i veturave që qarkullojnë në rrugët zvicerane, automjetet me mundësi karikimi përbëjnë vetëm rreth 10% të flotës së përgjithshme."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kjo shpjegohet me faktin se çdo vit vetëm një pjesë e vogël e automjeteve ekzistuese zëvendësohet me vetura të reja."
+      },
+      {
+        "type": "paragraph",
+        "text": "Dallime të konsiderueshme vërehen edhe ndërmjet kantoneve. Përqindjen më të lartë të veturave plotësisht elektrike e ka kantoni i Zugut, me afro 10% të flotës së automjeteve, i ndjekur nga Cyrihu dhe Nidëalden."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në fund të renditjes gjendet Gjeneva, me vetëm 4,6%, pasuar nga Ticino dhe Jura."
+      },
+      {
+        "type": "paragraph",
+        "text": "Një tjetër zhvillim pozitiv është zgjerimi i ofertës së automjeteve elektrike dhe ulja e çmimeve."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në vitin 2019, në tregun zviceran ishin në dispozicion vetëm 22 modele plotësisht elektrike, ndërsa deri në vitin 2026 numri i tyre ka kaluar 200. Nga këto, 33 modele kanë çmim blerjeje nën 30 mijë franga zvicerane."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas TCS-së, çmimi mesatar fillestar i modeleve elektrike është ulur rreth 9% që nga viti 2023."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pavarësisht këtyre zhvillimeve, TCS vlerëson se ka ende shumë hapësirë për përmirësim, veçanërisht në infrastrukturën e karikimit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Probleme të veçanta hasin banorët e ndërtesave me qira, të cilët shpesh nuk kanë mundësi të instalojnë pika private karikimi, si dhe drejtuesit e automjeteve që parkohen në hapësira publike në qytete."
+      },
+      {
+        "type": "paragraph",
+        "text": "Edhe pse Zvicra ka një numër të konsiderueshëm stacionesh publike për karikim, transparenca e çmimeve mbetet problem."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas TCS-së, përdoruesit duhet të kenë mundësi të informohen më qartë për kostot e karikimit, në mënyrë që kalimi drejt automjeteve elektrike të bëhet më i lehtë dhe më tërheqës për qytetarët./Telegrafi/"
+      }
+    ],
+    "kategoria": "Teknologji",
+    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68948033&width=980",
+    "koha": "17/12/2026 13:33",
+    "published_at": "2026-12-17T13:33:39.991136+01:00",
+    "source_published_at": "2026-12-17T12:30:19Z",
+    "link_origjinal": "https://telegrafi.com/veturat-elektrike-arrijne-40-te-regjistrimeve-te-reja-ne-zvicer-por-infrastruktura-mbetet-sfide/",
+    "slug": "veturat-elektrike-arrijne-40-te-regjistrimeve-te-reja-ne-zvicer-por-infrastruktura-mbetet-sfide",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/veturat-elektrike-arrijne-40-te-regjistrimeve-te-reja-ne-zvicer-por-infrastruktura-mbetet-sfide/",
+        "titulli": "Veturat elektrike arrijnë 40% të regjistrimeve të reja në Zvicër, por infrastruktura mbetet sfidë"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Australia ia dorëzon SHBA-së ish-marinsin amerikan të akuzuar për trajnimin e pilotëve të Kinës",
+    "permbajtja": "Ish-piloti i Trupave të Marinës Amerikane, Daniel Duggan, është ekstraduar nga Australia në Shtetet e Bashkuara, ku do të përballet me akuza për shkelje të dyshuara të ligjeve amerikane për kontrollin e eksportit të armëve, lidhur me trajnimin e pilotëve kinezë.\nLajmin e bëri të ditur të enjten bashkëshortja e tij, Saffrine Duggan, transmeton Telegrafi.\nDaniel Duggan, shtetas australian i natyralizuar, u arrestua në tetor të vitit 2022 në shtetin e Uellsit të Ri Jugor, me kërkesë të autoriteteve amerikane.\nNë dhjetor të vitit 2024, ish-prokurori i përgjithshëm i Australisë, Mark Dreyfus, miratoi kërkesën e SHBA-së për ekstradimin e tij. Duggan e humbi edhe ankesën ligjore kundër këtij vendimi në prill.\n“Dani tashmë është rrugës për në SHBA dhe ka një ekip të shkëlqyer ligjor pas vetes, ashtu siç kishte edhe në Australi”, deklaroi bashkëshortja e tij.\nAjo tha se familja kishte shfrytëzuar çdo mundësi ligjore në Australi për ta kthyer Duggani në shtëpi, përfshirë kërkesën drejtuar prokurorit të përgjithshëm për rishqyrtimin e vendimit të ekstradimit.\n“Pas më shumë se katër vjetësh, duam vetëm ta shohim Danin përsëri në shtëpi dhe ta përqafojmë”, tha ajo, duke shprehur shpresën se gjykatat amerikane do ta lejojnë atë të kthehet së shpejti pranë familjes.\nDuggan, i cili ka gjashtë fëmijë në Australi, ka qenë në paraburgim që nga arrestimi i tij.\nAi u zhvendos në Australi në vitin 2002, pasi kishte shërbyer për një dekadë në Trupat e Marinës Amerikane. Në vitin 2014 u transferua në Pekin, ku punoi si konsulent i aviacionit. Ai u kthye në Australi nga Kina vetëm disa javë para arrestimit.\nAkuzat ndaj Dugganit përfshijnë një rast të dyshuar komploti për shkeljen e ligjeve amerikane mbi eksportin e armëve dhe mashtrimin e qeverisë amerikane, vepër që mund të dënohet me deri në pesë vjet burg.\nAi përballet gjithashtu me dy akuza për shkelje të rregullave të kontrollit të eksportit të armëve, secila e dënueshme me deri në 20 vjet burg, si dhe me një akuzë për komplot për pastrim parash, që gjithashtu mund të dënohet me deri në 20 vjet burg.\nDepartamenti i Prokurorit të Përgjithshëm të Australisë deklaroi se qeveria nuk komenton çështjet operative që lidhen me ekstradimet në zhvillim, përfshirë kohën dhe mënyrën e dorëzimit të personave tek autoritetet e huaja.",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Ish-piloti i Trupave të Marinës Amerikane, Daniel Duggan, është ekstraduar nga Australia në Shtetet e Bashkuara, ku do të përballet me akuza për shkelje të dyshuara të ligjeve amerikane për kontrollin e eksportit të armëve, lidhur me trajnimin e pilotëve kinezë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Lajmin e bëri të ditur të enjten bashkëshortja e tij, Saffrine Duggan, transmeton Telegrafi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Daniel Duggan, shtetas australian i natyralizuar, u arrestua në tetor të vitit 2022 në shtetin e Uellsit të Ri Jugor, me kërkesë të autoriteteve amerikane."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në dhjetor të vitit 2024, ish-prokurori i përgjithshëm i Australisë, Mark Dreyfus, miratoi kërkesën e SHBA-së për ekstradimin e tij. Duggan e humbi edhe ankesën ligjore kundër këtij vendimi në prill."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Dani tashmë është rrugës për në SHBA dhe ka një ekip të shkëlqyer ligjor pas vetes, ashtu siç kishte edhe në Australi”, deklaroi bashkëshortja e tij."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ajo tha se familja kishte shfrytëzuar çdo mundësi ligjore në Australi për ta kthyer Duggani në shtëpi, përfshirë kërkesën drejtuar prokurorit të përgjithshëm për rishqyrtimin e vendimit të ekstradimit."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Pas më shumë se katër vjetësh, duam vetëm ta shohim Danin përsëri në shtëpi dhe ta përqafojmë”, tha ajo, duke shprehur shpresën se gjykatat amerikane do ta lejojnë atë të kthehet së shpejti pranë familjes."
+      },
+      {
+        "type": "paragraph",
+        "text": "Duggan, i cili ka gjashtë fëmijë në Australi, ka qenë në paraburgim që nga arrestimi i tij."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ai u zhvendos në Australi në vitin 2002, pasi kishte shërbyer për një dekadë në Trupat e Marinës Amerikane. Në vitin 2014 u transferua në Pekin, ku punoi si konsulent i aviacionit. Ai u kthye në Australi nga Kina vetëm disa javë para arrestimit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Akuzat ndaj Dugganit përfshijnë një rast të dyshuar komploti për shkeljen e ligjeve amerikane mbi eksportin e armëve dhe mashtrimin e qeverisë amerikane, vepër që mund të dënohet me deri në pesë vjet burg."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ai përballet gjithashtu me dy akuza për shkelje të rregullave të kontrollit të eksportit të armëve, secila e dënueshme me deri në 20 vjet burg, si dhe me një akuzë për komplot për pastrim parash, që gjithashtu mund të dënohet me deri në 20 vjet burg."
+      },
+      {
+        "type": "paragraph",
+        "text": "Departamenti i Prokurorit të Përgjithshëm të Australisë deklaroi se qeveria nuk komenton çështjet operative që lidhen me ekstradimet në zhvillim, përfshirë kohën dhe mënyrën e dorëzimit të personave tek autoritetet e huaja."
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68947861&width=980",
+    "koha": "17/12/2026 13:33",
+    "published_at": "2026-12-17T13:33:46.092397+01:00",
+    "source_published_at": "2026-12-17T12:27:12Z",
+    "link_origjinal": "https://telegrafi.com/australia-ia-dorezon-shba-se-ish-marinsin-amerikan-te-akuzuar-per-trajnimin-e-piloteve-te-kines/",
+    "slug": "australia-ia-dorezon-shba-se-ish-marinsin-amerikan-te-akuzuar-per-trajnimin-e-piloteve-te-kines",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/australia-ia-dorezon-shba-se-ish-marinsin-amerikan-te-akuzuar-per-trajnimin-e-piloteve-te-kines/",
+        "titulli": "Australia ia dorëzon SHBA-së ish-marinsin amerikan të akuzuar për trajnimin e pilotëve të Kinës"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Matoshi e lidh incidentin në Kuvend me rastin e Arlinda Zekës: Personi që e vrau atë, idoll e ka pas Ramushin",
+    "permbajtja": "Deputetja e Lëvizjes Vetëvendosje, Adriana Matoshi, ka reaguar pas incidentit të sotëm në Kuvendin e Kosovës, ku Ramush Haradinaj goditi me shuplakë deputetin e LVV-së, Salih Zyba.\nMatoshi, përmes një postimi në rrjetet sociale, ka bërë një reagim të ashpër, duke e ndërlidhur dhunën me rastin e vdekjes së Arlinda Zekës.\n“Arlinda Zeka ka ndërru jetë prej dhunës së një vrasësi, që idoll e ka pasë Ramushin, i cili po ashtu dhunën e ka mjet operimi”, ka shkruar Matoshi.\nAjo ka kërkuar që organet e drejtësisë të veprojnë lidhur me rastin.\n“Nëse Prokuroria nuk e arreston dhe Gjykata nuk e dënon, atëherë drejtësia në këtë vend merr përgjegjësi për legjitimimin e dhunës”, ka deklaruar deputetja e LVV-së./Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Deputetja e Lëvizjes Vetëvendosje, Adriana Matoshi, ka reaguar pas incidentit të sotëm në Kuvendin e Kosovës, ku Ramush Haradinaj goditi me shuplakë deputetin e LVV-së, Salih Zyba."
+      },
+      {
+        "type": "paragraph",
+        "text": "Matoshi, përmes një postimi në rrjetet sociale, ka bërë një reagim të ashpër, duke e ndërlidhur dhunën me rastin e vdekjes së Arlinda Zekës."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Arlinda Zeka ka ndërru jetë prej dhunës së një vrasësi, që idoll e ka pasë Ramushin, i cili po ashtu dhunën e ka mjet operimi”, ka shkruar Matoshi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ajo ka kërkuar që organet e drejtësisë të veprojnë lidhur me rastin."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Nëse Prokuroria nuk e arreston dhe Gjykata nuk e dënon, atëherë drejtësia në këtë vend merr përgjegjësi për legjitimimin e dhunës”, ka deklaruar deputetja e LVV-së./Telegrafi/"
+      },
+      {
+        "type": "embed",
+        "url": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Famatoshi1%2Fposts%2Fpfbid02oLnUZf9YgnTRJhBxDPTAb7nR4MQj9MBY9vNyH3H89AoPynkXrJ2cCmg45FUasjHVl&show_text=true&width=500",
+        "label": "Shiko videon te burimi"
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68547988&width=980",
+    "koha": "17/12/2026 13:33",
+    "published_at": "2026-12-17T13:33:52.120041+01:00",
+    "source_published_at": "2026-12-17T12:23:11Z",
+    "link_origjinal": "https://telegrafi.com/matoshi-e-lidh-incidentin-ne-kuvend-me-rastin-e-arlinda-zekes-personi-qe-e-vrau-ate-idoll-e-ka-ramushin/",
+    "slug": "matoshi-e-lidh-incidentin-ne-kuvend-me-rastin-e-arlinda-zekes-personi-qe-e-vrau-ate-idoll-e-ka-pas-ramushin",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/matoshi-e-lidh-incidentin-ne-kuvend-me-rastin-e-arlinda-zekes-personi-qe-e-vrau-ate-idoll-e-ka-ramushin/",
+        "titulli": "Matoshi e lidh incidentin në Kuvend me rastin e Arlinda Zekës: Personi që e vrau atë, idoll e ka pas Ramushin"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [],
+    "featured_rank": 4,
+    "selection_reasons": [
+      "Freskia: 39.7/40",
+      "Në ballinën e burimit: +12",
+      "Ndikim te qytetarët — Vendime publike: +10",
+      "Tema: Vendime publike",
+      "Plotësim me kandidatët e mbetur"
+    ]
+  },
+  {
+    "titulli": "Pas tensioneve në Kuvend, reagon presidentja Shiroka Pula: Mospajtimet të zgjidhen me respekt",
+    "permbajtja": "Presidentja e Republikës së Kosovës, Justina Shiroka Pula, ka reaguar pas zhvillimeve të sotme në Kuvendin e Kosovës, duke i cilësuar ato si shqetësuese dhe të papranueshme.\nNë deklaratën e saj, presidentja ka dënuar përplasjet verbale, fyerjet dhe dhunën fizike ndërmjet deputetëve, duke theksuar se këto veprime cenojnë dinjitetin e institucionit më përfaqësues të vendit.\n“Kuvendi është shtëpia e qytetarëve. Aty duhet të ballafaqohen argumentet dhe të zhvillohet debati i lirë, edhe kur mospajtimet politike janë të thella”, thuhet në reagimin e presidentes.\nAjo ka bërë thirrje që deputetët, pavarësisht dallimeve politike, të tregojnë përgjegjësi dhe të ruajnë kulturën e debatit parlamentar.\n“Si Presidente e Republikës së Kosovës, dënoj çdo formë të dhunës dhe ftoj të gjithë deputetët që, pavarësisht dallimeve politike, të tregojnë përgjegjësi dhe ta ruajnë kulturën e debatit parlamentar”, ka deklaruar Shiroka Pula.\nPresidentja ka theksuar se mospajtimet politike janë pjesë e demokracisë, por ato duhet të shprehen përmes argumenteve dhe respektit të ndërsjellë.\n“Kultura politike duhet të fitojë në debatin parlamentar. Kuvendi duhet të jetë shembull i respektimit të mendimit ndryshe dhe i zgjidhjes demokratike të mospajtimeve”, thuhet më tej në deklaratë.\nNë fund, ajo ka rikujtuar se ruajtja e dinjitetit të Kuvendit dhe e kulturës së debatit është përgjegjësi e secilit deputet dhe shprehje e respektit ndaj qytetarëve dhe demokracisë. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Presidentja e Republikës së Kosovës, Justina Shiroka Pula, ka reaguar pas zhvillimeve të sotme në Kuvendin e Kosovës, duke i cilësuar ato si shqetësuese dhe të papranueshme."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në deklaratën e saj, presidentja ka dënuar përplasjet verbale, fyerjet dhe dhunën fizike ndërmjet deputetëve, duke theksuar se këto veprime cenojnë dinjitetin e institucionit më përfaqësues të vendit."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Kuvendi është shtëpia e qytetarëve. Aty duhet të ballafaqohen argumentet dhe të zhvillohet debati i lirë, edhe kur mospajtimet politike janë të thella”, thuhet në reagimin e presidentes."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ajo ka bërë thirrje që deputetët, pavarësisht dallimeve politike, të tregojnë përgjegjësi dhe të ruajnë kulturën e debatit parlamentar."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Si Presidente e Republikës së Kosovës, dënoj çdo formë të dhunës dhe ftoj të gjithë deputetët që, pavarësisht dallimeve politike, të tregojnë përgjegjësi dhe ta ruajnë kulturën e debatit parlamentar”, ka deklaruar Shiroka Pula."
+      },
+      {
+        "type": "paragraph",
+        "text": "Presidentja ka theksuar se mospajtimet politike janë pjesë e demokracisë, por ato duhet të shprehen përmes argumenteve dhe respektit të ndërsjellë."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Kultura politike duhet të fitojë në debatin parlamentar. Kuvendi duhet të jetë shembull i respektimit të mendimit ndryshe dhe i zgjidhjes demokratike të mospajtimeve”, thuhet më tej në deklaratë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në fund, ajo ka rikujtuar se ruajtja e dinjitetit të Kuvendit dhe e kulturës së debatit është përgjegjësi e secilit deputet dhe shprehje e respektit ndaj qytetarëve dhe demokracisë. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68302862&width=980",
+    "koha": "17/12/2026 13:33",
+    "published_at": "2026-12-17T13:33:55.995617+01:00",
+    "source_published_at": "2026-12-17T12:18:01Z",
+    "link_origjinal": "https://telegrafi.com/pas-tensioneve-ne-kuvend-reagon-presidentja-shiroka-pula-mospajtimet-te-zgjidhen-me-respekt/",
+    "slug": "pas-tensioneve-ne-kuvend-reagon-presidentja-shiroka-pula-mospajtimet-te-zgjidhen-me-respekt",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/pas-tensioneve-ne-kuvend-reagon-presidentja-shiroka-pula-mospajtimet-te-zgjidhen-me-respekt/",
+        "titulli": "Pas tensioneve në Kuvend, reagon presidentja Shiroka Pula: Mospajtimet të zgjidhen me respekt"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Ardian Gjini del në mbrojtje të Haradinajt: Nuk ka ditur kurrë të shtiret kur preket nderi dhe dinjiteti",
+    "permbajtja": "Kryetari i Aleancës, Ardian Gjini ka reaguar pas përleshjes fizike në Kuvendin e Kosovës, ku deputeti Ramush Haradinaj, goditi me shuplakë deputetin e Lëvizjes Vetëvendosje, Salih Zyba.\nPërmes një postimi në Facebook, Gjini ka dalë në mbrojtje të Haradinajt, duke kritikuar qeverisjen aktuale dhe zhvillimet që paraprinë incidentin në Kuvend.\nAi ka thënë se, sipas tij, qeverisja aktuale po e kthen Kuvendin në arenë të provokimeve të vazhdueshme, duke përfshirë edhe çështjet familjare.\n“Një qeverisje e zhytur në shkelje dhe skandale të mëdha, kur e humb busullën, e kthen Kuvendin në arenë provokimesh të vazhdueshme, duke shkuar deri në cenimin e familjes dhe grave”, ka shkruar Gjini.\nPërleshje fizike në Kuvend - Ramush Haradinaj godet Salih Zybën\nDuke folur për veprimin e Haradinajt, Gjini ka thënë se ai nuk ka ditur të shtiret kur, sipas tij, preket nderi dhe dinjiteti.\n“Ramush Haradinaj nuk ka ditur kurrë të shtiret e as t'i legjitimojë poshtërsitë e tilla, ai nuk kalkulon kur preket nderi dhe dinjiteti”, ka deklaruar Gjini.\nNë reagimin e tij, kryetari i Gjakovës ka kritikuar edhe kryeministrin Albin Kurti dhe disa zyrtarë të tjerë të Lëvizjes Vetëvendosje, duke thënë se Kosova nuk mund të qeveriset përmes sundimit dhe diktaturës.\n“Sot Kosova e mori dëshminë më të mirë se ky vend nuk është jetim në dorë të hajnave të shitur te armiku, dhe se kurrë nuk mund të shndërrohet në diktaturë e në shtet të një partie komuniste e të dhunshme”, ka shkruar ai.\nNë fund të reagimit, Gjini ka përmendur edhe vitin 1999, duke thënë se Kosova e ka kaluar një krizë të tillë.\n“Këtë krizë Kosova e ka kaluar më 1999. Ramush, rroftë Kosova e lirë!”, ka përfunduar Gjini. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Kryetari i Aleancës, Ardian Gjini ka reaguar pas përleshjes fizike në Kuvendin e Kosovës, ku deputeti Ramush Haradinaj, goditi me shuplakë deputetin e Lëvizjes Vetëvendosje, Salih Zyba."
+      },
+      {
+        "type": "paragraph",
+        "text": "Përmes një postimi në Facebook, Gjini ka dalë në mbrojtje të Haradinajt, duke kritikuar qeverisjen aktuale dhe zhvillimet që paraprinë incidentin në Kuvend."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ai ka thënë se, sipas tij, qeverisja aktuale po e kthen Kuvendin në arenë të provokimeve të vazhdueshme, duke përfshirë edhe çështjet familjare."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Një qeverisje e zhytur në shkelje dhe skandale të mëdha, kur e humb busullën, e kthen Kuvendin në arenë provokimesh të vazhdueshme, duke shkuar deri në cenimin e familjes dhe grave”, ka shkruar Gjini."
+      },
+      {
+        "type": "heading",
+        "text": "Përleshje fizike në Kuvend - Ramush Haradinaj godet Salih Zybën"
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.jpg?id=68945924&width=300",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Duke folur për veprimin e Haradinajt, Gjini ka thënë se ai nuk ka ditur të shtiret kur, sipas tij, preket nderi dhe dinjiteti."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Ramush Haradinaj nuk ka ditur kurrë të shtiret e as t'i legjitimojë poshtërsitë e tilla, ai nuk kalkulon kur preket nderi dhe dinjiteti”, ka deklaruar Gjini."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në reagimin e tij, kryetari i Gjakovës ka kritikuar edhe kryeministrin Albin Kurti dhe disa zyrtarë të tjerë të Lëvizjes Vetëvendosje, duke thënë se Kosova nuk mund të qeveriset përmes sundimit dhe diktaturës."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Sot Kosova e mori dëshminë më të mirë se ky vend nuk është jetim në dorë të hajnave të shitur te armiku, dhe se kurrë nuk mund të shndërrohet në diktaturë e në shtet të një partie komuniste e të dhunshme”, ka shkruar ai."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në fund të reagimit, Gjini ka përmendur edhe vitin 1999, duke thënë se Kosova e ka kaluar një krizë të tillë."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Këtë krizë Kosova e ka kaluar më 1999. Ramush, rroftë Kosova e lirë!”, ka përfunduar Gjini. /Telegrafi/"
+      },
+      {
+        "type": "embed",
+        "url": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fardiangjinii%2Fposts%2Fpfbid0J5YwsDiEKtYJjv4UpNeA3NcbRqo61XFcd6h2mwYKDkk6JgdqEoZx5Bp9M6axGs9Jl&show_text=true&width=500",
+        "label": "Shiko videon te burimi"
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68946226&width=980",
+    "koha": "17/12/2026 13:34",
+    "published_at": "2026-12-17T13:34:07.911685+01:00",
+    "source_published_at": "2026-12-17T11:11:34Z",
+    "link_origjinal": "https://telegrafi.com/ardian-gjini-del-ne-mbrojtje-te-haradinajt-nuk-ka-ditur-kurre-te-shtiret-kur-preket-nderi-dhe-dinjiteti/",
+    "slug": "ardian-gjini-del-ne-mbrojtje-te-haradinajt-nuk-ka-ditur-kurre-te-shtiret-kur-preket-nderi-dhe-dinjiteti",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/ardian-gjini-del-ne-mbrojtje-te-haradinajt-nuk-ka-ditur-kurre-te-shtiret-kur-preket-nderi-dhe-dinjiteti/",
+        "titulli": "Ardian Gjini del në mbrojtje të Haradinajt: Nuk ka ditur kurrë të shtiret kur preket nderi dhe dinjiteti"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
     "titulli": "Holiday In 2 – Një adresë për planet e vitit 2027",
     "permbajtja": "Viti i ri sjell plane, prioritete dhe vendime të reja për familjen.\nPse të mos jetë një banesë pranë detit pjesë e planeve tuaja për vitin 2027?\nHoliday In 2, projekt i zhvilluar nga Edil Project në Kune të Shëngjinit, ofron mundësinë për të pasur një pronë në bregdetin shqiptar, ku mund të kaloni pushimet, fundjavat dhe kohë cilësore me familjen.\nArkitektura moderne, hapësirat e gjelbra, afërsia me plazhin dhe organizimi funksional i apartamenteve e bëjnë kompleksin një zgjedhje tërheqëse për ata që kërkojnë rehati dhe një investim afatgjatë.\nPlanifikimi i blerjes së një prone në fillim të vitit ju jep mundësinë të shqyrtoni planimetritë në dispozicion dhe të zgjidhni banesën që i përshtatet më së miri nevojave të familjes suaj.\nBëjeni vitin 2027 vitin kur planet për një pronë në bregdet kthehen në realitet.\nZbuloni apartamentet në dispozicion në Holiday In 2 dhe rezervoni banesën tuaj pranë detit.",
     "content_blocks": [
@@ -113,15 +455,7 @@
       }
     ],
     "source_count": 1,
-    "komunat": [],
-    "featured_rank": 4,
-    "selection_reasons": [
-      "Freskia: 39.65/40",
-      "Në ballinën e burimit: +12",
-      "Ndikim te qytetarët — Vendime publike: +10",
-      "Tema: Vendime publike",
-      "Plotësim me kandidatët e mbetur"
-    ]
+    "komunat": []
   },
   {
     "titulli": "Mourinho e ka zgjedhur, Real Madridi përgatit transferimin e madh nga Manchester City",
@@ -368,7 +702,7 @@
     },
     "featured_rank": 1,
     "selection_reasons": [
-      "Freskia: 39.52/40",
+      "Freskia: 39.09/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shërbime publike: +18",
       "Tema: Shërbime publike",
@@ -1113,7 +1447,7 @@
     "komunat": [],
     "featured_rank": 2,
     "selection_reasons": [
-      "Freskia: 38.66/40",
+      "Freskia: 38.23/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Ekonomia familjare: +14",
       "Tema: Ekonomia familjare",
@@ -5030,7 +5364,7 @@
     },
     "featured_rank": 3,
     "selection_reasons": [
-      "Freskia: 33.99/40",
+      "Freskia: 33.57/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Siguri dhe emergjenca: +16",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -5095,7 +5429,7 @@
     ],
     "featured_rank": 5,
     "selection_reasons": [
-      "Freskia: 33.88/40",
+      "Freskia: 33.46/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shëndetësi: +14",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -365329,172 +365663,5 @@
     "komunat": [
       "Prishtinë"
     ]
-  },
-  {
-    "titulli": "Reagimet për vendosjen e bustit të Adem Jasharit në oborrin e Kishës, Latifi: S’u ngjyros fetarisht figura e tij, mos u bëni më turq se turqit",
-    "permbajtja": "Profesori i filozofisë së religjionit, Blerim Latifi, i cili dje mori pjesë në ceremoninë e zbulimit të busteve të Gjergj Kastriotit – Skënderbeut, Pjetër Bogdanit dhe Adem Jasharit, ka reaguar lidhur me debatin që nxiti fakti i vendosjes së tyre në oborrin e Kishës Katolike në Llapushnik të Drenasit.\nLatifi tha se busti i Adem Jasharit në oborrin e Kishës Katolike në Llapushnik “nuk është vendosur me ndonjë synim për ta ngjyrosur fetarisht figurën e tij”.\n“Ky as nuk ka qenë qëllimi dhe, realisht, as nuk mund të jetë. Ne jemi bashkëkohës të Adem Jasharit dhe e dimë shumë mirë se për çfarë luftoi dhe ra ai, bashkë me familjen e tij”, shkroi ai në një postim në Facebook.\nLatifi tha se “në konflikt me nacionalizmin shqiptar kanë qenë dhe vazhdojnë të jenë ata që kanë ëndërruar dhe ende ëndërrojnë që Shqipëria dhe Kosova të mos jenë komb sovran dhe europian, por dy provinca të mjera të Turqisë në Europë”.\n“Perandoria Osmane nuk kthehet më. Shqipëria dhe Kosova nuk kanë kufij të përbashkët me Turqinë; mes tyre shtrihen disa shtete të tjera. Për më tepër, politika e sotme turke udhëhiqet nga logjika bashkëkohore e interesave kombëtare dhe gjeopolitike, jo nga ndonjë projekt për rikthimin e një perandorie të vdekur”, shkroi ai ndër tjerash.\nPostimi i Blerim Latifit:\nVendosja e bustit të Adem Jasharit në oborrin e Kishës Katolike në Llapushnik të Drenicës, përveç reagimit të pritshëm të qarqeve të talibanëve shqipfolës, nxiti edhe reagimin e disa individëve për të cilët kam menduar se kanë një mendim më serioz rreth këtyre çështjeve. Por ja, ky ishte rasti për t’u zhgënjyer.\nSidoqoftë, po e them shkurt thelbin e kësaj çështjeje, pa pretenduar të jem zëdhënës i askujt, por duke shprehur vetëm atë që mendoj personalisht dhe që e them pa asnjë ndrojtje.\nBusti i Adem Jasharit në oborrin e Kishës Katolike në Llapushnik nuk është vendosur me ndonjë synim për ta ngjyrosur fetarisht figurën e tij. Ky as nuk ka qenë qëllimi dhe, realisht, as nuk mund të jetë. Ne jemi bashkëkohës të Adem Jasharit dhe e dimë shumë mirë se për çfarë luftoi dhe ra ai, bashkë me familjen e tij.\nKuptimi i jetës dhe i veprës së tij i përket ekskluzivisht një ideologjie: nacionalizmit shqiptar. Fatmirësisht, ai dhe vëllai i tij, Hamza, na e kanë lënë këtë dëshmi edhe përmes vetë fjalëve të tyre.\nNë këtë kontekst, Kisha Katolike e Llapushnikut, me vendosjen e bustit, çfarë ka dashur të bëjë është pikërisht të nderojë figurën e Adem Jasharit si hero kombëtar shqiptar. Ashtu siç ka vepruar historikisht Kisha Katolike Shqiptare me heronjtë e kombit tonë.\nPo marr vetëm një shembull: heroi kryesor i Lahutës së Malcis të At Gjergj Fishtës është një shqiptar musliman, Oso Kuka. Dhe kjo nuk është rastësi, por shprehje e një tradite të gjatë dhe e një qëndrimi të qartë, sepse katolicizmi shqiptar asnjëherë nuk ka qenë në konflikt me nacionalizmin shqiptar. Përkundrazi, historikisht e ka mbështetur atë. Faktet janë të shumta dhe të qarta.\nNë konflikt me nacionalizmin shqiptar kanë qenë dhe vazhdojnë të jenë ata që kanë ëndërruar dhe ende ëndërrojnë që Shqipëria dhe Kosova të mos jenë komb sovran dhe europian, por dy provinca të mjera të Turqisë në Europë. Një ëndërr kjo që sot nuk ka as bazë historike dhe as kuptim gjeopolitik.\nPerandoria Osmane nuk kthehet më. Shqipëria dhe Kosova nuk kanë kufij të përbashkët me Turqinë; mes tyre shtrihen disa shtete të tjera. Për më tepër, politika e sotme turke udhëhiqet nga logjika bashkëkohore e interesave kombëtare dhe gjeopolitike, jo nga ndonjë projekt për rikthimin e një perandorie të vdekur.\nPër fund: Mos u bëni më turq se turqit, sepse të parët që do të qeshin me ju do të jenë vetë turqit e vërtetë. Dhe turqit e vërtetë sot shohin nga e ardhmja, e jo nga një e kaluar e vdekur, nga e cila vetë u shkëputën këtu e një shekull më parë, nën drejtimin e Kemal Ataturkut.",
-    "content_blocks": [],
-    "kategoria": "Politikë",
-    "imazhi": "https://www.gazetaexpress.com/wp-content/uploads/2026/11/922864554_4664711147137902_7262840331492424628_n.jpg",
-    "koha": "23/11/2026 17:17",
-    "published_at": "2026-11-23T17:17:37.467637+01:00",
-    "source_published_at": "2026-11-23T16:05:08Z",
-    "link_origjinal": "https://www.gazetaexpress.com/reagimet-per-vendosjen-e-bustit-te-adem-jasharit-ne-oborrin-e-kishes-latifi-su-ngjyros-fetarisht-figura-e-tij-mos-u-beni-me-turq-se-turqit/",
-    "slug": "reagimet-per-vendosjen-e-bustit-te-adem-jasharit-ne-oborrin-e-kishes-latifi-su-ngjyros-fetarisht-figura-e-tij-mos-u-beni-me-turq-se-turqit",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://www.gazetaexpress.com/reagimet-per-vendosjen-e-bustit-te-adem-jasharit-ne-oborrin-e-kishes-latifi-su-ngjyros-fetarisht-figura-e-tij-mos-u-beni-me-turq-se-turqit/",
-        "titulli": "Reagimet për vendosjen e bustit të Adem Jasharit në oborrin e Kishës, Latifi: S’u ngjyros fetarisht figura e tij, mos u bëni më turq se turqit"
-      }
-    ],
-    "source_count": 1,
-    "komunat": [
-      "Drenas"
-    ]
-  },
-  {
-    "titulli": "La Liga pëson sulm kibernetik, hakerët nxjerrin të dhënat personale të tifozëve dhe klubeve",
-    "permbajtja": "La Liga ka qenë cak i një sulmi kibernetik, gjatë të cilit janë nxjerrë të dhëna personale nga një prej platformave të saj digjitale, ka konfirmuar të hënën organizata e futbollit spanjoll.\nSipas njoftimit të La Ligës, sulmi ka ndodhur në periudhën 14-16 nëntor, ndërsa shkalla e plotë e rrjedhjes së të dhënave ende nuk është përcaktuar.\nLiga spanjolle bëri të ditur se janë prekur të dhënat personale të përdoruesve të një platforme të dedikuar për tifozët, si dhe informacione që lidhen me klubet.\nJavier Tebas, president i La Ligas\nMegjithatë, deri më tani nuk është bërë e ditur saktësisht se sa persona apo klube janë prekur nga ky incident dhe çfarë lloj të dhënash kanë përfunduar në duart e personave të paautorizuar.\nLajmi është raportuar nga agjencia ndërkombëtare e lajmeve Reuters, ndërsa La Liga pritet të vazhdojë vlerësimin e pasojave të sulmit dhe të përcaktojë përmasat e plota të incidentit. /Telegrafi/",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "La Liga ka qenë cak i një sulmi kibernetik, gjatë të cilit janë nxjerrë të dhëna personale nga një prej platformave të saj digjitale, ka konfirmuar të hënën organizata e futbollit spanjoll."
-      },
-      {
-        "type": "paragraph",
-        "text": "Sipas njoftimit të La Ligës, sulmi ka ndodhur në periudhën 14-16 nëntor, ndërsa shkalla e plotë e rrjedhjes së të dhënave ende nuk është përcaktuar."
-      },
-      {
-        "type": "paragraph",
-        "text": "Liga spanjolle bëri të ditur se janë prekur të dhënat personale të përdoruesve të një platforme të dedikuar për tifozët, si dhe informacione që lidhen me klubet."
-      },
-      {
-        "type": "paragraph",
-        "text": "Javier Tebas, president i La Ligas"
-      },
-      {
-        "type": "image",
-        "url": "https://telegrafi.com/media-library/javier-tebas-president-i-la-ligas.png?id=68751095&width=980",
-        "alt": "",
-        "caption": ""
-      },
-      {
-        "type": "paragraph",
-        "text": "Megjithatë, deri më tani nuk është bërë e ditur saktësisht se sa persona apo klube janë prekur nga ky incident dhe çfarë lloj të dhënash kanë përfunduar në duart e personave të paautorizuar."
-      },
-      {
-        "type": "paragraph",
-        "text": "Lajmi është raportuar nga agjencia ndërkombëtare e lajmeve Reuters, ndërsa La Liga pritet të vazhdojë vlerësimin e pasojave të sulmit dhe të përcaktojë përmasat e plota të incidentit. /Telegrafi/"
-      }
-    ],
-    "kategoria": "Teknologji",
-    "imazhi": "https://telegrafi.com/media-library/image.png?id=68751090&width=980",
-    "koha": "23/11/2026 17:17",
-    "published_at": "2026-11-23T17:17:41.391396+01:00",
-    "source_published_at": "2026-11-23T16:02:57Z",
-    "link_origjinal": "https://telegrafi.com/la-liga-peson-sulm-kibernetik-hakeret-nxjerrin-te-dhenat-personale-te-tifozeve-dhe-klubeve/",
-    "slug": "la-liga-peson-sulm-kibernetik-hakeret-nxjerrin-te-dhenat-personale-te-tifozeve-dhe-klubeve",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/la-liga-peson-sulm-kibernetik-hakeret-nxjerrin-te-dhenat-personale-te-tifozeve-dhe-klubeve/",
-        "titulli": "La Liga pëson sulm kibernetik, hakerët nxjerrin të dhënat personale të tifozëve dhe klubeve"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Doue flet për herë të parë pas lëndimit: “Do të kthehem shumë më i fortë”",
-    "permbajtja": "Mesfushori i PSG-së, Désiré Doué, ka reaguar për herë të parë publikisht pasi pësoi këputje të ligamentit të përparmë të kryqëzuar (ACL) në gjurin e djathtë. Futbollisti francez u lëndua të shtunën, më 21 nëntor, në ndeshjen e Ligue 1 ndaj Nicës.\nAi u largua nga fusha me barelë dhe me lot në sy në minutën e 38-të, vetëm pak çaste pasi kishte shënuar golin e 2-1 për ekipin e tij. PSG fitoi ndeshjen 3-2.\nTë dielën, klubi parisian konfirmoi diagnozën dhe njoftoi se Doué do t’i nënshtrohet operacionit para fundit të nëntorit. Mungesa e tij pritet të zgjasë disa muaj shkruan Indeks Online.\nTani ai e ka ndarë mesazhin e tij në Instagram, ku ka shprehur trishtimin, por edhe besimin e plotë se do të rikthehet më i fortë. “Ky është një moment i vështirë. Ky lëndim më trishton. Por jam i bindur se do të kthehem shumë më i fortë. Një sfidë tjetër, një mundësi tjetër për t’u përmirësuar”, ka shkruar ai. Futbollisti ka falënderuar të gjithë për mbështetjen dhe dashurinë, duke e mbyllur me fjalët: “E ruaj besimin!”\nNë postim, Doué ka publikuar edhe një imazh të Ippo Makunouchit, personazhit nga anime-ja “Hajime no Ippo”, i njohur për vendosmërinë dhe mentalitetin e të mos dorëzuarit.\nKy është lëndimi i dytë i tillë te PSG brenda një muaji, pas Khvicha Kvaratskhelias, i cili pësoi të njëjtin lëndim më 20 tetor. Doué do të mungojë në ndeshjen e Ligës së Kampionëve ndaj Romës, të mërkurën më 25 nëntor./IndeksOnline/",
-    "content_blocks": [],
-    "kategoria": "Sport",
-    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/11/3538A488-BE31-47F0-98CA-1B572850282C.jpeg",
-    "koha": "23/11/2026 17:17",
-    "published_at": "2026-11-23T17:17:48.353979+01:00",
-    "source_published_at": "2026-11-23T16:04:15Z",
-    "link_origjinal": "https://indeksonline.net/doue-flet-per-here-te-pare-pas-lendimit-do-te-kthehem-shume-me-i-forte/",
-    "slug": "doue-flet-per-here-te-pare-pas-lendimit-do-te-kthehem-shume-me-i-forte",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://indeksonline.net/doue-flet-per-here-te-pare-pas-lendimit-do-te-kthehem-shume-me-i-forte/",
-        "titulli": "Doue flet për herë të parë pas lëndimit: “Do të kthehem shumë më i fortë”"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Barcelona e ka përshkuar udhëtimin më të gjatë ndonjëherë, për një ndeshje si mysafire në Evropë",
-    "permbajtja": "Barcelona është nisur drejt Bakusë, ku do të përballet me skuadrën azere Sabah në kuadër të xhiros së pestë të fazës së ligës në Ligën e Kampionëve.\nKy udhëtim drejt kryeqytetit të Azerbajxhanit do të shënojë distancën më të gjatë që klubi katalunas ka përshkuar ndonjëherë për një ndeshje si mysafir në garat evropiane.\nSipas mediumit “İdman.Biz”, Barcelona do të udhëtojë plot 3.970 kilometra deri në Baku, duke thyer rekordin e mëparshëm të klubit për udhëtimin më të gjatë në një ndeshje evropiane.\nDeri më tani, udhëtimi më i gjatë i Barcelonës kishte qenë ai drejt Kazanit të Rusisë, që ndodhet 3.725 kilometra larg qytetit katalunas.\nNën drejtimin e Pep Guardiolës, Barcelona ishte përballur me Rubin Kazanin në fazën e grupeve të Ligës së Kampionëve në vitet 2009 dhe 2010.\nTë dyja ndeshjet si mysafire kishin përfunduar me barazim.\nNë vendin e tretë të kësaj liste renditet Beersheba e Izraelit, e cila ndodhet 3.114 kilometra larg Barcelonës.\nMë 12 shtator 1995, skuadra katalunase kishte triumfuar me rezultatin e thellë 7-0 ndaj Hapoel Beershebas, në kuadër të raundit të parë të Kupës UEFA.\nPas katër xhirove të fazës së ligës në edicionin aktual të Ligës së Kampionëve, Barcelona renditet në vendin e pestë me nëntë pikë, ndërsa Sabah zë pozitën e 31-të me tri pikë.\nNdeshja ndërmjet Sabahut dhe Barcelonës do të zhvillohet më 25 nëntor në stadiumin “Baku Olympic”, me fillim nga ora 18:45./GazetaExpress/",
-    "content_blocks": [],
-    "kategoria": "Sport",
-    "imazhi": "https://www.gazetaexpress.com/wp-content/uploads/2026/11/fc-barcelona-v-feyenoord-uefa-champions-league-2026-27-league-phase-md1-scaled-1.jpg",
-    "koha": "23/11/2026 17:17",
-    "published_at": "2026-11-23T17:17:52.901768+01:00",
-    "source_published_at": "2026-11-23T16:00:24Z",
-    "link_origjinal": "https://www.gazetaexpress.com/barcelona-e-ka-pershkuar-udhetimin-me-te-gjate-ndonjehere-per-nje-ndeshje-si-mysafire-ne-evrope/",
-    "slug": "barcelona-e-ka-pershkuar-udhetimin-me-te-gjate-ndonjehere-per-nje-ndeshje-si-mysafire-ne-evrope",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://www.gazetaexpress.com/barcelona-e-ka-pershkuar-udhetimin-me-te-gjate-ndonjehere-per-nje-ndeshje-si-mysafire-ne-evrope/",
-        "titulli": "Barcelona e ka përshkuar udhëtimin më të gjatë ndonjëherë, për një ndeshje si mysafire në Evropë"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Në Shkodër sekuestrohen 170 kg drogë, 10 të arrestuar, zbulohet ambient nëntokësor për kultivimin e kanabisit",
-    "permbajtja": "Një ambient nëntokësor i përshtatur për kultivimin dhe përpunimin e kanabisit është zbuluar nga Policia në Shkodër, ndërsa janë arrestuar 10 persona.\nGjatë kontrolleve në zonën e njohur si “Kanali i Drinit”, uniformat blu zbuluan një magazinë, brenda së cilës ishte kamufluar një hyrje që të çonte në një ambient nëntokësor. Ky ambient ishte ndarë në dy pjesë, njëra e përshtatur për kultivimin e bimëve narkotike me anë të llambave dhe tjetra për përpunimin e lëndës narkotike.\nNga kontrollet u sekuestruan rreth 2 600 bimë të dyshuara kanabis, të kultivuara në vazo, si dhe 170 kilogramë lëndë narkotike e përpunuar, e ambalazhuar në 10 thasë plastikë.\nOperacioni u zhvillua nga Seksioni për Hetimin e Narkotikëve në Drejtorinë Vendore të Policisë Shkodër, në bashkëpunim me Komisariatin e Policisë Shkodër dhe Forcën e Posaçme “Shqiponja”.\nNë flagrancë u arrestuan 10 shtetas, të moshave 18 deri në 61 vjeç, banues në qytete të ndryshme të vendit.\n“Të arrestuarit janë: K., 36 vjeçe, dhe M. P., 38 vjeçe, banuese në Gjirokastër; K., 61 vjeç, E. K., 41 vjeç, dhe R. D., 28 vjeç, banues në Cërrik; G., 37 vjeç, banues në Tiranë; L., 46 vjeç, banues në Poliçan; L., 18 vjeç, dhe A. T., 30 vjeç, banues në Ishull-Lezhë; T., 25 vjeç, banues në Mirditë.\nNga verifikimet ka rezultuar se njëri prej të arrestuarve, 46-vjeçari A. L., ishte shpallur më parë në kërkim nga Drejtoria Vendore e Policisë Shkodër”, njoftoi Policia e Shqipërisë.",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Një ambient nëntokësor i përshtatur për kultivimin dhe përpunimin e kanabisit është zbuluar nga Policia në Shkodër, ndërsa janë arrestuar 10 persona."
-      },
-      {
-        "type": "paragraph",
-        "text": "Gjatë kontrolleve në zonën e njohur si “Kanali i Drinit”, uniformat blu zbuluan një magazinë, brenda së cilës ishte kamufluar një hyrje që të çonte në një ambient nëntokësor. Ky ambient ishte ndarë në dy pjesë, njëra e përshtatur për kultivimin e bimëve narkotike me anë të llambave dhe tjetra për përpunimin e lëndës narkotike."
-      },
-      {
-        "type": "paragraph",
-        "text": "Nga kontrollet u sekuestruan rreth 2 600 bimë të dyshuara kanabis, të kultivuara në vazo, si dhe 170 kilogramë lëndë narkotike e përpunuar, e ambalazhuar në 10 thasë plastikë."
-      },
-      {
-        "type": "paragraph",
-        "text": "Operacioni u zhvillua nga Seksioni për Hetimin e Narkotikëve në Drejtorinë Vendore të Policisë Shkodër, në bashkëpunim me Komisariatin e Policisë Shkodër dhe Forcën e Posaçme “Shqiponja”."
-      },
-      {
-        "type": "paragraph",
-        "text": "Në flagrancë u arrestuan 10 shtetas, të moshave 18 deri në 61 vjeç, banues në qytete të ndryshme të vendit."
-      },
-      {
-        "type": "paragraph",
-        "text": "“Të arrestuarit janë: K., 36 vjeçe, dhe M. P., 38 vjeçe, banuese në Gjirokastër; K., 61 vjeç, E. K., 41 vjeç, dhe R. D., 28 vjeç, banues në Cërrik; G., 37 vjeç, banues në Tiranë; L., 46 vjeç, banues në Poliçan; L., 18 vjeç, dhe A. T., 30 vjeç, banues në Ishull-Lezhë; T., 25 vjeç, banues në Mirditë."
-      },
-      {
-        "type": "paragraph",
-        "text": "Nga verifikimet ka rezultuar se njëri prej të arrestuarve, 46-vjeçari A. L., ishte shpallur më parë në kërkim nga Drejtoria Vendore e Policisë Shkodër”, njoftoi Policia e Shqipërisë."
-      }
-    ],
-    "kategoria": "Lajme",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68751066&width=980",
-    "koha": "23/11/2026 17:02",
-    "published_at": "2026-11-23T17:02:15.553905+01:00",
-    "source_published_at": "2026-11-23T15:55:36Z",
-    "link_origjinal": "https://telegrafi.com/ne-shkoder-sekuestrohen-170-kg-droge-10-te-arrestuar-zbulohet-ambient-nentokesor-per-kultivimin-e-kanabisit/",
-    "slug": "ne-shkoder-sekuestrohen-170-kg-droge-10-te-arrestuar-zbulohet-ambient-nentokesor-per-kultivimin-e-kanabisit",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/ne-shkoder-sekuestrohen-170-kg-droge-10-te-arrestuar-zbulohet-ambient-nentokesor-per-kultivimin-e-kanabisit/",
-        "titulli": "Në Shkodër sekuestrohen 170 kg drogë, 10 të arrestuar, zbulohet ambient nëntokësor për kultivimin e kanabisit"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
   }
 ]
