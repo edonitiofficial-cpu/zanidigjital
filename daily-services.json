@@ -623,6 +623,13 @@
     "source_url": "https://www.meteokosova.com/",
     "forecasts": [
       {
+        "title": "Parashikimi i motit për të shtunën, 19.12.2026",
+        "date": "2026-12-19",
+        "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-shtunen-19-12-2026/",
+        "published_at": "2026-12-18T21:06:48+00:00",
+        "excerpt": "Të shtunën parashikohet të mbajë mot me vranësira dhe intervale me diell, ku pritet herë pas here dhe lokalisht, të ketë reshje shiu, më të intensifikuara në Rrafshin e Dukagjinit. Era do të fryjë nga drejtimesh të ndryshme, me shpejtësi prej 10-29 km/h. Temperaturat minimale do të lëvizin prej -3 deri në 3°C, ndërsa maksimalet prej 6 deri në 10°C…"
+      },
+      {
         "title": "Parashikimi i motit për të premten, 18.12.2026",
         "date": "2026-12-18",
         "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-premten-18-12-2026/",
@@ -649,19 +656,12 @@
         "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-marten-15-12-2026/",
         "published_at": "2026-12-14T22:11:48+00:00",
         "excerpt": "Të martën parashikohet që gjatë orëve të para të 24-orëshit e deri në orët e mëngjesit, të ketë herë pas here reshje të izoluara bore dhe shi të ngrirë me karakter lokal. Dita do të vijojë me diell dhe vranësira të pakta. Era do të fryjë kryesisht nga drejtimi i veriut, me shpejtësi prej 10-36 km/h."
-      },
-      {
-        "title": "Parashikimi i motit për të hënën, 14.12.2026",
-        "date": "2026-12-14",
-        "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-henen-14-12-2026/",
-        "published_at": "2026-12-13T21:10:45+00:00",
-        "excerpt": "Të hënën parashikohet të mbajë mot kryesisht i vranët, me reshje të izoluara lokalisht, të cilat pritet të shfaqen gjatë pjesës së parë të ditës dhe në mbrëmje. Reshjet gjatë pjesës së parë të ditës pritet të jenë në formë të borës, ndërsa në mbrëmje në formë të borës, shiut të ngrirë dhe shiut. Era do të fryjë nga drejtime të ndryshme, me shpejtësi prej…"
       }
     ],
     "verified_on": "2026-12-18",
     "status": "ok",
-    "collected_on": null,
-    "updated_at": "2026-12-18T22:03:55.903850+01:00",
-    "checked_at": "2026-12-18T22:03:55.903850+01:00"
+    "collected_on": "2026-12-18",
+    "updated_at": "2026-12-18T22:18:39.498852+01:00",
+    "checked_at": "2026-12-18T22:18:39.498852+01:00"
   }
 }
