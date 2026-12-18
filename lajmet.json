@@ -1,5 +1,568 @@
 [
   {
+    "titulli": "Drenasi ndërmerr masa për kursimin e energjisë",
+    "permbajtja": "Komuna e Drenasit ka ndërmarrë një sërë masash për kursimin dhe shfrytëzimin racional të energjisë elektrike në institucionet komunale, shkolla, objektet kulturore dhe sportive, si dhe në sistemin e ndriçimit publik.\nSipas njoftimit të Komunës, këto masa janë ndërmarrë në zbatim të vendimit të Ministrisë së Ekonomisë të datës 15 dhjetor dhe vendimit të kryetarit të Komunës të datës 16 dhjetor 2026.\nNë kuadër të këtyre masave, është kërkuar ndërprerja e ndriçimit publik nga ora 23:00 në territorin e komunës, me përjashtim të qendrës së qytetit.\n“Është kërkuar nga KECO ndërmarrja e veprimeve për ndërprerjen e ndriçimit publik në territorin e Komunës së Drenasit nga ora 23:00, me përjashtim të pikave matëse në qendrën e qytetit”, thuhet në njoftim.\nGjithashtu, Komuna ka bërë të ditur se do të shqyrtohet mundësia e reduktimit të ndriçimit publik përmes fikjes së çdo trupi të tretë ndriçues, aty ku kushtet teknike e mundësojnë një gjë të tillë.\nNë objektet komunale është paraparë fikja e ndriçimit gjatë ditës kur ka ndriçim të mjaftueshëm natyror, si dhe fikja e kompjuterëve dhe pajisjeve elektrike pas përfundimit të orarit të punës.\nNdriçimi në këto objekte do të ndërpritet edhe gjatë natës, përveç rasteve kur është i domosdoshëm për arsye sigurie.\nMasa për kursimin e energjisë janë ndërmarrë edhe në institucionet arsimore.\n“Në objektet shkollore: Ndërprerjen e ndriçimit të brendshëm dhe të jashtëm pas përfundimit të procesit mësimor dhe pastrimit të objekteve, si dhe ndalimin e përdorimit të kondicionerëve dhe ngrohëseve elektrike në shkollat ku ngrohja individuale është funksionale”, thuhet në njoftim.\nNdërkohë, në objektet kulturore dhe sportive do të ndërpritet ndriçimi i brendshëm në periudhat kur nuk zhvillohen aktivitete, ndërsa do të fiket edhe ndriçimi i monumenteve dhe objekteve të tjera nën menaxhimin e Komunës.\nPër zbatimin e këtyre masave është caktuar një zyrtar përgjegjës për kursimin e energjisë, ndërsa drejtoritë komunale janë obliguar të monitorojnë zbatimin e tyre dhe të raportojnë në baza ditore.\nMasat do të mbeten në fuqi deri në përfundimin e sezonit dimëror, përkatësisht deri në ndryshimin apo shfuqizimin e vendimeve nga organet kompetente.\n“Kursimi i energjisë elektrike është përgjegjësi e përbashkët. Me veprime konkrete dhe shfrytëzim racional të energjisë, kontribuojmë në përballimin e situatës energjetike”, thuhet në përfundim të njoftimit të Komunës së Drenasit. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Komuna e Drenasit ka ndërmarrë një sërë masash për kursimin dhe shfrytëzimin racional të energjisë elektrike në institucionet komunale, shkolla, objektet kulturore dhe sportive, si dhe në sistemin e ndriçimit publik."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas njoftimit të Komunës, këto masa janë ndërmarrë në zbatim të vendimit të Ministrisë së Ekonomisë të datës 15 dhjetor dhe vendimit të kryetarit të Komunës të datës 16 dhjetor 2026."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në kuadër të këtyre masave, është kërkuar ndërprerja e ndriçimit publik nga ora 23:00 në territorin e komunës, me përjashtim të qendrës së qytetit."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Është kërkuar nga KECO ndërmarrja e veprimeve për ndërprerjen e ndriçimit publik në territorin e Komunës së Drenasit nga ora 23:00, me përjashtim të pikave matëse në qendrën e qytetit”, thuhet në njoftim."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjithashtu, Komuna ka bërë të ditur se do të shqyrtohet mundësia e reduktimit të ndriçimit publik përmes fikjes së çdo trupi të tretë ndriçues, aty ku kushtet teknike e mundësojnë një gjë të tillë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në objektet komunale është paraparë fikja e ndriçimit gjatë ditës kur ka ndriçim të mjaftueshëm natyror, si dhe fikja e kompjuterëve dhe pajisjeve elektrike pas përfundimit të orarit të punës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndriçimi në këto objekte do të ndërpritet edhe gjatë natës, përveç rasteve kur është i domosdoshëm për arsye sigurie."
+      },
+      {
+        "type": "paragraph",
+        "text": "Masa për kursimin e energjisë janë ndërmarrë edhe në institucionet arsimore."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Në objektet shkollore: Ndërprerjen e ndriçimit të brendshëm dhe të jashtëm pas përfundimit të procesit mësimor dhe pastrimit të objekteve, si dhe ndalimin e përdorimit të kondicionerëve dhe ngrohëseve elektrike në shkollat ku ngrohja individuale është funksionale”, thuhet në njoftim."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndërkohë, në objektet kulturore dhe sportive do të ndërpritet ndriçimi i brendshëm në periudhat kur nuk zhvillohen aktivitete, ndërsa do të fiket edhe ndriçimi i monumenteve dhe objekteve të tjera nën menaxhimin e Komunës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Për zbatimin e këtyre masave është caktuar një zyrtar përgjegjës për kursimin e energjisë, ndërsa drejtoritë komunale janë obliguar të monitorojnë zbatimin e tyre dhe të raportojnë në baza ditore."
+      },
+      {
+        "type": "paragraph",
+        "text": "Masat do të mbeten në fuqi deri në përfundimin e sezonit dimëror, përkatësisht deri në ndryshimin apo shfuqizimin e vendimeve nga organet kompetente."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Kursimi i energjisë elektrike është përgjegjësi e përbashkët. Me veprime konkrete dhe shfrytëzim racional të energjisë, kontribuojmë në përballimin e situatës energjetike”, thuhet në përfundim të njoftimit të Komunës së Drenasit. /Telegrafi/"
+      },
+      {
+        "type": "embed",
+        "url": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fkomunadrenas%2Fposts%2Fpfbid0RxvX3zYNLcN1h93jpYs94Gr8NDnbaSRGGzR4GuDzkT2Xy5RZbrfgu3T4MdmSwxspl&show_text=true&width=500",
+        "label": "Shiko videon te burimi"
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.png?id=68955292&width=980",
+    "koha": "18/12/2026 08:19",
+    "published_at": "2026-12-18T08:19:13.064051+01:00",
+    "source_published_at": "2026-12-18T07:14:13Z",
+    "link_origjinal": "https://telegrafi.com/drenasi-ndermerr-masa-per-kursimin-e-energjise/",
+    "slug": "drenasi-ndermerr-masa-per-kursimin-e-energjise",
+    "eshte_balline": false,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/drenasi-ndermerr-masa-per-kursimin-e-energjise/",
+        "titulli": "Drenasi ndërmerr masa për kursimin e energjisë"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [
+      "Drenas"
+    ],
+    "featured_rank": 1,
+    "selection_reasons": [
+      "Freskia: 39.85/40",
+      "Ndikim te qytetarët — Shërbime publike: +18",
+      "Referencë e qartë në Kosovë/komunë: +6",
+      "Tema: Shërbime publike",
+      "Larmi burimesh dhe temash"
+    ],
+    "hero_image": {
+      "source": "https://telegrafi.com/media-library/image.png?id=68955292&width=980",
+      "small": "/news-images/e1760bfb9e95be89-480.webp",
+      "large": "/news-images/e1760bfb9e95be89-1000.webp"
+    }
+  },
+  {
+    "titulli": "Hyn në fuqi ligji për dosjet Epstein - çfarë e pret presidentin amerikan?",
+    "permbajtja": "Presidenti amerikan, Donald Trump, ka reaguar pasi Kongresi rrëzoi veton e tij ndaj ligjit që detyron publikimin e dokumenteve për financierin e ndjerë Jeffrey Epstein, duke pranuar se edhe vetë do të kishte votuar në të njëjtën mënyrë po të ishte anëtar i Kongresit.\n“Po të isha senator ose anëtar i Kongresit, me siguri do të veproja edhe unë kështu, sepse kjo ua heq një barrë nga shpatullat”, deklaroi Trumpi gjatë një interviste për “America Business Forum”.\nAi këmbënguli se synimi i tij kishte qenë mbrojtja e Kushtetutës amerikane dhe jo pengimi i publikimit të dokumenteve. Më herët, presidenti e kishte cilësuar ligjin si antikushtetues dhe kishte paralajmëruar se ai mund të krijonte mundësi për ndjekje penale me motive politike.\nKongresi amerikan rrëzoi veton e Trumpit me një shumicë dërrmuese. Në Dhomën e Përfaqësuesve, 415 anëtarë votuan pro rrëzimit të saj dhe vetëm pesë kundër, ndërsa në Senat rezultati ishte 98 vota pro dhe një kundër.\nKy ishte rasti i parë gjatë mandatit të dytë të Trumpit që Kongresi ia rrëzoi një veto presidenciale. Ligji hyri menjëherë në fuqi, duke e detyruar Departamentin e Drejtësisë të publikojë dokumentet që lidhen me hetimet për Epsteinin dhe bashkëpunëtoren e tij, Ghislaine Maxwell.\nSenatorët ia rrëzuan veton për dosjet e Epsteinit, Trumpi thotë se edhe vetë do të votonte njësoj po të ishte ligjvënës\nLigji parashikon gjithashtu mundësinë që viktimat, anëtarët e Kongresit dhe autoritetet shtetërore të nisin procedura gjyqësore nëse konsiderojnë se dokumentet janë mbajtur ose redaktuar në mënyrë të paligjshme.\nNdërkohë, disa viktima të Epsteinit kanë nisur tashmë paditë e para, duke kërkuar mbrojtjen e privatësisë së tyre përpara publikimit të dokumenteve të tjera.\nNjë tjetër padi është ngritur kundër sekretarit të Drejtësisë, Todd Blanche, dhe Departamentit të Drejtësisë, me kërkesën për publikimin e materialeve që ende nuk janë bërë publike.\nAdministrata Trump, megjithatë, nuk ka hequr dorë nga kundërshtimi i disa dispozitave të ligjit. Blanche paralajmëroi se qeveria mund t'i kundërshtojë ato në gjykatë, duke argumentuar se duhet të mbrohen kompetencat e pushtetit ekzekutiv dhe Kushtetuta.\nNdërkohë, demokrati Robert Garcia kërkoi publikimin e të gjitha dokumenteve ku përmendet Trumpi, përfshirë shënimet e hetuesve dhe përmbledhjet e bisedave me dëshmitarët.\nFamiljarët e Virginia Giuffre, një prej viktimave më të njohura të Epsteinit, e cila vdiq vitin e kaluar, e mirëpritën zhvillimin dhe kërkuan që përgjegjësit të përballen me drejtësinë. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Presidenti amerikan, Donald Trump, ka reaguar pasi Kongresi rrëzoi veton e tij ndaj ligjit që detyron publikimin e dokumenteve për financierin e ndjerë Jeffrey Epstein, duke pranuar se edhe vetë do të kishte votuar në të njëjtën mënyrë po të ishte anëtar i Kongresit."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Po të isha senator ose anëtar i Kongresit, me siguri do të veproja edhe unë kështu, sepse kjo ua heq një barrë nga shpatullat”, deklaroi Trumpi gjatë një interviste për “America Business Forum”."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ai këmbënguli se synimi i tij kishte qenë mbrojtja e Kushtetutës amerikane dhe jo pengimi i publikimit të dokumenteve. Më herët, presidenti e kishte cilësuar ligjin si antikushtetues dhe kishte paralajmëruar se ai mund të krijonte mundësi për ndjekje penale me motive politike."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kongresi amerikan rrëzoi veton e Trumpit me një shumicë dërrmuese. Në Dhomën e Përfaqësuesve, 415 anëtarë votuan pro rrëzimit të saj dhe vetëm pesë kundër, ndërsa në Senat rezultati ishte 98 vota pro dhe një kundër."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ky ishte rasti i parë gjatë mandatit të dytë të Trumpit që Kongresi ia rrëzoi një veto presidenciale. Ligji hyri menjëherë në fuqi, duke e detyruar Departamentin e Drejtësisë të publikojë dokumentet që lidhen me hetimet për Epsteinin dhe bashkëpunëtoren e tij, Ghislaine Maxwell."
+      },
+      {
+        "type": "heading",
+        "text": "Senatorët ia rrëzuan veton për dosjet e Epsteinit, Trumpi thotë se edhe vetë do të votonte njësoj po të ishte ligjvënës"
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.jpg?id=68953572&width=300",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Ligji parashikon gjithashtu mundësinë që viktimat, anëtarët e Kongresit dhe autoritetet shtetërore të nisin procedura gjyqësore nëse konsiderojnë se dokumentet janë mbajtur ose redaktuar në mënyrë të paligjshme."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndërkohë, disa viktima të Epsteinit kanë nisur tashmë paditë e para, duke kërkuar mbrojtjen e privatësisë së tyre përpara publikimit të dokumenteve të tjera."
+      },
+      {
+        "type": "paragraph",
+        "text": "Një tjetër padi është ngritur kundër sekretarit të Drejtësisë, Todd Blanche, dhe Departamentit të Drejtësisë, me kërkesën për publikimin e materialeve që ende nuk janë bërë publike."
+      },
+      {
+        "type": "paragraph",
+        "text": "Administrata Trump, megjithatë, nuk ka hequr dorë nga kundërshtimi i disa dispozitave të ligjit. Blanche paralajmëroi se qeveria mund t'i kundërshtojë ato në gjykatë, duke argumentuar se duhet të mbrohen kompetencat e pushtetit ekzekutiv dhe Kushtetuta."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndërkohë, demokrati Robert Garcia kërkoi publikimin e të gjitha dokumenteve ku përmendet Trumpi, përfshirë shënimet e hetuesve dhe përmbledhjet e bisedave me dëshmitarët."
+      },
+      {
+        "type": "paragraph",
+        "text": "Familjarët e Virginia Giuffre, një prej viktimave më të njohura të Epsteinit, e cila vdiq vitin e kaluar, e mirëpritën zhvillimin dhe kërkuan që përgjegjësit të përballen me drejtësinë. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68955288&width=980",
+    "koha": "18/12/2026 08:19",
+    "published_at": "2026-12-18T08:19:18.677774+01:00",
+    "source_published_at": "2026-12-18T07:08:32Z",
+    "link_origjinal": "https://telegrafi.com/hyn-ne-fuqi-ligji-per-dosjet-epstein-cfare-e-pret-presidentin-amerikan/",
+    "slug": "hyn-ne-fuqi-ligji-per-dosjet-epstein-cfare-e-pret-presidentin-amerikan",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/hyn-ne-fuqi-ligji-per-dosjet-epstein-cfare-e-pret-presidentin-amerikan/",
+        "titulli": "Hyn në fuqi ligji për dosjet Epstein - çfarë e pret presidentin amerikan?"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [],
+    "featured_rank": 2,
+    "selection_reasons": [
+      "Freskia: 39.69/40",
+      "Në ballinën e burimit: +12",
+      "Ndikim te qytetarët — Vendime publike: +10",
+      "Tema: Vendime publike",
+      "Larmi burimesh dhe temash"
+    ]
+  },
+  {
+    "titulli": "Moti sot, temperaturat deri në 8 gradë",
+    "permbajtja": "Instituti Hidrometeorologjik bën të ditur se sot në Kosovë do të mbajë mot i vranët dhe me intervale me diell.\nIHK njofton se në mëngjes parashihen ngrica dhe mjegull.\nTemperaturat minimale -3 deri -1 gradë Celsius, ndërkaq ato maksimale nga 4 deri 8 gradë.\nEra do të fryjë nga juglindja me shpejtësi 1-5m/s. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Instituti Hidrometeorologjik bën të ditur se sot në Kosovë do të mbajë mot i vranët dhe me intervale me diell."
+      },
+      {
+        "type": "paragraph",
+        "text": "IHK njofton se në mëngjes parashihen ngrica dhe mjegull."
+      },
+      {
+        "type": "paragraph",
+        "text": "Temperaturat minimale -3 deri -1 gradë Celsius, ndërkaq ato maksimale nga 4 deri 8 gradë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Era do të fryjë nga juglindja me shpejtësi 1-5m/s. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Lajme",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68955166&width=980",
+    "koha": "18/12/2026 08:19",
+    "published_at": "2026-12-18T08:19:26.688912+01:00",
+    "source_published_at": "2026-12-18T06:11:59Z",
+    "link_origjinal": "https://telegrafi.com/moti-sot-temperaturat-deri-ne-8-grade/",
+    "slug": "moti-sot-temperaturat-deri-ne-8-grade",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/moti-sot-temperaturat-deri-ne-8-grade/",
+        "titulli": "Moti sot, temperaturat deri në 8 gradë"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Vengu: Kosova dhe Shqipëria duhet ta ndërtojnë qëndrueshmërinë institucionale, ushtarake dhe ekonomike",
+    "permbajtja": "Ish-ministri Pirro Vengu thotë se Kosova dhe Shqipëria duhet të forcojnë qëndrueshmërinë institucionale, ushtarake dhe ekonomike përballë sfidave gjeopolitike.\nIsh-ministri i Mbrojtjes i Shqipërisë, Pirro Vengu, ka thënë se Kosova dhe Shqipëria duhet ta lexojnë me kujdes situatën gjeopolitike dhe të mos i marrin si të mirëqena aleancat dhe partneritetet ndërkombëtare.\nDuke folur në Five të Televizionit Dukagjini, në diskutimin për bashkëpunimin në fushën e mbrojtjes mes Kosovës dhe Shqipërisë, Vengu ka vlerësuar se ndryshimet në skenën ndërkombëtare kërkojnë që të dyja vendet të ndërtojnë më shumë qëndrueshmëri në nivel institucional, ushtarak dhe ekonomik.\nAi ka paralajmëruar se aleancat dhe partneritetet që më parë konsideroheshin të pathyeshme, po tregojnë brishtësitë e tyre, prandaj, sipas tij, Kosova dhe Shqipëria duhet të marrin parasysh edhe kërcënimet jashtë hapësirës shqiptare.\n“Duhet të lexojnë me kujdes si Shqipëria, si Kosova, sitën gjeopolitike që na rrethon dhe nuk mund të sillemi në mënyrë naive me situata politike brenda vendeve tona, pa pasur parasysh kërcënimet që kemi jashtë perimetrit shqiptar”, ka deklaruar Vengu.\nAi ka shtuar se me kalimin e kohës po bëhet gjithnjë e më e dukshme se aleancat dhe partneritetet ndërkombëtare nuk janë domosdoshmërisht të pathyeshme.\n“Është shumë evidente sa kalon koha që gjërat që konsiderojmë si të mirëqena, aleancat që konsideronim që na mbronin apo partneritetet që i konsideronim të pathyeshme, dita-ditës po tregojnë ato brishtësitë e tyre”, ka thënë ai.\nSipas Vengut, kjo situatë kërkon që të dyja vendet të investojnë në kapacitetet e tyre dhe të mos mbështeten vetëm te garancitë e partnerëve ndërkombëtarë.\n“Kërkohet nga ne, nga Kosova e Shqipëria, që ta ndërtojmë vetë atë qëndrueshmërinë tonë, qoftë institucionale, qoftë ushtarake, qoftë ekonomike”, ka theksuar Vengu.\nGjatë diskutimit në Five, ish-ministri ka komentuar edhe zhvillimet politike në Kosovë dhe Shqipëri, në kontekstin e sfidave që përballen të dyja vendet dhe ndikimit të tyre në sigurinë dhe bashkëpunimin rajonal.",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Ish-ministri Pirro Vengu thotë se Kosova dhe Shqipëria duhet të forcojnë qëndrueshmërinë institucionale, ushtarake dhe ekonomike përballë sfidave gjeopolitike."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ish-ministri i Mbrojtjes i Shqipërisë, Pirro Vengu, ka thënë se Kosova dhe Shqipëria duhet ta lexojnë me kujdes situatën gjeopolitike dhe të mos i marrin si të mirëqena aleancat dhe partneritetet ndërkombëtare."
+      },
+      {
+        "type": "paragraph",
+        "text": "Duke folur në Five të Televizionit Dukagjini, në diskutimin për bashkëpunimin në fushën e mbrojtjes mes Kosovës dhe Shqipërisë, Vengu ka vlerësuar se ndryshimet në skenën ndërkombëtare kërkojnë që të dyja vendet të ndërtojnë më shumë qëndrueshmëri në nivel institucional, ushtarak dhe ekonomik."
+      },
+      {
+        "type": "image",
+        "url": "https://ads.overstack.app/delivery/lg.php?bannerid=57&campaignid=39&zoneid=13&loc=https%3A%2F%2Fwww.dukagjini.com%2Fsq%2F2026%2F12%2Fvengu-kosova-dhe-shqiperia-duhet-ta-ndertojne-qendrueshmerine-institucionale-ushtarake-dhe-ekonomike%2F&referer=https%3A%2F%2Fwww.dukagjini.com%2Fsq&cb=048594c4e4",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Ai ka paralajmëruar se aleancat dhe partneritetet që më parë konsideroheshin të pathyeshme, po tregojnë brishtësitë e tyre, prandaj, sipas tij, Kosova dhe Shqipëria duhet të marrin parasysh edhe kërcënimet jashtë hapësirës shqiptare."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Duhet të lexojnë me kujdes si Shqipëria, si Kosova, sitën gjeopolitike që na rrethon dhe nuk mund të sillemi në mënyrë naive me situata politike brenda vendeve tona, pa pasur parasysh kërcënimet që kemi jashtë perimetrit shqiptar”, ka deklaruar Vengu."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ai ka shtuar se me kalimin e kohës po bëhet gjithnjë e më e dukshme se aleancat dhe partneritetet ndërkombëtare nuk janë domosdoshmërisht të pathyeshme."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Është shumë evidente sa kalon koha që gjërat që konsiderojmë si të mirëqena, aleancat që konsideronim që na mbronin apo partneritetet që i konsideronim të pathyeshme, dita-ditës po tregojnë ato brishtësitë e tyre”, ka thënë ai."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas Vengut, kjo situatë kërkon që të dyja vendet të investojnë në kapacitetet e tyre dhe të mos mbështeten vetëm te garancitë e partnerëve ndërkombëtarë."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Kërkohet nga ne, nga Kosova e Shqipëria, që ta ndërtojmë vetë atë qëndrueshmërinë tonë, qoftë institucionale, qoftë ushtarake, qoftë ekonomike”, ka theksuar Vengu."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjatë diskutimit në Five, ish-ministri ka komentuar edhe zhvillimet politike në Kosovë dhe Shqipëri, në kontekstin e sfidave që përballen të dyja vendet dhe ndikimit të tyre në sigurinë dhe bashkëpunimin rajonal."
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68954201&width=980",
+    "koha": "18/12/2026 08:19",
+    "published_at": "2026-12-18T08:19:32.241743+01:00",
+    "source_published_at": "2026-12-17T22:58:49Z",
+    "link_origjinal": "https://telegrafi.com/vengu-kosova-dhe-shqiperia-duhet-ta-ndertojne-qendrueshmerine-institucionale-ushtarake-dhe-ekonomike/",
+    "slug": "vengu-kosova-dhe-shqiperia-duhet-ta-ndertojne-qendrueshmerine-institucionale-ushtarake-dhe-ekonomike",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/vengu-kosova-dhe-shqiperia-duhet-ta-ndertojne-qendrueshmerine-institucionale-ushtarake-dhe-ekonomike/",
+        "titulli": "Vengu: Kosova dhe Shqipëria duhet ta ndërtojnë qëndrueshmërinë institucionale, ushtarake dhe ekonomike"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Përplasja me Salih Zybën, ndalimi, protestat dhe lirimi: E gjithë kronologjia e rastit të Ramush Haradinajt",
+    "permbajtja": "Seanca e Kuvendit të Kosovës, e paraparë për shqyrtimin e Projektbuxhetit për vitin 2027, është shoqëruar me tensione të larta, përplasje verbale dhe në fund edhe me dhunë fizike mes deputetëve.\nDeputeti i Aleancës, Ramush Haradinaj, ka goditur me shuplakë deputetin e Lëvizjes Vetëvendosje, Salih Zyba, pas një përshkallëzimi të situatës në sallën plenare.\nNgjarja erdhi pas përplasjeve të njëpasnjëshme mes pozitës dhe opozitës, të cilat kishin nisur një ditë më parë gjatë debatit për krizën energjetike në vend.\nSi nisi gjithçka?\nTensionet politike në Kuvend ishin bartur edhe nga seanca e 16 dhjetorit, gjatë së cilës pati akuza dhe kundërakuza mes deputetëve të pushtetit dhe opozitës lidhur me sektorin e energjisë.\nNë seancën e 17 dhjetorit, gjatë fjalimit të tij në foltoren e Kuvendit, Haradinaj iu referua sërish debatit të një dite më parë, duke përmendur edhe çështjen e pronave dhe një pronë të kryeministrit Albin Kurti në Norvegji.\nHaradinaj e krahasoi këtë pronë me tokën në Gllogjan, duke thënë se prona e tij ndodhej në Kosovë dhe se do të mbetej aty edhe pas tij.\nPërplasja me deputetët e Vetëvendosjes\nPas përfundimit të fjalimit, Haradinaj u largua nga foltorja dhe iu drejtua pjesës së sallës ku ishin ulur deputetët e Lëvizjes Vetëvendosje.\nAty pati një përplasje verbale mes tij dhe deputetëve të partisë në pushtet. Situata nisi të tensionohej edhe më shumë, ndërsa në të u përfshinë edhe deputetë të tjerë.\nNë këtë moment, deputetja e AAK-së, Time Kadrijaj, iu afrua pjesës ku ishte kryeministri Albin Kurti dhe hodhi ujë në drejtim të tij.\nKy veprim nxiti reagimin e deputetëve të Vetëvendosjes, të cilët u afruan drejt kryeministrit.\nHaradinaj godet me shuplakë Zybën\nNë mesin e deputetëve që u afruan ishte edhe Salih Zyba, me të cilin Ramush Haradinaj pati përplasjen fizike.\nPamjet nga salla e Kuvendit treguan momentin kur Haradinaj e goditi me shuplakë deputetin e Vetëvendosjes.\nPas incidentit, situata në sallë vazhdoi të ishte e tensionuar, ndërsa pati edhe hedhje të ujit.\nKryetarja e Kuvendit, Albulena Haxhiu, reagoi ashpër ndaj Haradinajt, duke i thënë:\n“E turpshme zoti Haradinaj. Mendon që me boksa i zgjedh problemet, marre të koftë”.\nNdërpritet seanca, Haradinaj përjashtohet nga punimet\nPër shkak të situatës së krijuar, seanca u ndërpre për një pauzë prej 15 minutash.\nGjatë pauzës, në sallën e Kuvendit u panë edhe pjesëtarë të mbrojtjes së afërt të kryeministrit Albin Kurti.\nPas vazhdimit të seancës, kryetarja e Kuvendit, Albulena Haxhiu, e përjashtoi Ramush Haradinajn nga punimet.\nNdërkohë, deputetët e partive opozitare braktisën sallën e Kuvendit.\nHaradinaj ndalohet për 48 orë\nPas incidentit, Ramush Haradinaj u paraqit në Stacionin Policor në Prishtinë, ku u intervistua lidhur me përplasjen fizike me deputetin Salih Zyba.\nProkuroria mori vendim për ndalimin e tij për 48 orë, nën dyshimin për sulm.\nHaradinaj, pas incidentit, deklaroi se ishte provokuar nga Zyba, duke pretenduar se ky i fundit i ishte afruar nga prapa. Ai tha se do të vepronte njësoj edhe nëse do të gjendej përsëri në të njëjtën situatë.\nNdalimi i tij nxiti reagime politike dhe protestë në Prishtinë, ndërsa më vonë gjatë mbrëmjes Haradinaj u lirua pas një seance dëgjimore në Gjykatën Themelore në Prishtinë.\nLirimin e tij e konfirmoi avokati Besnik Berisha.\nHaradinaj lirohet, gjykata i cakton masë ndalimi të afrimit ndaj Zybës\nPas disa orësh në ndalim policor, Ramush Haradinaj është liruar të enjten në mbrëmje, pas mbajtjes së seancës në Gjykatën Themelore në Prishtinë.\nAvokati i tij, Besnik Berisha, kishte kundërshtuar vendimin për ndalimin 48-orësh, duke kërkuar lirimin e menjëhershëm të ish-kryeministrit.\nProkuroria nuk kishte kërkuar caktimin e masës së paraburgimit, por ndalimin e afrimit të Haradinajt ndaj deputetit Salih Zyba.\nGjykata vendosi që Haradinaj të mos i afrohet Zybës më pak se pesë metra brenda Kuvendit të Kosovës, ndërsa në hapësira të tjera publike duhet të ruajë distancën prej së paku dhjetë metrash.\nKjo masë do të jetë në fuqi për një muaj, përkatësisht deri më 16 janar 2027. Në rast të mosrespektimit të saj, ndaj Haradinajt mund të caktohet masa e paraburgimit.\nHaradinaj pas lirimit: Edhe Millosheviqi ka tentuar, por nuk ia ka dalë\nPas daljes nga Gjykata Themelore në Prishtinë, Haradinaj ka mbajtur një deklaratë para mediave, në të cilën ka akuzuar kryeministrin Albin Kurti për kontrollin e institucioneve të sigurisë dhe drejtësisë.\nAi e ka krahasuar Kurtin me ish-presidentin serb, Sllobodan Millosheviq.\n“E kanë kapur edhe policinë, edhe prokurorinë. Edhe Millosheviqi kështu ka tentuar, por s'ia ka dalë. S'ka me ia dalë as ky”, ka deklaruar Haradinaj.\nAi ka pretenduar se ndalimi i tij ishte pjesë e një skenari politik, duke përmendur kryeministrin Albin Kurti, deputetin Salih Zyba dhe koordinatoren e komiteteve të Vetëvendosjes, Dejona Mihali.\n“Edhe masa e ndalimit ka qenë një kurth, pra një skenar i Dejonës, i Albinit, i Salihit dhe i atyre që vjedhin energji”, ka thënë Haradinaj.\nAi ka paralajmëruar se do të vazhdojë kundërshtimin ndaj Qeverisë, veçanërisht lidhur me çështjen e energjisë dhe blerjen e energjisë elektrike nga Serbia.\nPas deklarimit, Haradinaj iu drejtua sheshit “Skënderbeu”, ku më herët ishin mbledhur qytetarë në protestën për lirimin e tij.\nAty, ndër të tjera i është përgjigjur edhe deklarimeve të ministres së drejtësisë, Donik Gërvalla, e cila e quajti Haradinajn, \"kiminel ordiner\".\nHaradinaj ka thënë se “do të vazhdojë të jetë kriminel që refuzon hajninë” ndërsa Gërvallën e ka quajtur “humaniste të Serbisë”.\n“Jam kriminel se nuk po lejoj me ble energji të Serbisë çdo ditë nga 6-7 milionë e zonja Gërvalla është humaniste se për të është normale me i marrë çdo ditë nga 6-7 milionë e me ia çu Serbisë... Mos me e lënë Kosovën me prodhu energji e qymyrin me ua dhënë kojshive e ne me ua ble atyre. Po jam kriminel e do të vazhdoj me këtë krim deri sa t’i ndali të vjedhin energji. Krejt i madh e i vogël i tyre ka me u ndal. Edhe s’kanë si me më heshtë. As nuk ka burg, as arrest... Edhe pse kujtojnë se e kanë kap prokurorinë atë e këtë, edhe të tjerë kanë kujtuar. Edhe Millosheviqi ashtu ka kujtuar, por s’ia ka dalë”, ka thënë Haradinaj.Haxhiu: Nuk bëhet fjalë për ndalim politik.\nReagimi i kryetares së Kuvendit, Albulena Haxhiu\nNë anën tjetër, kryetarja e Kuvendit, Albulena Haxhiu, e kishte dënuar ashpër veprimin e Haradinajt ndaj deputetit Zyba.\nAjo kishte bërë të ditur se i kishte dërguar një shkresë zyrtare kryeprokurorit të Shtetit, duke theksuar se ishte obligim i saj institucional raportimi i incidentit.\nHaxhiu kishte kundërshtuar pretendimet se bëhej fjalë për ndalim politik.\n“Është vepër penale, është sulm fizik në Kuvendin e Republikës së Kosovës. Prandaj edhe duhet të veprohet në përputhje me përgjegjësitë secili institucion”, kishte deklaruar ajo.\nPërplasjet që nuk ishin të parat mes deputetëve të Lëvizjes Vetëvendosje dhe atyre të Aleancës\nPërplasja fizike mes Ramush Haradinajt dhe Salih Zybës ndodhi në një klimë të tensionuar politike mes opozitës dhe pushtetit, e cila ishte përshkallëzuar gjatë debateve në Kuvend për krizën energjetike dhe çështje të tjera politike.\nMarrëdhëniet mes AAK-së dhe Lëvizjes Vetëvendosje janë karakterizuar nga përplasje të vazhdueshme politike, akuza dhe kundërshtime të ndërsjella, veçanërisht lidhur me qeverisjen e vendit, politikat ekonomike dhe sektorin e energjisë.\nDebati që parapriu incidentin në Kuvend ishte zhvilluar edhe një ditë më herët, më 16 dhjetor, kur deputetët e opozitës dhe ata të pozitës shkëmbyen akuza për gjendjen në sektorin energjetik.\nNë këtë kontekst, Haradinaj kishte kritikuar Qeverinë e udhëhequr nga Albin Kurti, ndërsa deputetët e Vetëvendosjes kishin kundërshtuar deklaratat e tij.\nPërplasja fizike e 17 dhjetorit, kur Haradinaj goditi me shuplakë deputetin Salih Zyba, e zhvendosi konfliktin politik në një incident që përfundoi me ndërhyrjen e Policisë, ndalimin e ish-kryeministrit dhe procedimin e rastit në organet e drejtësisë.\nNgjarja nxiti reagime të shumta politike dhe qytetare, ndërsa lirimi i Haradinajt pas vendimit të gjykatës nuk i dha fund përplasjeve dhe akuzave mes dy subjekteve politike./Telegrafi.",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Seanca e Kuvendit të Kosovës, e paraparë për shqyrtimin e Projektbuxhetit për vitin 2027, është shoqëruar me tensione të larta, përplasje verbale dhe në fund edhe me dhunë fizike mes deputetëve."
+      },
+      {
+        "type": "paragraph",
+        "text": "Deputeti i Aleancës, Ramush Haradinaj, ka goditur me shuplakë deputetin e Lëvizjes Vetëvendosje, Salih Zyba, pas një përshkallëzimi të situatës në sallën plenare."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ngjarja erdhi pas përplasjeve të njëpasnjëshme mes pozitës dhe opozitës, të cilat kishin nisur një ditë më parë gjatë debatit për krizën energjetike në vend."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si nisi gjithçka?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tensionet politike në Kuvend ishin bartur edhe nga seanca e 16 dhjetorit, gjatë së cilës pati akuza dhe kundërakuza mes deputetëve të pushtetit dhe opozitës lidhur me sektorin e energjisë."
+      },
+      {
+        "type": "embed",
+        "url": "https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F30294069313519152%2F&show_text=false&width=267&t=0",
+        "label": "Shiko videon te burimi"
+      },
+      {
+        "type": "paragraph",
+        "text": "Në seancën e 17 dhjetorit, gjatë fjalimit të tij në foltoren e Kuvendit, Haradinaj iu referua sërish debatit të një dite më parë, duke përmendur edhe çështjen e pronave dhe një pronë të kryeministrit Albin Kurti në Norvegji."
+      },
+      {
+        "type": "paragraph",
+        "text": "Haradinaj e krahasoi këtë pronë me tokën në Gllogjan, duke thënë se prona e tij ndodhej në Kosovë dhe se do të mbetej aty edhe pas tij."
+      },
+      {
+        "type": "paragraph",
+        "text": "Përplasja me deputetët e Vetëvendosjes"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pas përfundimit të fjalimit, Haradinaj u largua nga foltorja dhe iu drejtua pjesës së sallës ku ishin ulur deputetët e Lëvizjes Vetëvendosje."
+      },
+      {
+        "type": "paragraph",
+        "text": "Aty pati një përplasje verbale mes tij dhe deputetëve të partisë në pushtet. Situata nisi të tensionohej edhe më shumë, ndërsa në të u përfshinë edhe deputetë të tjerë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në këtë moment, deputetja e AAK-së, Time Kadrijaj, iu afrua pjesës ku ishte kryeministri Albin Kurti dhe hodhi ujë në drejtim të tij."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ky veprim nxiti reagimin e deputetëve të Vetëvendosjes, të cilët u afruan drejt kryeministrit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Haradinaj godet me shuplakë Zybën"
+      },
+      {
+        "type": "paragraph",
+        "text": "Në mesin e deputetëve që u afruan ishte edhe Salih Zyba, me të cilin Ramush Haradinaj pati përplasjen fizike."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pamjet nga salla e Kuvendit treguan momentin kur Haradinaj e goditi me shuplakë deputetin e Vetëvendosjes."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pas incidentit, situata në sallë vazhdoi të ishte e tensionuar, ndërsa pati edhe hedhje të ujit."
+      },
+      {
+        "type": "embed",
+        "url": "https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1174112228871924%2F&show_text=false&width=357&t=0",
+        "label": "Shiko videon te burimi"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kryetarja e Kuvendit, Albulena Haxhiu, reagoi ashpër ndaj Haradinajt, duke i thënë:"
+      },
+      {
+        "type": "paragraph",
+        "text": "“E turpshme zoti Haradinaj. Mendon që me boksa i zgjedh problemet, marre të koftë”."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndërpritet seanca, Haradinaj përjashtohet nga punimet"
+      },
+      {
+        "type": "paragraph",
+        "text": "Për shkak të situatës së krijuar, seanca u ndërpre për një pauzë prej 15 minutash."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjatë pauzës, në sallën e Kuvendit u panë edhe pjesëtarë të mbrojtjes së afërt të kryeministrit Albin Kurti."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pas vazhdimit të seancës, kryetarja e Kuvendit, Albulena Haxhiu, e përjashtoi Ramush Haradinajn nga punimet."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndërkohë, deputetët e partive opozitare braktisën sallën e Kuvendit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Haradinaj ndalohet për 48 orë"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pas incidentit, Ramush Haradinaj u paraqit në Stacionin Policor në Prishtinë, ku u intervistua lidhur me përplasjen fizike me deputetin Salih Zyba."
+      },
+      {
+        "type": "paragraph",
+        "text": "Prokuroria mori vendim për ndalimin e tij për 48 orë, nën dyshimin për sulm."
+      },
+      {
+        "type": "paragraph",
+        "text": "Haradinaj, pas incidentit, deklaroi se ishte provokuar nga Zyba, duke pretenduar se ky i fundit i ishte afruar nga prapa. Ai tha se do të vepronte njësoj edhe nëse do të gjendej përsëri në të njëjtën situatë."
+      },
+      {
+        "type": "embed",
+        "url": "https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Ftelegraficom%2Fvideos%2F1708170150700091%2F&show_text=false&width=267&t=0",
+        "label": "Shiko videon te burimi"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndalimi i tij nxiti reagime politike dhe protestë në Prishtinë, ndërsa më vonë gjatë mbrëmjes Haradinaj u lirua pas një seance dëgjimore në Gjykatën Themelore në Prishtinë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Lirimin e tij e konfirmoi avokati Besnik Berisha."
+      },
+      {
+        "type": "paragraph",
+        "text": "Haradinaj lirohet, gjykata i cakton masë ndalimi të afrimit ndaj Zybës"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pas disa orësh në ndalim policor, Ramush Haradinaj është liruar të enjten në mbrëmje, pas mbajtjes së seancës në Gjykatën Themelore në Prishtinë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Avokati i tij, Besnik Berisha, kishte kundërshtuar vendimin për ndalimin 48-orësh, duke kërkuar lirimin e menjëhershëm të ish-kryeministrit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Prokuroria nuk kishte kërkuar caktimin e masës së paraburgimit, por ndalimin e afrimit të Haradinajt ndaj deputetit Salih Zyba."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjykata vendosi që Haradinaj të mos i afrohet Zybës më pak se pesë metra brenda Kuvendit të Kosovës, ndërsa në hapësira të tjera publike duhet të ruajë distancën prej së paku dhjetë metrash."
+      },
+      {
+        "type": "embed",
+        "url": "https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Ftelegraficom%2Fvideos%2F28730610269946082%2F&show_text=false&width=267&t=0",
+        "label": "Shiko videon te burimi"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kjo masë do të jetë në fuqi për një muaj, përkatësisht deri më 16 janar 2027. Në rast të mosrespektimit të saj, ndaj Haradinajt mund të caktohet masa e paraburgimit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Haradinaj pas lirimit: Edhe Millosheviqi ka tentuar, por nuk ia ka dalë"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pas daljes nga Gjykata Themelore në Prishtinë, Haradinaj ka mbajtur një deklaratë para mediave, në të cilën ka akuzuar kryeministrin Albin Kurti për kontrollin e institucioneve të sigurisë dhe drejtësisë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ai e ka krahasuar Kurtin me ish-presidentin serb, Sllobodan Millosheviq."
+      },
+      {
+        "type": "paragraph",
+        "text": "“E kanë kapur edhe policinë, edhe prokurorinë. Edhe Millosheviqi kështu ka tentuar, por s'ia ka dalë. S'ka me ia dalë as ky”, ka deklaruar Haradinaj."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ai ka pretenduar se ndalimi i tij ishte pjesë e një skenari politik, duke përmendur kryeministrin Albin Kurti, deputetin Salih Zyba dhe koordinatoren e komiteteve të Vetëvendosjes, Dejona Mihali."
+      },
+      {
+        "type": "embed",
+        "url": "https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1156955940434445%2F&show_text=false&width=267&t=0",
+        "label": "Shiko videon te burimi"
+      },
+      {
+        "type": "paragraph",
+        "text": "“Edhe masa e ndalimit ka qenë një kurth, pra një skenar i Dejonës, i Albinit, i Salihit dhe i atyre që vjedhin energji”, ka thënë Haradinaj."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ai ka paralajmëruar se do të vazhdojë kundërshtimin ndaj Qeverisë, veçanërisht lidhur me çështjen e energjisë dhe blerjen e energjisë elektrike nga Serbia."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pas deklarimit, Haradinaj iu drejtua sheshit “Skënderbeu”, ku më herët ishin mbledhur qytetarë në protestën për lirimin e tij."
+      },
+      {
+        "type": "paragraph",
+        "text": "Aty, ndër të tjera i është përgjigjur edhe deklarimeve të ministres së drejtësisë, Donik Gërvalla, e cila e quajti Haradinajn, \"kiminel ordiner\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "Haradinaj ka thënë se “do të vazhdojë të jetë kriminel që refuzon hajninë” ndërsa Gërvallën e ka quajtur “humaniste të Serbisë”."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Jam kriminel se nuk po lejoj me ble energji të Serbisë çdo ditë nga 6-7 milionë e zonja Gërvalla është humaniste se për të është normale me i marrë çdo ditë nga 6-7 milionë e me ia çu Serbisë... Mos me e lënë Kosovën me prodhu energji e qymyrin me ua dhënë kojshive e ne me ua ble atyre. Po jam kriminel e do të vazhdoj me këtë krim deri sa t’i ndali të vjedhin energji. Krejt i madh e i vogël i tyre ka me u ndal. Edhe s’kanë si me më heshtë. As nuk ka burg, as arrest... Edhe pse kujtojnë se e kanë kap prokurorinë atë e këtë, edhe të tjerë kanë kujtuar. Edhe Millosheviqi ashtu ka kujtuar, por s’ia ka dalë”, ka thënë Haradinaj.Haxhiu: Nuk bëhet fjalë për ndalim politik."
+      },
+      {
+        "type": "paragraph",
+        "text": "Reagimi i kryetares së Kuvendit, Albulena Haxhiu"
+      },
+      {
+        "type": "paragraph",
+        "text": "Në anën tjetër, kryetarja e Kuvendit, Albulena Haxhiu, e kishte dënuar ashpër veprimin e Haradinajt ndaj deputetit Zyba."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ajo kishte bërë të ditur se i kishte dërguar një shkresë zyrtare kryeprokurorit të Shtetit, duke theksuar se ishte obligim i saj institucional raportimi i incidentit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Haxhiu kishte kundërshtuar pretendimet se bëhej fjalë për ndalim politik."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Është vepër penale, është sulm fizik në Kuvendin e Republikës së Kosovës. Prandaj edhe duhet të veprohet në përputhje me përgjegjësitë secili institucion”, kishte deklaruar ajo."
+      },
+      {
+        "type": "paragraph",
+        "text": "Përplasjet që nuk ishin të parat mes deputetëve të Lëvizjes Vetëvendosje dhe atyre të Aleancës"
+      },
+      {
+        "type": "paragraph",
+        "text": "Përplasja fizike mes Ramush Haradinajt dhe Salih Zybës ndodhi në një klimë të tensionuar politike mes opozitës dhe pushtetit, e cila ishte përshkallëzuar gjatë debateve në Kuvend për krizën energjetike dhe çështje të tjera politike."
+      },
+      {
+        "type": "paragraph",
+        "text": "Marrëdhëniet mes AAK-së dhe Lëvizjes Vetëvendosje janë karakterizuar nga përplasje të vazhdueshme politike, akuza dhe kundërshtime të ndërsjella, veçanërisht lidhur me qeverisjen e vendit, politikat ekonomike dhe sektorin e energjisë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Debati që parapriu incidentin në Kuvend ishte zhvilluar edhe një ditë më herët, më 16 dhjetor, kur deputetët e opozitës dhe ata të pozitës shkëmbyen akuza për gjendjen në sektorin energjetik."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në këtë kontekst, Haradinaj kishte kritikuar Qeverinë e udhëhequr nga Albin Kurti, ndërsa deputetët e Vetëvendosjes kishin kundërshtuar deklaratat e tij."
+      },
+      {
+        "type": "paragraph",
+        "text": "Përplasja fizike e 17 dhjetorit, kur Haradinaj goditi me shuplakë deputetin Salih Zyba, e zhvendosi konfliktin politik në një incident që përfundoi me ndërhyrjen e Policisë, ndalimin e ish-kryeministrit dhe procedimin e rastit në organet e drejtësisë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ngjarja nxiti reagime të shumta politike dhe qytetare, ndërsa lirimi i Haradinajt pas vendimit të gjykatës nuk i dha fund përplasjeve dhe akuzave mes dy subjekteve politike./Telegrafi."
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68954186&width=980",
+    "koha": "18/12/2026 08:19",
+    "published_at": "2026-12-18T08:19:36.261402+01:00",
+    "source_published_at": "2026-12-17T22:55:58Z",
+    "link_origjinal": "https://telegrafi.com/perplasja-me-salih-zyben-ndalimi-protestat-dhe-lirimi-e-gjithe-kronologjia-e-rastit-te-ramush-haradinajt/",
+    "slug": "perplasja-me-salih-zyben-ndalimi-protestat-dhe-lirimi-e-gjithe-kronologjia-e-rastit-te-ramush-haradinajt",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/perplasja-me-salih-zyben-ndalimi-protestat-dhe-lirimi-e-gjithe-kronologjia-e-rastit-te-ramush-haradinajt/",
+        "titulli": "Përplasja me Salih Zybën, ndalimi, protestat dhe lirimi: E gjithë kronologjia e rastit të Ramush Haradinajt"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
     "titulli": "Sulmohet sërish Ura e Krimesë, ndërpritet qarkullimi hekurudhor",
     "permbajtja": "Ura e Krimesë është sulmuar sërish, ndërsa pas shpërthimeve të raportuara në zonë është ndërprerë përkohësisht qarkullimi i trenave ndërmjet gadishullit të pushtuar dhe rajonit rus të Krasnodarit.\nSipas raportimeve të kanaleve në Telegram, gjatë natës janë dëgjuar disa shpërthime në afërsi të urës strategjike, ndërsa sistemet ruse të mbrojtjes kundërajrore janë aktivizuar për të zmbrapsur sulmin.\nDëshmitarët lokalë kanë raportuar për disa goditje pranë pjesës hekurudhore të urës. Megjithatë, shkalla e dëmeve nuk është konfirmuar zyrtarisht.\nNdërkohë, autoritetet lokale kanë njoftuar ndërprerjen e përkohshme të qarkullimit të trenave të udhëtarëve ndërmjet Kerçit, në Krimenë e pushtuar, dhe Tamanit, në rajonin e Krasnodarit.\nMinistria ruse e Mbrojtjes pretendoi se kishte rrëzuar dronë ukrainas mbi Krime dhe Detin e Zi, ndërsa raportime për sulme me dronë pati edhe në rajonin e Krasnodarit.\nSulmi i fundit vjen disa javë pasi Ukraina goditi Urën e Krimesë me raketa “Flamingo”, duke shkaktuar shembjen e një pjese të strukturës hekurudhore. Presidenti ukrainas, Volodymyr Zelensky, kishte bërë të ditur se operacioni ishte përgatitur në shtatë faza dhe kishte zgjatur disa javë.\nUra, e njohur edhe si Ura e Kerçit, është një prej lidhjeve kryesore logjistike të Rusisë me gadishullin e Krimesë, të cilin Moska e aneksoi ilegalisht në vitin 2014. Ajo ka rëndësi të veçantë për furnizimin e trupave ruse në territoret e pushtuara të Ukrainës.\nE gjatë 19 kilometra, ura është sulmuar disa herë që nga fillimi i luftës, ndërsa dëmet e shkaktuara në nëntor kanë ngritur pikëpyetje për kohën dhe koston e riparimit të saj. /Telegrafi/",
     "content_blocks": [
@@ -52,9 +615,9 @@
     ],
     "source_count": 1,
     "komunat": [],
-    "featured_rank": 4,
+    "featured_rank": 5,
     "selection_reasons": [
-      "Freskia: 39.42/40",
+      "Freskia: 38.99/40",
       "Në ballinën e burimit: +12",
       "Tema: Politikë",
       "Plotësim me kandidatët e mbetur"
@@ -181,12 +744,12 @@
     ],
     "source_count": 1,
     "komunat": [],
-    "featured_rank": 3,
+    "featured_rank": 4,
     "selection_reasons": [
-      "Freskia: 39.05/40",
+      "Freskia: 38.62/40",
       "Në ballinën e burimit: +12",
       "Tema: Teknologji",
-      "Larmi burimesh dhe temash"
+      "Plotësim me kandidatët e mbetur"
     ]
   },
   {
@@ -456,12 +1019,12 @@
     ],
     "source_count": 1,
     "komunat": [],
-    "featured_rank": 5,
+    "featured_rank": 3,
     "selection_reasons": [
-      "Freskia: 39.05/40",
+      "Freskia: 38.62/40",
       "Në ballinën e burimit: +12",
       "Tema: Lajme",
-      "Plotësim me kandidatët e mbetur"
+      "Larmi burimesh dhe temash"
     ]
   },
   {
@@ -1470,15 +2033,6 @@
     "source_count": 1,
     "komunat": [
       "Prishtinë"
-    ],
-    "featured_rank": 2,
-    "selection_reasons": [
-      "Freskia: 24.14/40",
-      "Në ballinën e burimit: +12",
-      "Ndikim te qytetarët — Vendime publike: +10",
-      "Referencë e qartë në Kosovë/komunë: +6",
-      "Tema: Vendime publike",
-      "Larmi burimesh dhe temash"
     ]
   },
   {
@@ -3834,16 +4388,7 @@
       "source": "https://telegrafi.com/media-library/image.jpg?id=68952967&width=980",
       "small": "/news-images/799632686a7dea99-480.webp",
       "large": "/news-images/799632686a7dea99-1000.webp"
-    },
-    "featured_rank": 1,
-    "selection_reasons": [
-      "Freskia: 18.85/40",
-      "Në ballinën e burimit: +12",
-      "Ndikim te qytetarët — Shërbime publike: +18",
-      "Referencë e qartë në Kosovë/komunë: +6",
-      "Tema: Shërbime publike",
-      "Larmi burimesh dhe temash"
-    ]
+    }
   },
   {
     "titulli": "Çfarë mund të hani nëse keni kolesterol të lartë?",
@@ -368706,191 +369251,6 @@
       {
         "url": "https://indeksonline.net/brentford-shpartallon-evertonin-ze-vendin-e-gjashte-ne-tabele/",
         "titulli": "Brentford shpartallon Evertonin, zë vendin e gjashtë në tabelë"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "E pabesueshme! Bayerni po e konsideron rikthimin e Chuopo-Motingut, pas lëndimit të Kane",
-    "permbajtja": "Bayern Munichu thuhet se po shqyrton mundësinë e rikthimit të Eric-Maxim Choupo-Moting në klub, raporton “Sky”.\nKampionët rekord të Gjermanisë raportohet se kanë diskutuar brenda klubit për ish-sulmuesin e tyre.\n37-vjeçari, i cili gjatë periudhës 2020-2024 shënoi 38 gola dhe regjistroi 13 asistime në 122 paraqitje zyrtare për Bayernin, do të ishte i disponueshëm si lojtar i lirë.\nKontrata e kamerunasit, i cili ka 76 paraqitje me përfaqësuesen e vendit të tij, me Red Bull New York skadon në fund të këtij viti.\nChoupo-Moting iu bashkua klubit amerikan pasi qëndroi për gati gjashtë muaj pa skuadër, pas përfundimit të kontratës me Bayernin në verën e vitit 2024.\nSulmuesi ka shënuar 24 gola në 61 paraqitje për klubin nga MLS.\nNë vitin e tij të parë në New York realizoi 18 gola në 33 ndeshje kampionale, por statistikat e tij ranë ndjeshëm në sezonin e dytë, kur shënoi vetëm pesë gola në 22 ndeshje.\nNjë faktor në këtë rënie ishte edhe lëndimi në gju, i cili e kishte shqetësuar për disa muaj.\nPikërisht ky lëndim dhe mosha e tij krijojnë dyshime për një rikthim të mundshëm. Megjithatë, Choupo-Moting ishte një nga futbollistët më të dashur për tifozët dhe bashkëlojtarët te Bayerni.\nTë paktën deri në vazhdimin e kontratës së tij në vitin 2023, ai kishte lënë përshtypje të mira edhe në fushë, duke qenë zëvendësuesi i Robert Lewandowskit.\nBayerni është përballur së fundmi me disa probleme të mëdha me lëndime. Fillimisht, Ismael Saibari pësoi një këputje të ligamentit sindezmotik në ndeshjen ndaj Borussia Dortmundit, në fund të tetorit, dhe do të mungojë edhe për disa muaj të tjerë.\nMë pas, sulmuesi pothuajse i pazëvendësueshëm Harry Kane pësoi të njëjtin lëndim në ndeshjen e së premtes mbrëma kundër 1. FC Köln.\nEdhe Serge Gnabry është jashtë fushave që nga ndeshja me Dortmundin, për shkak të një lëndimi muskulor, dhe pritet të mungojë deri në fund të vitit. Ndërkohë, gjendja fizike e Jamal Musialas ka qenë temë e një debati të madh gjatë ditëve të fundit.\nKështu, Bayern po përballet me mungesë të futbollistëve në repartin ofensiv. Situata mund të ndryshojë deri në pranverë, kur kampionati, Kupa dhe Liga e Kampionëve do të hyjnë në fazat vendimtare.\nPër shkak të shtimit të lëndimeve, drejtori sportiv Max Eberl së fundmi nuk e ka përjashtuar mundësinë e një përforcimi në sulm gjatë afatit kalimtar të janarit.\n“Kur e shikojmë Bayern Munichun, duam futbollistë që na bëjnë më të mirë. Ose të paktën futbollistë që janë në të njëjtin nivel me ne. Prandaj, duhet ta analizojmë me kujdes skuadrën, kohën kur do të rikthehen futbollistët e lënduar dhe mundësitë që mund të shfaqen në treg”, deklaroi ai.\nNga ana tjetër, drejtori ekzekutiv Jan-Christian Dreesen është më pak i prirë për të bërë një transferim të tillë.\n“Sot them jo”, theksoi ai në një intervistë për “Münchner Merkur” dhe “Bild”.\n“Megjithatë, është ende shumë herët për ta vlerësuar situatën e përgjithshme. Luis Diaz po rikthehet tani, Jamal është kthyer, Alphonso Davies do të rikthehet në një të ardhme të afërt dhe, fatmirësisht, Michael Olise nuk ka pësuar ndonjë lëndim serioz. Në Krishtlindje do ta shohim se ku qëndrojmë. Por dihet se unë nuk jam përkrahës i afatit kalimtar të janarit. Ai mund të jetë i mirë për shitje, por jo për blerje, sepse në atë rast vepron nën presion. Klubet zakonisht nuk i lejojnë lojtarët e tyre më të mirë të largohen në dimër, ose duhet të paguash shumë para”, u shpreh Dreesen./GazetaExpress/",
-    "content_blocks": [],
-    "kategoria": "Sport",
-    "imazhi": "https://www.gazetaexpress.com/wp-content/uploads/2026/11/blte84eb6f7aafa1884.webp",
-    "koha": "23/11/2026 23:33",
-    "published_at": "2026-11-23T23:33:08.847084+01:00",
-    "source_published_at": "2026-11-23T22:20:52Z",
-    "link_origjinal": "https://www.gazetaexpress.com/e-pabesueshme-bayerni-po-e-konsideron-rikthimin-e-chuopo-motingut-pas-lendimit-te-kane/",
-    "slug": "e-pabesueshme-bayerni-po-e-konsideron-rikthimin-e-chuopo-motingut-pas-lendimit-te-kane",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://www.gazetaexpress.com/e-pabesueshme-bayerni-po-e-konsideron-rikthimin-e-chuopo-motingut-pas-lendimit-te-kane/",
-        "titulli": "E pabesueshme! Bayerni po e konsideron rikthimin e Chuopo-Motingut, pas lëndimit të Kane"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "LVV nis përgatitjet për zgjedhjet e brendshme, procesi duhet të përfundojë brenda gjashtë muajve",
-    "permbajtja": "Lëvizja Vetëvendosje (LVV) ka mbajtur një mbledhje të përbashkët me drejtuesit e qendrave të saj në Kosovë, ku është diskutuar për zhvillimet politike në vend dhe përgatitjet për zgjedhjet e brendshme të subjektit.\nNë këtë takim kanë marrë pjesë kryetari i Lëvizjes Vetëvendosje, njëherësh kryeministri i Kosovës, Albin Kurti, sekretari organizativ Alim Rama, kryetarja e Kuvendit njëherësh drejtuese e Gratë për Vetëvendosje, Albulena Haxhiu, si dhe koordinatori i Rinisë për Vetëvendosje, Libron Kelmendi.\nSipas njoftimit të LVV në Facebook, vëmendje e veçantë i është kushtuar procesit të zgjedhjeve të brendshme, të shpallura më 1 nëntor me vendim të Këshillit të Përgjithshëm.\nLVV ka bërë të ditur se procesi duhet të përmbyllet brenda gjashtë muajve dhe tashmë ka hyrë në fazën e përgatitjeve intensive.\nNë këtë kuadër, qendrat e partisë janë duke hartuar kalendarët zgjedhorë, duke përditësuar listat e anëtarësisë dhe duke ndërmarrë përgatitjet për organizimin e procesit.\nSipas Vetëvendosjes, zgjedhjet e brendshme synojnë ripërtëritjen e strukturave, përfshirjen e gjeneratave të reja dhe profesionistëve, si dhe zgjerimin e pjesëmarrjes në jetën politike dhe organizative të partisë.\nProcesi zgjedhor pritet të zhvillohet në lagje dhe fshatra të komunave të ndryshme të Kosovës./Telegrafi/",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Lëvizja Vetëvendosje (LVV) ka mbajtur një mbledhje të përbashkët me drejtuesit e qendrave të saj në Kosovë, ku është diskutuar për zhvillimet politike në vend dhe përgatitjet për zgjedhjet e brendshme të subjektit."
-      },
-      {
-        "type": "paragraph",
-        "text": "Në këtë takim kanë marrë pjesë kryetari i Lëvizjes Vetëvendosje, njëherësh kryeministri i Kosovës, Albin Kurti, sekretari organizativ Alim Rama, kryetarja e Kuvendit njëherësh drejtuese e Gratë për Vetëvendosje, Albulena Haxhiu, si dhe koordinatori i Rinisë për Vetëvendosje, Libron Kelmendi."
-      },
-      {
-        "type": "paragraph",
-        "text": "Sipas njoftimit të LVV në Facebook, vëmendje e veçantë i është kushtuar procesit të zgjedhjeve të brendshme, të shpallura më 1 nëntor me vendim të Këshillit të Përgjithshëm."
-      },
-      {
-        "type": "paragraph",
-        "text": "LVV ka bërë të ditur se procesi duhet të përmbyllet brenda gjashtë muajve dhe tashmë ka hyrë në fazën e përgatitjeve intensive."
-      },
-      {
-        "type": "paragraph",
-        "text": "Në këtë kuadër, qendrat e partisë janë duke hartuar kalendarët zgjedhorë, duke përditësuar listat e anëtarësisë dhe duke ndërmarrë përgatitjet për organizimin e procesit."
-      },
-      {
-        "type": "paragraph",
-        "text": "Sipas Vetëvendosjes, zgjedhjet e brendshme synojnë ripërtëritjen e strukturave, përfshirjen e gjeneratave të reja dhe profesionistëve, si dhe zgjerimin e pjesëmarrjes në jetën politike dhe organizative të partisë."
-      },
-      {
-        "type": "paragraph",
-        "text": "Procesi zgjedhor pritet të zhvillohet në lagje dhe fshatra të komunave të ndryshme të Kosovës./Telegrafi/"
-      },
-      {
-        "type": "embed",
-        "url": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fvetevendosje%2Fposts%2Fpfbid023Cn2KPwHuYqTb5dtGHKNNkzxucda7eQxnSAdBZT5Xk8jkPLnKpMch3iyhjYTnQ3hl&show_text=true&width=500",
-        "label": "Shiko videon te burimi"
-      }
-    ],
-    "kategoria": "Politikë",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68754207&width=980",
-    "koha": "23/11/2026 23:17",
-    "published_at": "2026-11-23T23:17:21.094206+01:00",
-    "source_published_at": "2026-11-23T22:03:58Z",
-    "link_origjinal": "https://telegrafi.com/lvv-nis-pergatitjet-per-zgjedhjet-e-brendshme-procesi-duhet-te-perfundoje-brenda-gjashte-muajve/",
-    "slug": "lvv-nis-pergatitjet-per-zgjedhjet-e-brendshme-procesi-duhet-te-perfundoje-brenda-gjashte-muajve",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/lvv-nis-pergatitjet-per-zgjedhjet-e-brendshme-procesi-duhet-te-perfundoje-brenda-gjashte-muajve/",
-        "titulli": "LVV nis përgatitjet për zgjedhjet e brendshme, procesi duhet të përfundojë brenda gjashtë muajve"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Moti nesër dhe ditëve në vazhdim",
-    "permbajtja": "Pas frontit të fuqishëm të ftohtë ajror temperaturat kanë pësuar ulje intensive e përpos shiut, vende-vende pati edhe reshje kryesisht afatshkurtra bore e në disa vise malore u krijuan shtresa bore. Tani do të pasojë kthjellimi i motit.\nNesër në Kosovë mëngjesi do të jetë mjaft i ftohtë, vende-vende me ngrica, kurse dita kryesisht me diell, por e ftohtë krahasuar me ditët që lamë pas.\nEdhe pse do të jetë ftohtë atmosfera do të jetë kryesisht stabile.\nTemperaturat pritet të zbresin deri në -4 gradë Celsius në disa rajone kurse maksimalja gjatë ditës pritet rreth 6 gradë Celsius.\nNë Shqipëri dhe tërë rajonin tonë nesër pritet të mbajë mot kryesisht me diell por i ftohtë. Mëngjesi do të jetë me acar sidomos në zonat malore të viseve kontinentale. Acar do të ketë edhe në ultësira të viseve kontinentale.\nDita do të vijojë kryesisht me diell dhe relativisht ftohtë. Normalisht pak më ngrohtë në zonat mesdhetare të Shqipërisë.\nTë mërkurën pas një mëngjesi të acar gjatë ditës do të ketë shtim të vranësirave e vonë pasdite ose në mbrëmje do të fillojnë reshje atmosferike. Në disa rajone ku lagështia takon mbetjet e ajrit të ftohtë priten reshje bore, por shumë shpejt me rritjen e temperaturave të gjitha reshjet do të shndërrohen në reshje shiu me përjashtim të viseve më të larta malore. Ajri më i ngrohët mesdhetar do të depërtojë së bashku me një sistem tjetër të fuqishme ciklonik nga Mesdheu me qendër në veri të Italisë. Reshje të dendura shiu do të fillojnë në veri të Shqipërisë dhe Mal të Zi duke përfshirë edhe pjesë të Dukagjinit në Kosovë.\nTë enjten na pret mot i vranët e me reshje shiu./MeteoBallkan",
-    "content_blocks": [],
-    "kategoria": "Lajme",
-    "imazhi": "https://www.gazetaexpress.com/wp-content/uploads/2026/11/motii.jpg",
-    "koha": "23/11/2026 23:17",
-    "published_at": "2026-11-23T23:17:36.388574+01:00",
-    "source_published_at": "2026-11-23T21:53:10Z",
-    "link_origjinal": "https://www.gazetaexpress.com/moti-neser-dhe-diteve-ne-vazhdim-156/",
-    "slug": "moti-neser-dhe-diteve-ne-vazhdim-e976a345",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://www.gazetaexpress.com/moti-neser-dhe-diteve-ne-vazhdim-156/",
-        "titulli": "Moti nesër dhe ditëve në vazhdim"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Pse një ministër gjerman bën thirrje për qetësi lidhur me raportimet për \"armë bërthamore ruse në hapësirë\"?",
-    "permbajtja": "Më herët gjatë ditës së sotme, në mediat gjermane u shfaqën raportime se Rusia mund të jetë duke planifikuar dërgimin në hapësirë të një sateliti të pajisur me armë bërthamore.\nSipas transmetuesve NDR dhe WDR, si dhe gazetës \"Sueddeutsche Zeitung\", shërbimi i inteligjencës dhe forcat e armatosura gjermane kanë diskutuar për një satelit rus, i cili besohet se mund të lëshohet brenda 60 ditëve.\nZëdhënësi i Kremlinit, Dmitry Peskov, i ka hedhur poshtë këto pretendime, duke thënë: \"Aty ka aq shumë pretendime të 'supozuara' dhe 'të mundshme', që i atribuohen kush e di kujt, saqë me siguri nuk ia vlen të merren seriozisht\".\nDhe Boris Pistorius, ministri gjerman i Mbrojtjes, u përgjigj duke thënë: \"Para së gjithash, le të ruajmë qetësinë\".\n\"Ka raportime – kjo është e vërtetë – por nuk është e qartë se për çfarë lloj armësh bëhet fjalë; ndërsa efekti që ato mund të kenë, varet nga vendi ku do të vendosen\", shtoi ai.\n\"Prandaj, është ende herët për të spekuluar publikisht për këtë çështje. Ne po konsultohemi brenda institucioneve tona dhe po marrim masat e nevojshme\".\nNdonëse mund të duket si skenar nga një vepër fantastiko-shkencore, dërgimi i armëve të tilla në hapësirë do të përbënte shkelje të Traktatit për Hapësirën e Jashtme të vitit 1967 – marrëveshje kjo që është nënshkruar edhe nga Moska – si dhe të Traktatit të vitit 1963 për Ndalimin e Pjesëshëm të Testeve Bërthamore. /Telegrafi/",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Më herët gjatë ditës së sotme, në mediat gjermane u shfaqën raportime se Rusia mund të jetë duke planifikuar dërgimin në hapësirë të një sateliti të pajisur me armë bërthamore."
-      },
-      {
-        "type": "paragraph",
-        "text": "Sipas transmetuesve NDR dhe WDR, si dhe gazetës \"Sueddeutsche Zeitung\", shërbimi i inteligjencës dhe forcat e armatosura gjermane kanë diskutuar për një satelit rus, i cili besohet se mund të lëshohet brenda 60 ditëve."
-      },
-      {
-        "type": "paragraph",
-        "text": "Zëdhënësi i Kremlinit, Dmitry Peskov, i ka hedhur poshtë këto pretendime, duke thënë: \"Aty ka aq shumë pretendime të 'supozuara' dhe 'të mundshme', që i atribuohen kush e di kujt, saqë me siguri nuk ia vlen të merren seriozisht\"."
-      },
-      {
-        "type": "paragraph",
-        "text": "Dhe Boris Pistorius, ministri gjerman i Mbrojtjes, u përgjigj duke thënë: \"Para së gjithash, le të ruajmë qetësinë\"."
-      },
-      {
-        "type": "paragraph",
-        "text": "\"Ka raportime – kjo është e vërtetë – por nuk është e qartë se për çfarë lloj armësh bëhet fjalë; ndërsa efekti që ato mund të kenë, varet nga vendi ku do të vendosen\", shtoi ai."
-      },
-      {
-        "type": "paragraph",
-        "text": "\"Prandaj, është ende herët për të spekuluar publikisht për këtë çështje. Ne po konsultohemi brenda institucioneve tona dhe po marrim masat e nevojshme\"."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ndonëse mund të duket si skenar nga një vepër fantastiko-shkencore, dërgimi i armëve të tilla në hapësirë do të përbënte shkelje të Traktatit për Hapësirën e Jashtme të vitit 1967 – marrëveshje kjo që është nënshkruar edhe nga Moska – si dhe të Traktatit të vitit 1963 për Ndalimin e Pjesëshëm të Testeve Bërthamore. /Telegrafi/"
-      }
-    ],
-    "kategoria": "Politikë",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68753812&width=980",
-    "koha": "23/11/2026 23:17",
-    "published_at": "2026-11-23T23:17:58.050974+01:00",
-    "source_published_at": "2026-11-23T20:40:03Z",
-    "link_origjinal": "https://telegrafi.com/pse-nje-minister-gjerman-ben-thirrje-per-qetesi-lidhur-me-raportimet-per-arme-berthamore-ruse-ne-hapesire/",
-    "slug": "pse-nje-minister-gjerman-ben-thirrje-per-qetesi-lidhur-me-raportimet-per-arme-berthamore-ruse-ne-hapesire",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/pse-nje-minister-gjerman-ben-thirrje-per-qetesi-lidhur-me-raportimet-per-arme-berthamore-ruse-ne-hapesire/",
-        "titulli": "Pse një ministër gjerman bën thirrje për qetësi lidhur me raportimet për \"armë bërthamore ruse në hapësirë\"?"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Reshje të dendura në Kukës, reshjet zbardhin zonën pranë Tunelit të Kalimashit",
-    "permbajtja": "Reshjet e para të dëborës kanë përfshirë këtë të hënë zonën e Kalimashit.\nTemperaturat e ulëta kanë sjellë reshje dëbore, duke zbardhur peizazhin dhe duke sjellë atmosferën e parë dimërore në këtë zonë të Kukësit.\nDëbora e parë shënon ardhjen e motit dimëror në zonat malore të verilindjes së vendit.\nNdërkohë, drejtuesit e automjeteve që lëvizin në aksin rrugor në këtë zonë këshillohen të tregojnë kujdes për shkak të temperaturave të ulëta dhe kushteve atmosferike.",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Reshjet e para të dëborës kanë përfshirë këtë të hënë zonën e Kalimashit."
-      },
-      {
-        "type": "paragraph",
-        "text": "Temperaturat e ulëta kanë sjellë reshje dëbore, duke zbardhur peizazhin dhe duke sjellë atmosferën e parë dimërore në këtë zonë të Kukësit."
-      },
-      {
-        "type": "paragraph",
-        "text": "Dëbora e parë shënon ardhjen e motit dimëror në zonat malore të verilindjes së vendit."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ndërkohë, drejtuesit e automjeteve që lëvizin në aksin rrugor në këtë zonë këshillohen të tregojnë kujdes për shkak të temperaturave të ulëta dhe kushteve atmosferike."
-      }
-    ],
-    "kategoria": "Lajme",
-    "imazhi": "https://telegrafi.com/media-library/image.png?id=68753953&width=980",
-    "koha": "23/11/2026 23:18",
-    "published_at": "2026-11-23T23:18:01.996974+01:00",
-    "source_published_at": "2026-11-23T20:39:56Z",
-    "link_origjinal": "https://telegrafi.com/reshje-te-dendura-ne-kukes-reshjet-zbardhin-zonen-prane-tunelit-te-kalimashit/",
-    "slug": "reshje-te-dendura-ne-kukes-reshjet-zbardhin-zonen-prane-tunelit-te-kalimashit",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/reshje-te-dendura-ne-kukes-reshjet-zbardhin-zonen-prane-tunelit-te-kalimashit/",
-        "titulli": "Reshje të dendura në Kukës, reshjet zbardhin zonën pranë Tunelit të Kalimashit"
       }
     ],
     "source_count": 1,
