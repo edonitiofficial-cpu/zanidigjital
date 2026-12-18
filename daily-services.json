@@ -552,10 +552,11 @@
         "status": "none"
       }
     ],
-    "status": "ok",
+    "status": "error",
     "collected_on": "2026-12-17",
     "updated_at": "2026-12-17T21:34:21.621583+01:00",
-    "checked_at": "2026-12-17T21:34:21.621583+01:00"
+    "checked_at": "2026-12-18T21:34:19.565534+01:00",
+    "error_type": "TimeoutError"
   },
   "weather": {
     "source_url": "https://www.meteokosova.com/",
@@ -599,7 +600,7 @@
     "verified_on": "2026-12-18",
     "status": "ok",
     "collected_on": null,
-    "updated_at": "2026-12-18T08:03:43.222403+01:00",
-    "checked_at": "2026-12-18T08:03:43.222403+01:00"
+    "updated_at": "2026-12-18T21:34:19.565534+01:00",
+    "checked_at": "2026-12-18T21:34:19.565534+01:00"
   }
 }
