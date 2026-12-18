@@ -1,5 +1,230 @@
 [
   {
+    "titulli": "Sa shpesh duhet ta pastroni dyshekun dhe kur duhet ta rrotulloni?",
+    "permbajtja": "Dysheku është një nga sendet e shtëpisë që kërkon kujdes të rregullt, por shpesh neglizhohet.\nPluhuri, djersa dhe qelizat e vdekura të lëkurës grumbullohen në të, ndaj pastrimi dhe mirëmbajtja janë të rëndësishme për ta mbajtur të pastër dhe për t'i zgjatur jetëgjatësinë.\nNjë nga gabimet më të shpeshta është përmbysja e dyshekut pa kontrolluar udhëzimet e prodhuesit.\nShumica e modeleve të reja nuk duhet të përmbysen, por vetëm të rrotullohen 180 gradë, duke ndërruar pjesën e kokës me atë të këmbëve. Kjo ndihmon që dysheku të mos konsumohet gjithmonë në të njëjtin vend.\nDyshekët me shkumë memorie dhe lateks zakonisht rrotullohen çdo gjashtë deri në 12 muaj, ndërsa modelet e vjetra me susta mund të kërkojnë kujdes më të shpeshtë.\nGjithmonë kontrolloni udhëzimet e prodhuesit, pasi mosrespektimi i tyre mund të ndikojë edhe në garanci.\nSi ta pastroni dyshekun?\nEkspertët rekomandojnë një pastrim të plotë çdo gjashtë muaj. Procesi është i thjeshtë:\nHiqni çarçafët dhe mbulesat.\nPastroni sipërfaqen dhe anët me fshesë korrenti.\nTrajtoni njollat veçmas, pa e lagur tepër dyshekun.\nShpërndani sodë buke në sipërfaqe dhe lëreni për disa orë që të thithë aromat dhe lagështinë.\nHiqni sodën e bukës dhe ajroseni mirë dyshekun.\nPastrimi i lehtë me fshesë korrenti mund të bëhet edhe një herë në javë, sidomos gjatë ndërrimit të çarçafëve. Një mbrojtëse dysheku që lahet në lavatriçe ndihmon gjithashtu në parandalimin e njollave dhe papastërtive.\nKur duhet ta ndërroni dyshekun?\nNjë dyshek zgjat mesatarisht shtatë deri në dhjetë vjet, por kjo varet nga materiali dhe mënyra e përdorimit.\nNëse vëreni gropa në sipërfaqe, susta që kërcasin ose zgjoheni me dhimbje dhe ndjesi lodhjeje, mund të jetë koha për ta zëvendësuar.\nPastrimi dhe mirëmbajtja e rregullt janë mënyra të thjeshta për ta mbajtur dyshekun në gjendje të mirë dhe për të përfituar sa më gjatë prej tij. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Dysheku është një nga sendet e shtëpisë që kërkon kujdes të rregullt, por shpesh neglizhohet."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pluhuri, djersa dhe qelizat e vdekura të lëkurës grumbullohen në të, ndaj pastrimi dhe mirëmbajtja janë të rëndësishme për ta mbajtur të pastër dhe për t'i zgjatur jetëgjatësinë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Një nga gabimet më të shpeshta është përmbysja e dyshekut pa kontrolluar udhëzimet e prodhuesit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Shumica e modeleve të reja nuk duhet të përmbysen, por vetëm të rrotullohen 180 gradë, duke ndërruar pjesën e kokës me atë të këmbëve. Kjo ndihmon që dysheku të mos konsumohet gjithmonë në të njëjtin vend."
+      },
+      {
+        "type": "paragraph",
+        "text": "Dyshekët me shkumë memorie dhe lateks zakonisht rrotullohen çdo gjashtë deri në 12 muaj, ndërsa modelet e vjetra me susta mund të kërkojnë kujdes më të shpeshtë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjithmonë kontrolloni udhëzimet e prodhuesit, pasi mosrespektimi i tyre mund të ndikojë edhe në garanci."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si ta pastroni dyshekun?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ekspertët rekomandojnë një pastrim të plotë çdo gjashtë muaj. Procesi është i thjeshtë:"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hiqni çarçafët dhe mbulesat."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pastroni sipërfaqen dhe anët me fshesë korrenti."
+      },
+      {
+        "type": "paragraph",
+        "text": "Trajtoni njollat veçmas, pa e lagur tepër dyshekun."
+      },
+      {
+        "type": "paragraph",
+        "text": "Shpërndani sodë buke në sipërfaqe dhe lëreni për disa orë që të thithë aromat dhe lagështinë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Hiqni sodën e bukës dhe ajroseni mirë dyshekun."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pastrimi i lehtë me fshesë korrenti mund të bëhet edhe një herë në javë, sidomos gjatë ndërrimit të çarçafëve. Një mbrojtëse dysheku që lahet në lavatriçe ndihmon gjithashtu në parandalimin e njollave dhe papastërtive."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kur duhet ta ndërroni dyshekun?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Një dyshek zgjat mesatarisht shtatë deri në dhjetë vjet, por kjo varet nga materiali dhe mënyra e përdorimit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nëse vëreni gropa në sipërfaqe, susta që kërcasin ose zgjoheni me dhimbje dhe ndjesi lodhjeje, mund të jetë koha për ta zëvendësuar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pastrimi dhe mirëmbajtja e rregullt janë mënyra të thjeshta për ta mbajtur dyshekun në gjendje të mirë dhe për të përfituar sa më gjatë prej tij. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Lajme",
+    "imazhi": "https://telegrafi.com/media-library/image.png?id=68955571&width=980",
+    "koha": "18/12/2026 11:04",
+    "published_at": "2026-12-18T11:04:05.995277+01:00",
+    "source_published_at": "2026-12-18T09:57:25Z",
+    "link_origjinal": "https://telegrafi.com/sa-shpesh-duhet-ta-pastroni-dyshekun-dhe-kur-duhet-ta-rrotulloni/",
+    "slug": "sa-shpesh-duhet-ta-pastroni-dyshekun-dhe-kur-duhet-ta-rrotulloni",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/sa-shpesh-duhet-ta-pastroni-dyshekun-dhe-kur-duhet-ta-rrotulloni/",
+        "titulli": "Sa shpesh duhet ta pastroni dyshekun dhe kur duhet ta rrotulloni?"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Spiunia tërheqëse izraelite shkakton alarm në Shtëpinë e Bardhë - FBI paralajmëron këshilltarët e Trumpit",
+    "permbajtja": "Një grua izraelite, e dyshuar si pjesëtare e një shërbimi të huaj inteligjence, ka shkaktuar shqetësim në disa institucione amerikane, pasi dyshohet se kishte tentuar të krijonte afërsi me një këshilltar të ri të administratës së presidentit Donald Trump.\nNgjarja dyshohet se ka ndodhur gjatë një vizite zyrtare të delegacionit amerikan në Izrael, e përqendruar në procesin e paqes në Gaza, vitin e kaluar.\nSipas raportimeve të New York Post, gruaja ishte parë duke pirë pije me këshilltarin, i cili ishte në fund të të 20-ave. Një zyrtar i ambasadës amerikane, që e njihte atë si person me lidhje të dyshuara me inteligjencën e huaj, e kishte vërejtur takimin dhe kishte njoftuar Agjencinë Qendrore të Inteligjencës (CIA).\nPas këtij incidenti, Byroja Federale e Hetimeve (FBI) kishte organizuar një informim për sigurinë për rreth një duzinë këshilltarësh të lartë të Shtëpisë së Bardhë, duke i paralajmëruar për të ashtuquajturat metoda “honeypot”.\nKjo është një taktikë spiunazhi, përmes së cilës agjentët përdorin afrimin romantik ose seksual për të krijuar marrëdhënie me persona që mund të kenë qasje në informacione të ndjeshme.\nNjë zyrtar i lartë i administratës Trump konfirmoi se një anëtar i delegacionit amerikan ishte afruar nga një person i njohur si aset i inteligjencës së huaj. Sipas tij, zyrtarët amerikanë në Izrael kishin ndërhyrë para se të ndodhte diçka e papërshtatshme.\nMegjithatë, këshilltari në fjalë, i cili që atëherë është promovuar në detyrë, i ka mohuar kategorikisht raportimet. Ai deklaroi se nuk kishte marrë asnjë paralajmërim nga FBI-ja dhe as nuk kishte marrë pjesë në informimin për sigurinë.\n“Ky artikull është tërësisht i pavërtetë. Nuk kam marrë pjesë në këtë informim dhe as nuk jam kontaktuar ndonjëherë nga FBI-ja”, deklaroi ai.\nNdërkohë, një zyrtar i Shtëpisë së Bardhë tha se informimet për sigurinë janë procedurë e zakonshme për stafin dhe nuk kanë filluar si pasojë e ndonjë incidenti të veçantë.\nSipas raportimit, ngjarja nuk ka pasur ndikim të njohur në marrëdhëniet mes SHBA-së dhe Izraelit, ndërsa nuk ka pretendime se këshilltari ka zbuluar informacione sekrete. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Një grua izraelite, e dyshuar si pjesëtare e një shërbimi të huaj inteligjence, ka shkaktuar shqetësim në disa institucione amerikane, pasi dyshohet se kishte tentuar të krijonte afërsi me një këshilltar të ri të administratës së presidentit Donald Trump."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ngjarja dyshohet se ka ndodhur gjatë një vizite zyrtare të delegacionit amerikan në Izrael, e përqendruar në procesin e paqes në Gaza, vitin e kaluar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas raportimeve të New York Post, gruaja ishte parë duke pirë pije me këshilltarin, i cili ishte në fund të të 20-ave. Një zyrtar i ambasadës amerikane, që e njihte atë si person me lidhje të dyshuara me inteligjencën e huaj, e kishte vërejtur takimin dhe kishte njoftuar Agjencinë Qendrore të Inteligjencës (CIA)."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pas këtij incidenti, Byroja Federale e Hetimeve (FBI) kishte organizuar një informim për sigurinë për rreth një duzinë këshilltarësh të lartë të Shtëpisë së Bardhë, duke i paralajmëruar për të ashtuquajturat metoda “honeypot”."
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.jpg?id=68955539&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Kjo është një taktikë spiunazhi, përmes së cilës agjentët përdorin afrimin romantik ose seksual për të krijuar marrëdhënie me persona që mund të kenë qasje në informacione të ndjeshme."
+      },
+      {
+        "type": "paragraph",
+        "text": "Një zyrtar i lartë i administratës Trump konfirmoi se një anëtar i delegacionit amerikan ishte afruar nga një person i njohur si aset i inteligjencës së huaj. Sipas tij, zyrtarët amerikanë në Izrael kishin ndërhyrë para se të ndodhte diçka e papërshtatshme."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, këshilltari në fjalë, i cili që atëherë është promovuar në detyrë, i ka mohuar kategorikisht raportimet. Ai deklaroi se nuk kishte marrë asnjë paralajmërim nga FBI-ja dhe as nuk kishte marrë pjesë në informimin për sigurinë."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Ky artikull është tërësisht i pavërtetë. Nuk kam marrë pjesë në këtë informim dhe as nuk jam kontaktuar ndonjëherë nga FBI-ja”, deklaroi ai."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndërkohë, një zyrtar i Shtëpisë së Bardhë tha se informimet për sigurinë janë procedurë e zakonshme për stafin dhe nuk kanë filluar si pasojë e ndonjë incidenti të veçantë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas raportimit, ngjarja nuk ka pasur ndikim të njohur në marrëdhëniet mes SHBA-së dhe Izraelit, ndërsa nuk ka pretendime se këshilltari ka zbuluar informacione sekrete. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68955541&width=980",
+    "koha": "18/12/2026 11:04",
+    "published_at": "2026-12-18T11:04:11.994122+01:00",
+    "source_published_at": "2026-12-18T09:45:37Z",
+    "link_origjinal": "https://telegrafi.com/spiunia-terheqese-izraelite-shkakton-alarm-ne-shtepine-e-bardhe-fbi-paralajmeron-keshilltaret-e-trumpit/",
+    "slug": "spiunia-terheqese-izraelite-shkakton-alarm-ne-shtepine-e-bardhe-fbi-paralajmeron-keshilltaret-e-trumpit",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/spiunia-terheqese-izraelite-shkakton-alarm-ne-shtepine-e-bardhe-fbi-paralajmeron-keshilltaret-e-trumpit/",
+        "titulli": "Spiunia tërheqëse izraelite shkakton alarm në Shtëpinë e Bardhë - FBI paralajmëron këshilltarët e Trumpit"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Messi shfaqet në reklamën e re të ChatGPT",
+    "permbajtja": "Futbollisti argjentinas Lionel Messi është shfaqur në një fushatë të re promovuese të ChatGPT, ku përdor inteligjencën artificiale për të planifikuar pushimet me familjen e tij.\nMessi e publikoi videon në Instagram, në bashkëpunim me profilin zyrtar të ChatGPT-së. Në përshkrimin e publikimit, ai tregoi se asistenti i inteligjencës artificiale e kishte ndihmuar të përgatiste një itinerar të mbushur me aktivitete për pushimet familjare.\nMegjithatë, futbollisti kishte bërë një ndryshim të vetëm në planin e propozuar, duke lënë një ditë plotësisht të lirë, pa asnjë aktivitet të paracaktuar.\nPublikimi mori më shumë se 680 mijë pëlqime brenda një kohe të shkurtër.\nOpenAI e publikoi të njëjtën video edhe në kanalet e veta, duke u sugjeruar përdoruesve të provojnë një kërkesë përmes së cilës ChatGPT mund të planifikojë një udhëtim me aktivitete argëtuese për secilin anëtar të familjes.\nKjo është fushata e katërt promovuese e Messit në bashkëpunim me OpenAI gjatë këtij viti.\nBashkëpunimi nisi në qershor, para Kupës së Botës, kur futbollisti përdori ChatGPT-në për ta ndryshuar ngjyrën e flokëve në ngjyrat e flamurit të Argjentinës.\nNë tetor, ai i kërkoi inteligjencës artificiale t'i sugjeronte një hapje shahu sipas stilit të tij, ndërsa në fillim të nëntorit e përdori ChatGPT-në për të rregulluar një dhomë të zbrazët në shtëpinë e tij.\nInteresant është fakti se në janar, gjatë një interviste për televizionin Luzu TV, Messi kishte deklaruar se nuk e përdorte ChatGPT-në dhe as mjete të tjera të inteligjencës artificiale. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Futbollisti argjentinas Lionel Messi është shfaqur në një fushatë të re promovuese të ChatGPT, ku përdor inteligjencën artificiale për të planifikuar pushimet me familjen e tij."
+      },
+      {
+        "type": "paragraph",
+        "text": "Messi e publikoi videon në Instagram, në bashkëpunim me profilin zyrtar të ChatGPT-së. Në përshkrimin e publikimit, ai tregoi se asistenti i inteligjencës artificiale e kishte ndihmuar të përgatiste një itinerar të mbushur me aktivitete për pushimet familjare."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, futbollisti kishte bërë një ndryshim të vetëm në planin e propozuar, duke lënë një ditë plotësisht të lirë, pa asnjë aktivitet të paracaktuar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Publikimi mori më shumë se 680 mijë pëlqime brenda një kohe të shkurtër."
+      },
+      {
+        "type": "embed",
+        "url": "https://www.instagram.com/reel/DhBsIuBtq0U/?utm_source=ig_web_copy_link&jplx=NTc4MTIwNjQ2YQ==",
+        "label": "Shiko postimin origjinal"
+      },
+      {
+        "type": "paragraph",
+        "text": "OpenAI e publikoi të njëjtën video edhe në kanalet e veta, duke u sugjeruar përdoruesve të provojnë një kërkesë përmes së cilës ChatGPT mund të planifikojë një udhëtim me aktivitete argëtuese për secilin anëtar të familjes."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kjo është fushata e katërt promovuese e Messit në bashkëpunim me OpenAI gjatë këtij viti."
+      },
+      {
+        "type": "paragraph",
+        "text": "Bashkëpunimi nisi në qershor, para Kupës së Botës, kur futbollisti përdori ChatGPT-në për ta ndryshuar ngjyrën e flokëve në ngjyrat e flamurit të Argjentinës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në tetor, ai i kërkoi inteligjencës artificiale t'i sugjeronte një hapje shahu sipas stilit të tij, ndërsa në fillim të nëntorit e përdori ChatGPT-në për të rregulluar një dhomë të zbrazët në shtëpinë e tij."
+      },
+      {
+        "type": "paragraph",
+        "text": "Interesant është fakti se në janar, gjatë një interviste për televizionin Luzu TV, Messi kishte deklaruar se nuk e përdorte ChatGPT-në dhe as mjete të tjera të inteligjencës artificiale. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Teknologji",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68952822&width=980",
+    "koha": "18/12/2026 11:04",
+    "published_at": "2026-12-18T11:04:18.186658+01:00",
+    "source_published_at": "2026-12-18T09:01:05Z",
+    "link_origjinal": "https://telegrafi.com/messi-shfaqet-ne-reklamen-e-re-te-chatgpt/",
+    "slug": "messi-shfaqet-ne-reklamen-e-re-te-chatgpt",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/messi-shfaqet-ne-reklamen-e-re-te-chatgpt/",
+        "titulli": "Messi shfaqet në reklamën e re të ChatGPT"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
     "titulli": "Ramadani: 76 milionë euro për vetëm 17 ditë në dhjetor kanë shkuar te “Mafia Energjetike”",
     "permbajtja": "Deputeti i Aleancës, Burim Ramadani ka ngritur akuza të rënda lidhur me shpenzimet për energjinë elektrike, duke pretenduar se 76 milionë euro janë shpenzuar për blerjen e energjisë vetëm gjatë 17 ditëve të muajit dhjetor.\nPërmes një postimi në rrjetin social në Facebook ka deklaruar se këto para janë të qytetarëve të Kosovës, të cilët, sipas tij, po përballen me vështirësi ekonomike.\nAi e ka cilësuar këtë situatë si goditje ndaj qytetarëve dhe shtetit, ndërsa ka kritikuar pushtetin për mënyrën e menaxhimit të sektorit energjetik.\nRamadani ka akuzuar gjithashtu Qeverinë se në menaxhmentin e Korporatës Energjetike të Kosovës (KEK), Zyrës së Rregullatorit për Energji (ZRRE) dhe Operatorit të Sistemit, Transmisionit dhe Tregut të Energjisë Elektrike (KOSTT) ka emëruar, siç i quajti ai, militantë partiakë.\nDeputeti i Aleancës ka kritikuar edhe mosmiratimin e Raportit të Hetimit për parregullsitë e pretenduara në blerjen e energjisë elektrike.\nAi ka thënë se, në vend të përgjigjeve për këto çështje, pushteti po reagon me fyerje dhe ofendime ndaj atyre që publikojnë të dhënat për shpenzimet në sektorin e energjisë.\n“76 milionë euro për 17 ditë. 76 milionë goditje ndaj popullit dhe Kosovës”, ka shkruar Ramadani. /Telegrafi/",
     "content_blocks": [
@@ -53,19 +278,19 @@
     ],
     "source_count": 1,
     "komunat": [],
-    "featured_rank": 1,
-    "selection_reasons": [
-      "Freskia: 39.74/40",
-      "Në ballinën e burimit: +12",
-      "Ndikim te qytetarët — Shërbime publike: +18",
-      "Tema: Shërbime publike",
-      "Larmi burimesh dhe temash"
-    ],
     "hero_image": {
       "source": "https://telegrafi.com/media-library/image.jpg?id=68955558&width=980",
       "small": "/news-images/d22717b6adb4e419-480.webp",
       "large": "/news-images/d22717b6adb4e419-1000.webp"
-    }
+    },
+    "featured_rank": 1,
+    "selection_reasons": [
+      "Freskia: 39.32/40",
+      "Në ballinën e burimit: +12",
+      "Ndikim te qytetarët — Shërbime publike: +18",
+      "Tema: Shërbime publike",
+      "Larmi burimesh dhe temash"
+    ]
   },
   {
     "titulli": "Salih Zyba paraqitet në Kuvend një ditë pas përplasjes me Ramush Haradinajn",
@@ -110,7 +335,7 @@
     "komunat": [],
     "featured_rank": 4,
     "selection_reasons": [
-      "Freskia: 39.61/40",
+      "Freskia: 39.18/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Vendime publike: +10",
       "Tema: Vendime publike",
@@ -481,7 +706,7 @@
     "komunat": [],
     "featured_rank": 5,
     "selection_reasons": [
-      "Freskia: 38.69/40",
+      "Freskia: 38.27/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shëndetësi: +14",
       "Tema: Shëndetësi",
@@ -1052,7 +1277,7 @@
     "komunat": [],
     "featured_rank": 3,
     "selection_reasons": [
-      "Freskia: 37.56/40",
+      "Freskia: 37.13/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Siguri dhe emergjenca: +16",
       "Tema: Siguri dhe emergjenca",
@@ -1595,7 +1820,7 @@
     },
     "featured_rank": 2,
     "selection_reasons": [
-      "Freskia: 36.22/40",
+      "Freskia: 35.79/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Arsim: +14",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -369506,139 +369731,6 @@
       {
         "url": "https://telegrafi.com/tre-talentet-e-medhenj-te-boca-juniors-qe-kane-ne-radarin-e-klubeve-kryesore-te-evropes/",
         "titulli": "Tre talentët e mëdhenj të Boca Juniors që kanë në radarin e klubeve kryesore të Evropës"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Vdes një fëmijë dyvjeçar në Ferizaj, Policia nis hetimet",
-    "permbajtja": "Policia e Kosovës ka njoftuar se në Qendrën Emergjente nga familjarët ishte dërguar fëmija i moshës dyvjeçare në gjendje të rënde shëndetësore, mirëpo i njëjti më pas kishte ndërruar jetë.\nRasti ka ndodhur të hënën, në ora 18:20.\n“Rr. ‘Ramadan Rexhepi’, Ferizaj 23.11.2026-18:20. Raportohet se në Qendrën Emergjente nga familjarët ishte dërguar fëmija i moshës dy vjeçare në gjendje të rëndë shëndetësore, mirëpo i njëjti më pas kishte ndërruar jetë”, thuhet në raport.\nNë vendin e ngjarjes kanë dalë njësitet përkatëse policore ndërsa, me vendim të prokurorit, trupi i pajetë dërgohet në IML për obduksion. /Telegrafi/",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Policia e Kosovës ka njoftuar se në Qendrën Emergjente nga familjarët ishte dërguar fëmija i moshës dyvjeçare në gjendje të rënde shëndetësore, mirëpo i njëjti më pas kishte ndërruar jetë."
-      },
-      {
-        "type": "paragraph",
-        "text": "Rasti ka ndodhur të hënën, në ora 18:20."
-      },
-      {
-        "type": "paragraph",
-        "text": "“Rr. ‘Ramadan Rexhepi’, Ferizaj 23.11.2026-18:20. Raportohet se në Qendrën Emergjente nga familjarët ishte dërguar fëmija i moshës dy vjeçare në gjendje të rëndë shëndetësore, mirëpo i njëjti më pas kishte ndërruar jetë”, thuhet në raport."
-      },
-      {
-        "type": "paragraph",
-        "text": "Në vendin e ngjarjes kanë dalë njësitet përkatëse policore ndërsa, me vendim të prokurorit, trupi i pajetë dërgohet në IML për obduksion. /Telegrafi/"
-      }
-    ],
-    "kategoria": "Lajme",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68756103&width=980",
-    "koha": "24/11/2026 09:17",
-    "published_at": "2026-11-24T09:17:28.997019+01:00",
-    "source_published_at": "2026-11-24T08:02:50Z",
-    "link_origjinal": "https://telegrafi.com/vdes-nje-femije-dyvjecar-ne-ferizaj-policia-nis-hetimet/",
-    "slug": "vdes-nje-femije-dyvjecar-ne-ferizaj-policia-nis-hetimet",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/vdes-nje-femije-dyvjecar-ne-ferizaj-policia-nis-hetimet/",
-        "titulli": "Vdes një fëmijë dyvjeçar në Ferizaj, Policia nis hetimet"
-      }
-    ],
-    "source_count": 1,
-    "komunat": [
-      "Ferizaj"
-    ]
-  },
-  {
-    "titulli": "Tragjedi në Ferizaj, vdes një fëmijë dyvjeçar pasi dërgohet në Emergjencë",
-    "permbajtja": "Një ngjarje e rëndë është raportuar në Ferizaj, ku një fëmijë dyvjeçar ka ndërruar jetë pasi ishte dërguar nga familjarët në Qendrën Emergjente.\nSipas raportit të policisë, fëmija ishte dërguar në Emergjencë në gjendje të rëndë shëndetësore, por pavarësisht kësaj, më pas ka ndërruar jetë.\nRaporti policor:\nRr. Ramadan Rexhepi, Ferizaj 23.11.2026-18:20. Raportohet se në Qendrën Emergjente nga familjarët ishte dërguar fëmija i moshës dy vjeçare në gjendje të rënde shëndetësore, mirëpo i njëjti më pas kishte ndërruar jete. Në vendin e ngjarjes kanë dalë njësitet përkatëse policore ndërsa, me vendim të prokurorit, trupi i pajetë dërgohet në IML për obduksion.",
-    "content_blocks": [],
-    "kategoria": "Lajme",
-    "imazhi": "https://www.gazetaexpress.com/wp-content/uploads/2026/11/aaaa-2.webp",
-    "koha": "24/11/2026 09:17",
-    "published_at": "2026-11-24T09:17:37.260749+01:00",
-    "source_published_at": "2026-11-24T07:37:36Z",
-    "link_origjinal": "https://www.gazetaexpress.com/tragjedi-ne-ferizaj-vdes-nje-femije-dyvjecar-pasi-dergohet-ne-emergjence/",
-    "slug": "tragjedi-ne-ferizaj-vdes-nje-femije-dyvjecar-pasi-dergohet-ne-emergjence",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://www.gazetaexpress.com/tragjedi-ne-ferizaj-vdes-nje-femije-dyvjecar-pasi-dergohet-ne-emergjence/",
-        "titulli": "Tragjedi në Ferizaj, vdes një fëmijë dyvjeçar pasi dërgohet në Emergjencë"
-      }
-    ],
-    "source_count": 1,
-    "komunat": [
-      "Ferizaj"
-    ]
-  },
-  {
-    "titulli": "Barcelona ia cakton çmimin Baldes, tre gjigantë evropianë bëhen gati për transferimin e tij",
-    "permbajtja": "Barcelona po përgatitet të ndahet nga Alejandro Balde gjatë afatit kalimtar të janarit, me Manchester Unitedin, Chelsean dhe Juventusin që kanë shfaqur interesim për transferimin e mbrojtësit të majtë.\nSipas gazetës spanjolle SPORT, drejtuesit e klubit katalunas tashmë kanë vendosur se Balde nuk është pjesë e planeve të tyre afatgjata, por po e menaxhojnë me kujdes situatën për të mos dëmtuar vlerën e tij në treg.\nPavarësisht rolit të reduktuar nën drejtimin e Hansi Flickut, Barcelona vazhdon ta mbështesë publikisht futbollistin, në mënyrë që të mos krijojë probleme në raportet me të dhe përfaqësuesit e tij.\nNë vend që ta shtyjnë drejtpërdrejt drejt largimit, katalunasit shpresojnë që vetë lojtari të kërkojë largimin. Madje, atij i është bërë e ditur se klubi nuk do t'i dalë pengesë nëse vendos të largohet.\nAgjenti i tij, Jorge Mendes, kishte sugjeruar largimin edhe gjatë verës, por atëherë Balde kishte këmbëngulur për të luftuar për vendin e tij në Barcelonë. Tani, sipas raportimeve, Mendes e ka bindur se një aventurë e re mund të jetë zgjidhja më e mirë për karrierën e tij.\nPërfaqësuesi portugez së fundmi ka udhëtuar drejt Barcelonës për të diskutuar me rrethin e futbollistit, ndërsa ka shqyrtuar mundësitë për një transferim në Ligën Premier ose në Itali.\nBarcelona e zbulon në Champions pasardhësin e mundshëm të Yamalit, investoi 8.5 milionë euro për talentin belg\nManchester United dhe Chelsea janë ndër klubet që po e monitorojnë situatën, pasi synojnë të përforcohen në krahun e majtë të mbrojtjes. Interesim për të ka shfaqur edhe Juventusi.\nBarcelona preferon shitjen përfundimtare dhe ia ka vendosur një çmim prej 40 milionë eurosh mbrojtësit, por Balde mund të preferojë një huazim me mundësi blerjeje. Vendimi përfundimtar pritet të varet edhe nga dëshira e vetë lojtarit./Telegrafi/",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Barcelona po përgatitet të ndahet nga Alejandro Balde gjatë afatit kalimtar të janarit, me Manchester Unitedin, Chelsean dhe Juventusin që kanë shfaqur interesim për transferimin e mbrojtësit të majtë."
-      },
-      {
-        "type": "paragraph",
-        "text": "Sipas gazetës spanjolle SPORT, drejtuesit e klubit katalunas tashmë kanë vendosur se Balde nuk është pjesë e planeve të tyre afatgjata, por po e menaxhojnë me kujdes situatën për të mos dëmtuar vlerën e tij në treg."
-      },
-      {
-        "type": "paragraph",
-        "text": "Pavarësisht rolit të reduktuar nën drejtimin e Hansi Flickut, Barcelona vazhdon ta mbështesë publikisht futbollistin, në mënyrë që të mos krijojë probleme në raportet me të dhe përfaqësuesit e tij."
-      },
-      {
-        "type": "paragraph",
-        "text": "Në vend që ta shtyjnë drejtpërdrejt drejt largimit, katalunasit shpresojnë që vetë lojtari të kërkojë largimin. Madje, atij i është bërë e ditur se klubi nuk do t'i dalë pengesë nëse vendos të largohet."
-      },
-      {
-        "type": "image",
-        "url": "https://telegrafi.com/media-library/image.webp?id=68756071&width=980",
-        "alt": "",
-        "caption": ""
-      },
-      {
-        "type": "paragraph",
-        "text": "Agjenti i tij, Jorge Mendes, kishte sugjeruar largimin edhe gjatë verës, por atëherë Balde kishte këmbëngulur për të luftuar për vendin e tij në Barcelonë. Tani, sipas raportimeve, Mendes e ka bindur se një aventurë e re mund të jetë zgjidhja më e mirë për karrierën e tij."
-      },
-      {
-        "type": "paragraph",
-        "text": "Përfaqësuesi portugez së fundmi ka udhëtuar drejt Barcelonës për të diskutuar me rrethin e futbollistit, ndërsa ka shqyrtuar mundësitë për një transferim në Ligën Premier ose në Itali."
-      },
-      {
-        "type": "heading",
-        "text": "Barcelona e zbulon në Champions pasardhësin e mundshëm të Yamalit, investoi 8.5 milionë euro për talentin belg"
-      },
-      {
-        "type": "image",
-        "url": "https://telegrafi.com/media-library/image.png?id=68751657&width=300",
-        "alt": "",
-        "caption": ""
-      },
-      {
-        "type": "paragraph",
-        "text": "Manchester United dhe Chelsea janë ndër klubet që po e monitorojnë situatën, pasi synojnë të përforcohen në krahun e majtë të mbrojtjes. Interesim për të ka shfaqur edhe Juventusi."
-      },
-      {
-        "type": "paragraph",
-        "text": "Barcelona preferon shitjen përfundimtare dhe ia ka vendosur një çmim prej 40 milionë eurosh mbrojtësit, por Balde mund të preferojë një huazim me mundësi blerjeje. Vendimi përfundimtar pritet të varet edhe nga dëshira e vetë lojtarit./Telegrafi/"
-      }
-    ],
-    "kategoria": "Sport",
-    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68756069&width=980",
-    "koha": "24/11/2026 09:02",
-    "published_at": "2026-11-24T09:02:27.416741+01:00",
-    "source_published_at": "2026-11-24T07:57:00Z",
-    "link_origjinal": "https://telegrafi.com/barcelona-ia-cakton-cmimin-baldes-tre-gjigante-evropiane-behen-gati-per-transferimin-e-tij/",
-    "slug": "barcelona-ia-cakton-cmimin-baldes-tre-gjigante-evropiane-behen-gati-per-transferimin-e-tij",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/barcelona-ia-cakton-cmimin-baldes-tre-gjigante-evropiane-behen-gati-per-transferimin-e-tij/",
-        "titulli": "Barcelona ia cakton çmimin Baldes, tre gjigantë evropianë bëhen gati për transferimin e tij"
       }
     ],
     "source_count": 1,
