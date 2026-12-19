@@ -617,7 +617,7 @@
     "status": "error",
     "collected_on": "2026-12-18",
     "updated_at": "2026-12-18T22:03:55.903850+01:00",
-    "checked_at": "2026-12-19T22:47:56.719475+01:00",
+    "checked_at": "2026-12-19T23:03:31.429135+01:00",
     "error_type": "HTTPError"
   },
   "weather": {
