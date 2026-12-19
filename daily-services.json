@@ -614,14 +614,22 @@
         "status": "none"
       }
     ],
-    "status": "ok",
+    "status": "error",
     "collected_on": "2026-12-18",
     "updated_at": "2026-12-18T22:03:55.903850+01:00",
-    "checked_at": "2026-12-18T22:03:55.903850+01:00"
+    "checked_at": "2026-12-19T21:33:48.209339+01:00",
+    "error_type": "HTTPError"
   },
   "weather": {
     "source_url": "https://www.meteokosova.com/",
     "forecasts": [
+      {
+        "title": "Parashikimi i motit për të dielën, 20.12.2026",
+        "date": "2026-12-20",
+        "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-dielen-20-12-2026/",
+        "published_at": "2026-12-19T20:28:03+00:00",
+        "excerpt": "Të dielëm parashikohet të mbajë mot me diell dhe vranësira. Ka mundësi të ketë ndonjë reshje të izoluar shiu, kryesisht në Rrafshin e Dukagjinit, sidomos gjatë orëve të para të 24-orëshit. Era do të fryjë nga drejtimesh të ndryshme, me shpejtësi prej 15-38 km/h."
+      },
       {
         "title": "Parashikimi i motit për të shtunën, 19.12.2026",
         "date": "2026-12-19",
@@ -649,19 +657,12 @@
         "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-merkuren-16-12-2026/",
         "published_at": "2026-12-15T21:43:59+00:00",
         "excerpt": "Të mërkurën parashikohet të mbajë mot kryesisht me diell, megjithatë orët e mëngjesit do të jenë me acar dhe me mundësi për mjegull lokalisht nëpër lugina dhe ultësira. Era do të fryjë nga drejtimesh të ndryshme dhe e lehtë, me shpejtësi prej 4-16 km/h. Temperaturat do të shënojnë ngritje të lehtë."
-      },
-      {
-        "title": "Parashikimi i motit për të martën, 15.12.2026",
-        "date": "2026-12-15",
-        "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-marten-15-12-2026/",
-        "published_at": "2026-12-14T22:11:48+00:00",
-        "excerpt": "Të martën parashikohet që gjatë orëve të para të 24-orëshit e deri në orët e mëngjesit, të ketë herë pas here reshje të izoluara bore dhe shi të ngrirë me karakter lokal. Dita do të vijojë me diell dhe vranësira të pakta. Era do të fryjë kryesisht nga drejtimi i veriut, me shpejtësi prej 10-36 km/h."
       }
     ],
     "verified_on": "2026-12-19",
     "status": "ok",
-    "collected_on": null,
-    "updated_at": "2026-12-19T08:03:41.498634+01:00",
-    "checked_at": "2026-12-19T08:03:41.498634+01:00"
+    "collected_on": "2026-12-19",
+    "updated_at": "2026-12-19T21:33:48.209339+01:00",
+    "checked_at": "2026-12-19T21:33:48.209339+01:00"
   }
 }
