@@ -1,5 +1,387 @@
 [
   {
+    "titulli": "Formacionet zyrtare: Drita kërkon rikthimin te fitorja, Ballkani synon vazhdimësinë",
+    "permbajtja": "Drita do të jetë nikoqire e Ballkanit në Gjilan me fillim nga ora 13:00 në duelin që do të zhvillohet në kuadër të javës së 18-të në elitën e futbollit kosovar.\nVendasit vijnë në këtë takim pas 3 ndeshjesh radhazi pa fitore, ndërsa së fundmi u mposhtën në udhëtim ndaj Malishevës me rezultat 1-0.\nBallkani në anën tjetër vjen tejet i motivuar pas fitores së thellë që shënuan me rezultat 4-0 xhiron e kaluar ndaj Llapit në Suharekë.\nTrajnerët e të dyja skuadrave kanë vendosur të futen në fushë me lojtarët më të mirë në dispozicion.\nFormacionet zyrtare:\nDrita: Behluli, Krasniqi, Bytyçi, Salihu, Sheji, Broja, Dabiqaj, Limaj, Jashari, Balaj, Krasniqi.\nBallkani: Selmani, Diene, Batarelo, Jashanica, Halili, Kuc, Sabanadzovic, Domgjoni, Giovanni, Berisha, Hamidi.",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Drita do të jetë nikoqire e Ballkanit në Gjilan me fillim nga ora 13:00 në duelin që do të zhvillohet në kuadër të javës së 18-të në elitën e futbollit kosovar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Vendasit vijnë në këtë takim pas 3 ndeshjesh radhazi pa fitore, ndërsa së fundmi u mposhtën në udhëtim ndaj Malishevës me rezultat 1-0."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ballkani në anën tjetër vjen tejet i motivuar pas fitores së thellë që shënuan me rezultat 4-0 xhiron e kaluar ndaj Llapit në Suharekë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Trajnerët e të dyja skuadrave kanë vendosur të futen në fushë me lojtarët më të mirë në dispozicion."
+      },
+      {
+        "type": "paragraph",
+        "text": "Formacionet zyrtare:"
+      },
+      {
+        "type": "paragraph",
+        "text": "Drita: Behluli, Krasniqi, Bytyçi, Salihu, Sheji, Broja, Dabiqaj, Limaj, Jashari, Balaj, Krasniqi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ballkani: Selmani, Diene, Batarelo, Jashanica, Halili, Kuc, Sabanadzovic, Domgjoni, Giovanni, Berisha, Hamidi."
+      }
+    ],
+    "kategoria": "Sport",
+    "imazhi": "https://telegrafi.com/media-library/image.png?id=68968156&width=980",
+    "koha": "20/12/2026 12:34",
+    "published_at": "2026-12-20T12:34:49.126835+01:00",
+    "source_published_at": "2026-12-20T11:15:58Z",
+    "link_origjinal": "https://telegrafi.com/formacionet-zyrtare-drita-kerkon-rikthimin-te-fitorja-ballkani-synon-vazhdimesine/",
+    "slug": "formacionet-zyrtare-drita-kerkon-rikthimin-te-fitorja-ballkani-synon-vazhdimesine",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/formacionet-zyrtare-drita-kerkon-rikthimin-te-fitorja-ballkani-synon-vazhdimesine/",
+        "titulli": "Formacionet zyrtare: Drita kërkon rikthimin te fitorja, Ballkani synon vazhdimësinë"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [
+      "Gjilan",
+      "Malishevë"
+    ],
+    "featured_rank": 5,
+    "selection_reasons": [
+      "Freskia: 39.47/40",
+      "Në ballinën e burimit: +12",
+      "Tema: Sport",
+      "Plotësim me kandidatët e mbetur"
+    ]
+  },
+  {
+    "titulli": "Sulm kibernetik në Zvicër, vidhen të dhënat e punonjësve në kantonin Valis",
+    "permbajtja": "Një sulm kibernetik ka vënë në shënjestër institucionet në kantonin Valis të Zvicrës, ku hakerët kanë arritur të sigurojnë të dhëna të punonjësve, duke shtuar shqetësimet për sigurinë e informacionit personal në vend.\nRasti është pjesë e një vale sulmesh kibernetike që gjatë muajve të fundit kanë prekur kompani, institucione publike dhe organizata të ndryshme në Zvicër.\nHetjimet dyshohet se kanë përfituar nga një sulm ndaj kompanisë zvicerane të shërbimeve informatike JM Contactless, përmes të cilit janë ekspozuar të dhëna nga sistemi Kimai, që përdoret për regjistrimin e orarit dhe aktiviteteve të punonjësve, shkruan Watson.\nSipas analizës së publikuar nga FrenchBreaches, në dosjet e publikuara janë identifikuar 446 adresa të ndryshme elektronike dhe dhjetëra mijëra regjistrime të orarit të punës, që mbulojnë periudhën nga janari 2020 deri në korrik 2026, transmeton Telegrafi.\nTë dhënat e ekspozuara përfshijnë emra, mbiemra, adresa elektronike, pozita pune, orare, tarifa për orë, si dhe informacione për mungesat në punë, përfshirë ato për shkak të sëmundjeve dhe aksidenteve. Në disa raste janë identifikuar edhe fjalëkalime të ruajtura në formë të koduar.\nSipas raportimit, në mesin e organizatave potencialisht të prekura janë dy administrata komunale, kompania që menaxhon tunelin Grand-Saint-Bernard dhe disa biznese të sektorit të ndërtimit.\nGrupi i hakerëve Ven0m ka pretenduar se ka siguruar të dhënat e disa klientëve të kompanisë JM Contactless. Megjithatë, deri më tani nuk është bërë publik një konfirmim zyrtar nga organizatat e prekura për shkallën e plotë të incidentit.\nRasti vjen në një kohë kur Zvicra po përballet me një shtim të sulmeve kibernetike ndaj kompanive dhe institucioneve publike, ndërsa autoritetet kanë paralajmëruar për rritjen e rrezikut nga sulmet e automatizuara përmes inteligjencës artificiale./Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Një sulm kibernetik ka vënë në shënjestër institucionet në kantonin Valis të Zvicrës, ku hakerët kanë arritur të sigurojnë të dhëna të punonjësve, duke shtuar shqetësimet për sigurinë e informacionit personal në vend."
+      },
+      {
+        "type": "paragraph",
+        "text": "Rasti është pjesë e një vale sulmesh kibernetike që gjatë muajve të fundit kanë prekur kompani, institucione publike dhe organizata të ndryshme në Zvicër."
+      },
+      {
+        "type": "paragraph",
+        "text": "Hetjimet dyshohet se kanë përfituar nga një sulm ndaj kompanisë zvicerane të shërbimeve informatike JM Contactless, përmes të cilit janë ekspozuar të dhëna nga sistemi Kimai, që përdoret për regjistrimin e orarit dhe aktiviteteve të punonjësve, shkruan Watson."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas analizës së publikuar nga FrenchBreaches, në dosjet e publikuara janë identifikuar 446 adresa të ndryshme elektronike dhe dhjetëra mijëra regjistrime të orarit të punës, që mbulojnë periudhën nga janari 2020 deri në korrik 2026, transmeton Telegrafi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Të dhënat e ekspozuara përfshijnë emra, mbiemra, adresa elektronike, pozita pune, orare, tarifa për orë, si dhe informacione për mungesat në punë, përfshirë ato për shkak të sëmundjeve dhe aksidenteve. Në disa raste janë identifikuar edhe fjalëkalime të ruajtura në formë të koduar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas raportimit, në mesin e organizatave potencialisht të prekura janë dy administrata komunale, kompania që menaxhon tunelin Grand-Saint-Bernard dhe disa biznese të sektorit të ndërtimit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Grupi i hakerëve Ven0m ka pretenduar se ka siguruar të dhënat e disa klientëve të kompanisë JM Contactless. Megjithatë, deri më tani nuk është bërë publik një konfirmim zyrtar nga organizatat e prekura për shkallën e plotë të incidentit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Rasti vjen në një kohë kur Zvicra po përballet me një shtim të sulmeve kibernetike ndaj kompanive dhe institucioneve publike, ndërsa autoritetet kanë paralajmëruar për rritjen e rrezikut nga sulmet e automatizuara përmes inteligjencës artificiale./Telegrafi/"
+      }
+    ],
+    "kategoria": "Teknologji",
+    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68968218&width=980",
+    "koha": "20/12/2026 12:34",
+    "published_at": "2026-12-20T12:34:55.024548+01:00",
+    "source_published_at": "2026-12-20T11:03:33Z",
+    "link_origjinal": "https://telegrafi.com/sulm-kibernetik-ne-zvicer-vidhen-te-dhenat-e-punonjesve-ne-kantonin-valis/",
+    "slug": "sulm-kibernetik-ne-zvicer-vidhen-te-dhenat-e-punonjesve-ne-kantonin-valis",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/sulm-kibernetik-ne-zvicer-vidhen-te-dhenat-e-punonjesve-ne-kantonin-valis/",
+        "titulli": "Sulm kibernetik në Zvicër, vidhen të dhënat e punonjësve në kantonin Valis"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Mbrëmë Policia ndaloi shtatë shoferë, njëri kishte 1,81 promilë alkool",
+    "permbajtja": "Policia ndaloi shtatë shoferë në lokacione të ndryshme në vend, për veprën penale „drejtim i pakujdesshëm i automjetit“, sipas nenit 297-a të Kodit Penal.\nSipas Ministrisë së Punëve të Brendshme, gjashtë prej tyre drejtonin automjete pa e dhënë provimin për patentë shofer: D.C. (18) nga fshati Stajkovc i Shkupit, Q.Sh. (26) nga fshati Inxhikovë, J.A. (32) nga fshati Mojancë, M.M. (28) nga Kërçova, A.K. (18) nga Manastiri dhe R.T. (27) nga Velesi.\nShoferi i shtatë, V.K. (53) nga fshati Zërnovc i Koçanit, drejtonte automjetin nën ndikimin e alkoolit. Atij i janë matur 1,81 promilë alkool në gjak.\nPas dokumentimit të plotë të rasteve, ndaj personave do të parashtrohen kallëzime përkatëse.\nPolicia u bëri thirrje pjesëmarrësve në trafik të respektojnë rregullat dhe të mos drejtojnë automjet pa e dhënë provimin për patentë, nën ndikimin e alkoolit ose gjatë kohës kur kanë ndalesë për drejtim.",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Policia ndaloi shtatë shoferë në lokacione të ndryshme në vend, për veprën penale „drejtim i pakujdesshëm i automjetit“, sipas nenit 297-a të Kodit Penal."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas Ministrisë së Punëve të Brendshme, gjashtë prej tyre drejtonin automjete pa e dhënë provimin për patentë shofer: D.C. (18) nga fshati Stajkovc i Shkupit, Q.Sh. (26) nga fshati Inxhikovë, J.A. (32) nga fshati Mojancë, M.M. (28) nga Kërçova, A.K. (18) nga Manastiri dhe R.T. (27) nga Velesi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Shoferi i shtatë, V.K. (53) nga fshati Zërnovc i Koçanit, drejtonte automjetin nën ndikimin e alkoolit. Atij i janë matur 1,81 promilë alkool në gjak."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pas dokumentimit të plotë të rasteve, ndaj personave do të parashtrohen kallëzime përkatëse."
+      },
+      {
+        "type": "paragraph",
+        "text": "Policia u bëri thirrje pjesëmarrësve në trafik të respektojnë rregullat dhe të mos drejtojnë automjet pa e dhënë provimin për patentë, nën ndikimin e alkoolit ose gjatë kohës kur kanë ndalesë për drejtim."
+      }
+    ],
+    "kategoria": "Lajme",
+    "imazhi": "https://telegrafi.com/media-library/policia-mk.png?id=64174978&width=980",
+    "koha": "20/12/2026 12:35",
+    "published_at": "2026-12-20T12:35:01.201504+01:00",
+    "source_published_at": "2026-12-20T11:01:44Z",
+    "link_origjinal": "https://telegrafi.com/mbreme-policia-ndaloi-shtate-shofere-njeri-kishte-181-promile-alkool/",
+    "slug": "mbreme-policia-ndaloi-shtate-shofere-njeri-kishte-181-promile-alkool",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/mbreme-policia-ndaloi-shtate-shofere-njeri-kishte-181-promile-alkool/",
+        "titulli": "Mbrëmë Policia ndaloi shtatë shoferë, njëri kishte 1,81 promilë alkool"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Guterres i jep fund mandatit në OKB – në çfarë gjendjeje 'po e lë planetin'?",
+    "permbajtja": "Pas dhjetë vjetësh në detyrë, Antonio Guterres do të largohet nga posti i Sekretarit të Përgjithshëm të Kombeve të Bashkuara më 31 dhjetor 2026.\nIsh-kryeministri portugez e bëri luftën kundër ndryshimeve klimatike një nga prioritetet e mandatit të tij, duke u shndërruar në një nga kritikët më të zëshëm të industrisë së lëndëve djegëse fosile.\nNë vitin 2023, ai deklaroi se bota kishte hyrë në epokën e “vlimit global”.\nMegjithatë, mbetet e paqartë nëse pasardhësi i tij do të vazhdojë këtë trashëgimi, ndërsa Këshilli i Sigurimit i OKB-së ende nuk ka arritur marrëveshje për zgjedhjen e udhëheqësit të ri, pavarësisht 11 raundeve të votimeve joformale.\nMe largimin e Guterresit, këto janë disa nga arritjet dhe dështimet më të mëdha mjedisore të dekadës së fundit.\nMbrojtja e oqeaneve dhe biodiversitetit\nPas gati dy dekadash negociatash, Traktati për Detin e Hapur hyri në fuqi në janar të vitit 2026, duke krijuar një kornizë ligjore për mbrojtjen e biodiversitetit në ujërat përtej kufijve kombëtarë.\nNdërkohë, në vitin 2022, përfaqësuesit e 188 qeverive miratuan një marrëveshje për mbrojtjen e 30% të sipërfaqes tokësore dhe ujore të planetit deri në vitin 2030.\nAktualisht, rreth 18.4% e tokës dhe ujërave të brendshme në botë përfshihen në zona të mbrojtura.\nFundi i benzinës me plumb\nNë vitin 2021, Algjeria u bë vendi i fundit në botë që ndaloi përdorimin e benzinës me plumb për automjetet rrugore.\nSipas Programit të OKB-së për Mjedisin (UNEP), eliminimi i këtij karburanti toksik parandalon më shumë se 1.2 milion vdekje të parakohshme çdo vit.\nRritje e jashtëzakonshme e energjisë së ripërtëritshme\nGjatë mandatit të Guterresit, kapaciteti global i prodhimit të energjisë elektrike nga burimet e ripërtëritshme është më shumë se dyfishuar, nga 2,187 gigavatë në vitin 2017 në 5,149 gigavatë në vitin 2025.\nPothuajse gjysma e kapacitetit botëror të prodhimit të energjisë elektrike tashmë vjen nga burimet e ripërtëritshme, si energjia diellore dhe ajo e erës.\nVetëm gjatë vitit 2025, 86% e kapaciteteve të reja të prodhimit të energjisë elektrike erdhën nga këto burime.\nKrijimi i fondit për humbjet dhe dëmet klimatike\nNë konferencën COP27 në vitin 2022, vendet në zhvillim arritën të siguronin krijimin e një fondi ndërkombëtar për kompensimin e humbjeve dhe dëmeve të shkaktuara nga ndryshimet klimatike.\nGjithashtu, në korrik të vitit 2025, Gjykata Ndërkombëtare e Drejtësisë konfirmoi se shtetet kanë detyrime ligjore për mbrojtjen e klimës dhe mund të mbajnë përgjegjësi për mosveprim.\nNgrohja globale pritet të tejkalojë kufirin kritik\nPavarësisht përparimeve, OKB-ja paralajmëron se ngrohja globale pothuajse me siguri do të tejkalojë kufirin prej 1.5 gradësh Celsius mbi nivelet paraindustriale gjatë viteve të ardhshme.\nEdhe në skenarin më optimist, temperatura globale mund të arrijë një rritje prej 1.8 gradësh Celsius deri në vitin 2050.\nDështimi për të arritur një marrëveshje globale për plastikën\nNegociatat për një traktat ndërkombëtar kundër ndotjes nga plastika nisën në vitin 2022, por ende nuk kanë rezultuar me një marrëveshje.\nVendet prodhuese të naftës, përfshirë Arabinë Saudite, Kuvajtin dhe SHBA-në, kanë kundërshtuar kërkesat për kufizimin e prodhimit të plastikës.\nRaundi i ardhshëm i negociatave pritet të zhvillohet në mars të vitit 2027, nën udhëheqjen e re të OKB-së.\nMungesa e financimit dhe rreziku për biodiversitetin\nMë pak se gjysma e objektivave kombëtare të shqyrtuara nga OKB-ja për mbrojtjen e biodiversitetit deri në vitin 2030 janë në rrugën e duhur për t’u realizuar.\nNdërkohë, vendet në zhvillim marrin vetëm rreth një të dhjetën e financimit publik që u nevojitet për t’u përshtatur me ndryshimet klimatike deri në vitin 2035.\nGuterres largohet kështu nga drejtimi i OKB-së me një trashëgimi të karakterizuar nga përparime të rëndësishme mjedisore, por edhe nga sfida të mëdha që vazhdojnë të kërcënojnë të ardhmen e planetit. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Pas dhjetë vjetësh në detyrë, Antonio Guterres do të largohet nga posti i Sekretarit të Përgjithshëm të Kombeve të Bashkuara më 31 dhjetor 2026."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ish-kryeministri portugez e bëri luftën kundër ndryshimeve klimatike një nga prioritetet e mandatit të tij, duke u shndërruar në një nga kritikët më të zëshëm të industrisë së lëndëve djegëse fosile."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në vitin 2023, ai deklaroi se bota kishte hyrë në epokën e “vlimit global”."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, mbetet e paqartë nëse pasardhësi i tij do të vazhdojë këtë trashëgimi, ndërsa Këshilli i Sigurimit i OKB-së ende nuk ka arritur marrëveshje për zgjedhjen e udhëheqësit të ri, pavarësisht 11 raundeve të votimeve joformale."
+      },
+      {
+        "type": "paragraph",
+        "text": "Me largimin e Guterresit, këto janë disa nga arritjet dhe dështimet më të mëdha mjedisore të dekadës së fundit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Mbrojtja e oqeaneve dhe biodiversitetit"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pas gati dy dekadash negociatash, Traktati për Detin e Hapur hyri në fuqi në janar të vitit 2026, duke krijuar një kornizë ligjore për mbrojtjen e biodiversitetit në ujërat përtej kufijve kombëtarë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndërkohë, në vitin 2022, përfaqësuesit e 188 qeverive miratuan një marrëveshje për mbrojtjen e 30% të sipërfaqes tokësore dhe ujore të planetit deri në vitin 2030."
+      },
+      {
+        "type": "paragraph",
+        "text": "Aktualisht, rreth 18.4% e tokës dhe ujërave të brendshme në botë përfshihen në zona të mbrojtura."
+      },
+      {
+        "type": "paragraph",
+        "text": "Fundi i benzinës me plumb"
+      },
+      {
+        "type": "paragraph",
+        "text": "Në vitin 2021, Algjeria u bë vendi i fundit në botë që ndaloi përdorimin e benzinës me plumb për automjetet rrugore."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas Programit të OKB-së për Mjedisin (UNEP), eliminimi i këtij karburanti toksik parandalon më shumë se 1.2 milion vdekje të parakohshme çdo vit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Rritje e jashtëzakonshme e energjisë së ripërtëritshme"
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjatë mandatit të Guterresit, kapaciteti global i prodhimit të energjisë elektrike nga burimet e ripërtëritshme është më shumë se dyfishuar, nga 2,187 gigavatë në vitin 2017 në 5,149 gigavatë në vitin 2025."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pothuajse gjysma e kapacitetit botëror të prodhimit të energjisë elektrike tashmë vjen nga burimet e ripërtëritshme, si energjia diellore dhe ajo e erës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Vetëm gjatë vitit 2025, 86% e kapaciteteve të reja të prodhimit të energjisë elektrike erdhën nga këto burime."
+      },
+      {
+        "type": "paragraph",
+        "text": "Krijimi i fondit për humbjet dhe dëmet klimatike"
+      },
+      {
+        "type": "paragraph",
+        "text": "Në konferencën COP27 në vitin 2022, vendet në zhvillim arritën të siguronin krijimin e një fondi ndërkombëtar për kompensimin e humbjeve dhe dëmeve të shkaktuara nga ndryshimet klimatike."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjithashtu, në korrik të vitit 2025, Gjykata Ndërkombëtare e Drejtësisë konfirmoi se shtetet kanë detyrime ligjore për mbrojtjen e klimës dhe mund të mbajnë përgjegjësi për mosveprim."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ngrohja globale pritet të tejkalojë kufirin kritik"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pavarësisht përparimeve, OKB-ja paralajmëron se ngrohja globale pothuajse me siguri do të tejkalojë kufirin prej 1.5 gradësh Celsius mbi nivelet paraindustriale gjatë viteve të ardhshme."
+      },
+      {
+        "type": "paragraph",
+        "text": "Edhe në skenarin më optimist, temperatura globale mund të arrijë një rritje prej 1.8 gradësh Celsius deri në vitin 2050."
+      },
+      {
+        "type": "paragraph",
+        "text": "Dështimi për të arritur një marrëveshje globale për plastikën"
+      },
+      {
+        "type": "paragraph",
+        "text": "Negociatat për një traktat ndërkombëtar kundër ndotjes nga plastika nisën në vitin 2022, por ende nuk kanë rezultuar me një marrëveshje."
+      },
+      {
+        "type": "paragraph",
+        "text": "Vendet prodhuese të naftës, përfshirë Arabinë Saudite, Kuvajtin dhe SHBA-në, kanë kundërshtuar kërkesat për kufizimin e prodhimit të plastikës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Raundi i ardhshëm i negociatave pritet të zhvillohet në mars të vitit 2027, nën udhëheqjen e re të OKB-së."
+      },
+      {
+        "type": "paragraph",
+        "text": "Mungesa e financimit dhe rreziku për biodiversitetin"
+      },
+      {
+        "type": "paragraph",
+        "text": "Më pak se gjysma e objektivave kombëtare të shqyrtuara nga OKB-ja për mbrojtjen e biodiversitetit deri në vitin 2030 janë në rrugën e duhur për t’u realizuar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndërkohë, vendet në zhvillim marrin vetëm rreth një të dhjetën e financimit publik që u nevojitet për t’u përshtatur me ndryshimet klimatike deri në vitin 2035."
+      },
+      {
+        "type": "paragraph",
+        "text": "Guterres largohet kështu nga drejtimi i OKB-së me një trashëgimi të karakterizuar nga përparime të rëndësishme mjedisore, por edhe nga sfida të mëdha që vazhdojnë të kërcënojnë të ardhmen e planetit. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.png?id=68968020&width=980",
+    "koha": "20/12/2026 12:35",
+    "published_at": "2026-12-20T12:35:05.089797+01:00",
+    "source_published_at": "2026-12-20T10:53:23Z",
+    "link_origjinal": "https://telegrafi.com/guterres-i-jep-fund-mandatit-ne-okb-ne-cfare-gjendjeje-po-e-le-planetin/",
+    "slug": "guterres-i-jep-fund-mandatit-ne-okb-ne-cfare-gjendjeje-po-e-le-planetin",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/guterres-i-jep-fund-mandatit-ne-okb-ne-cfare-gjendjeje-po-e-le-planetin/",
+        "titulli": "Guterres i jep fund mandatit në OKB – në çfarë gjendjeje 'po e lë planetin'?"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "​Ramosaj kritikon Specialen: Na kanë përdhosur edhe historinë, institucionet e shtetit duhet të veprojnë",
+    "permbajtja": "Kryetari i Komunës së Deçanit, Bashkim Ramosaj, ka kritikuar ashpër Gjykatën Speciale në Hagë, duke vlerësuar se me aktgjykimin ndaj ish-krerëve të Ushtrisë Çlirimtare të Kosovës është cenuar historia dhe janë nëpërkëmbur vlerat mbi të cilat është ndërtuar shteti i Kosovës.\nAi ka shprehur shqetësim edhe për arrestimin e Nasim Haradinajt, ndërsa ka kërkuar nga institucionet shtetërore që të ndërmarrin veprime konkrete, jo vetëm brenda vendit, por edhe në arenën ndërkombëtare.\nRamosaj ka thënë për KosovaPress se personat që kanë dhënë kontribut të veçantë në themelimin e UÇK-së dhe krijimin e shtetit të Kosovës po dënohen nga një institucion që, sipas tij, po përdhos historinë dhe sakrificën e popullit shqiptar për liri.\n“Na kanë përdhosur edhe historinë, të kaluarën dhe vlerat me të cilat jemi ngritur si shoqëri, kemi krijua lirinë e këtij vendi, pavarësinë e institucionet. E kemi parasysh se mbi çka a qenë e ndërtuar fati i popullit shqiptar, mbi shumë konventa, konferenca kombëtare, premisa të nivele të larta botërore. Dikush që ka pasur idenë për ta fituar lirinë, është dashur të ketë vizione të qartë, me qenë shumë trim dhe me bë sakrificë të madhe, sikurse ka ndodhur. Dikush tash ngrit një institucion dhe bënë një aktgjykim që dënon njerëz që kanë merita të veçanta për themelimin e UÇK-së dhe për krijimin e këtij shteti”, ka thënë Ramosaj.\nSipas tij, dënimet janë shqiptuar pa fakte, argumente e dëshmi, ndërsa ka shprehur shqetësimin se përmbajtja e aktgjykimit të Speciales synon të nxisë përçarje dhe urrejtje mes qytetarëve të Kosovës.\n“Pa fakte, pa argumente pa dëshmi dënohen. Me rrena, sulme, intriga ku ndërtojnë storje për ta bindur opinionin se kanë të drejtë pse i kanë dënuar. Shqetësimi tjetër vazhdon edhe me aktgjykimin prej 2 mijë e sa faqesh. Këta nuk e kanë ndërmend me u ndalë këtu, kanë në mend me mbjellë urrejtje mes qytetarëve të këtij vendi, duke sjellë në opinion publik edhe të pavërteta të tjera, ku njerëzit munden me u përça”, ka thënë Ramosaj.\nDuke folur për arrestimin e Nasim Haradinajt, kryetari i Deçanit e ka cilësuar atë si kidnapim, duke theksuar se Haradinaj as në kohën e ish-Jugosllavisë nuk është ndalur së shprehuri mendimin e tij. Ramosaj ka ngritur shqetësime edhe për mungesën e informacioneve lidhur me arsyet e arrestimit të tij.\n“Personaliteti i tij është i ndërtuar në atë formë, që në as në kohën e Serbisë e Jugosllavisë, Nasimi nuk është ndalur pa e thënë atë që e ka menduar, sidomos në kohën e sotme nuk mundesh me e ndalë për ta thënë të vërtetën e vet. Dhe për këtë, ky njeri kidnapohet dhe është shqetësuese sepse është qytetar i këtij vendi, është luftëtar i këtij vendi, ish i burgosur politik. Nuk ka aktakuzë, ende nuk dihet pse është quar atje. Kjo situatë është çoroditëse dhe me tendencë tepër të poshtër për shtetin tonë, për vlerën që është ndërtuar”, ka shtuar ai.\nRamosaj ka thënë se dëshiron të besojë ende në drejtësi dhe se ish-krerët e UÇK-së për të mbeten heronj dhe bashkëluftëtarë. Megjithatë, ai është shprehur skeptik për efektin e protestave, duke vlerësuar se shqetësimet e qytetarëve nuk po merren parasysh nga faktori ndërkombëtar.\nAi ka kërkuar angazhim më të madh institucional për adresimin e kësaj çështjeje.\n“Dua të besoj në drejtësi. Për mua këta njerëz janë heronjtë e mi, bashkëluftëtarët e mi dhe si të tillë do jetojnë me mua. Krejt kjo çka ka ndodhur është një poshtërsi e llojit më të veçantë që ka parë bota deri sot. Sa herë që është e nevojshme për ta shpërfaqur mendimet tona, çoftë përmes protestës ne do e bëjmë. Por unë nuk po u besoj më protestave, po dalim po humbin energji, kohë, po shpërfaqim ndjenjën tonë përballë opinionin kombëtarë e ndërkombëtare, mirëpo që nuk po merret parasysh. Është më e udhës që institucionet e shtetit ta bëjnë punën e vet, jo vetëm brenda Kosovës. Kjo e keqe duhet të riparohet”, ka theksuar Ramosaj.\nMë 16 shtator 2026, Gjykata Speciale dënoi në shkallën e parë katër ish-krerët e UÇK-së me gjithsej 81 vjet burgim.\nMë 9 dhjetor u mbajt konferenca e parë e fazës së Apelit, ndërsa më 14 dhjetor u publikua aktgjykimi i plotë, me rreth dy mijë faqe. Ekipet mbrojtëse të të katër ish-krerëve kanë paraqitur njoftimet për apelim të vendimit.\nNdërkohë, më 3 dhjetor 2026, ish-nënkryetari i Organizatës së Veteranëve të Luftës së UÇK-së, Nasim Haradinaj, u arrestua për herë të dytë nga Zyra e Prokurorit të Specializuar dhe u transferua në Hagë.\nSipas Gjykatës Speciale, Haradinaj dyshohet për shkelje të fshehtësisë së procedurës gjyqësore, përkatësisht për zbulimin e informacioneve të mbrojtura që lidhen me çështjen ndaj ish-krerëve të UÇK-së. /KP/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Kryetari i Komunës së Deçanit, Bashkim Ramosaj, ka kritikuar ashpër Gjykatën Speciale në Hagë, duke vlerësuar se me aktgjykimin ndaj ish-krerëve të Ushtrisë Çlirimtare të Kosovës është cenuar historia dhe janë nëpërkëmbur vlerat mbi të cilat është ndërtuar shteti i Kosovës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ai ka shprehur shqetësim edhe për arrestimin e Nasim Haradinajt, ndërsa ka kërkuar nga institucionet shtetërore që të ndërmarrin veprime konkrete, jo vetëm brenda vendit, por edhe në arenën ndërkombëtare."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ramosaj ka thënë për KosovaPress se personat që kanë dhënë kontribut të veçantë në themelimin e UÇK-së dhe krijimin e shtetit të Kosovës po dënohen nga një institucion që, sipas tij, po përdhos historinë dhe sakrificën e popullit shqiptar për liri."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Na kanë përdhosur edhe historinë, të kaluarën dhe vlerat me të cilat jemi ngritur si shoqëri, kemi krijua lirinë e këtij vendi, pavarësinë e institucionet. E kemi parasysh se mbi çka a qenë e ndërtuar fati i popullit shqiptar, mbi shumë konventa, konferenca kombëtare, premisa të nivele të larta botërore. Dikush që ka pasur idenë për ta fituar lirinë, është dashur të ketë vizione të qartë, me qenë shumë trim dhe me bë sakrificë të madhe, sikurse ka ndodhur. Dikush tash ngrit një institucion dhe bënë një aktgjykim që dënon njerëz që kanë merita të veçanta për themelimin e UÇK-së dhe për krijimin e këtij shteti”, ka thënë Ramosaj."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas tij, dënimet janë shqiptuar pa fakte, argumente e dëshmi, ndërsa ka shprehur shqetësimin se përmbajtja e aktgjykimit të Speciales synon të nxisë përçarje dhe urrejtje mes qytetarëve të Kosovës."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Pa fakte, pa argumente pa dëshmi dënohen. Me rrena, sulme, intriga ku ndërtojnë storje për ta bindur opinionin se kanë të drejtë pse i kanë dënuar. Shqetësimi tjetër vazhdon edhe me aktgjykimin prej 2 mijë e sa faqesh. Këta nuk e kanë ndërmend me u ndalë këtu, kanë në mend me mbjellë urrejtje mes qytetarëve të këtij vendi, duke sjellë në opinion publik edhe të pavërteta të tjera, ku njerëzit munden me u përça”, ka thënë Ramosaj."
+      },
+      {
+        "type": "paragraph",
+        "text": "Duke folur për arrestimin e Nasim Haradinajt, kryetari i Deçanit e ka cilësuar atë si kidnapim, duke theksuar se Haradinaj as në kohën e ish-Jugosllavisë nuk është ndalur së shprehuri mendimin e tij. Ramosaj ka ngritur shqetësime edhe për mungesën e informacioneve lidhur me arsyet e arrestimit të tij."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Personaliteti i tij është i ndërtuar në atë formë, që në as në kohën e Serbisë e Jugosllavisë, Nasimi nuk është ndalur pa e thënë atë që e ka menduar, sidomos në kohën e sotme nuk mundesh me e ndalë për ta thënë të vërtetën e vet. Dhe për këtë, ky njeri kidnapohet dhe është shqetësuese sepse është qytetar i këtij vendi, është luftëtar i këtij vendi, ish i burgosur politik. Nuk ka aktakuzë, ende nuk dihet pse është quar atje. Kjo situatë është çoroditëse dhe me tendencë tepër të poshtër për shtetin tonë, për vlerën që është ndërtuar”, ka shtuar ai."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ramosaj ka thënë se dëshiron të besojë ende në drejtësi dhe se ish-krerët e UÇK-së për të mbeten heronj dhe bashkëluftëtarë. Megjithatë, ai është shprehur skeptik për efektin e protestave, duke vlerësuar se shqetësimet e qytetarëve nuk po merren parasysh nga faktori ndërkombëtar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ai ka kërkuar angazhim më të madh institucional për adresimin e kësaj çështjeje."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Dua të besoj në drejtësi. Për mua këta njerëz janë heronjtë e mi, bashkëluftëtarët e mi dhe si të tillë do jetojnë me mua. Krejt kjo çka ka ndodhur është një poshtërsi e llojit më të veçantë që ka parë bota deri sot. Sa herë që është e nevojshme për ta shpërfaqur mendimet tona, çoftë përmes protestës ne do e bëjmë. Por unë nuk po u besoj më protestave, po dalim po humbin energji, kohë, po shpërfaqim ndjenjën tonë përballë opinionin kombëtarë e ndërkombëtare, mirëpo që nuk po merret parasysh. Është më e udhës që institucionet e shtetit ta bëjnë punën e vet, jo vetëm brenda Kosovës. Kjo e keqe duhet të riparohet”, ka theksuar Ramosaj."
+      },
+      {
+        "type": "paragraph",
+        "text": "Më 16 shtator 2026, Gjykata Speciale dënoi në shkallën e parë katër ish-krerët e UÇK-së me gjithsej 81 vjet burgim."
+      },
+      {
+        "type": "paragraph",
+        "text": "Më 9 dhjetor u mbajt konferenca e parë e fazës së Apelit, ndërsa më 14 dhjetor u publikua aktgjykimi i plotë, me rreth dy mijë faqe. Ekipet mbrojtëse të të katër ish-krerëve kanë paraqitur njoftimet për apelim të vendimit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndërkohë, më 3 dhjetor 2026, ish-nënkryetari i Organizatës së Veteranëve të Luftës së UÇK-së, Nasim Haradinaj, u arrestua për herë të dytë nga Zyra e Prokurorit të Specializuar dhe u transferua në Hagë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas Gjykatës Speciale, Haradinaj dyshohet për shkelje të fshehtësisë së procedurës gjyqësore, përkatësisht për zbulimin e informacioneve të mbrojtura që lidhen me çështjen ndaj ish-krerëve të UÇK-së. /KP/"
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68968205&width=980",
+    "koha": "20/12/2026 12:35",
+    "published_at": "2026-12-20T12:35:08.998807+01:00",
+    "source_published_at": "2026-12-20T10:52:46Z",
+    "link_origjinal": "https://telegrafi.com/ramosaj-kritikon-specialen-na-kane-perdhosur-edhe-historine-institucionet-e-shtetit-duhet-te-veprojne/",
+    "slug": "ramosaj-kritikon-specialen-na-kane-perdhosur-edhe-historine-institucionet-e-shtetit-duhet-te-veprojne",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/ramosaj-kritikon-specialen-na-kane-perdhosur-edhe-historine-institucionet-e-shtetit-duhet-te-veprojne/",
+        "titulli": "​Ramosaj kritikon Specialen: Na kanë përdhosur edhe historinë, institucionet e shtetit duhet të veprojnë"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [
+      "Deçan"
+    ]
+  },
+  {
     "titulli": "Përballja direkte për kreun e tabelës, formacionet zyrtare: Prishtina - Malisheva",
     "permbajtja": "Prishtina do të jetë nikoqire e Malishevës në stadiumin ‘Fadil Vokrri’ me fillim nga ora 13:00 në kuadër të javës së 18-të në elitën e futbollit kosovar.\nKryeqytetasit vijnë në këtë ndeshje pas tri barazimeve radhazi në Superligë, ku i fundit ishte ndaj Dukagjinit në udhëtim me rezultat 1-1.\nMalisheva në ndërkohë javën e kaluar mori fitoren e parë nën udhëheqjen e trajnerit të ri Marius Croitoru, i cili fitoi derbin ndaj Dritës me rezultat minimal 1-0.\nDuke marrë parasysh gjendjen e tabelës, ku Prishtina është lidere me 38 pikë ndërsa Malisheva ndjekëse e saj me 34 sosh, të dy skuadrat do të luajnë vetëm për fitore.\nTrajnerët e të dyja skuadrave, Orges Shehi dhe Marius Croitoru kanë vendosur të futen në fushë me lojtarët më të mirë në dispozicion.\nFormacionet zyrtare:\nPrishtina: Iljazi, Zeqiri, Rufati, Llugiqi, Kryeziu, Halili, Diatta, Saletic, Ahmeti, Mokono, Krasniqi.\nMalisheva: Avdyli, Veliu, Skovgaard, Kryeziu, Pira, Vitija, Talla, Ferati, Uka, Xhylani, Ibishi.",
     "content_blocks": [
@@ -54,13 +436,6 @@
     "komunat": [
       "Malishevë",
       "Prishtinë"
-    ],
-    "featured_rank": 5,
-    "selection_reasons": [
-      "Freskia: 39.86/40",
-      "Në ballinën e burimit: +12",
-      "Tema: Sport",
-      "Plotësim me kandidatët e mbetur"
     ]
   },
   {
@@ -217,7 +592,7 @@
     "komunat": [],
     "featured_rank": 2,
     "selection_reasons": [
-      "Freskia: 39.84/40",
+      "Freskia: 39.37/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Ekonomia familjare: +14",
       "Tema: Ekonomia familjare",
@@ -768,7 +1143,7 @@
     },
     "featured_rank": 1,
     "selection_reasons": [
-      "Freskia: 39.32/40",
+      "Freskia: 38.85/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shërbime publike: +18",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -942,7 +1317,7 @@
     "komunat": [],
     "featured_rank": 4,
     "selection_reasons": [
-      "Freskia: 38.46/40",
+      "Freskia: 37.99/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Vendime publike: +10",
       "Tema: Vendime publike",
@@ -2869,7 +3244,7 @@
     },
     "featured_rank": 3,
     "selection_reasons": [
-      "Freskia: 36.05/40",
+      "Freskia: 35.59/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Siguri dhe emergjenca: +16",
       "Tema: Siguri dhe emergjenca",
@@ -380131,209 +380506,6 @@
       {
         "url": "https://telegrafi.com/do-tu-kerkojme-demshperblim-laporta-kercenon-perezin-per-permendjen-e-emrit-te-tyre/",
         "titulli": "“Do t’u kërkojmë dëmshpërblim”, Laporta kërcënon Perezin për përmendjen e emrit të tyre"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "“Një grua vr’itet për shkak të gjinisë së saj, kërcënohet edhe me fëmijë…”, thirrje në protestën për gratë e vr’ara",
-    "permbajtja": "Gjatë ditës së sotme, përballë Qeverisë së Kosovës numër i madh i njerëzve po protestojnë kundër vrasjes së grave.\nZana Hoxha, para protestuesve bëri thirrje që femicidi të njihet si vepër e veçantë penale në kodin penal të Kosovës, raporton IndeksOnline.\n“Femicidi duhet të njihet si vepër e veçantë penale në kodin penal të Kosovës. Një grua vritet për shkak të gjinisë së saj, ligji duhet me e emërtu atë si vrasje si femicid, e hetimi duhet me u kthy te ajo që i ka paraprirë asaj vrasje. A ka pasur dhunë, a e ka kërcënuar ndokush, a ja ka kontrolluar lëvizjet, telefonin, a e ke përndjek kur ajo ka vendosur me u largu, e ka kërcënu që ka me ia marrë fëmijët”, u shpreh Hoxha.",
-    "content_blocks": [],
-    "kategoria": "Politikë",
-    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/11/protesta-1.jpg",
-    "koha": "25/11/2026 13:17",
-    "published_at": "2026-11-25T13:17:31.746008+01:00",
-    "source_published_at": "2026-11-25T12:09:45Z",
-    "link_origjinal": "https://indeksonline.net/nje-grua-vritet-per-shkak-te-gjinise-se-saj-kercenohet-edhe-me-femije-thirrje-ne-protesten-per-grate-e-vrara/",
-    "slug": "nje-grua-vritet-per-shkak-te-gjinise-se-saj-kercenohet-edhe-me-femije-thirrje-ne-protesten-per-grate-e-vrara",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://indeksonline.net/nje-grua-vritet-per-shkak-te-gjinise-se-saj-kercenohet-edhe-me-femije-thirrje-ne-protesten-per-grate-e-vrara/",
-        "titulli": "“Një grua vr’itet për shkak të gjinisë së saj, kërcënohet edhe me fëmijë…”, thirrje në protestën për gratë e vr’ara"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Zhvillime të teja për Lojëra Mesdhetare, ICMG thërret Kosovën në Athinë për të diskutuar ngecjet",
-    "permbajtja": "Komiteti Olimpik i Kosovës (KOK) do të marrë pjesë në një takim me Komitetin Ndërkombëtar të Lojërave Mesdhetare (ICMG), i cili do të mbahet më 3 dhe 4 dhjetor në Athinë të Greqisë, ku në fokus do të jenë ngecjet në organizimin e Lojërave Mesdhetare Prishtina 2030.\nKëtë takim KOK-u ia ka konfirmuar Agjencisë së Lajmeve KosovaPress, duke bërë të ditur se ftesa për pjesëmarrje ka ardhur nga ICMG-ja.\nPas përfundimit të takimit në Athinë, drejtuesit e KOK-ut do të raportojnë para Komitetit Organizativ të Lojërave Mesdhetare Prishtina 2030 për diskutimet e zhvilluara dhe hapat e mëtejmë që pritet të ndërmerren.\nNë qëndrimin e tij, KOK-u ka theksuar se mbetet plotësisht i përkushtuar që Lojërat Mesdhetare të vitit 2030 të organizohen në Kosovë, por ka nënvizuar se suksesi i këtij projekti varet nga përkushtimi i të gjitha institucioneve të përfshira\nTakimi i 3 dhe 4 dhjetorit në Athinë vjen në një periudhë kur organizimi i Prishtina 2030 po përballet me sfida dhe vonesa në përmbushjen e obligimeve të përcaktuara për këtë ngjarje të madhe sportive.",
-    "content_blocks": [],
-    "kategoria": "Sport",
-    "imazhi": "https://www.gazetaexpress.com/wp-content/uploads/2026/11/Kos-3.webp",
-    "koha": "25/11/2026 13:17",
-    "published_at": "2026-11-25T13:17:36.519343+01:00",
-    "source_published_at": "2026-11-25T12:15:47Z",
-    "link_origjinal": "https://www.gazetaexpress.com/zhvillime-te-teja-per-lojera-mesdhetare-icmg-therret-kosoven-ne-athine-per-te-diskutuar-ngecjet/",
-    "slug": "zhvillime-te-teja-per-lojera-mesdhetare-icmg-therret-kosoven-ne-athine-per-te-diskutuar-ngecjet",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://www.gazetaexpress.com/zhvillime-te-teja-per-lojera-mesdhetare-icmg-therret-kosoven-ne-athine-per-te-diskutuar-ngecjet/",
-        "titulli": "Zhvillime të teja për Lojëra Mesdhetare, ICMG thërret Kosovën në Athinë për të diskutuar ngecjet"
-      }
-    ],
-    "source_count": 1,
-    "komunat": [
-      "Prishtinë"
-    ]
-  },
-  {
-    "titulli": "Zelensky planifikon t’i drejtohet Kongresit amerikan për të ushtruar presion ndaj Rusisë",
-    "permbajtja": "Presidenti ukrainas, Volodymyr Zelensky, po shqyrton mundësinë që ta anashkalojë presidentin amerikan, Donald Trump, dhe t’u drejtohet drejtpërdrejt ligjvënësve amerikanë, me synimin që ata të ushtrojnë presion ndaj Rusisë për t’i dhënë fund luftës në Ukrainë.\nNë një intervistë për Bloomberg, Zelensky tha se do të kontaktojë anëtarët e Kongresit nëse Trump dështon në përpjekjet për ta bindur “mikun” e tij, Vladimir Putin, që t’i japë fund luftës deri në fund të vitit.\nUdhëheqësi ukrainas shpreson t’i bindë demokratët që, pasi të marrin kontrollin e Dhomës së Përfaqësuesve dhe Senatit në janar, të miratojnë më shumë ndihmë ushtarake për Ukrainën dhe të vendosin sanksione më të ashpra ndaj Kremlinit, nëse deri atëherë nuk arrihet një marrëveshje e pranueshme paqeje.\n“Duhet të ketë një nivel të tillë mbështetjeje për Ukrainën dhe sanksione të tilla që t’u dërgojnë rusëve një sinjal të qartë. Është koha të ulemi në tryezën e negociatave dhe t’i japim fund luftës”, deklaroi Zelensky, transmeton Telegrafi.\n“Ekziston dëshira që gjithçka të ecë shumë shpejt. Edhe ne, edhe rusët e kuptojmë këtë. E dimë se cili mund të jetë çmimi. Edhe ne dëshirojmë shumë paqe, por jo që ajo të arrihet vetëm në kurriz të Ukrainës”, shtoi ai.\nLufta e Rusisë kundër Ukrainës po zgjat prej gati pesë vjetësh, që nga nisja e pushtimit në shkallë të plotë në shkurt të vitit 2022. Gjatë fushatës presidenciale të vitit 2024, Trump kishte premtuar se do ta përfundonte konfliktin brenda “një dite” pas rikthimit në Shtëpinë e Bardhë, por gati dy vjet më vonë, ky zotim mbetet larg realizimit.\nEmisarët amerikanë Steve Witkoff dhe Jared Kushner, dhëndri i Trumpit, po i ripërtërijnë përpjekjet për ndërmjetësimin e një marrëveshjeje paqeje “sa më shpejt të jetë e mundur”. Sipas Zelenskyt, janari shihet si periudha më e përshtatshme për arritjen e një marrëveshjeje.\nNë fillim të këtij muaji, Kushner dhe Witkoff udhëtuan drejt Moskës për t’u takuar me Putinin në bisedime vendimtare që synonin përfundimin e luftës në Ukrainë.\nTrump, Putin dhe lideri kinez Xi Jinping morën pjesë gjithashtu në një samit të pazakontë trepalësh në Kinë javën e kaluar. Megjithatë, përparimi në bisedimet për paqe ishte i kufizuar. Vetëm disa orë pas përfundimit të takimit në resortin Kylin Villa, në qytetin kinez Shenzhen, Rusia dhe Ukraina rifilluan shkëmbimin e zjarrit.\nZelensky është ankuar gjithashtu se aftësia e Ukrainës për t’i bërë ballë pushtimit rus është penguar nga kufizimet në përdorimin e Starlink, rrjetit të internetit satelitor të kompanisë SpaceX, në pronësi të Elon Musk.\nNë intervistën për Bloomberg, ai konfirmoi se vazhdojnë të jenë në fuqi edhe kufizimet për përdorimin e terminaleve Starshield, të cilat i sigurojnë Kievit lidhje satelitore dhe përdoren për të ndihmuar në zbulimin e dronëve rusë me motor reaktiv.\nTrump kishte pranuar më herët se e kishte telefonuar Musk dhe i kishte kërkuar rikthimin e funksionalitetit të plotë të Starlinkut, pasi ndaj Ukrainës ishin vendosur kufizime në tetor. Megjithatë, si Trumpi, ashtu edhe Musku, kanë shmangur përgjegjësinë për mënyrën dhe arsyet e vendosjes së kufizimeve ndaj Starshield në radhë të parë.\n“Vetë Amerika po e vendos veten në një pozitë shumë të pakëndshme. Politikisht, duket sikur po ndjek të njëjtën rrugë si Putini, i cili dëshiron ta detyrojë Ukrainën të kapitullojë”, tha Zelensky. /Telegrafi/",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Presidenti ukrainas, Volodymyr Zelensky, po shqyrton mundësinë që ta anashkalojë presidentin amerikan, Donald Trump, dhe t’u drejtohet drejtpërdrejt ligjvënësve amerikanë, me synimin që ata të ushtrojnë presion ndaj Rusisë për t’i dhënë fund luftës në Ukrainë."
-      },
-      {
-        "type": "paragraph",
-        "text": "Në një intervistë për Bloomberg, Zelensky tha se do të kontaktojë anëtarët e Kongresit nëse Trump dështon në përpjekjet për ta bindur “mikun” e tij, Vladimir Putin, që t’i japë fund luftës deri në fund të vitit."
-      },
-      {
-        "type": "paragraph",
-        "text": "Udhëheqësi ukrainas shpreson t’i bindë demokratët që, pasi të marrin kontrollin e Dhomës së Përfaqësuesve dhe Senatit në janar, të miratojnë më shumë ndihmë ushtarake për Ukrainën dhe të vendosin sanksione më të ashpra ndaj Kremlinit, nëse deri atëherë nuk arrihet një marrëveshje e pranueshme paqeje."
-      },
-      {
-        "type": "paragraph",
-        "text": "“Duhet të ketë një nivel të tillë mbështetjeje për Ukrainën dhe sanksione të tilla që t’u dërgojnë rusëve një sinjal të qartë. Është koha të ulemi në tryezën e negociatave dhe t’i japim fund luftës”, deklaroi Zelensky, transmeton Telegrafi."
-      },
-      {
-        "type": "paragraph",
-        "text": "“Ekziston dëshira që gjithçka të ecë shumë shpejt. Edhe ne, edhe rusët e kuptojmë këtë. E dimë se cili mund të jetë çmimi. Edhe ne dëshirojmë shumë paqe, por jo që ajo të arrihet vetëm në kurriz të Ukrainës”, shtoi ai."
-      },
-      {
-        "type": "paragraph",
-        "text": "Lufta e Rusisë kundër Ukrainës po zgjat prej gati pesë vjetësh, që nga nisja e pushtimit në shkallë të plotë në shkurt të vitit 2022. Gjatë fushatës presidenciale të vitit 2024, Trump kishte premtuar se do ta përfundonte konfliktin brenda “një dite” pas rikthimit në Shtëpinë e Bardhë, por gati dy vjet më vonë, ky zotim mbetet larg realizimit."
-      },
-      {
-        "type": "paragraph",
-        "text": "Emisarët amerikanë Steve Witkoff dhe Jared Kushner, dhëndri i Trumpit, po i ripërtërijnë përpjekjet për ndërmjetësimin e një marrëveshjeje paqeje “sa më shpejt të jetë e mundur”. Sipas Zelenskyt, janari shihet si periudha më e përshtatshme për arritjen e një marrëveshjeje."
-      },
-      {
-        "type": "paragraph",
-        "text": "Në fillim të këtij muaji, Kushner dhe Witkoff udhëtuan drejt Moskës për t’u takuar me Putinin në bisedime vendimtare që synonin përfundimin e luftës në Ukrainë."
-      },
-      {
-        "type": "paragraph",
-        "text": "Trump, Putin dhe lideri kinez Xi Jinping morën pjesë gjithashtu në një samit të pazakontë trepalësh në Kinë javën e kaluar. Megjithatë, përparimi në bisedimet për paqe ishte i kufizuar. Vetëm disa orë pas përfundimit të takimit në resortin Kylin Villa, në qytetin kinez Shenzhen, Rusia dhe Ukraina rifilluan shkëmbimin e zjarrit."
-      },
-      {
-        "type": "paragraph",
-        "text": "Zelensky është ankuar gjithashtu se aftësia e Ukrainës për t’i bërë ballë pushtimit rus është penguar nga kufizimet në përdorimin e Starlink, rrjetit të internetit satelitor të kompanisë SpaceX, në pronësi të Elon Musk."
-      },
-      {
-        "type": "paragraph",
-        "text": "Në intervistën për Bloomberg, ai konfirmoi se vazhdojnë të jenë në fuqi edhe kufizimet për përdorimin e terminaleve Starshield, të cilat i sigurojnë Kievit lidhje satelitore dhe përdoren për të ndihmuar në zbulimin e dronëve rusë me motor reaktiv."
-      },
-      {
-        "type": "paragraph",
-        "text": "Trump kishte pranuar më herët se e kishte telefonuar Musk dhe i kishte kërkuar rikthimin e funksionalitetit të plotë të Starlinkut, pasi ndaj Ukrainës ishin vendosur kufizime në tetor. Megjithatë, si Trumpi, ashtu edhe Musku, kanë shmangur përgjegjësinë për mënyrën dhe arsyet e vendosjes së kufizimeve ndaj Starshield në radhë të parë."
-      },
-      {
-        "type": "paragraph",
-        "text": "“Vetë Amerika po e vendos veten në një pozitë shumë të pakëndshme. Politikisht, duket sikur po ndjek të njëjtën rrugë si Putini, i cili dëshiron ta detyrojë Ukrainën të kapitullojë”, tha Zelensky. /Telegrafi/"
-      }
-    ],
-    "kategoria": "Politikë",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68767142&width=980",
-    "koha": "25/11/2026 13:17",
-    "published_at": "2026-11-25T13:17:40.369076+01:00",
-    "source_published_at": "2026-11-25T12:10:01Z",
-    "link_origjinal": "https://telegrafi.com/zelensky-planifikon-ti-drejtohet-kongresit-amerikan-per-te-ushtruar-presion-ndaj-rusise/",
-    "slug": "zelensky-planifikon-ti-drejtohet-kongresit-amerikan-per-te-ushtruar-presion-ndaj-rusise",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/zelensky-planifikon-ti-drejtohet-kongresit-amerikan-per-te-ushtruar-presion-ndaj-rusise/",
-        "titulli": "Zelensky planifikon t’i drejtohet Kongresit amerikan për të ushtruar presion ndaj Rusisë"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Prishtina siguron 19 vende pune për gratë viktima të dhunës në familje",
-    "permbajtja": "Kryetari i Komunës së Prishtinës, Përparim Rama, ka njoftuar se kryeqyteti do të sigurojë 19 vende pune për gratë viktima të dhunës në familje.\nRama bëri të ditur se kjo nismë po realizohet përmes një memorandumi bashkëpunimi të nënshkruar me kryetarin e Odës Ekonomike të Kosovës, Lulzim Rafuna.\nSipas tij, memorandumi është nënshkruar në bashkëpunim me Drejtorinë për Mirëqenie Sociale të Kryeqytetit, të udhëhequr nga Adelina Sahiti, me synim mbështetjen e punësimit dhe fuqizimin ekonomik të grave që kanë përjetuar dhunë, transmeton Klankosova.tv.\nKryetari Rama theksoi se kjo është një nga nismat që po ndërmerren për t’u ofruar mbështetje këtyre grave dhe për t’i ndihmuar ato të ndërtojnë një jetë më të pavarur.\n“Kryeqyteti Prishtina ju ka n’mendje!”, ka përfunduar Rama njoftimin e tij.",
-    "content_blocks": [],
-    "kategoria": "Ekonomi",
-    "imazhi": "https://www.gazetaexpress.com/wp-content/uploads/2024/08/dhuna-ndaj-gruas-587x323-1.jpg",
-    "koha": "25/11/2026 13:17",
-    "published_at": "2026-11-25T13:17:44.934190+01:00",
-    "source_published_at": "2026-11-25T12:14:30Z",
-    "link_origjinal": "https://www.gazetaexpress.com/prishtina-siguron-19-vende-pune-per-grate-viktima-te-dhunes-ne-familje/",
-    "slug": "prishtina-siguron-19-vende-pune-per-grate-viktima-te-dhunes-ne-familje",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://www.gazetaexpress.com/prishtina-siguron-19-vende-pune-per-grate-viktima-te-dhunes-ne-familje/",
-        "titulli": "Prishtina siguron 19 vende pune për gratë viktima të dhunës në familje"
-      }
-    ],
-    "source_count": 1,
-    "komunat": [
-      "Prishtinë"
-    ]
-  },
-  {
-    "titulli": "Mexhiti: Provimet shtetërore sot e tutje do të jepen edhe në gjuhën shqipe",
-    "permbajtja": "Njëri nga liderët e VLEN-it, Izet Mexhit sot në një konferencë për shtyp foli për avancimin e gjuhës shqipe dhe mundësinë e zgjedhjeve të parakohshme parlamentare, shkruan Telegrafi Maqedoni.\nAi tha se nga sot e tutje disa provime shtetërore do të jepen edhe në gjuhën shqipe.\n\"Sot kamë një lajm të rëndësishëm sa i përket avancimit të gjuhës shqipe, ashtu siç përcakton Marrëveshja e Ohrit. Një sërë provime shtetërore sot e tutje do të jepen në gjuhën shqipe\", tha Mexhiti.\nMexhiti njofton opinionin se në Maqedoninë e Veriut nuk po ndodh asnjë regres i gjuhës shqipe dhe as nuk ka shkelet të Ligjit për përdorimin e gjuhës shqipe.\n\"Përkundrazi për më pak se dy vite në Qeveri, VLEN jo vetëm që ka ruajtur zgjidhjet ekzistuese por edhe ka avancuar zgjidhjet e munguar në arritjen e barazisë gjuhësore\", tha Mexhiti.\nMexhiti tha se për më shumë se 20 vitet provimet në vend janë dhënë në gjuhën maqedonase, pa marrë parasysh se në çfarë gjuhe është kryer arsimi.\nMexhiti tha se VLEN po bënë atë që BDI për 20 vite vetëm e premtonte.\nMexhiti sot u bëri thirrje qytetarëve që në mënyrë dinjitoze të festojnë 28 nëntorin dhe mos të bien në provokimet e opozitës.\nI pyetur lidhur me zgjedhjet e parakohshme parlamentare, Mexhiti tha se Maqedonia e Veriut ka nevojë për zgjidhje dhe jo zgjedhje.\n\"Për këtë temë jam deklaruar edhe më herët. Për këtë temë jemi konsistent edhe Kryeministrinë. Jemi dakorduar se jemi të interesuar për zgjidhje dhe jo zgjedhje. Pra Maqedonisë së Veriut nuk i duhen zgjedhje, por zgjidhje\", tha Mexhiti./Telegrafi/",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Njëri nga liderët e VLEN-it, Izet Mexhit sot në një konferencë për shtyp foli për avancimin e gjuhës shqipe dhe mundësinë e zgjedhjeve të parakohshme parlamentare, shkruan Telegrafi Maqedoni."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ai tha se nga sot e tutje disa provime shtetërore do të jepen edhe në gjuhën shqipe."
-      },
-      {
-        "type": "paragraph",
-        "text": "\"Sot kamë një lajm të rëndësishëm sa i përket avancimit të gjuhës shqipe, ashtu siç përcakton Marrëveshja e Ohrit. Një sërë provime shtetërore sot e tutje do të jepen në gjuhën shqipe\", tha Mexhiti."
-      },
-      {
-        "type": "paragraph",
-        "text": "Mexhiti njofton opinionin se në Maqedoninë e Veriut nuk po ndodh asnjë regres i gjuhës shqipe dhe as nuk ka shkelet të Ligjit për përdorimin e gjuhës shqipe."
-      },
-      {
-        "type": "paragraph",
-        "text": "\"Përkundrazi për më pak se dy vite në Qeveri, VLEN jo vetëm që ka ruajtur zgjidhjet ekzistuese por edhe ka avancuar zgjidhjet e munguar në arritjen e barazisë gjuhësore\", tha Mexhiti."
-      },
-      {
-        "type": "paragraph",
-        "text": "Mexhiti tha se për më shumë se 20 vitet provimet në vend janë dhënë në gjuhën maqedonase, pa marrë parasysh se në çfarë gjuhe është kryer arsimi."
-      },
-      {
-        "type": "paragraph",
-        "text": "Mexhiti tha se VLEN po bënë atë që BDI për 20 vite vetëm e premtonte."
-      },
-      {
-        "type": "paragraph",
-        "text": "Mexhiti sot u bëri thirrje qytetarëve që në mënyrë dinjitoze të festojnë 28 nëntorin dhe mos të bien në provokimet e opozitës."
-      },
-      {
-        "type": "paragraph",
-        "text": "I pyetur lidhur me zgjedhjet e parakohshme parlamentare, Mexhiti tha se Maqedonia e Veriut ka nevojë për zgjidhje dhe jo zgjedhje."
-      },
-      {
-        "type": "paragraph",
-        "text": "\"Për këtë temë jam deklaruar edhe më herët. Për këtë temë jemi konsistent edhe Kryeministrinë. Jemi dakorduar se jemi të interesuar për zgjidhje dhe jo zgjedhje. Pra Maqedonisë së Veriut nuk i duhen zgjedhje, por zgjidhje\", tha Mexhiti./Telegrafi/"
-      }
-    ],
-    "kategoria": "Politikë",
-    "imazhi": "https://telegrafi.com/media-library/image.png?id=68767269&width=980",
-    "koha": "25/11/2026 13:17",
-    "published_at": "2026-11-25T13:17:48.922905+01:00",
-    "source_published_at": "2026-11-25T12:08:19Z",
-    "link_origjinal": "https://telegrafi.com/mexhiti-provimet-shteterore-sot-e-tutje-do-te-jepen-edhe-ne-gjuhen-shqipe/",
-    "slug": "mexhiti-provimet-shteterore-sot-e-tutje-do-te-jepen-edhe-ne-gjuhen-shqipe",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/mexhiti-provimet-shteterore-sot-e-tutje-do-te-jepen-edhe-ne-gjuhen-shqipe/",
-        "titulli": "Mexhiti: Provimet shtetërore sot e tutje do të jepen edhe në gjuhën shqipe"
       }
     ],
     "source_count": 1,
