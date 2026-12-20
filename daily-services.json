@@ -617,7 +617,7 @@
     "status": "error",
     "collected_on": "2026-12-18",
     "updated_at": "2026-12-18T22:03:55.903850+01:00",
-    "checked_at": "2026-12-19T23:49:35.122896+01:00",
+    "checked_at": "2026-12-20T21:33:54.002072+01:00",
     "error_type": "HTTPError"
   },
   "weather": {
@@ -628,7 +628,7 @@
         "date": "2026-12-20",
         "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-dielen-20-12-2026/",
         "published_at": "2026-12-19T20:28:03+00:00",
-        "excerpt": "Të dielëm parashikohet të mbajë mot me diell dhe vranësira. Ka mundësi të ketë ndonjë reshje të izoluar shiu, kryesisht në Rrafshin e Dukagjinit, sidomos gjatë orëve të para të 24-orëshit. Era do të fryjë nga drejtimesh të ndryshme, me shpejtësi prej 15-38 km/h."
+        "excerpt": "Të dielën parashikohet të mbajë mot me diell dhe vranësira. Ka mundësi të ketë ndonjë reshje të izoluar shiu, kryesisht në Rrafshin e Dukagjinit, sidomos gjatë orëve të para të 24-orëshit. Era do të fryjë nga drejtimesh të ndryshme, me shpejtësi prej 15-38 km/h."
       },
       {
         "title": "Parashikimi i motit për të shtunën, 19.12.2026",
@@ -662,7 +662,7 @@
     "verified_on": "2026-12-20",
     "status": "ok",
     "collected_on": null,
-    "updated_at": "2026-12-20T08:03:03.097489+01:00",
-    "checked_at": "2026-12-20T08:03:03.097489+01:00"
+    "updated_at": "2026-12-20T21:33:54.002072+01:00",
+    "checked_at": "2026-12-20T21:33:54.002072+01:00"
   }
 }
