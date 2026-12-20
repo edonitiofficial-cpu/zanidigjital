@@ -617,12 +617,19 @@
     "status": "error",
     "collected_on": "2026-12-18",
     "updated_at": "2026-12-18T22:03:55.903850+01:00",
-    "checked_at": "2026-12-20T21:49:20.287194+01:00",
+    "checked_at": "2026-12-20T22:03:53.239668+01:00",
     "error_type": "HTTPError"
   },
   "weather": {
     "source_url": "https://www.meteokosova.com/",
     "forecasts": [
+      {
+        "title": "Parashikimi i motit për të hënën, 21.12.2026",
+        "date": "2026-12-21",
+        "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-henen-21-12-2026/",
+        "published_at": "2026-12-20T21:03:33+00:00",
+        "excerpt": "Të hënën parashikohet të mbajë mot me vranësira dhe intervale me diell. Fillimisht mund të ketë reshje të izoluara shiu në zonën jugperëndimore, më pas vonë pasdite dhe në mbrëmje pritet të ketë intensifikim të reshjeve, të cilat lokalisht do të jenë në formë të rrebesheve. Ka mundësi të ketë ndonjë vetëtimë dhe bubullimë, kryesisht në zonën jugperëndimore."
+      },
       {
         "title": "Parashikimi i motit për të dielën, 20.12.2026",
         "date": "2026-12-20",
@@ -650,19 +657,12 @@
         "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-enjten-17-12-2026/",
         "published_at": "2026-12-16T20:12:56+00:00",
         "excerpt": "Të enjten parashikohet të mbajë mot me diell përmes vranësirave të pakta të shtresave të larta. Mëngjesi me acar dhe me mundësi për mjegull nëpër lugina dhe ultësira. Era do të fryjë nga drejtimesh të ndryshme dhe e lehtë, me shpejtësi prej 4-15 km/h."
-      },
-      {
-        "title": "Parashikimi i motit për të mërkurën, 16.12.2026",
-        "date": "2026-12-16",
-        "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-merkuren-16-12-2026/",
-        "published_at": "2026-12-15T21:43:59+00:00",
-        "excerpt": "Të mërkurën parashikohet të mbajë mot kryesisht me diell, megjithatë orët e mëngjesit do të jenë me acar dhe me mundësi për mjegull lokalisht nëpër lugina dhe ultësira. Era do të fryjë nga drejtimesh të ndryshme dhe e lehtë, me shpejtësi prej 4-16 km/h. Temperaturat do të shënojnë ngritje të lehtë."
       }
     ],
     "verified_on": "2026-12-20",
     "status": "ok",
-    "collected_on": null,
-    "updated_at": "2026-12-20T21:49:20.287194+01:00",
-    "checked_at": "2026-12-20T21:49:20.287194+01:00"
+    "collected_on": "2026-12-20",
+    "updated_at": "2026-12-20T22:03:53.239668+01:00",
+    "checked_at": "2026-12-20T22:03:53.239668+01:00"
   }
 }
