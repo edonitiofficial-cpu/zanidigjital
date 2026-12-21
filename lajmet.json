@@ -1,5 +1,319 @@
 [
   {
+    "titulli": "Sulmet kibernetike godasin kompanitë e mëdha në Belgjikë, në rrezik të dhënat e klientëve",
+    "permbajtja": "Disa kompani të mëdha që operojnë në Belgjikë, përfshirë zinxhirin e supermarketeve \"Carrefour\", bankën \"Argenta\", operatorin postar \"bpost\" dhe operatorin hekurudhor \"Eurostar\", kanë raportuar sulme kibernetike në ditët e fundit, duke ndërprerë shërbimet dhe duke ngritur shqetësime për sigurinë e të dhënave të klientëve.\nIncidentet, të zbuluara gjatë fundjavës, ekspozuan potencialisht të dhënat personale që u përkisnin klientëve, megjithëse kompanitë theksuan se informacionet e ndjeshme financiare dhe fjalëkalimet nuk u cenuan në shkeljet e raportuara.\n\"Carrefour Belgium\" njoftoi të dielën në mbrëmje se hakerët kishin fituar akses të paautorizuar në një sistem të lidhur me programin e tij të besnikërisë së Kartës Bonus, duke kopjuar potencialisht informacionin personal të klientëve, sipas transmetuesit publik RTBF.\nTë dhënat mund të përfshijnë emrat dhe mbiemrat e klientëve, adresat, preferencat gjuhësore, datat e lindjes, numrat e telefonit dhe adresat e emailit.\nMegjithatë, kompania tha se detajet bankare, informacioni i pagesës, fjalëkalimet dhe pikët e grumbulluara të bonusit kanë mbetur të paprekura.\nAjo shtoi se nuk është në dijeni të ndonjë përdorimi mashtrues të informacionit.\nNdërkohë bëhet e ditur se po vijon një hetim dhe se janë njoftuar autoritetet përkatëse.\nNë anën tjetër banka \"Argenta\" ka nxjerrë jashtë linje faqen e saj jashtë linje pasi zbuloi një sulm kibernetik të premten, raportoi RTBF.\nBanka belge tha se sistemet e saj të brendshme nuk u prekën dhe se shërbimet bankare në internet dhe aplikacioni i saj celular mbetën funksionale.\nSipas gjetjeve fillestare, aksesi i paautorizuar ishte i kufizuar në informacionin e dorëzuar përmes formularëve të kontaktit të plotësuar më parë në faqen publike të bankës.\nMund të preken rreth 3.000 formularë.\nOperatori postar bpost vazhdoi punën gjatë fundjavës për të rivendosur shërbimet e ndërprera nga një sulm kibernetik i zbuluar të premten në mbrëmje, por ende nuk ka një afat kohor të qartë për zgjidhjen e problemeve.\nNdërprerja ka ndikuar në aftësinë e shitësve me pakicë për të përpunuar dhe dërguar porositë, duke theksuar ndikimin më të gjerë që mund të kenë sulmet kibernetike te bizneset dhe klientët e tyre.\nNdërkohë, aksionet në bpost ranë me më shumë se 5 për qind në hapjen e bursës së Brukselit të hënën pas lajmeve për sulmin kibernetik, sipas transmetuesit publik RTBF.\n\"Eurostar\" raportoi një incident të sigurisë së të dhënave që përfshin një aplikacion të operuar nga një prej furnizuesve të tij më 17 dhjetor. Në një deklaratë të lëshuar të shtunën, operatori hekurudhor tha se asnjë detaj i pagesës së klientit, informacion i pasaportës apo fjalëkalime nuk janë komprometuar.\n\"Eurostar\" tha se ka marrë menjëherë hapa për të kontrolluar incidentin dhe nisi një hetim me ekipin e saj të sigurisë kibernetike. /AA/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Disa kompani të mëdha që operojnë në Belgjikë, përfshirë zinxhirin e supermarketeve \"Carrefour\", bankën \"Argenta\", operatorin postar \"bpost\" dhe operatorin hekurudhor \"Eurostar\", kanë raportuar sulme kibernetike në ditët e fundit, duke ndërprerë shërbimet dhe duke ngritur shqetësime për sigurinë e të dhënave të klientëve."
+      },
+      {
+        "type": "paragraph",
+        "text": "Incidentet, të zbuluara gjatë fundjavës, ekspozuan potencialisht të dhënat personale që u përkisnin klientëve, megjithëse kompanitë theksuan se informacionet e ndjeshme financiare dhe fjalëkalimet nuk u cenuan në shkeljet e raportuara."
+      },
+      {
+        "type": "paragraph",
+        "text": "\"Carrefour Belgium\" njoftoi të dielën në mbrëmje se hakerët kishin fituar akses të paautorizuar në një sistem të lidhur me programin e tij të besnikërisë së Kartës Bonus, duke kopjuar potencialisht informacionin personal të klientëve, sipas transmetuesit publik RTBF."
+      },
+      {
+        "type": "paragraph",
+        "text": "Të dhënat mund të përfshijnë emrat dhe mbiemrat e klientëve, adresat, preferencat gjuhësore, datat e lindjes, numrat e telefonit dhe adresat e emailit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, kompania tha se detajet bankare, informacioni i pagesës, fjalëkalimet dhe pikët e grumbulluara të bonusit kanë mbetur të paprekura."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ajo shtoi se nuk është në dijeni të ndonjë përdorimi mashtrues të informacionit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndërkohë bëhet e ditur se po vijon një hetim dhe se janë njoftuar autoritetet përkatëse."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në anën tjetër banka \"Argenta\" ka nxjerrë jashtë linje faqen e saj jashtë linje pasi zbuloi një sulm kibernetik të premten, raportoi RTBF."
+      },
+      {
+        "type": "paragraph",
+        "text": "Banka belge tha se sistemet e saj të brendshme nuk u prekën dhe se shërbimet bankare në internet dhe aplikacioni i saj celular mbetën funksionale."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas gjetjeve fillestare, aksesi i paautorizuar ishte i kufizuar në informacionin e dorëzuar përmes formularëve të kontaktit të plotësuar më parë në faqen publike të bankës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Mund të preken rreth 3.000 formularë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Operatori postar bpost vazhdoi punën gjatë fundjavës për të rivendosur shërbimet e ndërprera nga një sulm kibernetik i zbuluar të premten në mbrëmje, por ende nuk ka një afat kohor të qartë për zgjidhjen e problemeve."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndërprerja ka ndikuar në aftësinë e shitësve me pakicë për të përpunuar dhe dërguar porositë, duke theksuar ndikimin më të gjerë që mund të kenë sulmet kibernetike te bizneset dhe klientët e tyre."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndërkohë, aksionet në bpost ranë me më shumë se 5 për qind në hapjen e bursës së Brukselit të hënën pas lajmeve për sulmin kibernetik, sipas transmetuesit publik RTBF."
+      },
+      {
+        "type": "paragraph",
+        "text": "\"Eurostar\" raportoi një incident të sigurisë së të dhënave që përfshin një aplikacion të operuar nga një prej furnizuesve të tij më 17 dhjetor. Në një deklaratë të lëshuar të shtunën, operatori hekurudhor tha se asnjë detaj i pagesës së klientit, informacion i pasaportës apo fjalëkalime nuk janë komprometuar."
+      },
+      {
+        "type": "paragraph",
+        "text": "\"Eurostar\" tha se ka marrë menjëherë hapa për të kontrolluar incidentin dhe nisi një hetim me ekipin e saj të sigurisë kibernetike. /AA/"
+      }
+    ],
+    "kategoria": "Teknologji",
+    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68973836&width=980",
+    "koha": "21/12/2026 19:48",
+    "published_at": "2026-12-21T19:48:39.729730+01:00",
+    "source_published_at": "2026-12-21T17:32:03Z",
+    "link_origjinal": "https://telegrafi.com/sulmet-kibernetike-godasin-kompanite-e-medha-ne-belgjike-ne-rrezik-te-dhenat-e-klienteve/",
+    "slug": "sulmet-kibernetike-godasin-kompanite-e-medha-ne-belgjike-ne-rrezik-te-dhenat-e-klienteve",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/sulmet-kibernetike-godasin-kompanite-e-medha-ne-belgjike-ne-rrezik-te-dhenat-e-klienteve/",
+        "titulli": "Sulmet kibernetike godasin kompanitë e mëdha në Belgjikë, në rrezik të dhënat e klientëve"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Amilaza e rritur në gjak: Nuk është gjithmonë faji i pankreasit, shkaktarë mund të jenë edhe disa barna",
+    "permbajtja": "Vlerat e larta të këtij enzimi mund të sinjalizojnë probleme me veshkat, tëmthin, gjëndrat e pështymës apo sistemin tretës. Megjithatë, disa simptoma kërkojnë vlerësim të menjëhershëm mjekësor\nAmilaza është një enzimë tretëse, vlerat e së cilës mund të zbulojnë informacione të rëndësishme për funksionimin e disa organeve. Rritja e saj mbi kufijtë referues nuk nënkupton domosdoshmërisht një sëmundje serioze, por as vlerat normale nuk e përjashtojnë gjithmonë një problem me pankreasin.\nÇfarë roli ka amilaza në organizëm?\nTretja e karbohidrateve fillon që në zgavrën e gojës, falë amilazës që prodhohet nga gjëndrat e pështymës, dhe vazhdon në zorrën e hollë, me ndihmën e amilazës së prodhuar nga pankreasi.\nNjë sasi e vogël e këtij enzimi gjendet normalisht në gjak. Megjithatë, inflamacioni, dëmtimi i indeve, pengesat në kanalet pankreatike apo eliminimi i pamjaftueshëm i enzimit nëpërmjet veshkave mund të shkaktojnë rritjen e përqendrimit të tij.\nShkalla e rritjes së amilazës nuk pasqyron domosdoshmërisht rëndesën e dëmtimit të organit.\nCilat organe mund të ndikojnë në rritjen e amilazës?\nPërveç pankreatitit akut, rritja e amilazës mund të lidhet edhe me:\nVeshkat – dobësimi i funksionit të tyre ngadalëson eliminimin e amilazës nga gjaku.\nFshikëzën dhe rrugët biliare – gurët në tëmth mund të bllokojnë kanalet dhe të shkaktojnë inflamacion të pankreasit.\nGjëndrat e pështymës – infeksionet, inflamacioni dhe bllokimi i kanaleve të tyre.\nZorrët – pengesat në kalueshmërinë e tyre ose furnizimi i pamjaftueshëm me gjak.\nStomakun dhe duodenin – perforimi i ulçerës.\nRritja e amilazës mund të shfaqet edhe në disa gjendje gjinekologjike, përfshirë shtatzëninë jashtë mitrës, transmeton Telegrafi.\nKur duhet dyshuar për pankreatit akut?\nVëmendje e veçantë kërkohet kur rritja e amilazës shoqërohet me dhimbje të forta në pjesën e sipërme të barkut, që përhapen drejt shpinës, të përziera dhe të vjella.\nSipas kritereve diagnostikuese ndërkombëtare, për diagnostikimin e pankreatitit akut duhet të plotësohen të paktën dy nga tri kriteret:\nDhimbja karakteristike e barkut;\nRritja e amilazës ose lipazës në të paktën trefishin e kufirit të sipërm referues;\nNdryshimet karakteristike në ekzaminimet imazherike.\nLipaza, një tjetër enzimë që prodhohet nga pankreasi, konsiderohet tregues laboratorik më i besueshëm për diagnostikimin e pankreatitit akut, transmeton Telegrafi.\nAmilazë e lartë pa asnjë simptomë – si shpjegohet?\nNjë gjendje që mund të shkaktojë konfuzion është makroamilazemia.\nNë këtë rast, amilaza lidhet zakonisht me imunoglobulinat, duke formuar komplekse molekulare tepër të mëdha për t'u filtruar normalisht nga veshkat.\nSi pasojë, përqendrimi i amilazës në gjak mund të mbetet vazhdimisht i lartë, edhe pa ndonjë sëmundje të pankreasit.\nMatja e amilazës në urinë dhe analizat plotësuese mund të ndihmojnë në sqarimin e këtij rezultati.\nCilat barna mund të rrisin vlerat e amilazës?\nSipas MedlinePlus, platformës së Bibliotekës Kombëtare të Mjekësisë në SHBA, disa barna mund të ndikojnë në rezultatet e kësaj analize, ndër to:\nAnalgjezikët opioidë, si kodeina dhe morfina;\nKontraceptivët oralë;\nDisa diuretikë, përfshirë tiazidet;\nAcidi acetilsalicilik (aspirina);\nMetildopa, që përdoret për trajtimin e hipertensionit;\nDisa barna që përdoren në terapinë onkologjike, si asparaginaza.\nRritja e amilazës nuk është arsye për ndërprerjen e terapisë së përshkruar pa konsultim me mjekun.\nÇfarë tregojnë vlerat e ulëta të amilazës?\nInflamacioni kronik dhe dëmtimi afatgjatë i pankreasit mund të zvogëlojnë aftësinë e tij për të prodhuar enzimat tretëse.\nPamjaftueshmëria ekzokrine e pankreasit mund të shoqërohet me fryrje të barkut, diarre të shpeshta, jashtëqitje yndyrore me erë të pakëndshme dhe humbje të pavullnetshme të peshës trupore.\nMe kalimin e kohës, përthithja e pamjaftueshme e lëndëve ushqyese mund të shkaktojë mungesë të vitaminave A, D, E dhe K, si dhe dobësim të densitetit kockor.\nMegjithatë, vetëm në bazë të vlerave të ulëta të amilazës nuk mund të diagnostikohet insuficienca pankreatike.\nCilat simptoma kërkojnë kontroll urgjent?\nNdihma e menjëhershme mjekësore është e nevojshme nëse shfaqen:\nDhimbje të forta ose në përkeqësim të barkut;\nTë vjella të vazhdueshme;\nTemperaturë e lartë dhe të dridhura;\nZverdhje e lëkurës dhe e të bardhave të syve;\nRrahje të përshpejtuara të zemrës;\nVështirësi në frymëmarrje.\nVlerat referuese të amilazës ndryshojnë sipas laboratorit dhe metodës së analizës, prandaj duhen interpretuar së bashku me simptomat, historinë mjekësore dhe parametrat e tjerë laboratorikë.\nQëllimi i trajtimit nuk është thjesht normalizimi i amilazës, por identifikimi dhe trajtimi i shkakut që ka çuar në ndryshimin e vlerave të saj. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Vlerat e larta të këtij enzimi mund të sinjalizojnë probleme me veshkat, tëmthin, gjëndrat e pështymës apo sistemin tretës. Megjithatë, disa simptoma kërkojnë vlerësim të menjëhershëm mjekësor"
+      },
+      {
+        "type": "paragraph",
+        "text": "Amilaza është një enzimë tretëse, vlerat e së cilës mund të zbulojnë informacione të rëndësishme për funksionimin e disa organeve. Rritja e saj mbi kufijtë referues nuk nënkupton domosdoshmërisht një sëmundje serioze, por as vlerat normale nuk e përjashtojnë gjithmonë një problem me pankreasin."
+      },
+      {
+        "type": "paragraph",
+        "text": "Çfarë roli ka amilaza në organizëm?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tretja e karbohidrateve fillon që në zgavrën e gojës, falë amilazës që prodhohet nga gjëndrat e pështymës, dhe vazhdon në zorrën e hollë, me ndihmën e amilazës së prodhuar nga pankreasi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Një sasi e vogël e këtij enzimi gjendet normalisht në gjak. Megjithatë, inflamacioni, dëmtimi i indeve, pengesat në kanalet pankreatike apo eliminimi i pamjaftueshëm i enzimit nëpërmjet veshkave mund të shkaktojnë rritjen e përqendrimit të tij."
+      },
+      {
+        "type": "paragraph",
+        "text": "Shkalla e rritjes së amilazës nuk pasqyron domosdoshmërisht rëndesën e dëmtimit të organit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Cilat organe mund të ndikojnë në rritjen e amilazës?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Përveç pankreatitit akut, rritja e amilazës mund të lidhet edhe me:"
+      },
+      {
+        "type": "paragraph",
+        "text": "Veshkat – dobësimi i funksionit të tyre ngadalëson eliminimin e amilazës nga gjaku."
+      },
+      {
+        "type": "paragraph",
+        "text": "Fshikëzën dhe rrugët biliare – gurët në tëmth mund të bllokojnë kanalet dhe të shkaktojnë inflamacion të pankreasit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjëndrat e pështymës – infeksionet, inflamacioni dhe bllokimi i kanaleve të tyre."
+      },
+      {
+        "type": "paragraph",
+        "text": "Zorrët – pengesat në kalueshmërinë e tyre ose furnizimi i pamjaftueshëm me gjak."
+      },
+      {
+        "type": "paragraph",
+        "text": "Stomakun dhe duodenin – perforimi i ulçerës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Rritja e amilazës mund të shfaqet edhe në disa gjendje gjinekologjike, përfshirë shtatzëninë jashtë mitrës, transmeton Telegrafi."
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.webp?id=68975550&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Kur duhet dyshuar për pankreatit akut?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Vëmendje e veçantë kërkohet kur rritja e amilazës shoqërohet me dhimbje të forta në pjesën e sipërme të barkut, që përhapen drejt shpinës, të përziera dhe të vjella."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas kritereve diagnostikuese ndërkombëtare, për diagnostikimin e pankreatitit akut duhet të plotësohen të paktën dy nga tri kriteret:"
+      },
+      {
+        "type": "paragraph",
+        "text": "Dhimbja karakteristike e barkut;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rritja e amilazës ose lipazës në të paktën trefishin e kufirit të sipërm referues;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndryshimet karakteristike në ekzaminimet imazherike."
+      },
+      {
+        "type": "paragraph",
+        "text": "Lipaza, një tjetër enzimë që prodhohet nga pankreasi, konsiderohet tregues laboratorik më i besueshëm për diagnostikimin e pankreatitit akut, transmeton Telegrafi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Amilazë e lartë pa asnjë simptomë – si shpjegohet?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Një gjendje që mund të shkaktojë konfuzion është makroamilazemia."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në këtë rast, amilaza lidhet zakonisht me imunoglobulinat, duke formuar komplekse molekulare tepër të mëdha për t'u filtruar normalisht nga veshkat."
+      },
+      {
+        "type": "paragraph",
+        "text": "Si pasojë, përqendrimi i amilazës në gjak mund të mbetet vazhdimisht i lartë, edhe pa ndonjë sëmundje të pankreasit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Matja e amilazës në urinë dhe analizat plotësuese mund të ndihmojnë në sqarimin e këtij rezultati."
+      },
+      {
+        "type": "paragraph",
+        "text": "Cilat barna mund të rrisin vlerat e amilazës?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas MedlinePlus, platformës së Bibliotekës Kombëtare të Mjekësisë në SHBA, disa barna mund të ndikojnë në rezultatet e kësaj analize, ndër to:"
+      },
+      {
+        "type": "paragraph",
+        "text": "Analgjezikët opioidë, si kodeina dhe morfina;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kontraceptivët oralë;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Disa diuretikë, përfshirë tiazidet;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Acidi acetilsalicilik (aspirina);"
+      },
+      {
+        "type": "paragraph",
+        "text": "Metildopa, që përdoret për trajtimin e hipertensionit;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Disa barna që përdoren në terapinë onkologjike, si asparaginaza."
+      },
+      {
+        "type": "paragraph",
+        "text": "Rritja e amilazës nuk është arsye për ndërprerjen e terapisë së përshkruar pa konsultim me mjekun."
+      },
+      {
+        "type": "paragraph",
+        "text": "Çfarë tregojnë vlerat e ulëta të amilazës?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Inflamacioni kronik dhe dëmtimi afatgjatë i pankreasit mund të zvogëlojnë aftësinë e tij për të prodhuar enzimat tretëse."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pamjaftueshmëria ekzokrine e pankreasit mund të shoqërohet me fryrje të barkut, diarre të shpeshta, jashtëqitje yndyrore me erë të pakëndshme dhe humbje të pavullnetshme të peshës trupore."
+      },
+      {
+        "type": "paragraph",
+        "text": "Me kalimin e kohës, përthithja e pamjaftueshme e lëndëve ushqyese mund të shkaktojë mungesë të vitaminave A, D, E dhe K, si dhe dobësim të densitetit kockor."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, vetëm në bazë të vlerave të ulëta të amilazës nuk mund të diagnostikohet insuficienca pankreatike."
+      },
+      {
+        "type": "paragraph",
+        "text": "Cilat simptoma kërkojnë kontroll urgjent?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndihma e menjëhershme mjekësore është e nevojshme nëse shfaqen:"
+      },
+      {
+        "type": "paragraph",
+        "text": "Dhimbje të forta ose në përkeqësim të barkut;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Të vjella të vazhdueshme;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Temperaturë e lartë dhe të dridhura;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Zverdhje e lëkurës dhe e të bardhave të syve;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Rrahje të përshpejtuara të zemrës;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Vështirësi në frymëmarrje."
+      },
+      {
+        "type": "paragraph",
+        "text": "Vlerat referuese të amilazës ndryshojnë sipas laboratorit dhe metodës së analizës, prandaj duhen interpretuar së bashku me simptomat, historinë mjekësore dhe parametrat e tjerë laboratorikë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Qëllimi i trajtimit nuk është thjesht normalizimi i amilazës, por identifikimi dhe trajtimi i shkakut që ka çuar në ndryshimin e vlerave të saj. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Lajme",
+    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68975547&width=980",
+    "koha": "21/12/2026 19:48",
+    "published_at": "2026-12-21T19:48:46.194929+01:00",
+    "source_published_at": "2026-12-21T17:30:46Z",
+    "link_origjinal": "https://telegrafi.com/amilaza-e-rritur-ne-gjak-nuk-eshte-gjithmone-faji-i-pankreasit-shkaktare-mund-te-jene-edhe-disa-barna/",
+    "slug": "amilaza-e-rritur-ne-gjak-nuk-eshte-gjithmone-faji-i-pankreasit-shkaktare-mund-te-jene-edhe-disa-barna",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/amilaza-e-rritur-ne-gjak-nuk-eshte-gjithmone-faji-i-pankreasit-shkaktare-mund-te-jene-edhe-disa-barna/",
+        "titulli": "Amilaza e rritur në gjak: Nuk është gjithmonë faji i pankreasit, shkaktarë mund të jenë edhe disa barna"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
     "titulli": "Horoskopi vjetor 2027 për Demin – Kthesa në karrierë dhe një vit vendimtar në dashuri",
     "permbajtja": "Mundësitë për avancim profesional dhe të ardhura më të mira shtohen nga pranvera. Maji favorizon vendimet e rëndësishme në çift, ndërsa pjesa e dytë e verës sjell perspektiva të reja romantike për beqarët. Gushti mund të ndryshojë planet profesionale dhe familjare, kurse tetori rikthen në vëmendje marrëdhëniet e së kaluarës\nDEMI (20 prill – 20 maj)\nNëse prej kohësh po mendoni të ndryshoni punën, të përmirësoni gjendjen financiare ose të merrni një vendim të rëndësishëm për jetën sentimentale, viti 2027 mund të marrë domethënie të veçantë për ju. Për Demin, një shenjë që e vlerëson shumë sigurinë, ky do të jetë një vit i rishikimit të prioriteteve. Në karrierë shtohet nevoja për pavarësi dhe vlerësim profesional, ndërsa në dashuri bëhen më të rëndësishme përputhshmëria dhe perspektiva afatgjatë.\nNë fillim të vitit, proceset që lidhen me punën, pronën apo planet familjare mund të ecin më ngadalë nga sa dëshironi. Nuk përjashtohen vonesat, ndryshimet e planeve dhe nevoja për të rishikuar disa vendime të së kaluarës. Nga prilli, ndërkaq, pritet një dinamikë më e favorshme, veçanërisht për ata që synojnë të ndryshojnë statusin profesional ose të zgjidhin çështje të rëndësishme personale.\nPranvera ka peshë të veçantë për jetën në çift. Maji mund të sjellë vendime të rëndësishme për lidhjet që kanë arritur pjekurinë e nevojshme, por edhe qartësi për ato që prej kohësh janë në udhëkryq. Nga fundi i korrikut nis një periudhë më e pasur në planin romantik, shoqëror dhe krijues, e cila vazhdon gjatë pjesës së mbetur të vitit.\nShtëpia dhe karriera do të jenë dy nga fushat më të rëndësishme në gusht. Për disa Demë, zhvillimet profesionale mund të ndikojnë edhe në planet familjare. Të tjerë do të kërkojnë më shumë ekuilibër mes punës dhe jetës private. Në vjeshtë, vëmendja rikthehet te cilësia e marrëdhënieve, besimi dhe siguria materiale, tranmseton Telegrafi.\nPUNA DHE FINANCAT\nViti 2027 favorizon rishikimin e karrierës dhe diversifikimin e të ardhurave të Demit. Plutoni në Ujor, në fushën që astrologjia ia lidh Demit me statusin profesional, nënvizon një transformim afatgjatë në ambicie, përgjegjësi dhe pozicionin tuaj në shoqëri. Ndërkohë, Urani në Binjakë, në fushën e të ardhurave personale, favorizon kërkimin e mënyrave të reja të fitimit, por paralajmëron edhe luhatje financiare.\nKjo sjell perspektiva për përparim profesional dhe për shfrytëzimin e aftësive që deri tani kanë mbetur në plan të dytë. Ata që prej vitesh punojnë në të njëjtën fushë mund të përballen me një riorganizim të vendit të punës, përgjegjësi më të mëdha ose mundësi për të kaluar në një drejtim më perspektiv. Për Demat që kanë biznes privat, aftësia për të ndjekur ndryshimet e tregut mund të marrë rëndësi të veçantë.\nJanari – Konsolidimi i pozitës dhe rishikimi i planeve\nViti nis me ritëm disi të ngadalësuar. Nga 10 janari deri më 1 prill, Marsi duket sikur lëviz prapa kur shihet nga Toka. Në astrologji, kjo periudhë lidhet me rishikimin e iniciativave dhe punëve të mbetura pezull. Në planin profesional, mund të lindin ndryshime të afateve, pengesa administrative ose vështirësi në koordinimin me bashkëpunëtorët.\nKy muaj favorizon punën përgatitore, përmirësimin e aftësive dhe riorganizimin e prioriteteve. Nëse jeni në kërkim të punës, mos e nënvlerësoni një mundësi që kërkon trajnim apo përshtatje. Financiarisht, bëni dallimin mes shpenzimeve të domosdoshme dhe atyre që mund të shtyhen, sidomos kur keni planifikuar shpenzime të mëdha familjare.\nShkurti – Mundësi për një rol të ri profesional\nEklipsi diellor i 6 shkurtit prek fushën e karrierës në horoskopin e Demit. Ndër zhvillimet e mundshme janë një ndryshim në hierarki, një propozim për detyrë të re, riorganizimi i përgjegjësive ose nevoja për të përcaktuar një drejtim tjetër profesional.\nAta që janë të pakënaqur me pozitën aktuale mund të ndiejnë më qartë dëshirën për të kërkuar alternativa. Megjithatë, nga 9 shkurti deri në fillim të marsit, marrëveshjet dhe komunikimi profesional kërkojnë vëmendje më të madhe. Nëse ju ofrohet një detyrë e re, kushtet, kompetencat dhe shpërblimi financiar meritojnë të sqarohen. Përparimi profesional ka vlerë kur shoqërohet edhe me kushte më të favorshme pune.\nMarsi – Marrëveshje, kontakte dhe mundësi të përtërira\nPas ditëve të para të marsit, proceset që kanë ngecur gjatë shkurtit mund të rifitojnë ritmin. Ky është një muaj i rëndësishëm për të aktivizuar kontaktet profesionale, për të vazhduar aplikimet dhe për të rikthyer në vëmendje projekte që kanë mbetur të papërfunduara.\nPersonat që punojnë në ekip mund të përfitojnë nga lidhjet e mëparshme profesionale dhe mbështetja e kolegëve. Mund të shfaqet edhe nevoja për të negociuar ndryshe ndarjen e detyrave. Nëse një bashkëpunim të merr shumë kohë dhe sjell pak përfitime, marsi është periudhë e përshtatshme për të vlerësuar të ardhmen e tij. Ecuria financiare kërkon ende përmbajtje, veçanërisht kur të ardhurat varen nga pagesat e vonuara.\nPrilli – Nga përgatitjet te realizimi\nNë fillim të prillit përfundon lëvizja retrograde e Marsit, ndaj një periudhë astrologjike që lidhej me pengesat dhe rishikimet fillon të marrë drejtim tjetër. Në gjysmën e dytë të muajit mund të ndiheni më të gatshëm për të ndërmarrë iniciativat që i keni menduar me muaj.\nRreth mesit të prillit përfundon edhe lëvizja retrograde e Jupiterit në fushën e familjes dhe pronës. Prandaj, për ata që kanë në plan një veprimtari familjare, ndryshimin e ambientit të punës apo zgjidhjen e një çështjeje pronësore, gjysma e dytë e prillit është veçanërisht interesante. Planifikimi i kujdesshëm, ndarja e qartë e përgjegjësive dhe vlerësimi i shpenzimeve mund t’ju ndihmojnë të parandaloni tensionet e mëvonshme profesionale e familjare.\nMaji – Përparimi në karrierë dhe negociatat për pagën\nMe Hënën e re në Dem më 6 maj, astrologjia e veçon këtë periudhë për iniciativa personale dhe përcaktimin e objektivave të reja. Maji favorizon më shumë dukshmërinë profesionale, prezantimin e ideve dhe bisedat për avancim. Ata që kanë punuar gjatë pa marrë vlerësimin e dëshiruar mund të kërkojnë me më shumë vendosmëri njohjen e kontributit të tyre.\nKërkimi i një pune tjetër, negociimi i pagës ose ndryshimi i kushteve të bashkëpunimit marrin rëndësi sidomos në gjysmën e dytë të muajit. Për Demat që kanë veprimtari private, është kohë e mirë për të prezantuar shërbimet e tyre dhe për të zgjeruar kontaktet. Rritja e përgjegjësive duhet të shoqërohet me një vlerësim realist të kohës dhe të kapaciteteve.\nQershori – Burime të reja të ardhurash dhe kujdes financiar\nNë këtë muaj, në plan të parë dalin burimet e të ardhurave. Aftësitë profesionale që mund të shfrytëzohen në më shumë se një fushë, puna e pavarur, teknologjia dhe shërbimet e reja marrin rëndësi të veçantë. Rreth 14 qershorit, takimi astrologjik i Afërditës me Uranin në fushën e të ardhurave lidhet me mundësitë e papritura për fitime. Kjo periudhë është interesante sidomos për ata që kërkojnë alternativa ndaj një burimi të vetëm financiar.\nNga 10 qershori deri më 4 korrik, gjatë lëvizjes retrograde të Mërkurit, sipas astrologjisë kërkohet kujdes i shtuar me komunikimin, pagesat dhe kushtet e marrëveshjeve. Mund të lindin mospërputhje mes asaj që është premtuar dhe asaj që figuron në dokumente. Për një të punësuar, kjo mund të lidhet me detyrat ose kompensimin, ndërsa për bizneset me pagesat dhe afatet e bashkëpunimit.\nKorriku – Perspektiva të reja profesionale\nPas 4 korrikut, mund të jetë më e lehtë të vazhdoni negociatat dhe të merrni përgjigje për çështjet që kanë mbetur të pazgjidhura. Pjesa e parë e muajit i kushtohet konsolidimit të marrëveshjeve dhe përfundimit të detyrimeve. Disa Demë mund të kërkojnë orar më fleksibël ose kushte që u mundësojnë t’i kushtojnë më shumë kohë familjes.\nNga fundi i korrikut, përparësi marrin idetë novatore, kreativiteti dhe projektet personale. Kjo është një periudhë interesante për ata që punojnë në fusha krijuese, arsim, komunikim, estetikë apo veprimtari që kërkojnë aftësi individuale. Një interes i kahershëm mund të marrë edhe dimension profesional.\nGushti – Karriera dhe jeta familjare në udhëkryq\nDy eklipset e gushtit kanë domethënie të veçantë në horoskopin vjetor të Demit. Ai i 2 gushtit lidhet me shtëpinë dhe familjen, ndërsa ai i 17 gushtit me karrierën dhe statusin profesional. Kjo e bën gushtin një periudhë të rëndësishme për vendimet që prekin njëkohësisht të dyja fushat.\nMundësia e avancimit, ofertat e reja të punës, ndryshimet organizative apo dëshira për një jetë më të qetë familjare mund të kërkojnë rishikimin e prioriteteve. Për disa, kjo periudhë mund të lidhet edhe me ndryshimin e vendbanimit. Nëse merrni përsipër përgjegjësi të reja, vlerësoni qëndrueshmërinë e kushteve dhe ndikimin që ato do të kenë në jetën tuaj të përditshme.\nShtatori – Ambicie më të mëdha, por edhe kërkesa më të larta\nRreth 10 shtatorit, astrologët veçojnë një aspekt të tensionuar mes Jupiterit dhe Uranit, që për Demin lidh ambiciet krijuese me të ardhurat. Shtatori nxit dëshirën për të zgjeruar veprimtarinë dhe për të realizuar më shumë. Për disa Demë, projektet që janë zhvilluar gjatë verës mund të sjellin vëmendje dhe angazhime të reja. Megjithatë, shtimi i punës nuk nënkupton domosdoshmërisht edhe rritje proporcionale të të ardhurave.\nPër këtë arsye, vlerësoni përfitimin real të çdo angazhimi, kohën që kërkon dhe detyrimet që mund të sjellë. Në marrëdhëniet profesionale mund të ketë dallime mendimesh për kompetencat, autoritetin ose ndarjen e fitimeve. Durimi dhe formulimi i qartë i kërkesave janë veçanërisht të rëndësishme gjatë këtij muaji.\nTetori – Rishikim i kontratave dhe bashkëpunimeve\nNga 7 deri më 28 tetor, astrologjia veçon një periudhë për rishikimin e kontratave dhe kujdesin në komunikimin profesional. Mund të rikthehen në diskutim oferta, negociata apo mosmarrëveshje të mëparshme. Partneritetet profesionale që kanë qenë të paqarta mund të kërkojnë kushte më të përcaktuara.\nKjo vlen sidomos për ata që punojnë me ortakë, kontraktorë apo klientë afatgjatë. Nëse ka detyrime të papërfunduara, ky është momenti për t’i evidentuar dhe sqaruar. Në jetën financiare, përparësi ka organizimi i pagesave të rregullta dhe kujdesi me shpenzimet që i keni planifikuar për fundvit.\nNëntori – Konsolidimi financiar dhe marrëveshje afatgjata\nNë nëntor dalin në pah çështjet e përgjegjësisë së përbashkët, financave familjare dhe ndarjes së detyrimeve. Mund të keni nevojë të përcaktoni më qartë raportin mes përfitimeve dhe përgjegjësive në një bashkëpunim. Pesha më e madhe do të jetë te cilësia e marrëveshjeve dhe besueshmëria e personave me të cilët punoni.\nPër ata që kanë burime të ndryshme të ardhurash, nëntori shërben si periudhë e mirë për të bërë bilancin dhe për të kuptuar cilat angazhime kanë qenë më të qëndrueshme. Në planin profesional, aftësia për të treguar rezultate konkrete mund t’ju japë një pozitë më të mirë në bisedat për planet e vitit pasues.\nDhjetori – Shpërblimi i përvojës dhe planet për vitin e ri\nViti mbyllet me një perspektivë më të qartë për atë që keni arritur në punë. Disa Demë mund të gjejnë kënaqësi në njohjen e kontributit të tyre profesional, ndërsa të tjerë do të kenë marrë një vendim të rëndësishëm për drejtimin e karrierës.\nNga 19 dhjetori, Afërdita në fushën e karrierës favorizon, sipas astrologjisë, kontaktet profesionale dhe mundësitë për bashkëpunime në të ardhmen. Bilanci financiar i vitit mund t’ju tregojë ku keni qenë më të suksesshëm dhe cilat shpenzime kërkojnë kontroll më të mirë. Përparimi i vërtetë do të matet edhe me sigurinë që keni arritur të ndërtoni, me cilësinë e punës dhe me lirinë që keni fituar për të zgjedhur drejtimin tuaj.\nDASHURIA\nPër Demin, dashuria mund të jetë një nga temat më të rëndësishme të vitit 2027. Pranvera sjell në qendër zgjedhjet në çift, ndërsa pjesa e dytë e vitit favorizon fillimet e reja, pasionin dhe dëshirën për të jetuar më plotësisht emocionet. Për lidhjet e gjata, viti mund të shënojë kalimin në një fazë më serioze ose nevojën për të ripërtërirë afërsinë e humbur.\nDemi e lidh dashurinë me besnikërinë, sigurinë emocionale dhe vazhdimësinë. Megjithatë, gjatë këtij viti mund t’ju duhet të dalloni më qartë një marrëdhënie që ju jep stabilitet nga një marrëdhënie që ka humbur gjallërinë. Ata që kanë kaluar një ndarje mund të ndiejnë gradualisht më shumë gatishmëri për të njohur dikë tjetër. Të tjerëve mund t’u duhet të përballen me ndryshimet e nevojave dhe pritshmërive brenda një lidhjeje ekzistuese.\nPër çiftet që mendojnë prej kohësh për fejesë, martesë ose bashkëjetesë, prilli dhe maji kanë domethënie të veçantë. Për beqarët, nga fundi i korrikut deri në vjeshtë hapet një ndër periudhat më premtuese të vitit.\nJanari – Ndjenjat e së kaluarës rikthehen në vëmendje\nNë fillim të vitit, jeta sentimentale mund të karakterizohet nga ndjenja të përziera. Marsi në lëvizje retrograde lidhet në astrologji me rishikimin e dëshirave, ndaj beqarët që kanë përjetuar ndarje mund të mendojnë sërish për një marrëdhënie të mëparshme. Një dëshirë e përtërirë për afërsi kërkon të vlerësoni edhe arsyet që dikur çuan në ndarje.\nNë lidhjet e reja, tërheqja mund të shoqërohet me pasiguri për qëllimet e tjetrit. Jepini vetes kohë për të kuptuar se çfarë kërkoni dhe çfarë jeni të gatshëm të pranoni në një marrëdhënie.\nPër çiftet dhe të martuarit, janari mund të nxjerrë në pah disa pakënaqësi të grumbulluara, sidomos nëse gjatë vitit të kaluar puna, familja apo përgjegjësitë financiare kanë zënë pjesën më të madhe të vëmendjes. Është periudhë për të rikthyer komunikimin dhe për t’i dhënë më shumë rëndësi afërsisë emocionale.\nShkurti – Njohje të reja dhe afrime emocionale\nEklipsi i Hënës në mbrëmjen e 20 shkurtit dhe në orët e para të 21 shkurtit lidhet astrologjikisht me fushën e romancës dhe të dëshirave të Demit. Ky muaj mund të ndihmojë në qartësimin e ndjenjave dhe në përcaktimin e asaj që prisni nga jeta sentimentale.\nPër beqarët, njohjet përmes miqve, kontakteve profesionale ose aktiviteteve shoqërore mund të marrin rëndësi të re. Një tërheqje e fortë mund t’ju bëjë më të guximshëm, por pjesa e mesme e muajit kërkon vëmendje ndaj keqkuptimeve. Në marrëdhëniet në distancë, mund të jetë e nevojshme të flisni më seriozisht për mundësinë e takimeve dhe të jetës së përbashkët.\nPër çiftet, shkurti është gjithashtu një periudhë kur planet profesionale të njërit prej partnerëve mund të ndikojnë te marrëdhënia. Një vendim i rëndësishëm duhet të marrë parasysh dëshirat dhe përgjegjësitë e të dyve.\nMarsi – Koha e sqarimeve dhe e pajtimeve\nMarsi sjell mundësi për të zgjidhur keqkuptimet që janë krijuar gjatë dy muajve të parë. Nga fillimi i muajit, komunikimi mund të bëhet më i hapur, ndërsa gjysma e dytë favorizon më shumë jetën shoqërore dhe afërsinë me njerëz që ndajnë interesat tuaja.\nBeqarët mund të tërhiqen nga persona që u japin një ndjenjë të re mirëkuptimi. Nëse një miqësi merr ngjyrime sentimentale, qartësia e qëllimeve ndihmon që të kuptohet natyra e raportit. Njohjet që zhvillohen gradualisht mund të rezultojnë më domethënëse se ato që mbështeten vetëm në pasionin fillestar.\nPër partnerët që janë përballur me largësi emocionale, xhelozi apo mospajtime, marsi ofron mundësinë për të diskutuar shkaqet e problemeve. Ata që kanë kaluar nëpër një krizë mund të kuptojnë nëse ekziston ende dëshira e përbashkët për ta përmirësuar lidhjen.\nPrilli – A është koha për bashkëjetesë apo martesë?\nPrilli dhe maji kanë një lidhje të veçantë astrologjike këtë vit. Dy Hëna të plota radhazi, më 21 prill dhe më 20 maj, bien në Akrep, shenjën përballë Demit në zodiak, që në këtë horoskop përfaqëson partneritetet dhe jetën në çift.\nKjo periudhë mund të vërë në plan të parë nevojën për të përcaktuar të ardhmen e lidhjes. A ekziston gatishmëria e ndërsjellë për bashkëjetesë apo martesë? A janë të harmonizuara dëshirat për familjen dhe vendbanimin? Për disa prej jush, prilli mund të jetë muaji në të cilin diskutohen për herë të parë seriozisht çështje të tilla.\nBeqarët mund të bëhen më përzgjedhës në njohjet e reja, duke i dhënë më shumë rëndësi përputhshmërisë emocionale. Për çiftet që përballen me mosmarrëveshje të vazhdueshme, mund të dalin në pah problemet që kërkojnë zgjidhje të përbashkët para se të merret një vendim për të ardhmen.\nMaji – Pasion, fejesa të mundshme dhe vendime për të ardhmen\nMaji ka një rëndësi të posaçme për jetën sentimentale të Demit. Nga 14 maji deri më 8 qershor, Afërdita, planeti që sundon shenjën tuaj sipas astrologjisë, kalon nëpër Dem. Kjo periudhë lidhet me tërheqjen personale, sensualitetin, vetëbesimin dhe dëshirën për harmoni.\nPër beqarët, gjysma e dytë e majit është veçanërisht interesante për njohje të reja. Mund të ndiheni më të sigurt në shprehjen e pëlqimit dhe më të gatshëm për t’i dhënë një mundësi një marrëdhënieje të re. Pasioni dhe dëshira për stabilitet mund të ndërthuren më natyrshëm.\nNë marrëdhëniet që kanë fituar pjekuri, periudha rreth 20 majit mund të sjellë një vendim për fejesë, martesë ose bashkëjetesë. Për çiftet që kanë dëshirë të bëhen prindër, planet familjare mund të zënë një vend më të rëndësishëm në bisedat për të ardhmen. Ndërkohë, për ata që prej kohësh ndihen të pasigurt në një lidhje, maji mund të sjellë edhe një qartësim të vështirë. Gatishmëria për ta çuar marrëdhënien përpara duhet të jetë e ndërsjellë.\nPër të martuarit, ky muaj favorizon rikthimin e romantikës, intimitetit dhe vëmendjes së ndërsjellë, sidomos kur përgjegjësitë e përditshme kanë lënë në hije jetën në çift.\nQershori – Tërheqje ndaj personave të ndryshëm nga ju\nQershori mund t’i bëjë Demat më të hapur ndaj shoqërisë, flirtit dhe përvojave të reja. Për beqarët, mund të shfaqet tërheqja ndaj personave me karakter, mënyrë jetese ose interesa disi të ndryshme nga ato të tyre. Një njohje mund të zhvillohet me shumë dinamizëm, por përputhshmëria afatgjatë kërkon kohë.\nNdër sfidat e këtij muaji janë paqartësitë në komunikim dhe dallimet në pritshmëri. Në marrëdhëniet e sapokrijuara, mund të duhet të përcaktoni kuptimin e seriozitetit, besnikërisë dhe hapësirës personale. Kujdesi në komunikim merr rëndësi sidomos nga mesi i muajit.\nPër çiftet, paratë, shpenzimet e pushimeve dhe detyrimet ndaj familjes mund të bëhen pjesë e diskutimeve. Nëse qëndrimet tuaja financiare ndryshojnë, gjeni marrëveshje për përgjegjësitë e përbashkëta. Secili duhet të ndihet i dëgjuar dhe të ketë rol në vendimet që prekin jetën në çift.\nKorriku – Fillimi i një periudhe më romantike\nDitët e para të korrikut mund të sjellin më shumë qartësi për marrëdhëniet që gjatë qershorit janë shoqëruar me pasiguri. Për çiftet që jetojnë larg njëri-tjetrit, vera ofron më shumë hapësirë për të kaluar kohë së bashku dhe për të vlerësuar të ardhmen e lidhjes. Ata që po kalojnë një periudhë mospajtimi mund të kërkojnë alternativa për një komunikim më të mirë.\nMë 26 korrik, Jupiteri kalon në Virgjëreshë, në fushën që astrologjia e lidh për Demin me romancën, fëmijët, krijimtarinë dhe gëzimet e jetës. Ky ndryshim shënon fillimin e një faze më të favorshme për jetën sentimentale, e cila vazhdon edhe gjatë vitit 2028.\nPër beqarët, nga fundi i korrikut rriten mundësitë për të krijuar kontakte të reja dhe për të përjetuar një dashuri. Për çiftet, kjo periudhë favorizon dëshirën për përvoja të përbashkëta, ngrohtësinë emocionale dhe planet familjare. Ata që janë mbyllur në vetvete pas një zhgënjimi mund të rimarrin gradualisht dëshirën për t’u përfshirë në një lidhje.\nGushti – Pasion, njohje të reja dhe vendime familjare\nGushti është ndër muajt më interesantë të vitit për jetën sentimentale. Dy eklipset lidhen astrologjikisht me temat e familjes dhe karrierës, ndaj një vendim profesional mund të ndërthuret me planet e një çifti. Për disa prej jush, kjo do të kërkojë të diskutohen më konkretisht kushtet e bashkëjetesës dhe perspektiva e jetës në një vend të përbashkët.\nPër beqarët, gjysma e dytë e gushtit premton më shumë gjallëri në jetën shoqërore dhe mundësi romantike. Më 26 gusht, takimi i Afërditës me Jupiterin në fushën e romancës konsiderohet në astrologji një kombinim i favorshëm për tërheqjen, hapjen emocionale dhe përjetimet e reja. Është një periudhë veçanërisht interesante për njohje gjatë pushimeve, udhëtimeve ose aktiviteteve shoqërore.\nEdhe për çiftet e martuara, gushti mund të sjellë dëshirën për t’i dhënë më shumë kohë njëri-tjetrit. Kur ekzistojnë shqetësime lidhur me punën apo familjen, është e rëndësishme që vendimet e reja të ndërmerren me mirëkuptim. Pasioni dhe përkushtimi kanë më shumë mundësi të zhvillohen kur secili partner ndihet i vlerësuar.\nShtatori – Prova e parë për dashuritë e verës\nGjatë shtatorit, marrëdhëniet mund të bëhen më intensive. Në fillim të muajit, Marsi kalon në Akrep, shenjë që për Demin përfaqëson marrëdhëniet në çift. Në interpretimin astrologjik, kjo periudhë mund të shoqërohet me tërheqje të fortë, por edhe me përplasje vullnetesh, xhelozi ose mosmarrëveshje për kontrollin brenda një marrëdhënieje.\nPër lidhjet që kanë nisur gjatë verës, shtatori është i rëndësishëm për të kuptuar nëse ekziston përputhshmëri përtej pasionit fillestar. Mund të dalin në pah dallimet në planet për të ardhmen, në mënyrën e komunikimit dhe në pritshmëritë reciproke.\nNë martesë dhe në lidhjet afatgjata kërkohet më shumë fleksibilitet. Një Dem që këmbëngul në qëndrimin e vet mund ta ketë të vështirë të pranojë se edhe partneri ka nevojë për hapësirë personale. Çiftet që arrijnë t’i trajtojnë mosmarrëveshjet me qetësi mund ta shfrytëzojnë këtë periudhë për të ripërtërirë edhe jetën intime.\nTetori – Rikthimet sentimentale dhe dilemat e një mundësie të dytë\nTetori është një nga muajt më delikatë emocionalisht. Nga 7 deri më 28 tetor, Mërkuri në lëvizje retrograde prek fillimisht fushën e partneritetit në horoskopin e Demit. Kjo periudhë lidhet astrologjikisht me rikthimin e bisedave të papërfunduara dhe me nevojën për të rishikuar marrëdhëniet.\nPër disa beqarë, e kaluara mund të rifitojë rëndësi. Mund të rishfaqet dëshira për t’i dhënë një mundësi të dytë dikujt ose për të marrë përgjigje që kanë munguar në një lidhje të mëparshme. Sqaroni nëse ekziston një ndryshim real në rrethanat dhe në pritshmëritë që dikur sollën ndarjen.\nPër çiftet, tetori mund të nxjerrë në pah çështje të pazgjidhura të besimit, komunikimit apo angazhimit. Në marrëdhëniet e reja mund të dalin dallime për seriozitetin e lidhjes. Pjesa e fundit e muajit favorizon sqarimet dhe mundësinë për një marrëveshje tjetër sentimentale. Një pajtim ka më shumë vlerë kur të dy partnerët tregojnë gatishmëri për të përmirësuar marrëdhënien.\nNëntori – Rikthimi i pasionit dhe rëndësia e besimit\nHëna e plotë në Dem më 14 nëntor e vendos theksin astrologjik te nevojat personale. Pas muajsh në të cilët keni vlerësuar të ardhmen e një raporti, mund të ndiheni më të qartë për atë që dëshironi nga dashuria dhe për kufijtë që duhet të respektohen.\nPër disa beqarë, nëntori mund të sjellë njohje që zhvillohen me më shumë seriozitet. Për ata që janë mes dy zgjedhjeve sentimentale, kërkohet ndershmëri me veten dhe me personat e përfshirë. Një marrëdhënie e shëndetshme kërkon siguri emocionale dhe përgjegjësi të ndërsjellë.\nNë lidhjet afatgjata dalin në plan të parë intimiteti, besimi dhe çështjet e përbashkëta materiale. Fundi i nëntorit favorizon, në interpretimin astrologjik, afrimin fizik dhe rikthimin e pasionit. Çiftet që kanë kaluar një periudhë largësie emocionale mund ta ripërtërijnë afërsinë, nëse trajtojnë me sinqeritet edhe pakënaqësitë që i kanë larguar.\nDhjetori – Vendime për të ardhmen e marrëdhënies\nNë fund të vitit, shumë Demë mund të ndihen më të sigurt për drejtimin e jetës së tyre sentimentale. Për disa, një marrëdhënie që ka filluar gjatë vitit mund të ketë fituar qëndrueshmëri. Të tjerë mund të kenë vendosur të çlirohen nga një raport që u ka shkaktuar vazhdimisht pasiguri.\nPër beqarët, dhjetori ofron mundësi për kontakte të reja përmes aktiviteteve shoqërore dhe profesionale. Për ata që kanë një lidhje në distancë, periudha festive mund të shërbejë për të vlerësuar me më shumë realizëm planet e vitit pasues.\nNë martesë, festat do të jenë një mundësi për të përforcuar marrëdhënien dhe për t’i harmonizuar dëshirat familjare. Çiftet që gjatë vitit kanë kaluar prova të mëdha mund të ndihen më të afruara nëse kanë arritur të zgjidhin problemet që u kanë krijuar largësi. Dashuria e Demit gjatë vitit 2027 mund të marrë një formë më të pjekur, me më shumë reciprocitet, liri dhe siguri emocionale.\nSHËNDETI DHE MIRËQENIA\nVëmendja ndaj mirëqenies personale merr rëndësi gjatë gjithë vitit. Saturni në Dash ndodhet në fushën që astrologjia e lidh për Demin me qetësinë, pushimin dhe reflektimin. Prandaj, tema kryesore e kësaj pjese të horoskopit është raporti mes angazhimeve, ritmit të jetës dhe kohës që i kushtoni vetes.\nJanar – mars – Kujdes me ngarkesën dhe ritmin e përditshëm\nTre muajt e parë janë periudhë gjatë së cilës vonesat në punë ose pasiguritë e mëdha mund t’ju shtojnë ngarkesën mendore. Ruajtja e një orari të rregullt gjumi, ndërprerjet e shkurtra gjatë punës dhe aktiviteti fizik i përshtatur me mundësitë tuaja mund t’ju ndihmojnë të kujdeseni për veten.\nNëse përpiqeni të zgjidhni njëkohësisht çështje profesionale, familjare dhe financiare, përcaktojini detyrimet që kanë përparësi dhe kërkoni mbështetje kur ju nevojitet. Përpiquni të mos e shtyni pushimin deri sa të keni përfunduar të gjitha angazhimet.\nPrill – qershor – Rimarrja e ritmit dhe zakoneve të mira\nPranvera mund të jetë një periudhë shumë e përshtatshme për të rishikuar rutinën e përditshme dhe për të rifilluar aktivitetet që ju bëjnë të ndiheni mirë. Ecja, aktivitetet në natyrë, noti ose një formë tjetër lëvizjeje që i përshtatet gjendjes suaj mund të zënë më shumë vend në jetën e përditshme.\nMaji dhe qershori mund t’ju gjejnë me më shumë angazhime profesionale e shoqërore. Ruani kohën për gjumë, ushqyerje të rregullt dhe pushim. Kujdesi për shëndetin duhet të mbetet prioritet edhe gjatë periudhave kur puna dhe dashuria zhvillohen në drejtimin e dëshiruar.\nKorrik – shtator – Ekuilibri mes kënaqësive dhe përgjegjësive\nVera favorizon aktivitetet shoqërore, udhëtimet dhe kohën me familjen. Në muajin gusht, kur vëmendja astrologjike përqendrohet te vendimet profesionale dhe familjare, mund të keni nevojë të ruani një ritëm të përballueshëm të angazhimeve.\nPërpiquni të gjeni kohë për pushime të mirëfillta. Gjatë kthimit në punë në shtator, organizimi i orarit dhe ndarja e përgjegjësive mund t’ju ndihmojnë të ruani ekuilibrin. Aktivitetet që ju sjellin kënaqësi meritojnë një vend të rregullt në kalendarin tuaj.\nTetor – dhjetor – Mirëqenia emocionale dhe kujdesi afatgjatë\nNë vjeshtë, marrëdhëniet dhe çështjet e përbashkëta familjare mund të kërkojnë më shumë vëmendje. Nëse përjetoni stres ose lodhje të vazhdueshme, mos e minimizoni rëndësinë e tyre. Bisedat me njerëz të besuar dhe mbështetja profesionale kur është e nevojshme mund të kenë vlerë të madhe.\nFundi i vitit është një rast i mirë për të reflektuar mbi zakonet që ju kanë ndihmuar të ndiheni më mirë. Mbani ato që ju ofrojnë vazhdimësi dhe kujdesuni për kontrollet shëndetësore sipas rekomandimeve të mjekut. Një rutinë e qëndrueshme, kohë për familjen dhe hapësirë për interesat personale mund t’ju ndihmojnë ta mbyllni vitin me më shumë qetësi. /Telegrafi/",
     "content_blocks": [
@@ -476,7 +790,7 @@
     "komunat": [],
     "featured_rank": 4,
     "selection_reasons": [
-      "Freskia: 39.71/40",
+      "Freskia: 39.33/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Vendime publike: +10",
       "Tema: Vendime publike",
@@ -587,7 +901,7 @@
     ],
     "featured_rank": 5,
     "selection_reasons": [
-      "Freskia: 39.24/40",
+      "Freskia: 38.86/40",
       "Në ballinën e burimit: +12",
       "Tema: Sport",
       "Plotësim me kandidatët e mbetur"
@@ -1180,7 +1494,7 @@
     },
     "featured_rank": 1,
     "selection_reasons": [
-      "Freskia: 37.9/40",
+      "Freskia: 37.52/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Siguri dhe emergjenca: +16",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -3605,7 +3919,7 @@
     "komunat": [],
     "featured_rank": 3,
     "selection_reasons": [
-      "Freskia: 32.38/40",
+      "Freskia: 32/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Arsim: +14",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -5354,7 +5668,7 @@
     },
     "featured_rank": 2,
     "selection_reasons": [
-      "Freskia: 29.22/40",
+      "Freskia: 28.84/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shërbime publike: +18",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -391581,52 +391895,5 @@
     ],
     "source_count": 1,
     "komunat": []
-  },
-  {
-    "titulli": "Një skuadër italiane shpreh interesim për Rey Manaj",
-    "permbajtja": "Skuadra e Lecce ka shprehur menjëherë interesim për sulmuesin shqiptar, Rey Manaj.\nManaj këto ditë u largua zyrtarisht nga Sivasspori, një largim i befasishëm por që ndodhi për shkak të mos pagesave, shkruan Indeksonline\nSulmuesi “kuqezi”, i cili tashmë është “free agent”, është gati për një aventurë të re.\nSiç raportohet, skuadra italiane nga Serie A, Lecce ka shprehur interesim për sulmuesin shqiptar.\nManaj do të dëshironte një kalim të tillë, dhe e njeh shumë mirë Serie A-n, pasi në të kaluarën ka luajtur për Interin./Indeksonline/",
-    "content_blocks": [],
-    "kategoria": "Sport",
-    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/11/1111111111-1.jpg",
-    "koha": "26/11/2026 11:17",
-    "published_at": "2026-11-26T11:17:29.314193+01:00",
-    "source_published_at": "2026-11-26T10:14:31Z",
-    "link_origjinal": "https://indeksonline.net/nje-skuader-italiane-shpreh-interesim-per-rey-manaj/",
-    "slug": "nje-skuader-italiane-shpreh-interesim-per-rey-manaj",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://indeksonline.net/nje-skuader-italiane-shpreh-interesim-per-rey-manaj/",
-        "titulli": "Një skuadër italiane shpreh interesim për Rey Manaj"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "“E di se kush ia ka vrarë babën”, Besian Mustafa i përgjigjet Xhavit Halitit",
-    "permbajtja": "Deputeti i LDK’së i është përgjigjur Xhavit Halitit pasi ky i fundit në një emision televiziv ka thënë se “Besian Mustafa e din se kush ia ka vrarë babain”.\nMustafa para hyrjes në sallën e Kuvendit ka folur për këtë deklaratë, duke thënë se familja e tij dhe e gjithë Kosova presin drejtësi për Xhemajl Mustafën nga gjykatat vendore dhe jo nga studiot televizive.\n“Unë për vrasjen e babës dhe i gjithë populli i Kosovës kërkon e pret drejtësi nga gjykatat vendore e jo në studiot televizive, aq më pak nga z.Xhavit Haliti, ky është i vetmi koment”, ka thënë Mustafa për media.",
-    "content_blocks": [],
-    "kategoria": "Politikë",
-    "imazhi": "https://www.gazetaexpress.com/wp-content/uploads/2026/11/Screenshot_1-9.png",
-    "koha": "26/11/2026 11:17",
-    "published_at": "2026-11-26T11:17:33.800372+01:00",
-    "source_published_at": "2026-11-26T10:10:13Z",
-    "link_origjinal": "https://www.gazetaexpress.com/e-di-se-kush-ia-ka-vrare-baben-besian-mustafa-i-pergjigjet-xhavit-halitit/",
-    "slug": "e-di-se-kush-ia-ka-vrare-baben-besian-mustafa-i-pergjigjet-xhavit-halitit",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://www.gazetaexpress.com/e-di-se-kush-ia-ka-vrare-baben-besian-mustafa-i-pergjigjet-xhavit-halitit/",
-        "titulli": "“E di se kush ia ka vrarë babën”, Besian Mustafa i përgjigjet Xhavit Halitit"
-      },
-      {
-        "url": "https://indeksonline.net/e-di-se-kush-ia-11ka-vrare-babane-besian-mustafa-i-pergjigjet-xhavit-halitit/",
-        "titulli": "“E di se kush ia ka vrarë babanë”, Besian Mustafa i përgjigjet Xhavit Halitit"
-      }
-    ],
-    "source_count": 2,
-    "komunat": [],
-    "last_seen_at": "2026-11-26T11:32:34.211774+01:00"
   }
 ]
