@@ -1,5 +1,280 @@
 [
   {
+    "titulli": "Sulm kibernetik ndaj IKEA-s, ekspozohen të dhënat personale të klientëve",
+    "permbajtja": "Të dhënat personale të klientëve të IKEA-s, të cilët kishin publikuar vlerësime për produktet e kompanisë në internet, janë ekspozuar pas një sulmi kibernetik ndaj një prej ofruesve të saj të jashtëm të shërbimeve.\nKompania konfirmoi se incidenti i sigurisë ka prekur Yotpo-n, një firmë që IKEA përdor për menaxhimin e vlerësimeve dhe komenteve të klientëve, transmeton Telegrafi.\n“Jemi njoftuar së fundmi për një incident të sigurisë së të dhënave që përfshin një ofrues të jashtëm shërbimesh, i cili menaxhon vlerësimet dhe komentet e klientëve në emër të IKEA-s”, thuhet në deklaratën e Ingka Group, franshizuesit më të madh të IKEA-s, të dërguar për Euronews të hënën.\n“ Tani mund të konfirmojmë se kemi përjetuar një shkelje të sigurisë së të dhënave, e cila e ka origjinën te ofruesi ynë i jashtëm, Yotpo”, vijon deklarata, duke shtuar se kompania po punon për të përcaktuar përmasat e incidentit.\nIKEA bëri të ditur se ka njoftuar autoritetet përkatëse dhe po ndërmerr hapa për të informuar klientët e prekur.\nSipas kompanisë, të dhënat e ekspozuara përfshijnë emrat ose pseudonimet, si dhe adresat elektronike të klientëve që kishin lënë vlerësime online gjatë vitit 2024 ose më herët.\nNga ana tjetër, Yotpo i tha Euronews se më 10 dhjetor ishte vënë në dijeni për “pretendimet e një pale të tretë se kishte arritur të siguronte qasje në të dhënat e Yotpo-s”.\n“Bazuar në hetimet tona deri më tani, të mbështetura edhe nga ekspertë të jashtëm të sigurisë kibernetike, kemi përcaktuar se një palë e tretë ka siguruar qasje të paautorizuar në disa sisteme të brendshme të të dhënave dhe ka shkarkuar informacione prej tyre”, deklaroi kompania.\nYotpo shtoi se, sipas specialistëve, qasja e paautorizuar ishte kufizuar deri më 14 dhjetor.\n“Ekipet tona të sigurisë dhe shërbimit ndaj klientëve, së bashku me ekspertët, vazhdojnë të monitorojnë sistemet tona dhe po ofrojnë mbështetje të drejtpërdrejtë për klientët e prekur”, thuhet më tej në deklaratë. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Të dhënat personale të klientëve të IKEA-s, të cilët kishin publikuar vlerësime për produktet e kompanisë në internet, janë ekspozuar pas një sulmi kibernetik ndaj një prej ofruesve të saj të jashtëm të shërbimeve."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kompania konfirmoi se incidenti i sigurisë ka prekur Yotpo-n, një firmë që IKEA përdor për menaxhimin e vlerësimeve dhe komenteve të klientëve, transmeton Telegrafi."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Jemi njoftuar së fundmi për një incident të sigurisë së të dhënave që përfshin një ofrues të jashtëm shërbimesh, i cili menaxhon vlerësimet dhe komentet e klientëve në emër të IKEA-s”, thuhet në deklaratën e Ingka Group, franshizuesit më të madh të IKEA-s, të dërguar për Euronews të hënën."
+      },
+      {
+        "type": "paragraph",
+        "text": "“ Tani mund të konfirmojmë se kemi përjetuar një shkelje të sigurisë së të dhënave, e cila e ka origjinën te ofruesi ynë i jashtëm, Yotpo”, vijon deklarata, duke shtuar se kompania po punon për të përcaktuar përmasat e incidentit."
+      },
+      {
+        "type": "paragraph",
+        "text": "IKEA bëri të ditur se ka njoftuar autoritetet përkatëse dhe po ndërmerr hapa për të informuar klientët e prekur."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas kompanisë, të dhënat e ekspozuara përfshijnë emrat ose pseudonimet, si dhe adresat elektronike të klientëve që kishin lënë vlerësime online gjatë vitit 2024 ose më herët."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nga ana tjetër, Yotpo i tha Euronews se më 10 dhjetor ishte vënë në dijeni për “pretendimet e një pale të tretë se kishte arritur të siguronte qasje në të dhënat e Yotpo-s”."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Bazuar në hetimet tona deri më tani, të mbështetura edhe nga ekspertë të jashtëm të sigurisë kibernetike, kemi përcaktuar se një palë e tretë ka siguruar qasje të paautorizuar në disa sisteme të brendshme të të dhënave dhe ka shkarkuar informacione prej tyre”, deklaroi kompania."
+      },
+      {
+        "type": "paragraph",
+        "text": "Yotpo shtoi se, sipas specialistëve, qasja e paautorizuar ishte kufizuar deri më 14 dhjetor."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Ekipet tona të sigurisë dhe shërbimit ndaj klientëve, së bashku me ekspertët, vazhdojnë të monitorojnë sistemet tona dhe po ofrojnë mbështetje të drejtpërdrejtë për klientët e prekur”, thuhet më tej në deklaratë. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Teknologji",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68975971&width=980",
+    "koha": "21/12/2026 20:03",
+    "published_at": "2026-12-21T20:03:58.406313+01:00",
+    "source_published_at": "2026-12-21T18:59:15Z",
+    "link_origjinal": "https://telegrafi.com/sulm-kibernetik-ndaj-ikea-s-ekspozohen-te-dhenat-personale-te-klienteve/",
+    "slug": "sulm-kibernetik-ndaj-ikea-s-ekspozohen-te-dhenat-personale-te-klienteve",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/sulm-kibernetik-ndaj-ikea-s-ekspozohen-te-dhenat-personale-te-klienteve/",
+        "titulli": "Sulm kibernetik ndaj IKEA-s, ekspozohen të dhënat personale të klientëve"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [],
+    "featured_rank": 5,
+    "selection_reasons": [
+      "Freskia: 39.82/40",
+      "Në ballinën e burimit: +12",
+      "Tema: Teknologji",
+      "Plotësim me kandidatët e mbetur"
+    ]
+  },
+  {
+    "titulli": "A po i vjen fundi Vuçiqit? Nga kërcënimet ndaj Listës Studentore te arrestimi i Vuçeviqit dhe beteja për mbijetesën e SNS-së",
+    "permbajtja": "Deklarata e fundit e Aleksandar Vuçiqit, se nëse përfundon në burg do të shkruajë një letër që do të shënojë “fundin si të tijin, ashtu edhe të tyre”, duhet parë në kontekstin e krizës politike që po kalon Serbia. Ajo nuk lidhet vetëm me arrestimin e bashkëpunëtorit të tij të afërt, Millosh Vuçeviq, por vjen në një moment kur ish-presidenti serb po përballet me humbjen e pushtetit, dobësimin e strukturës së SNS-së dhe një realitet të ri politik të krijuar nga fitorja e lëvizjes studentore.\nZhvillimet e fundit tregojnë se sistemi politik që ai ndërtoi për më shumë se një dekadë po përballet me sfidën më serioze që nga ardhja e SNS-së në pushtet.\nPër ta kuptuar këtë ndryshim, duhet bërë dallimi mes humbjes së pushtetit institucional dhe humbjes së ndikimit politik. Vuçiq nuk është më president i Serbisë dhe partia e tij nuk e kontrollon më qeverinë, por kjo nuk nënkupton se rrjetet e ndërtuara gjatë viteve të qeverisjes, gradual do të zhduken.\nMë 25 tetor 2026, Serbia mbajti zgjedhjet e parakohshme parlamentare, në të cilat Lista Studentore, me sloganin “Studentët fitojnë”, siguroi 140 nga 250 ulëset në Kuvend, ndërsa koalicioni i udhëhequr nga SNS-ja fitoi 103. Rezultati shënoi përfundimin e 14 viteve të dominimit të kësaj partie në pushtetin qendror.\nEdhe më herët, më 27 shtator, Vuçiq kishte dhënë dorëheqje nga posti i presidentit, duke ia kaluar detyrën ushtrueses së detyrës, Ana Bërnabiq. Megjithatë, largimi nga presidenca nuk nënkuptoi tërheqjen e tij nga skena politike. Më 17 dhjetor, ai u zgjodh sërish kryetar i SNS-së, tashmë në opozitë.\nKy rikthim në krye të partisë tregon se prioriteti i tij është ruajtja e kontrollit mbi strukturën politike që për vite ishte instrumenti kryesor i pushtetit. Në kushtet e humbjes së zgjedhjeve, SNS-ja mbetet baza përmes së cilës ai mund të ruajë ndikimin dhe të organizojë kundërshtimin ndaj qeverisë së re.\nArrestimi i Vuçeviqit, goditje për strukturën e vjetër të pushtetit\nNë këtë kontekst, arrestimi i Millosh Vuçeviqit merr rëndësi përtej dimensionit juridik. Ish-kryeministri, ish-kryetari i Novi Sadit dhe pasardhësi i Vuçiqit në krye të SNS-së është një prej figurave më të afërta me ish-presidentin serb. Përfshirja e tij në një hetim penal përbën goditje të rëndësishme për një parti që për vite ka ruajtur kontrollin mbi institucionet shtetërore.\nVuçeviq u arrestua më 21 dhjetor, së bashku me tetë persona të tjerë, nën dyshimet për tregti me ndikim, shpërdorim të detyrës zyrtare, pastrim parash dhe shmangie tatimore. Hetimet lidhen me dyshimet për keqpërdorimin e fondeve publike gjatë kohës kur ai drejtonte Novi Sadin. Bëhet fjalë për dyshime të prokurorisë, të cilat ende nuk përbëjnë përgjegjësi penale të vërtetuar nga gjykata.\nRëndësia politike e këtij rasti qëndron te fakti se hetimet kanë prekur një figurë të nivelit më të lartë të SNS-së. Nëse ato zgjerohen edhe ndaj zyrtarëve të tjerë të ish-pushtetit, mund të krijojnë presion të konsiderueshëm mbi strukturën partiake dhe rrjetin e njerëzve që kanë ushtruar ndikim në institucionet shtetërore.\nReagimi i Vuçiqit tregon se ai e kupton këtë rrezik. Në vend që ta trajtonte çështjen vetëm përmes prezumimit të pafajësisë dhe procedurave gjyqësore, ai e paraqiti arrestimin si përpjekje për shkatërrimin e SNS-së. Kështu, përgjegjësia individuale e personave nën hetim u zhvendos në një përplasje më të gjerë politike mes ish-pushtetit dhe qeverisë së re.\nLetra nga burgu dhe mesazhi ndaj kundërshtarëve politikë\nNë këtë pikë merr kuptim edhe deklarata më e diskutueshme e ish-presidentit serb.\n“Do t’u shkruaj një letër nga burgu dhe ky do të jetë fundi si i imi, ashtu edhe i tyre”, tha Vuçiq, pa sqaruar se çfarë do të përmbante letra apo kujt i referohej konkretisht me shprehjen “fundi i tyre”.\nDeklarata është veçanërisht domethënëse për shkak të gjuhës që ai ka përdorur vazhdimisht ndaj lëvizjes studentore dhe përfaqësuesve të saj politikë, të cilët i ka cilësuar edhe si “bandë”. Pas humbjes së zgjedhjeve dhe arrestimit të një prej figurave më të rëndësishme të partisë së tij, Vuçiq e vendos edhe mundësinë e arrestimit personal në qendër të konfliktit politik.\nMegjithëse nuk përmend drejtpërdrejt deputetët e Listës Studentore dhe nuk paralajmëron ndonjë veprim konkret ndaj tyre, referimi te “fundi i tyre” krijon një mesazh kërcënues politikisht. Ai e lidh fatin e vet me atë të kundërshtarëve, duke e paraqitur përballjen jo si një proces normal të ndryshimit të pushtetit, por si konflikt me pasoja për të dyja palët.\nKjo gjuhë i shërben edhe një qëllimi tjetër, pra krijimit të perceptimit se hetimet ndaj figurave të SNS-së dhe mundësia e arrestimit të tij janë pjesë e një përndjekjeje politike, e jo procese që duhet të vlerësohen individualisht mbi bazën e provave.\nÇfarë nënkupton ndryshimi politik në Serbi për Kosovën?\nPër Kosovën, dobësimi i Vuçiqit përfaqëson një zhvillim me rëndësi strategjike, por jo domosdoshmërisht një ndryshim të menjëhershëm të politikës së Beogradit.\nGjatë viteve në pushtet, ai e ka përdorur çështjen e Kosovës si instrument të politikës së brendshme, duke e kombinuar me marrëdhëniet e Serbisë me Bashkimin Evropian, Rusinë dhe Kinën. Prandaj, ndryshimi i qeverisjes mund të krijojë hapësirë për një qasje tjetër në dialog, por nuk garanton se udhëheqja e re do të ndryshojë qëndrimet tradicionale të Serbisë.\nPër më tepër, nëse Vuçiq përballet me hetime të mëtejshme dhe rrezikon humbjen e ndikimit brenda SNS-së, nacionalizmi mund të bëhet edhe më i rëndësishëm për ruajtjen e mbështetjes politike.\nKjo është veçanërisht e rëndësishme duke pasur parasysh se lëvizja studentore fitoi zgjedhjet pa e vendosur Kosovën dhe orientimin gjeopolitik të Serbisë në qendër të programit të saj. Fitorja e saj, rrjedhimisht, nuk duhet interpretuar si sinjal se Beogradi do të ndryshojë automatikisht qasjen ndaj Prishtinës.\nPër këtë arsye, zhvillimet në Serbi duhen përcjellë jo vetëm përmes ndryshimit të figurave në krye të institucioneve, por edhe përmes transformimit të strukturave që kanë ndikuar drejtpërdrejt në politikën ndaj Kosovës, shërbimeve të sigurisë dhe rrjeteve politike që kanë vepruar në veri.\nNë fund, çështja kryesore nuk është vetëm nëse Vuçiq e ka humbur pushtetin, sepse këtë e ka treguar tashmë rezultati zgjedhor. Pyetja është nëse humbja e tij do të shoqërohet me çmontimin gradual të mekanizmave politikë dhe institucionalë që e mbajtën SNS-në në pushtet për 14 vjet.\nArrestimi i Vuçeviqit mund të jetë një pikënisje e rëndësishme në këtë proces, por jo dëshmi se ai ka përfunduar. Vuçiq mund të ketë humbur presidencën dhe qeverinë, por mbetet në krye të partisë së tij dhe ka ende mjete për të ndikuar në zhvillimet politike.\nPrandaj, fundi i epokës së tij nuk do të përcaktohet vetëm nga largimi prej pushtetit, por nga aftësia e institucioneve të reja për të ndryshuar sistemin që ai ndërtoi dhe për të penguar rikthimin e tij përmes të njëjtave struktura./Telegrafi.",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Deklarata e fundit e Aleksandar Vuçiqit, se nëse përfundon në burg do të shkruajë një letër që do të shënojë “fundin si të tijin, ashtu edhe të tyre”, duhet parë në kontekstin e krizës politike që po kalon Serbia. Ajo nuk lidhet vetëm me arrestimin e bashkëpunëtorit të tij të afërt, Millosh Vuçeviq, por vjen në një moment kur ish-presidenti serb po përballet me humbjen e pushtetit, dobësimin e strukturës së SNS-së dhe një realitet të ri politik të krijuar nga fitorja e lëvizjes studentore."
+      },
+      {
+        "type": "paragraph",
+        "text": "Zhvillimet e fundit tregojnë se sistemi politik që ai ndërtoi për më shumë se një dekadë po përballet me sfidën më serioze që nga ardhja e SNS-së në pushtet."
+      },
+      {
+        "type": "paragraph",
+        "text": "Për ta kuptuar këtë ndryshim, duhet bërë dallimi mes humbjes së pushtetit institucional dhe humbjes së ndikimit politik. Vuçiq nuk është më president i Serbisë dhe partia e tij nuk e kontrollon më qeverinë, por kjo nuk nënkupton se rrjetet e ndërtuara gjatë viteve të qeverisjes, gradual do të zhduken."
+      },
+      {
+        "type": "paragraph",
+        "text": "Më 25 tetor 2026, Serbia mbajti zgjedhjet e parakohshme parlamentare, në të cilat Lista Studentore, me sloganin “Studentët fitojnë”, siguroi 140 nga 250 ulëset në Kuvend, ndërsa koalicioni i udhëhequr nga SNS-ja fitoi 103. Rezultati shënoi përfundimin e 14 viteve të dominimit të kësaj partie në pushtetin qendror."
+      },
+      {
+        "type": "paragraph",
+        "text": "Edhe më herët, më 27 shtator, Vuçiq kishte dhënë dorëheqje nga posti i presidentit, duke ia kaluar detyrën ushtrueses së detyrës, Ana Bërnabiq. Megjithatë, largimi nga presidenca nuk nënkuptoi tërheqjen e tij nga skena politike. Më 17 dhjetor, ai u zgjodh sërish kryetar i SNS-së, tashmë në opozitë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ky rikthim në krye të partisë tregon se prioriteti i tij është ruajtja e kontrollit mbi strukturën politike që për vite ishte instrumenti kryesor i pushtetit. Në kushtet e humbjes së zgjedhjeve, SNS-ja mbetet baza përmes së cilës ai mund të ruajë ndikimin dhe të organizojë kundërshtimin ndaj qeverisë së re."
+      },
+      {
+        "type": "paragraph",
+        "text": "Arrestimi i Vuçeviqit, goditje për strukturën e vjetër të pushtetit"
+      },
+      {
+        "type": "paragraph",
+        "text": "Në këtë kontekst, arrestimi i Millosh Vuçeviqit merr rëndësi përtej dimensionit juridik. Ish-kryeministri, ish-kryetari i Novi Sadit dhe pasardhësi i Vuçiqit në krye të SNS-së është një prej figurave më të afërta me ish-presidentin serb. Përfshirja e tij në një hetim penal përbën goditje të rëndësishme për një parti që për vite ka ruajtur kontrollin mbi institucionet shtetërore."
+      },
+      {
+        "type": "paragraph",
+        "text": "Vuçeviq u arrestua më 21 dhjetor, së bashku me tetë persona të tjerë, nën dyshimet për tregti me ndikim, shpërdorim të detyrës zyrtare, pastrim parash dhe shmangie tatimore. Hetimet lidhen me dyshimet për keqpërdorimin e fondeve publike gjatë kohës kur ai drejtonte Novi Sadin. Bëhet fjalë për dyshime të prokurorisë, të cilat ende nuk përbëjnë përgjegjësi penale të vërtetuar nga gjykata."
+      },
+      {
+        "type": "paragraph",
+        "text": "Rëndësia politike e këtij rasti qëndron te fakti se hetimet kanë prekur një figurë të nivelit më të lartë të SNS-së. Nëse ato zgjerohen edhe ndaj zyrtarëve të tjerë të ish-pushtetit, mund të krijojnë presion të konsiderueshëm mbi strukturën partiake dhe rrjetin e njerëzve që kanë ushtruar ndikim në institucionet shtetërore."
+      },
+      {
+        "type": "paragraph",
+        "text": "Reagimi i Vuçiqit tregon se ai e kupton këtë rrezik. Në vend që ta trajtonte çështjen vetëm përmes prezumimit të pafajësisë dhe procedurave gjyqësore, ai e paraqiti arrestimin si përpjekje për shkatërrimin e SNS-së. Kështu, përgjegjësia individuale e personave nën hetim u zhvendos në një përplasje më të gjerë politike mes ish-pushtetit dhe qeverisë së re."
+      },
+      {
+        "type": "paragraph",
+        "text": "Letra nga burgu dhe mesazhi ndaj kundërshtarëve politikë"
+      },
+      {
+        "type": "paragraph",
+        "text": "Në këtë pikë merr kuptim edhe deklarata më e diskutueshme e ish-presidentit serb."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Do t’u shkruaj një letër nga burgu dhe ky do të jetë fundi si i imi, ashtu edhe i tyre”, tha Vuçiq, pa sqaruar se çfarë do të përmbante letra apo kujt i referohej konkretisht me shprehjen “fundi i tyre”."
+      },
+      {
+        "type": "paragraph",
+        "text": "Deklarata është veçanërisht domethënëse për shkak të gjuhës që ai ka përdorur vazhdimisht ndaj lëvizjes studentore dhe përfaqësuesve të saj politikë, të cilët i ka cilësuar edhe si “bandë”. Pas humbjes së zgjedhjeve dhe arrestimit të një prej figurave më të rëndësishme të partisë së tij, Vuçiq e vendos edhe mundësinë e arrestimit personal në qendër të konfliktit politik."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithëse nuk përmend drejtpërdrejt deputetët e Listës Studentore dhe nuk paralajmëron ndonjë veprim konkret ndaj tyre, referimi te “fundi i tyre” krijon një mesazh kërcënues politikisht. Ai e lidh fatin e vet me atë të kundërshtarëve, duke e paraqitur përballjen jo si një proces normal të ndryshimit të pushtetit, por si konflikt me pasoja për të dyja palët."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kjo gjuhë i shërben edhe një qëllimi tjetër, pra krijimit të perceptimit se hetimet ndaj figurave të SNS-së dhe mundësia e arrestimit të tij janë pjesë e një përndjekjeje politike, e jo procese që duhet të vlerësohen individualisht mbi bazën e provave."
+      },
+      {
+        "type": "paragraph",
+        "text": "Çfarë nënkupton ndryshimi politik në Serbi për Kosovën?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Për Kosovën, dobësimi i Vuçiqit përfaqëson një zhvillim me rëndësi strategjike, por jo domosdoshmërisht një ndryshim të menjëhershëm të politikës së Beogradit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjatë viteve në pushtet, ai e ka përdorur çështjen e Kosovës si instrument të politikës së brendshme, duke e kombinuar me marrëdhëniet e Serbisë me Bashkimin Evropian, Rusinë dhe Kinën. Prandaj, ndryshimi i qeverisjes mund të krijojë hapësirë për një qasje tjetër në dialog, por nuk garanton se udhëheqja e re do të ndryshojë qëndrimet tradicionale të Serbisë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Për më tepër, nëse Vuçiq përballet me hetime të mëtejshme dhe rrezikon humbjen e ndikimit brenda SNS-së, nacionalizmi mund të bëhet edhe më i rëndësishëm për ruajtjen e mbështetjes politike."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kjo është veçanërisht e rëndësishme duke pasur parasysh se lëvizja studentore fitoi zgjedhjet pa e vendosur Kosovën dhe orientimin gjeopolitik të Serbisë në qendër të programit të saj. Fitorja e saj, rrjedhimisht, nuk duhet interpretuar si sinjal se Beogradi do të ndryshojë automatikisht qasjen ndaj Prishtinës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Për këtë arsye, zhvillimet në Serbi duhen përcjellë jo vetëm përmes ndryshimit të figurave në krye të institucioneve, por edhe përmes transformimit të strukturave që kanë ndikuar drejtpërdrejt në politikën ndaj Kosovës, shërbimeve të sigurisë dhe rrjeteve politike që kanë vepruar në veri."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në fund, çështja kryesore nuk është vetëm nëse Vuçiq e ka humbur pushtetin, sepse këtë e ka treguar tashmë rezultati zgjedhor. Pyetja është nëse humbja e tij do të shoqërohet me çmontimin gradual të mekanizmave politikë dhe institucionalë që e mbajtën SNS-në në pushtet për 14 vjet."
+      },
+      {
+        "type": "paragraph",
+        "text": "Arrestimi i Vuçeviqit mund të jetë një pikënisje e rëndësishme në këtë proces, por jo dëshmi se ai ka përfunduar. Vuçiq mund të ketë humbur presidencën dhe qeverinë, por mbetet në krye të partisë së tij dhe ka ende mjete për të ndikuar në zhvillimet politike."
+      },
+      {
+        "type": "paragraph",
+        "text": "Prandaj, fundi i epokës së tij nuk do të përcaktohet vetëm nga largimi prej pushtetit, por nga aftësia e institucioneve të reja për të ndryshuar sistemin që ai ndërtoi dhe për të penguar rikthimin e tij përmes të njëjtave struktura./Telegrafi."
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68975944&width=980",
+    "koha": "21/12/2026 20:04",
+    "published_at": "2026-12-21T20:04:04.287926+01:00",
+    "source_published_at": "2026-12-21T18:51:50Z",
+    "link_origjinal": "https://telegrafi.com/a-po-i-vjen-fundi-vuciqit-nga-kercenimet-ndaj-listes-studentore-te-arrestimi-i-vuceviqit-dhe-beteja-per-mbijetesen-e-sns-se/",
+    "slug": "a-po-i-vjen-fundi-vuciqit-nga-kercenimet-ndaj-listes-studentore-te-arrestimi-i-vuceviqit-dhe-beteja-per-mbijetesen-e-sns-se",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/a-po-i-vjen-fundi-vuciqit-nga-kercenimet-ndaj-listes-studentore-te-arrestimi-i-vuceviqit-dhe-beteja-per-mbijetesen-e-sns-se/",
+        "titulli": "A po i vjen fundi Vuçiqit? Nga kërcënimet ndaj Listës Studentore te arrestimi i Vuçeviqit dhe beteja për mbijetesën e SNS-së"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [],
+    "featured_rank": 2,
+    "selection_reasons": [
+      "Freskia: 39.62/40",
+      "Në ballinën e burimit: +12",
+      "Ndikim te qytetarët — Arsim: +14",
+      "Tema: Arsim",
+      "Larmi burimesh dhe temash"
+    ]
+  },
+  {
+    "titulli": "Fabrizio Romano zbulon prapaskenat si Liverpooli tentoi ta transferonte fshehtas yllin e Realit",
+    "permbajtja": "Liverpooli kishte tentuar transferimin e Endrickut gjatë afatit kalimtar të verës, duke zhvilluar bisedime të ndara me përfaqësuesit e sulmuesit brazilian dhe me Real Madridin, ka zbuluar gazetari Fabrizio Romano.\nSipas Romanos, klubi anglez kishte qenë i gatshëm të investonte për transferimin e 20-vjeçarit, ndërsa interesimi për të nuk kishte qenë i lidhur me negociatat për anësorin e Paris Saint-Germainit, Bradley Barcola.\n“Liverpooli e kishte konsideruar transferimin e Endrickut. Ata ishin në negociata për Barcolan, por veçmas nga kjo, Liverpooli zhvilloi bisedime me agjentët e Endrickut dhe gjithashtu kontaktoi Real Madridin”, ka zbuluar Romano në kanalin e tij në YouTube.\n“Përgjigjja ishte: ‘Jo, lojtari nuk është në shitje’. Megjithatë, Liverpooli ishte i gatshëm ta blinte lojtarin, kështu që të shohim se çfarë do të ndodhë”.\nEndricku është shndërruar në një prej emrave më të përfolur para hapjes së afatit kalimtar të janarit, pasi ka shprehur pakënaqësinë për minutazhën e kufizuar te Real Madridi.\n“Jose Mourinho është një trajner i madh. Por unë dua të largohem. Dua të kem minuta në dispozicion. Megjithatë, të shohim se çfarë do të vendosin ata”, kishte deklaruar braziliani javën e kaluar.\nMegjithatë, trajneri i Real Madridit, Jose Mourinho, më pas ka bërë të ditur se mundësia e largimit të sulmuesit është edhe më e vogël se më parë.\nNdërkohë, Romano ka bërë të ditur se Milani është aktualisht destinacioni favorit për Endrickun në janar, derisa më herët interesim për të kishte shfaqur edhe Aston Villa.\nInteresimi i Liverpoolit për brazilianin nuk është i ri. Klubi anglez kishte tentuar ta transferonte atë edhe në vitin 2022 nga Palmeiras, por lojtari kishte zgjedhur Real Madridin, që kishte arritur marrëveshje prej 60 milionë eurosh për ta sjellë në Spanjë në vitin 2024.\nDeri më tani, Endricku ka regjistruar 51 paraqitje për Real Madridin, ndërsa ka kaluar edhe një periudhë njëvjeçare si i huazuar te Marseille, ku realizoi tetë gola dhe tetë asistime në 21 ndeshje.\nAftësia e tij për të luajtur si qendërsulmues, por edhe në të dy krahët e sulmit, e bën atë një profil interesant për Liverpoolin. Klubi anglez mund ta shohë gjithashtu si një investim për të ardhmen, sidomos për shkak të pasigurisë rreth Rio Ngumohas, për të cilin raportohet se ka interesim nga Bayern Munichu./Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Liverpooli kishte tentuar transferimin e Endrickut gjatë afatit kalimtar të verës, duke zhvilluar bisedime të ndara me përfaqësuesit e sulmuesit brazilian dhe me Real Madridin, ka zbuluar gazetari Fabrizio Romano."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas Romanos, klubi anglez kishte qenë i gatshëm të investonte për transferimin e 20-vjeçarit, ndërsa interesimi për të nuk kishte qenë i lidhur me negociatat për anësorin e Paris Saint-Germainit, Bradley Barcola."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Liverpooli e kishte konsideruar transferimin e Endrickut. Ata ishin në negociata për Barcolan, por veçmas nga kjo, Liverpooli zhvilloi bisedime me agjentët e Endrickut dhe gjithashtu kontaktoi Real Madridin”, ka zbuluar Romano në kanalin e tij në YouTube."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Përgjigjja ishte: ‘Jo, lojtari nuk është në shitje’. Megjithatë, Liverpooli ishte i gatshëm ta blinte lojtarin, kështu që të shohim se çfarë do të ndodhë”."
+      },
+      {
+        "type": "paragraph",
+        "text": "Endricku është shndërruar në një prej emrave më të përfolur para hapjes së afatit kalimtar të janarit, pasi ka shprehur pakënaqësinë për minutazhën e kufizuar te Real Madridi."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Jose Mourinho është një trajner i madh. Por unë dua të largohem. Dua të kem minuta në dispozicion. Megjithatë, të shohim se çfarë do të vendosin ata”, kishte deklaruar braziliani javën e kaluar."
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.webp?id=68975937&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, trajneri i Real Madridit, Jose Mourinho, më pas ka bërë të ditur se mundësia e largimit të sulmuesit është edhe më e vogël se më parë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndërkohë, Romano ka bërë të ditur se Milani është aktualisht destinacioni favorit për Endrickun në janar, derisa më herët interesim për të kishte shfaqur edhe Aston Villa."
+      },
+      {
+        "type": "paragraph",
+        "text": "Interesimi i Liverpoolit për brazilianin nuk është i ri. Klubi anglez kishte tentuar ta transferonte atë edhe në vitin 2022 nga Palmeiras, por lojtari kishte zgjedhur Real Madridin, që kishte arritur marrëveshje prej 60 milionë eurosh për ta sjellë në Spanjë në vitin 2024."
+      },
+      {
+        "type": "paragraph",
+        "text": "Deri më tani, Endricku ka regjistruar 51 paraqitje për Real Madridin, ndërsa ka kaluar edhe një periudhë njëvjeçare si i huazuar te Marseille, ku realizoi tetë gola dhe tetë asistime në 21 ndeshje."
+      },
+      {
+        "type": "paragraph",
+        "text": "Aftësia e tij për të luajtur si qendërsulmues, por edhe në të dy krahët e sulmit, e bën atë një profil interesant për Liverpoolin. Klubi anglez mund ta shohë gjithashtu si një investim për të ardhmen, sidomos për shkak të pasigurisë rreth Rio Ngumohas, për të cilin raportohet se ka interesim nga Bayern Munichu./Telegrafi/"
+      }
+    ],
+    "kategoria": "Sport",
+    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68975936&width=980",
+    "koha": "21/12/2026 20:04",
+    "published_at": "2026-12-21T20:04:10.025148+01:00",
+    "source_published_at": "2026-12-21T18:48:28Z",
+    "link_origjinal": "https://telegrafi.com/fabrizio-romano-zbulon-prapaskenat-si-liverpooli-tentoi-ta-transferonte-fshehtas-yllin-e-realit/",
+    "slug": "fabrizio-romano-zbulon-prapaskenat-si-liverpooli-tentoi-ta-transferonte-fshehtas-yllin-e-realit",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/fabrizio-romano-zbulon-prapaskenat-si-liverpooli-tentoi-ta-transferonte-fshehtas-yllin-e-realit/",
+        "titulli": "Fabrizio Romano zbulon prapaskenat si Liverpooli tentoi ta transferonte fshehtas yllin e Realit"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
     "titulli": "Sulmet kibernetike godasin kompanitë e mëdha në Belgjikë, në rrezik të dhënat e klientëve",
     "permbajtja": "Disa kompani të mëdha që operojnë në Belgjikë, përfshirë zinxhirin e supermarketeve \"Carrefour\", bankën \"Argenta\", operatorin postar \"bpost\" dhe operatorin hekurudhor \"Eurostar\", kanë raportuar sulme kibernetike në ditët e fundit, duke ndërprerë shërbimet dhe duke ngritur shqetësime për sigurinë e të dhënave të klientëve.\nIncidentet, të zbuluara gjatë fundjavës, ekspozuan potencialisht të dhënat personale që u përkisnin klientëve, megjithëse kompanitë theksuan se informacionet e ndjeshme financiare dhe fjalëkalimet nuk u cenuan në shkeljet e raportuara.\n\"Carrefour Belgium\" njoftoi të dielën në mbrëmje se hakerët kishin fituar akses të paautorizuar në një sistem të lidhur me programin e tij të besnikërisë së Kartës Bonus, duke kopjuar potencialisht informacionin personal të klientëve, sipas transmetuesit publik RTBF.\nTë dhënat mund të përfshijnë emrat dhe mbiemrat e klientëve, adresat, preferencat gjuhësore, datat e lindjes, numrat e telefonit dhe adresat e emailit.\nMegjithatë, kompania tha se detajet bankare, informacioni i pagesës, fjalëkalimet dhe pikët e grumbulluara të bonusit kanë mbetur të paprekura.\nAjo shtoi se nuk është në dijeni të ndonjë përdorimi mashtrues të informacionit.\nNdërkohë bëhet e ditur se po vijon një hetim dhe se janë njoftuar autoritetet përkatëse.\nNë anën tjetër banka \"Argenta\" ka nxjerrë jashtë linje faqen e saj jashtë linje pasi zbuloi një sulm kibernetik të premten, raportoi RTBF.\nBanka belge tha se sistemet e saj të brendshme nuk u prekën dhe se shërbimet bankare në internet dhe aplikacioni i saj celular mbetën funksionale.\nSipas gjetjeve fillestare, aksesi i paautorizuar ishte i kufizuar në informacionin e dorëzuar përmes formularëve të kontaktit të plotësuar më parë në faqen publike të bankës.\nMund të preken rreth 3.000 formularë.\nOperatori postar bpost vazhdoi punën gjatë fundjavës për të rivendosur shërbimet e ndërprera nga një sulm kibernetik i zbuluar të premten në mbrëmje, por ende nuk ka një afat kohor të qartë për zgjidhjen e problemeve.\nNdërprerja ka ndikuar në aftësinë e shitësve me pakicë për të përpunuar dhe dërguar porositë, duke theksuar ndikimin më të gjerë që mund të kenë sulmet kibernetike te bizneset dhe klientët e tyre.\nNdërkohë, aksionet në bpost ranë me më shumë se 5 për qind në hapjen e bursës së Brukselit të hënën pas lajmeve për sulmin kibernetik, sipas transmetuesit publik RTBF.\n\"Eurostar\" raportoi një incident të sigurisë së të dhënave që përfshin një aplikacion të operuar nga një prej furnizuesve të tij më 17 dhjetor. Në një deklaratë të lëshuar të shtunën, operatori hekurudhor tha se asnjë detaj i pagesës së klientit, informacion i pasaportës apo fjalëkalime nuk janë komprometuar.\n\"Eurostar\" tha se ka marrë menjëherë hapa për të kontrolluar incidentin dhe nisi një hetim me ekipin e saj të sigurisë kibernetike. /AA/",
     "content_blocks": [
@@ -790,7 +1065,7 @@
     "komunat": [],
     "featured_rank": 4,
     "selection_reasons": [
-      "Freskia: 39.33/40",
+      "Freskia: 38.88/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Vendime publike: +10",
       "Tema: Vendime publike",
@@ -898,13 +1173,6 @@
     "source_count": 1,
     "komunat": [
       "Prishtinë"
-    ],
-    "featured_rank": 5,
-    "selection_reasons": [
-      "Freskia: 38.86/40",
-      "Në ballinën e burimit: +12",
-      "Tema: Sport",
-      "Plotësim me kandidatët e mbetur"
     ]
   },
   {
@@ -1494,7 +1762,7 @@
     },
     "featured_rank": 1,
     "selection_reasons": [
-      "Freskia: 37.52/40",
+      "Freskia: 37.07/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Siguri dhe emergjenca: +16",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -3916,16 +4184,7 @@
       }
     ],
     "source_count": 1,
-    "komunat": [],
-    "featured_rank": 3,
-    "selection_reasons": [
-      "Freskia: 32/40",
-      "Në ballinën e burimit: +12",
-      "Ndikim te qytetarët — Arsim: +14",
-      "Referencë e qartë në Kosovë/komunë: +6",
-      "Tema: Arsim",
-      "Larmi burimesh dhe temash"
-    ]
+    "komunat": []
   },
   {
     "titulli": "E përfshiu në dosjet Epstein, Melania Trump i përgjigjet kongresmenit republikan",
@@ -5666,9 +5925,9 @@
       "small": "/news-images/bc29efcb5390d874-480.webp",
       "large": "/news-images/bc29efcb5390d874-1000.webp"
     },
-    "featured_rank": 2,
+    "featured_rank": 3,
     "selection_reasons": [
-      "Freskia: 28.84/40",
+      "Freskia: 28.39/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shërbime publike: +18",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -391793,104 +392052,6 @@
       {
         "url": "https://telegrafi.com/kimmich-del-ne-mbrojtje-te-musialas-dhe-kritikon-drejtuesit-e-bayern-munichut/",
         "titulli": "Kimmich del në mbrojtje të Musialas dhe kritikon drejtuesit e Bayern Munichut"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Një skuadër italiane shpreh interesim për Rey Manajn",
-    "permbajtja": "Skuadra e Lecce ka shprehur menjëherë interesim për sulmuesin shqiptar, Rey Manaj.\nManaj këto ditë u largua zyrtarisht nga Sivasspori, një largim i befasishëm por që ndodhi për shkak të mos pagesave, shkruan Indeksonline\nSulmuesi “kuqezi”, i cili tashmë është “free agent”, është gati për një aventurë të re.\nSiç raportohet, skuadra italiane nga Serie A, Lecce ka shprehur interesim për sulmuesin shqiptar.\nManaj do të dëshironte një kalim të tillë dhe e njeh shumë mirë Serie A-n, pasi në të kaluarën ka luajtur për Interin./Indeksonline/",
-    "content_blocks": [],
-    "kategoria": "Sport",
-    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/11/1111111111-1.jpg",
-    "koha": "26/11/2026 11:32",
-    "published_at": "2026-11-26T11:32:46.560412+01:00",
-    "source_published_at": "2026-11-26T10:14:31Z",
-    "link_origjinal": "https://indeksonline.net/nje-skuader-italiane-shpreh-interesim-per-rey-manajn/",
-    "slug": "nje-skuader-italiane-shpreh-interesim-per-rey-manajn",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://indeksonline.net/nje-skuader-italiane-shpreh-interesim-per-rey-manajn/",
-        "titulli": "Një skuadër italiane shpreh interesim për Rey Manajn"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Kuvendi miraton përbërjen e Këshillit Kombëtar të Shkencës, Teuta Haxhiu: Lista është 90% Vetëvendosje",
-    "permbajtja": "Kuvendi i Kosovës ka miratuar emërimin e anëtarëve të Këshillit Kombëtar të Shkencës, me 67 vota për, një kundër dhe katër abstenime.\nGjatë seancës plenare, ministri i Arsimit dhe Shkencës, Hajrullah Çeku, ka prezantuar emrat e 15 anëtarëve të propozuar për këtë këshill.\nNë përbërjen e Këshillit Kombëtar të Shkencës janë: Aliriza Arenliu, Arbnora Dushi, Armand Daci, Arven Syla, Besnik Krasniqi, Emine Kalaja-Hajdari, Fetah Podvorica, Ibrahim Krasniqi, Majlinda Bregasi, Mentor Alishani, Mihone Kerolli-Mustafa, Mimoza Ibrani, Myzafere Krasniqi, Tringa Dedi dhe Valmir Krasniqi.\nKryetari i Komisionit për Arsim dhe Shkencë, Enver Hoxhaj, gjatë prezantimit të rekomandimit të komisionit, tha se përbërja e propozuar është shqyrtuar në mbledhjen e 9 nëntorit 2026.\n“Komisioni për Arsim e Shkencë në bazë të nenit 29, 30 dhe 110 të Rregullores së Kuvendit, në mbledhjen e mbajtur më 09.11.2026, ka shqyrtuar kërkesën e Qeverisë së Republikës së Kosovës me numër 07/08 të datës 28.10.2026 dhe i rekomandon Kuvendit të Kosovës si Komision për Arsim që ta votojë këtë përbërje”, deklaroi Hoxhaj.\nAi bëri të ditur gjithashtu se grupi parlamentar që përfaqëson do ta mbështesë përbërjen e propozuar.\nNë emër të grupit parlamentar të Aleancës foli deputetja Teuta Haxhiu, e cila shprehu kritika për përbërjen e Këshillit, duke vënë në pikëpyetje përfaqësimin dhe kriteret profesionale të disa prej anëtarëve.\n“Me shumë sinqeritet ju them që ky këshill do të duhej të ishte funksional dhe kjo listë vërtet do të duhej të na përbashkonte, në mënyrë që vërtet të kemi anëtarë që i bëjnë nder këtij këshilli”, tha Haxhiu.\nAjo përmendi në veçanti emrin e Fetah Podvoricës, për të cilin tha se ka ndërtuar një emër në fushën e tij, por kritikoi përbërjen e përgjithshme të listës.\n“Ka emra të përveçëm që kanë qenë si Fetah Podvorica, që vërtet ka një emër në vete, që e ka ndërtuar. Por, ashtu siç ju thashë dhe pak më herët, ka emra që jo vetëm që nuk e kanë edhe shkollimin që do të duhej t’i bënin nder këtij këshilli”, u shpreh ajo.\nHaxhiu pretendoi se lista dominohet nga përfaqësues të Lëvizjes Vetëvendosje.\n“Mund t’ju them me shumë sinqeritet për PDK-në mbi të gjitha, që kjo listë është 90% Vetëvendosje”, deklaroi deputetja.\nNë vazhdim, ajo përmendi edhe Majlinda Bregasin, duke iu referuar një deklarimi të saj për Qeverinë e drejtuar nga Albin Kurti.\n“Po jua rikujtoj Majlinda Bregasin: ‘Qeverinë e drejtuar nga Albin Kurti’. Edhe një herë për ju që nuk e dëgjuat mirë: ‘Qeverinë e drejtuar nga Albin Kurti’”, tha Haxhiu.\nMe votimin në Kuvend, përbërja e propozuar e Këshillit Kombëtar të Shkencës mori miratimin e shumicës së deputetëve të pranishëm.",
-    "content_blocks": [],
-    "kategoria": "Politikë",
-    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/11/917677448_1177936471632147_6318045537363681167_n-850x638-1.jpg",
-    "koha": "26/11/2026 11:17",
-    "published_at": "2026-11-26T11:17:20.445965+01:00",
-    "source_published_at": "2026-11-26T10:14:44Z",
-    "link_origjinal": "https://indeksonline.net/kuvendi-miraton-perberjen-e-keshillit-kombetar-te-shkences-teuta-haxhiu-lista-eshte-90-vetevendosje/",
-    "slug": "kuvendi-miraton-perberjen-e-keshillit-kombetar-te-shkences-teuta-haxhiu-lista-eshte-90-vetevendosje",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://indeksonline.net/kuvendi-miraton-perberjen-e-keshillit-kombetar-te-shkences-teuta-haxhiu-lista-eshte-90-vetevendosje/",
-        "titulli": "Kuvendi miraton përbërjen e Këshillit Kombëtar të Shkencës, Teuta Haxhiu: Lista është 90% Vetëvendosje"
-      },
-      {
-        "url": "https://www.gazetaexpress.com/kuvendi-miraton-perberjen-e-keshillit-kombetar-te-shkences-teuta-haxhiu-lista-eshte-90-vetevendosje/",
-        "titulli": "Kuvendi miraton përbërjen e Këshillit Kombëtar të Shkencës, Teuta Haxhiu: Lista është 90% Vetëvendosje"
-      }
-    ],
-    "source_count": 2,
-    "komunat": [],
-    "last_seen_at": "2026-11-26T11:17:20.911707+01:00"
-  },
-  {
-    "titulli": "“Të gjitha emocionet e Vedatit”, Fenerbahce publikon fotografinë speciale të Muriqit pas golit të fitores në Ligën e Kampionëve",
-    "permbajtja": "Nga i qetë, i nervozuar, i emocionuar e deri te shpërthimi i festës pas golit – Fenerbahce ka zgjedhur një mënyrë kreative për ta prezantuar Vedat Muriqin dhe emocionet e tij në fushën e gjelbër.\nFaqja zyrtare e Fenerbahces në rrjetet sociale ka publikuar një fotografi të veçantë të sulmuesit kosovar, të shoqëruar me mbishkrimin “The many moods of Vedat” apo në shqip: “Të gjitha emocionet e Vedatit”.\nNë këtë kolazh shfaqen disa prej shprehjeve të Muriqit gjatë ndeshjeve, nga momentet kur duket i qetë, i zemëruar, i mërzitur apo i hutuar, deri te emocionet e tij kur arrin të shënojë në Ligën e Kampionëve. Por, e vërteta është se fytyra e tij mbetet e pandryshuar.\nPublikimi vjen pas një tjetër mbrëmjeje të rëndësishme për sulmuesin e Kosovës, i cili ishte vendimtar në fitoren e Fenerbahces në udhëtim te Shakhtar Donetsk.\nMuriqi shënoi golin e vetëm të ndeshjes në minutën e 56-të, duke i siguruar skuadrës turke tri pikë të rëndësishme në kuadër të xhiros së pestë të fazës së ligës në Ligën e Kampionëve.\nKështu, pas këtij goli, sulmuesi prizrenas arrin në kuotën e 10 golave në 20 paraqitje në të gjitha garat. /Telegrafi/",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Nga i qetë, i nervozuar, i emocionuar e deri te shpërthimi i festës pas golit – Fenerbahce ka zgjedhur një mënyrë kreative për ta prezantuar Vedat Muriqin dhe emocionet e tij në fushën e gjelbër."
-      },
-      {
-        "type": "paragraph",
-        "text": "Faqja zyrtare e Fenerbahces në rrjetet sociale ka publikuar një fotografi të veçantë të sulmuesit kosovar, të shoqëruar me mbishkrimin “The many moods of Vedat” apo në shqip: “Të gjitha emocionet e Vedatit”."
-      },
-      {
-        "type": "paragraph",
-        "text": "Në këtë kolazh shfaqen disa prej shprehjeve të Muriqit gjatë ndeshjeve, nga momentet kur duket i qetë, i zemëruar, i mërzitur apo i hutuar, deri te emocionet e tij kur arrin të shënojë në Ligën e Kampionëve. Por, e vërteta është se fytyra e tij mbetet e pandryshuar."
-      },
-      {
-        "type": "embed",
-        "url": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FFenerbahce%2Fposts%2Fpfbid0dr2YNF1SqgvMhesj3ny52vsd6gT2Hmf7tUduX6eLTP2uBdFjr3x6rtuAh5hiNka9l&show_text=true&width=500",
-        "label": "Shiko videon te burimi"
-      },
-      {
-        "type": "paragraph",
-        "text": "Publikimi vjen pas një tjetër mbrëmjeje të rëndësishme për sulmuesin e Kosovës, i cili ishte vendimtar në fitoren e Fenerbahces në udhëtim te Shakhtar Donetsk."
-      },
-      {
-        "type": "paragraph",
-        "text": "Muriqi shënoi golin e vetëm të ndeshjes në minutën e 56-të, duke i siguruar skuadrës turke tri pikë të rëndësishme në kuadër të xhiros së pestë të fazës së ligës në Ligën e Kampionëve."
-      },
-      {
-        "type": "paragraph",
-        "text": "Kështu, pas këtij goli, sulmuesi prizrenas arrin në kuotën e 10 golave në 20 paraqitje në të gjitha garat. /Telegrafi/"
-      }
-    ],
-    "kategoria": "Sport",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68776233&width=980",
-    "koha": "26/11/2026 11:17",
-    "published_at": "2026-11-26T11:17:24.681948+01:00",
-    "source_published_at": "2026-11-26T10:10:51Z",
-    "link_origjinal": "https://telegrafi.com/te-gjitha-emocionet-e-vedatit-fenerbahce-publikon-fotografine-speciale-te-muriqit-pas-golit-te-fitores-ne-ligen-e-kampioneve/",
-    "slug": "te-gjitha-emocionet-e-vedatit-fenerbahce-publikon-fotografine-speciale-te-muriqit-pas-golit-te-fitores-ne-ligen-e-kampioneve",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/te-gjitha-emocionet-e-vedatit-fenerbahce-publikon-fotografine-speciale-te-muriqit-pas-golit-te-fitores-ne-ligen-e-kampioneve/",
-        "titulli": "“Të gjitha emocionet e Vedatit”, Fenerbahce publikon fotografinë speciale të Muriqit pas golit të fitores në Ligën e Kampionëve"
       }
     ],
     "source_count": 1,
