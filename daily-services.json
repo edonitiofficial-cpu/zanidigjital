@@ -12,462 +12,13 @@
       "Gjilan"
     ],
     "dates": [
-      "2026-12-18",
-      "2026-12-19",
-      "2026-12-20",
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23",
+      "2026-12-24",
+      "2026-12-25"
     ],
     "notices": [
-      {
-        "region": "Prishtinë",
-        "date": "2026-12-18",
-        "text": "Punime të domosdoshme për sigurinë e sistemit\nNga TS 110/35/10(20)kV Fushë Kosova do të ndërpritet: nga ora 09:00 deri në 09:15 dhe nga ora 13:45 deri në 14:00\nDalja 10 kV J22 Vragolia me kod 15100007\nVendet: Vragolli, Vragoli, Te Ura, Sllatinë e Madhe, Sllatin E Madhe, Miradi E Epërme, Miradi E Eperm, Miradi e Ulët, Miradi, Henc, Gjin Gazulli Miradi e Ulët, Fsh. Vragoli, F. Henc, D. Dobrevo, Bresje Pejes 60, Berasti, Batuse, Batus, Albanë e Madhe, 32 L. HARADINAJ te betonjerka R. sad, 12 Maji, 1. Dardania\nArsyeja: Vendosja e ndarësit linior TM\nNga TS 110/35/10(20)kV Fushë Kosova\nNë daljen 10 kV J22 Vragoli do të ndërpritet: nga ora 09:00 deri në 14:00\nTS 10/0.4 kV 15100007152-Kompania e Ujësjellësit Rajonal-M. e Poshtme\nTS 10/0.4 kV 15100007115-Miradi e ulët-te Bullatovcët\nTS 10/0.4 kV 15100007012-Miradi e ulët-Xhamia\nTS 10/0.4 kV 15100007267-Bedri Gllareva \"BM Group\" SH.P.K.\nTS 10/0.4 kV 15100007220-\"Batuse shtylle ZPRR 2015\nTS 10/0.4 kV 15100007013-Batuse kulla\nTS 10/0.4 kV 15100007240-METALKA MAJUR\" D.O.O. KK Graçanicë\nTS 10/0.4 kV 15100007163-Pompat e ujit-Henc\nTS 10/0.4 kV 15100007132-TSSH Henc\nTS 10/0.4 kV 15100007014-Henc\nTS 10/0.4 kV 15100007279-Valjet Gerguri \"Treventi group\"\nVendet: Miradi, 1. Dardania, Gjin Gazulli Miradi e Ulët, Miradi e Ulët, Batus, Batus, Batuse, Henc, Henc, F. Henc, Henc\nArsyeja: Vendosja e ndarësit linior TM\nNga TS 110/35/10(20)kV Fushë Kosova do të ndërpritet: nga ora 07:30 deri në 09:00\nDalja 10 kV J07 Thertorja me kod 15100010\nVendet: Te ish-thertorja, N. Tereza\nArsyeja: Rregullimi i kallove në dalje të kthesës.\nNga TS 220/35/10(20)kV Podujeva do të ndërpritet: nga ora 10:30 deri në 14:00\nDalja 10 kV J15 Llausha me kod 14000013\nVendet: Metehi, Llaushë, Llaushë, Kërpimeh, Kërpime, Fsh. Pakashticë e Ulët, Dumnicë e Ultë, Dumnicë, Dubnicë, D. Dubnicë, D. Llaushë\nArsyeja: Vendosja e ndarësit linior TM\nNga TS 220/10kV Drenasi do të ndërpritet: nga ora 10:00 deri në 15:00\nDalja 10 kV J31 Komorani me kod 16100031\nVendet: Zabeli i Naltë, Zabel i Naltë, Rr. Muhamet Rexhepi, Koroticë e Naltë, Komoran, Komaran, Fsh. Komoran, Fsh. Komoran, Fsh. Komaran, Drenas, Bushat, 2 KORRIKU\nArsyeja: Vendosja e ndarësit linjor të TM\nNga TS 110/35/10(20)kV Fushë Kosova do të ndërpritet: nga ora 11:00 deri në 15:00\nDalja 10 kV J16 Miradi e Epërme me kod 15100019\nVendet: Miradi te ndr. Apollonia, Miradi e Epërme, Miradi e Epërme autostrada, Miradi e Epërme, Miradi, Fsh. Miradi e Epërme, Dobreva e Epërme, Bresje p.n., Bresje, Bresja, 156. Rr. Sali Nivica te banesat e bardha\nArsyeja: Vendosja e ndarësve linjorë.\nNga TS 110/10(20)kV Prishtina 7 do të ndërpritet: nga ora 10:30 deri në 15:30\nDalja 10 kV J34 Llapnasella me kod 19000086\nVendet: Çagllavicë (afër Porsche), Çagllavicë, Çagllavic, Çaglavica, Llapnasellë, Llapnasella, Llapna sello, Llapna Sellë Rruga e vjetër, Llapna sellë, Llapna Sell, Laplje Selo, L. Sellë-Çagllavic, Graqanicë Preoc, Graçanicë Llapnasellë, Graçanicë Llapna sellë, Çagllavic, Čaglavica\nArsyeja: Vendosja e ndarësit linjor",
-        "outages": [
-          {
-            "start": "09:00",
-            "end": "09:15",
-            "locations": "",
-            "reason": ""
-          },
-          {
-            "start": "13:45",
-            "end": "14:00",
-            "locations": "Vragolli, Vragoli, Te Ura, Sllatinë e Madhe, Sllatin E Madhe, Miradi E Epërme, Miradi E Eperm, Miradi e Ulët, Miradi, Henc, Gjin Gazulli Miradi e Ulët, Fsh. Vragoli, F. Henc, D. Dobrevo, Bresje Pejes 60, Berasti, Batuse, Batus, Albanë e Madhe, 32 L. HARADINAJ te betonjerka R. sad, 12 Maji, 1. Dardania",
-            "reason": "Vendosja e ndarësit linior TM"
-          },
-          {
-            "start": "09:00",
-            "end": "14:00",
-            "locations": "Miradi, 1. Dardania, Gjin Gazulli Miradi e Ulët, Miradi e Ulët, Batus, Batus, Batuse, Henc, Henc, F. Henc, Henc",
-            "reason": "Vendosja e ndarësit linior TM"
-          },
-          {
-            "start": "07:30",
-            "end": "09:00",
-            "locations": "Te ish-thertorja, N. Tereza",
-            "reason": "Rregullimi i kallove në dalje të kthesës."
-          },
-          {
-            "start": "10:30",
-            "end": "14:00",
-            "locations": "Metehi, Llaushë, Llaushë, Kërpimeh, Kërpime, Fsh. Pakashticë e Ulët, Dumnicë e Ultë, Dumnicë, Dubnicë, D. Dubnicë, D. Llaushë",
-            "reason": "Vendosja e ndarësit linior TM"
-          },
-          {
-            "start": "10:00",
-            "end": "15:00",
-            "locations": "Zabeli i Naltë, Zabel i Naltë, Rr. Muhamet Rexhepi, Koroticë e Naltë, Komoran, Komaran, Fsh. Komoran, Fsh. Komoran, Fsh. Komaran, Drenas, Bushat, 2 KORRIKU",
-            "reason": "Vendosja e ndarësit linjor të TM"
-          },
-          {
-            "start": "11:00",
-            "end": "15:00",
-            "locations": "Miradi te ndr. Apollonia, Miradi e Epërme, Miradi e Epërme autostrada, Miradi e Epërme, Miradi, Fsh. Miradi e Epërme, Dobreva e Epërme, Bresje p.n., Bresje, Bresja, 156. Rr. Sali Nivica te banesat e bardha",
-            "reason": "Vendosja e ndarësve linjorë."
-          },
-          {
-            "start": "10:30",
-            "end": "15:30",
-            "locations": "Çagllavicë (afër Porsche), Çagllavicë, Çagllavic, Çaglavica, Llapnasellë, Llapnasella, Llapna sello, Llapna Sellë Rruga e vjetër, Llapna sellë, Llapna Sell, Laplje Selo, L. Sellë-Çagllavic, Graqanicë Preoc, Graçanicë Llapnasellë, Graçanicë Llapna sellë, Çagllavic, Čaglavica",
-            "reason": "Vendosja e ndarësit linjor"
-          }
-        ],
-        "status": "notice"
-      },
-      {
-        "region": "Pejë",
-        "date": "2026-12-18",
-        "text": "Punime të domosdoshme për siguri të sistemit\nNga TS 110/10kV Deçani do të ndërpritet: nga ora 09:00 deri në 14:00\nDalja 10 kV Barani me kod 53000002\nVendet: Vranoc, Turjakë, Rashiq, Qallapek, Prapaqan, Papiq, Nepole, Llukë e Epërme, Llugagji, Kryshec, Kotradiq, Kosuriq, Kamenicë, Isniq \"Avdyl Osdautaj\", Isniq, Gllogjan, Dubovikë, Dubovik, Buqan, Broliq, Baran i Ulët, Baran i Epërm, Baran\nArsyeja: Vendosja e ndarësve linjorë\nNga TS 110/10(20)kV Istogu do të ndërpritet: nga ora 09:00 deri në 14:00\nDalja 10 kV J02 Istogu I me kod 54000008\nVendet: Tomoc, Muzhevinë, Muzhevina, Muzhevin, Llugat, Lluga, Istogu i Poshtëm, Istog i Poshtëm, Dubravë, Dubrav, Dubovë, Dragolevc i Poshtëm, Dragolevc\nArsyeja: Montim i ndarësit linjor, pastrim traseje",
-        "outages": [
-          {
-            "start": "09:00",
-            "end": "14:00",
-            "locations": "Vranoc, Turjakë, Rashiq, Qallapek, Prapaqan, Papiq, Nepole, Llukë e Epërme, Llugagji, Kryshec, Kotradiq, Kosuriq, Kamenicë, Isniq \"Avdyl Osdautaj\", Isniq, Gllogjan, Dubovikë, Dubovik, Buqan, Broliq, Baran i Ulët, Baran i Epërm, Baran",
-            "reason": "Vendosja e ndarësve linjorë"
-          },
-          {
-            "start": "09:00",
-            "end": "14:00",
-            "locations": "Tomoc, Muzhevinë, Muzhevina, Muzhevin, Llugat, Lluga, Istogu i Poshtëm, Istog i Poshtëm, Dubravë, Dubrav, Dubovë, Dragolevc i Poshtëm, Dragolevc",
-            "reason": "Montim i ndarësit linjor, pastrim traseje"
-          }
-        ],
-        "status": "notice"
-      },
-      {
-        "region": "Prizren",
-        "date": "2026-12-18",
-        "text": "Punime të domosdoshme për sigurinë e sistemit\nNga TS 35/10 kV Sharri (Dragash) do të ndërpritet: nga ora 10:00 deri në 14:00\nDalja 10 kV Rapqa me kod 30036009\nVendet: Rrenc, Rapqë e Poshtme, Rapqë e Epërme, Plavë, Kërstec, Buçe, Brezne\nArsyeja: Vendosja e ndarësit linjor\nNga TS 110/35/10 kV Theranda do të ndërpritet: nga ora 10:00 deri në 14:00\nDalja 10 kV J16 Budakova me kod 32000008\nVendet: Vërshec, Staravuçinë, Reçan, Papaz, Mohlan, Greiçec, Dragaqinë, Dardhishtë e Ulët, Dardhishtë e Epërme, Çadrak, Budakovë, Brigada 123\nArsyeja: Vendosja e ndarësit linjor.",
-        "outages": [
-          {
-            "start": "10:00",
-            "end": "14:00",
-            "locations": "Rrenc, Rapqë e Poshtme, Rapqë e Epërme, Plavë, Kërstec, Buçe, Brezne",
-            "reason": "Vendosja e ndarësit linjor"
-          },
-          {
-            "start": "10:00",
-            "end": "14:00",
-            "locations": "Vërshec, Staravuçinë, Reçan, Papaz, Mohlan, Greiçec, Dragaqinë, Dardhishtë e Ulët, Dardhishtë e Epërme, Çadrak, Budakovë, Brigada 123",
-            "reason": "Vendosja e ndarësit linjor."
-          }
-        ],
-        "status": "notice"
-      },
-      {
-        "region": "Ferizaj",
-        "date": "2026-12-18",
-        "text": "Punime të domosdoshme për siguri të sistemit\nNga TS 35/10kV Shtërpca do të ndërpritet: nga ora 10:00 deri në 14:00\nDalja 10 kV J06 Narcisi me kod 40044006\nVendet: Vërbeshticë, Sevce, Jazhincë, Brezovicë\nArsyeja: Vendosja e ndarësit linjor.\nNga TS 35/10kV Ferizaj III\nNë daljen 10 kV J03 Jezerci do të ndërpritet: nga ora 10:30 deri në 11:30\nTS 10/0.4 kV 40042003057-TS Jezerc - Kalanica\nTS 10/0.4 kV 40042003060-TS Jezerc - Mahalla Katundit\nTS 10/0.4 kV 40042003061-TS Jezerc - Ukzmajl\nTS 10/0.4 kV 40042003191-TS-Nerodime (Lagjja Rekaj)\nTS 10/0.4 kV 40042003264-TS Idriz Maloku_VILLA Blerim Adem Ramadani\nTS 10/0.4 kV 40042003275-TS Fiton Idriz Sojeva\nTS 10/0.4 kV 40042003276-TS Fadil Biba \"TE LISAT E JEZERCIT\" Sh.P.K.\nTS 10/0.4 kV 40042003277-TS Fatmir Hasani\nTS 10/0.4 kV 40042003341-TS Livadhet e Kishës 1\nTS 10/0.4 kV 40042003359-TS Besim Sadiku\nTS 10/0.4 kV 40042003366-TS Skender Selmani\nVendet: Jezerci, Nerodime e Poshtme, Jezerc, Jezerc, TS Skender Selmani\nArsyeja: Montimi i ndarësit linjor\nNga TS TS 35/10 KV Shtime do të ndërpritet: nga ora 09:00 deri 14:30\nDalja 10 kV J04 Carraleva me Kod 41046004\nVendet: Zborc, Topillë, Rancë, Raçak Rrasat e Reçakut, Raçak, Pjetërshticë, Llanishtë, Karaçicë, Greiçec, E Tiranës, Dugë, Devetak, Carralevë, Belincë, 2 Korriku\nArsyeja: Vendosja e ndaresit linjor\nNga TS TS 35/10 KV Shtime\nNë Daljen 10 kV J02 Koshare do të ndërpritet: nga ora 10:00 deri 15:00\nTS 10/0.4 kV 41046005145-TS Dremjak - Bajraktart\nTS 10/0.4 kV 41046005219-TS Dremjak-Pompat e Ujit\nTS 10/0.4 kV 41046005228-TS Labinoti-Brendi\nTS 10/0.4 kV 41046005229-TS Euro-fiks\nTS 10/0.4 kV 41046005144-TS Dremjak - Malok\nTS 10/0.4 kV 41046005146-TS Dremjak - shkolla\nTS 10/0.4 kV 41046005147-TS Dremjak - Dani\nTS 10/0.4 kV 41046005207-TS-Dramjak (Lagjia e Muhaxhereve)\nTS 10/0.4 kV 41046005224-TS Dramjak-Lagja Shahini - Vendet: Dramjak, Llojza, Llojza - Arsyeja: Vendosja e ndaresit linjor\nFrom TS TS 35/10 kV Shtime\nThe following outage will take place on the 10 kV J02 Koshare feeder from 10:00 to 15:00\nTS 10/0.4 kV 41046005145-TS Dremjak - Bajraktart\nTS 10/0.4 kV 41046005219-TS Dremjak-Pompat e Ujit\nTS 10/0.4 kV 41046005228-TS Labinoti-Brendi\nTS 10/0.4 kV 41046005229-TS Euro-fiks\nTS 10/0.4 kV 41046005144-TS Dremjak - Malok\nTS 10/0.4 kV 41046005146-TS Dremjak - shkolla\nTS 10/0.4 kV 41046005147-TS Dremjak - Dani\nTS 10/0.4 kV 41046005207-TS-Dramjak (Lagjia e Muhaxhereve)\nTS 10/0.4 kV 41046005224-TS Dramjak-Lagja Shahini\nLocations: Dramjak, Llojza, Llojza\nReason: Installation of a line disconnector\nPunime nga pala e tretë\nNga TS TS 110/35/10kV Bibaj do të ndërpritet: nga ora 09:00 deri në 14:00\nDalja 10 kV J09 Drejtimi i Komogllavës me kod 40000009\nVendet: Magj. Ferizaj-Kaçanik, Komogllavë, Gërlicë, Fshat i Vjetër\nArsyeja: Përfundimi i punimeve sipas PEE të aprovuar",
-        "outages": [
-          {
-            "start": "10:00",
-            "end": "14:00",
-            "locations": "Vërbeshticë, Sevce, Jazhincë, Brezovicë",
-            "reason": "Vendosja e ndarësit linjor."
-          },
-          {
-            "start": "10:30",
-            "end": "11:30",
-            "locations": "Jezerci, Nerodime e Poshtme, Jezerc, Jezerc, TS Skender Selmani",
-            "reason": "Montimi i ndarësit linjor"
-          },
-          {
-            "start": "09:00",
-            "end": "14:30",
-            "locations": "Zborc, Topillë, Rancë, Raçak Rrasat e Reçakut, Raçak, Pjetërshticë, Llanishtë, Karaçicë, Greiçec, E Tiranës, Dugë, Devetak, Carralevë, Belincë, 2 Korriku",
-            "reason": "Vendosja e ndaresit linjor"
-          },
-          {
-            "start": "10:00",
-            "end": "15:00",
-            "locations": "Dramjak, Llojza, Llojza -",
-            "reason": "Vendosja e ndaresit linjor From TS TS 35/10 kV Shtime The following outage will take place on the 10 kV J02 Koshare feeder from 10:00 to 15:00 TS 10/0.4 kV 41046005145-TS Dremjak - Bajraktart TS 10/0.4 kV 41046005219-TS Dremjak-Pompat e Ujit TS 10/0.4 kV 41046005228-TS Labinoti-Brendi TS 10/0.4 kV 41046005229-TS Euro-fiks TS 10/0.4 kV 41046005144-TS Dremjak - Malok TS 10/0.4 kV 41046005146-TS Dremjak - shkolla TS 10/0.4 kV 41046005147-TS Dremjak - Dani TS 10/0.4 kV 41046005207-TS-Dramjak (Lagjia e Muhaxhereve) TS 10/0.4 kV 41046005224-TS Dramjak-Lagja Shahini Locations: Dramjak, Llojza, Llojza Reason: Installation of a line disconnector Punime nga pala e tretë"
-          },
-          {
-            "start": "09:00",
-            "end": "14:00",
-            "locations": "Magj. Ferizaj-Kaçanik, Komogllavë, Gërlicë, Fshat i Vjetër",
-            "reason": "Përfundimi i punimeve sipas PEE të aprovuar"
-          }
-        ],
-        "status": "notice"
-      },
-      {
-        "region": "Mitrovicë",
-        "date": "2026-12-18",
-        "text": "Punime të domosdoshme për sigurinë e sistemit\nNga TS 110/10(20) kV Skenderaj do të ndërpritet: nga ora 10:00 deri në 15:00\nDalja 10 kV J03 Turiqevci me kod 74000006\nVendet: Vojnikë, Turiqevcë, Te Xhamia - Burojë, Reznik, Rakinicë, Ozdrim-Vojnik, Lllaush, Llaushë, Lagja Zyhrani - Llaushë, Lagja Zenullahu - Llaushë, Lagja Shala - Burojë, Lagja Shabani - Llaushë, Lagja Sallahor - Turqevcë, Lagja Lani - Llaushë, Lagja Duraku - Burojë, Kopiliq i Epërm, Kopiliq e Ulët, Kopiliq, Kllodernicë, Klinë e Ulët, Izbicë, Broj, Aqarevë\nArsyeja: Vendosja e ndarësit linjor\nNga TS 110/10 kV Vushtrria 2 do të ndërpritet: nga ora 10:00 deri në 15:00\nDalja 10 kV J06 Novolani me kod 73000005\nVendet: Vërnicë, Shallcë, Reznik (Makiqt), Reznik, Novolan, Mihaliq, Kollë, Druar, Bukosh\nArsyeja: Vendosja e ndarësit linjor\nNga TS TS 110/10(20) kV Skenderaj\nNë Daljen 10 kV J02 Terrnavci do të ndërpritet: nga ora 10:00 deri 15:00\nTS 10/0.4 kV 74000012017-Klinë Hamza\nTS 10/0.4 kV 74000012018-Kuqicë (Selimi)\nTS 10/0.4 kV 74000012019-Kuqicë (Smajli)\nTS 10/0.4 kV 74000012020-Kuqicë (Hasani)\nTS 10/0.4 kV 74000012021-Kuqicë (TSSH)\nVendet: Tërrnavcë, Kuqicë, Klinë e Ulët, Klinë e Mesme, Klina e poshtme, Klina e Epërme\nArsyeja: Montimi i ndaresit linjor",
-        "outages": [
-          {
-            "start": "10:00",
-            "end": "15:00",
-            "locations": "Vojnikë, Turiqevcë, Te Xhamia - Burojë, Reznik, Rakinicë, Ozdrim-Vojnik, Lllaush, Llaushë, Lagja Zyhrani - Llaushë, Lagja Zenullahu - Llaushë, Lagja Shala - Burojë, Lagja Shabani - Llaushë, Lagja Sallahor - Turqevcë, Lagja Lani - Llaushë, Lagja Duraku - Burojë, Kopiliq i Epërm, Kopiliq e Ulët, Kopiliq, Kllodernicë, Klinë e Ulët, Izbicë, Broj, Aqarevë",
-            "reason": "Vendosja e ndarësit linjor"
-          },
-          {
-            "start": "10:00",
-            "end": "15:00",
-            "locations": "Vërnicë, Shallcë, Reznik (Makiqt), Reznik, Novolan, Mihaliq, Kollë, Druar, Bukosh",
-            "reason": "Vendosja e ndarësit linjor"
-          },
-          {
-            "start": "10:00",
-            "end": "15:00",
-            "locations": "Tërrnavcë, Kuqicë, Klinë e Ulët, Klinë e Mesme, Klina e poshtme, Klina e Epërme",
-            "reason": "Montimi i ndaresit linjor"
-          }
-        ],
-        "status": "notice"
-      },
-      {
-        "region": "Gjakovë",
-        "date": "2026-12-18",
-        "text": "Punime të domosdoshme për sigurinë e sistemit\nNga TS 35/20 kV Malisheva do të ndërpritet: nga ora 10:00 deri në 15:00\nDalja 10 kV J11 Malisheva 2 me kod 82082054\nVendet: Rilindja Kombëtare, Hamdi Berisha, Gurbardhë, Gërmiz, Burim, Ilaz Agushi\nArsyeja: Vendosja e ndarësit linjor\nNga TS TS 110/10(20) kV Gjakova 2 do të ndërpritet: nga ora 10:00 deri 15:00\nDalja 10 kV J43 Bishtazhini me Kod 81000051\nVendet: Ura e Terzive, Smaqi, Ramamat, Pjetërshan, Pjetershan, Marmull, Marash, Lipovec, Kushavec, Kusar, Gjakovë, Gërçinë, Dol, Damjan, Bistrazhin\nArsyeja: Vendosja e ndaresit linjor\nPunime sipas projekteve investive\nNga TS TS 35/10 kV Gjakova I do të ndërprehet: nga ora 09:00 deri 17:00\nDalja 10 kV J10 Denji me Kod 82081007\nVendet: Vrajak, Ratkoc, Rakovin, Polluzhë, Kramovik, Guri i Kuq, Dobidol, Dejnë, Çifllak, Bratotin\nArsyeja: Vendosja e shtyllave të T.M.",
-        "outages": [
-          {
-            "start": "10:00",
-            "end": "15:00",
-            "locations": "Rilindja Kombëtare, Hamdi Berisha, Gurbardhë, Gërmiz, Burim, Ilaz Agushi",
-            "reason": "Vendosja e ndarësit linjor"
-          },
-          {
-            "start": "10:00",
-            "end": "15:00",
-            "locations": "Ura e Terzive, Smaqi, Ramamat, Pjetërshan, Pjetershan, Marmull, Marash, Lipovec, Kushavec, Kusar, Gjakovë, Gërçinë, Dol, Damjan, Bistrazhin",
-            "reason": "Vendosja e ndaresit linjor Punime sipas projekteve investive"
-          },
-          {
-            "start": "09:00",
-            "end": "17:00",
-            "locations": "Vrajak, Ratkoc, Rakovin, Polluzhë, Kramovik, Guri i Kuq, Dobidol, Dejnë, Çifllak, Bratotin",
-            "reason": "Vendosja e shtyllave të T.M."
-          }
-        ],
-        "status": "notice"
-      },
-      {
-        "region": "Gjilan",
-        "date": "2026-12-18",
-        "text": "Punime të domosdoshme për siguri të sistemit\nNga TS TS 35/10 kV Kllokot do të ndërpritet: nga ora 10:00 deri 15:00\nDalja 10 kV J04 Kllokoti me Kod 61065004\nVendet: Radivojc-Hyrje, Kllokot, Radivojcë, Radivojcë-Privat, Skifteraj-te shkolla, Radivojc-killa, Radivojc-Ruga e Devajes, PISHINA \"BASHKIMI\" Selami Sadiku, Budrikë, Budrikë, Budrikë - Xhamia, Remnik-hyrje, Remnik-Shkolla, Remnik-te Lumi, Remnik-Mahalla e Eperme, Skifteraj-Toplant, Skifteraj, Skifteraj-Rustovit, Skifteraj -Lutak, Radivojcë-Sabiti, Kllokot e Re, Remnik te Livadhet, Skifterj-pompa e ujit, Skifteraj, Te Zabeli, Budrikë te varrezat, Remnik - te malokt, TS e KEDS-it, Kllokot - te Komuna, TS-privat, Faruk Sabedini, TS-privat, Ismajl Ilaz Shallti, TS-privat, \"VIVA FRESH\" SH.P.K. Xhevdet Milaim Rexhepi, Kllokot, Budrikë, te Shkolla\nArsyeja: Vendosja e ndaresit linjor",
-        "outages": [
-          {
-            "start": "10:00",
-            "end": "15:00",
-            "locations": "Radivojc-Hyrje, Kllokot, Radivojcë, Radivojcë-Privat, Skifteraj-te shkolla, Radivojc-killa, Radivojc-Ruga e Devajes, PISHINA \"BASHKIMI\" Selami Sadiku, Budrikë, Budrikë, Budrikë - Xhamia, Remnik-hyrje, Remnik-Shkolla, Remnik-te Lumi, Remnik-Mahalla e Eperme, Skifteraj-Toplant, Skifteraj, Skifteraj-Rustovit, Skifteraj -Lutak, Radivojcë-Sabiti, Kllokot e Re, Remnik te Livadhet, Skifterj-pompa e ujit, Skifteraj, Te Zabeli, Budrikë te varrezat, Remnik - te malokt, TS e KEDS-it, Kllokot - te Komuna, TS-privat, Faruk Sabedini, TS-privat, Ismajl Ilaz Shallti, TS-privat, \"VIVA FRESH\" SH.P.K. Xhevdet Milaim Rexhepi, Kllokot, Budrikë, te Shkolla",
-            "reason": "Vendosja e ndaresit linjor"
-          }
-        ],
-        "status": "notice"
-      },
-      {
-        "region": "Prishtinë",
-        "date": "2026-12-19",
-        "text": "Punime të domosdoshme për sigurinë e sistemit\nNga TS 110/35/10kV Prishtina 1 do të ndërpritet: nga ora 13:00 deri në 14:00\nDalja 10 kV J10 Përparimi me kod 10000005\nVendet: Tregu i Gjelbër, Te Amortizerat, Dëshmorët e Kombit, 414. Rr. Tahir Zajmi, 201. Kalabria Tahir Zajmi\nArsyeja: Ndërrim i TMRR\nNga TS 220/10kV Drenasi do të ndërpritet: nga ora 10:00 deri në 11:00\nDalja 10 kV J03 Baicë me kod 16100008\nVendet: Tërdevc, Drenas xxx, Drenas, Çikatovë e Re, Baicë, Abri, 812. Baincë\nArsyeja: Ndërrim i TMRR\nNga TS TS 220/35/10(20)kV Podujeva do të ndërpritet: nga ora 10:00 deri 14:00\nDalja 10 kV J16 Letanci me Kod 14000012\nVendet: Revluq, Peran, Pakashtic, Obrangjë, Obranç, Obranč, Letanc, Katunishtë, Katunisht, Hekurudha L.29, Fushalitë, Fsh. Revuqë, Fsh. Pakashticë, Dvorishte, Dobratin, Dobërdol, Bradash, Besianë, Besiana, Bardash, 874.Bajqinë, 720.Brigadat\nArsyeja: Vendosja e ndarësit linior TM\nNga TS TS 35/20 kV Fushë Kosova II\nNë Daljen 10 kV J08 Dalja F.K nr. 5 do të ndërpritet: nga ora 08:30 deri 16:30\nTS 10/0.4 kV 10012286169-NNT, Art Konstrucion\nVendet: Dardania Lok\nArsyeja: Ndërrimi i njehsorëve elektrikë\nNga TS TS 110/10(20)kV Prishtina 7\nNë Daljen 10 kV J24 PR7 Dalja Nr. 2 do të ndërpritet: nga ora 08:30 deri 16:30\nTS 10/0.4 kV 19000073313-Bregu i Diellit I trafa 4\nVendet: 10. K. e Diellit Zona Qendër Lokali 2\nArsyeja: Ndërrimi i njehsorëve elektrikë\nNga TS TS 220/10kV Drenasi do të ndërpritet: nga ora 10:00 deri 15:00\nDalja 10 kV J28 Llapushniku me Kod 16100028\nVendet: Vućak-Vuqak, Terpezë, Orllat, Negrovc, Negroc, Llapushnik, Kleqk, Gjurgjicë, Fshati i Ri, Fshati i Ri - Malishevë, Fsh. Llapushnik magjistrale PR-PE, Fsh. Terpez, Fsh. Llapushnik, Fatos, Drenasi II, Drenas, Divilak, Burim Gashi, Berish, Arllat\nArsyeja: Vendosja e një ndarësi linjor të TM\nNga TS TS 110/35/10(20)kV Fushë Kosova do të ndërpritet: nga ora 09:00 deri 09:15 dhe nga ora 13:45 deri 14:00\nDalja 10 kV J09 Fushë Kosova I me Kod 15100006\nVendet: Zona Kadastrale, Te Varrezat, Rr. Hajrullah Zymi, Nakaradë, Lis Mire p.n., KUVENDI I ARBËRIT p.n., Ejup Gashi, Dardhisht te hiri, Dardhisht, Daedhisht2, Azem Jashanica, Afer betonjerkes, Abdullah Pllana, 42. Rr. Lidhja e Prizrenit Nr. 11\nArsyeja: Vendosja e ndarësit linjor TM\nNga TS TS 110/35/10(20)kV Fushë Kosova\nNë Daljen 10 kV J09 Fushë Kosova I me Kod 15100006 do të ndërpritet: nga ora 09:00 deri 14:00\nTS 10/0.4 kV 15100006125-Nakarad e re TSSH\nTS 10/0.4 kV 15100006056-ABB-Betonjerka\nTS 10/0.4 kV 15100006262-Liridon Berisha\"DP&PARTNERS\"SH.P.K.\nTS 10/0.4 kV 15100006149-Tregtia NTN-Dardhishte\nTS 10/0.4 kV 15100006266-Qazim Sylaj \"Qami Construction\"shpk\nTS 10/0.4 kV 15100006225-Naim Cakiqi\"AC BETON\"SH.P.K\"\nTS 10/0.4 kV 15100006199-Valdet Shaqiri \"REC-KOS\"shpk\nTS 10/0.4 kV 15100006113-\"REC-KOS\"shpk\nVendet: 42. Rr. Lidhja e Prizrenit Nr. 11, Afer betonjerkes, Liridon Berisha\"DP&PARTNERS\"SH.P.K., Dardhisht te hiri, Rr. Hajrullah Zymi, Zona Kadastrale, Te Varrezat, Te Varrezat\nArsyeja: Vendosja e ndarësit linjor TM\nNga TS TS 35/10kV Koliqi do të ndërpritet: nga ora 11:00 deri 15:15\nDalja 10 kV J02 Sharban me Kod 14016003\nVendet: Tërnavë, Ternavë, Sharban, Halabak, Fsh. Sharban, Dyz, Brainë p.n., Bello Pojë\nArsyeja: Vendosja e ndarësve linjorë.",
-        "outages": [
-          {
-            "start": "13:00",
-            "end": "14:00",
-            "locations": "Tregu i Gjelbër, Te Amortizerat, Dëshmorët e Kombit, 414. Rr. Tahir Zajmi, 201. Kalabria Tahir Zajmi",
-            "reason": "Ndërrim i TMRR"
-          },
-          {
-            "start": "10:00",
-            "end": "11:00",
-            "locations": "Tërdevc, Drenas xxx, Drenas, Çikatovë e Re, Baicë, Abri, 812. Baincë",
-            "reason": "Ndërrim i TMRR"
-          },
-          {
-            "start": "10:00",
-            "end": "14:00",
-            "locations": "Revluq, Peran, Pakashtic, Obrangjë, Obranç, Obranč, Letanc, Katunishtë, Katunisht, Hekurudha L.29, Fushalitë, Fsh. Revuqë, Fsh. Pakashticë, Dvorishte, Dobratin, Dobërdol, Bradash, Besianë, Besiana, Bardash, 874.Bajqinë, 720.Brigadat",
-            "reason": "Vendosja e ndarësit linior TM"
-          },
-          {
-            "start": "08:30",
-            "end": "16:30",
-            "locations": "Dardania Lok",
-            "reason": "Ndërrimi i njehsorëve elektrikë"
-          },
-          {
-            "start": "08:30",
-            "end": "16:30",
-            "locations": "10. K. e Diellit Zona Qendër Lokali 2",
-            "reason": "Ndërrimi i njehsorëve elektrikë"
-          },
-          {
-            "start": "10:00",
-            "end": "15:00",
-            "locations": "Vućak-Vuqak, Terpezë, Orllat, Negrovc, Negroc, Llapushnik, Kleqk, Gjurgjicë, Fshati i Ri, Fshati i Ri - Malishevë, Fsh. Llapushnik magjistrale PR-PE, Fsh. Terpez, Fsh. Llapushnik, Fatos, Drenasi II, Drenas, Divilak, Burim Gashi, Berish, Arllat",
-            "reason": "Vendosja e një ndarësi linjor të TM"
-          },
-          {
-            "start": "09:00",
-            "end": "09:15",
-            "locations": "",
-            "reason": ""
-          },
-          {
-            "start": "13:45",
-            "end": "14:00",
-            "locations": "Zona Kadastrale, Te Varrezat, Rr. Hajrullah Zymi, Nakaradë, Lis Mire p.n., KUVENDI I ARBËRIT p.n., Ejup Gashi, Dardhisht te hiri, Dardhisht, Daedhisht2, Azem Jashanica, Afer betonjerkes, Abdullah Pllana, 42. Rr. Lidhja e Prizrenit Nr. 11",
-            "reason": "Vendosja e ndarësit linjor TM"
-          },
-          {
-            "start": "09:00",
-            "end": "14:00",
-            "locations": "42. Rr. Lidhja e Prizrenit Nr. 11, Afer betonjerkes, Liridon Berisha\"DP&PARTNERS\"SH.P.K., Dardhisht te hiri, Rr. Hajrullah Zymi, Zona Kadastrale, Te Varrezat, Te Varrezat",
-            "reason": "Vendosja e ndarësit linjor TM"
-          },
-          {
-            "start": "11:00",
-            "end": "15:15",
-            "locations": "Tërnavë, Ternavë, Sharban, Halabak, Fsh. Sharban, Dyz, Brainë p.n., Bello Pojë",
-            "reason": "Vendosja e ndarësve linjorë."
-          }
-        ],
-        "status": "notice"
-      },
-      {
-        "region": "Pejë",
-        "date": "2026-12-19",
-        "text": "Punime të domosdoshme për siguri të sistemit\nNga TS TS 110/10(20)kV Istogu do të ndërpritet: nga ora 09:00 deri 14:00\nDalja 10 kV J03 Kovraga me Kod 54000003\nVendet: KOVRAGË, Kovrag, Guragoc, Dubravë, Dubrav\nArsyeja: Montim i ndarësit linjor.\nNga TS TS 35/10kV Isniqi do të ndërpritet: nga ora 10:00 deri 15:30\nDalja 10 kV J03 Bletarija me kod 53057004\nVendet: Voksh, UÇK, Strellc i Epërm, Skenderbeu, Polana, Pobergjë, Pobergje, Pobergj, Isniq, Hulaj, Deçan\nArsyeja: Vendosja e ndarësit linjor",
-        "outages": [
-          {
-            "start": "09:00",
-            "end": "14:00",
-            "locations": "KOVRAGË, Kovrag, Guragoc, Dubravë, Dubrav",
-            "reason": "Montim i ndarësit linjor."
-          },
-          {
-            "start": "10:00",
-            "end": "15:30",
-            "locations": "Voksh, UÇK, Strellc i Epërm, Skenderbeu, Polana, Pobergjë, Pobergje, Pobergj, Isniq, Hulaj, Deçan",
-            "reason": "Vendosja e ndarësit linjor"
-          }
-        ],
-        "status": "notice"
-      },
-      {
-        "region": "Prizren",
-        "date": "2026-12-19",
-        "text": "Punime të domosdoshme për siguri të sistemit\nNga TS TS 35/10 kV Prizreni IV do të ndërpritet: nga ora 09:30 deri 11:00\nDalja 10 kV J16 Kfori Turk me Kod 30033016\nVendet: William Walker, Turgut Ozal, Tirana, Mbreti Pleurat, Liman Shala, Kukësi, Elbasani, Bajram Curri\nArsyeja: Ndërrimi i pikës matëse dhe TMRR-ve\nNga TS TS 35/10 kV Sharri (Dragash) do të ndërpritet: nga ora 10:00 deri 15:00\nDalja 10 kV J02 Restelica me Kod 30036002\nVendet: Zlipotok, Vranishtë, Restelicë, Orqushë, Mlikë, Lubovishtë, Kukjan, Krushevë, Glloboçicë\nArsyeja: Vendosja e ndarësit linjor.\nNga TS TS 110/35/10 kV Prizreni 1 do të ndërpritet: nga ora 10:00 deri 15:00\nDalja 10 kV J16 \"5 Dëshmorët\" me Kod 30000016\nVendet: Verrat e Llukës, Tranzitit, Skender Latifi, Sadik Ramë, Ismet Gashi, Ismail Qemali, Enver Hadri, Beteja e Pashtrikut, Aziz Kelmendi, Arban, Afrim Bytyçi\nArsyeja: Vendosja e ndarësit linjor",
-        "outages": [
-          {
-            "start": "09:30",
-            "end": "11:00",
-            "locations": "William Walker, Turgut Ozal, Tirana, Mbreti Pleurat, Liman Shala, Kukësi, Elbasani, Bajram Curri",
-            "reason": "Ndërrimi i pikës matëse dhe TMRR-ve"
-          },
-          {
-            "start": "10:00",
-            "end": "15:00",
-            "locations": "Zlipotok, Vranishtë, Restelicë, Orqushë, Mlikë, Lubovishtë, Kukjan, Krushevë, Glloboçicë",
-            "reason": "Vendosja e ndarësit linjor."
-          },
-          {
-            "start": "10:00",
-            "end": "15:00",
-            "locations": "Verrat e Llukës, Tranzitit, Skender Latifi, Sadik Ramë, Ismet Gashi, Ismail Qemali, Enver Hadri, Beteja e Pashtrikut, Aziz Kelmendi, Arban, Afrim Bytyçi",
-            "reason": "Vendosja e ndarësit linjor"
-          }
-        ],
-        "status": "notice"
-      },
-      {
-        "region": "Ferizaj",
-        "date": "2026-12-19",
-        "text": "Punime të domosdoshme për siguri të sistemit\nNga TS TS 35/10kV Kaçaniku\nNë Daljen 10 kV J02 Pylltaria me Kod 40043004 do të ndërpritet: nga ora 10:00 deri 14:00\nTS 10/0.4 kV -\nTS 10/0.4 kV 40043004083-Kërbliq - Rek\nTS 10/0.4 kV 40043004085-Kërbliq - Leskovicë\nVendet: U Ç K, Skënderbeu, Runjevë, Llanishtë, Lagjja e Re, Kërbliq, Ismajl Raka, Gjurgjedell, Emin Duraku, Drenogllavë, Dëshmorët e Lirisë, Kërbliq, Kërbliq\nArsyeja: Vendosja e ndarësit linjor\nPunime me projekte investive\nNga TS TS 35/10kV Kaçaniku do të ndërpritet: nga ora 08:30 deri në 18:30\nDalja 10 kV J07 Bobi me kod 40043002\nVendet: Vëllezërit Çaka, Strazhë, Puset e Nikës, Laq, Kotlinë, Kaçanik, Ivajë, Gajre, Bob\nArsyeja: Vënia në punë e trafos së re dhe kthinave në Projektin Bobi!\nNga TS TS 110/35/10kV Lipjani do të ndërpritet: nga ora 10:00 deri 14:00\nDalja 10 kV J25 Zona Industriale 2 me Kod 41000025\nVendet: Magj. Prishtinë - Ferizaj, Magj. Lipjan - Prishtinë (afër QMI), Magj. Lipjan - Prishtinë, Magj. Ferizaj-Prishtinë, Llapnasellë, Livagjë, Konjuh\nArsyeja: Vendosja e ndarësit linjor\nNga TS TS 35/10kV Ferizaj III do të ndërpritet: nga ora 10:30 deri 15:30\nDalja 10 kV J07 Gaçka me Kod 40042002\nVendet: Varosh, Sllatinë, Semajë, Nikadin, Kashtanjevë, Izhancë, Gremë, Gërlicë e Epërme, Gaçkë, Burrnik, Bajnicë\nArsyeja: Vendosja e ndarësit linjorë",
-        "outages": [
-          {
-            "start": "10:00",
-            "end": "14:00",
-            "locations": "U Ç K, Skënderbeu, Runjevë, Llanishtë, Lagjja e Re, Kërbliq, Ismajl Raka, Gjurgjedell, Emin Duraku, Drenogllavë, Dëshmorët e Lirisë, Kërbliq, Kërbliq",
-            "reason": "Vendosja e ndarësit linjor Punime me projekte investive"
-          },
-          {
-            "start": "08:30",
-            "end": "18:30",
-            "locations": "Vëllezërit Çaka, Strazhë, Puset e Nikës, Laq, Kotlinë, Kaçanik, Ivajë, Gajre, Bob",
-            "reason": "Vënia në punë e trafos së re dhe kthinave në Projektin Bobi!"
-          },
-          {
-            "start": "10:00",
-            "end": "14:00",
-            "locations": "Magj. Prishtinë - Ferizaj, Magj. Lipjan - Prishtinë (afër QMI), Magj. Lipjan - Prishtinë, Magj. Ferizaj-Prishtinë, Llapnasellë, Livagjë, Konjuh",
-            "reason": "Vendosja e ndarësit linjor"
-          },
-          {
-            "start": "10:30",
-            "end": "15:30",
-            "locations": "Varosh, Sllatinë, Semajë, Nikadin, Kashtanjevë, Izhancë, Gremë, Gërlicë e Epërme, Gaçkë, Burrnik, Bajnicë",
-            "reason": "Vendosja e ndarësit linjorë"
-          }
-        ],
-        "status": "notice"
-      },
-      {
-        "region": "Mitrovicë",
-        "date": "2026-12-19",
-        "text": "Punime të domosdoshme për siguri të sistemit\nNga TS TS 110/10 kV Vushtrria 2 do të ndërpritet: nga ora 09:00 deri 14:30\nDalja 10 kV J07 Stacioni Hekurudhor me Kod 73000004\nVendet: Taraxhë, Shtruher, Shtitaricë, Rr. Drenicës, Pantinë, Oshlan, Novolan, Liqej, Galicë, Dubovcë, Dolak, Bukosh, Bruznik, Beqiq, Balincë, Ashlan, Akrashticë\nArsyeja: Vendosja e ndarësit linjor",
-        "outages": [
-          {
-            "start": "09:00",
-            "end": "14:30",
-            "locations": "Taraxhë, Shtruher, Shtitaricë, Rr. Drenicës, Pantinë, Oshlan, Novolan, Liqej, Galicë, Dubovcë, Dolak, Bukosh, Bruznik, Beqiq, Balincë, Ashlan, Akrashticë",
-            "reason": "Vendosja e ndarësit linjor"
-          }
-        ],
-        "status": "notice"
-      },
-      {
-        "region": "Gjakovë",
-        "date": "2026-12-19",
-        "text": "Punime të domosdoshme për sigurinë e sistemit\nNga TS 35/20 kV Malisheva do të ndërpritet: nga ora 10:00 deri në 15:00\nDalja 10 kV J05 Banja me kod 82082058\nVendet: Kërvasari, Gajrak, Banjë, Gjergj Kastrioti-Skënderbeu\nArsyeja: Vendosja e ndarësit linjor",
-        "outages": [
-          {
-            "start": "10:00",
-            "end": "15:00",
-            "locations": "Kërvasari, Gajrak, Banjë, Gjergj Kastrioti-Skënderbeu",
-            "reason": "Vendosja e ndarësit linjor"
-          }
-        ],
-        "status": "notice"
-      },
-      {
-        "region": "Gjilan",
-        "date": "2026-12-19",
-        "text": "Punime të domosdoshme për siguri të sistemit\nNga TS TS 110/20(10) kV Kamenica\nNë Daljen 10 kV J04 Strezovci do të ndërpritet: nga ora 10:00 deri 15:00\nTS 10/0.4 kV 62000005035-Bushenicë\nTS 10/0.4 kV 62000005036-TS-036-Strezovc\nTS 10/0.4 kV 62000005037-Strezovc-1\nTS 10/0.4 kV 62000005038-Kosovicë\nTS 10/0.4 kV 62000005039-TS-Carevc-039\nTS 10/0.4 kV 62000005040-TS-040-Bushinc\nTS 10/0.4 kV 62000005041-Tirinc-TS-041\nTS 10/0.4 kV 62000005042-Strezovci-2\nTS 10/0.4 kV 62000005047-Krileva 1\nTS 10/0.4 kV 62000005048-Krileva -2\nTS 10/0.4 kV 62000005049-Leshtar\nTS 10/0.4 kV 62000005050-Bolevc\nTS 10/0.4 kV 62000005052-Kremenata -1\nTS 10/0.4 kV 62000005053-Kremenata -2\nTS 10/0.4 kV 62000005054-Rahovic\nTS 10/0.4 kV 62000005055-Grexhenik\nTS 10/0.4 kV 62000005057-Srezovci III\nTS 10/0.4 kV 62000005059-Krileve\nTS 10/0.4 kV 62000005060-TS-060-Leshtar\nTS 10/0.4 kV 62000005061-Jastrebac\nTS 10/0.4 kV 62000005063-Rahovice i ri\nVendet: Buxhenicë, Hajnoc, Krilevë, Strezoc, Tirincë, Bolec, Strezoc, Kosovicë, Carevc, Bushincë, Rr. Edit Durhami, Tirincë, Leshtar, Strezoc, Berivojcë, Krilevë, Zhegër, Krilevë, Leshtar, Bolec, Leshtar, Reçan, Kremenatë, Strezoc, Tugjec, Rahovicë, Gragjenik, Leshtar, Strezoc, Krilevë, Krilevë, Leshtar, Strezoc, Rahovicë\nArsyeja: Vendosja e ndaresit linjor\nNga TS TS 35/10 kV Gjilani II do të ndërpritet: nga ora 10:00 deri 15:00\nDalja 10 kV Kufca me Kod 60061006\nVendet: Ts Poredini, Kufca, Kufca 1, Melcë, Draganca, Makreshi në Hyrje, Manastiri, Makreshi, Makresh i Epërm, Kufca, Makresh i Epërm, Makresh, Manastiri 2, Dragancë, TS-privat Ilmi Bajram Krasniqi, TS-privat Enver Zylfiu, TS-privat, Dibran Mehmeti, TS-privat, ,,Labi Alegro''shpk, TS-privat, Adem Ibrahimi\nArsyeja: Vendosja e ndaresit linjor\nNga TS TS 35/10 kV Rrafshina do të ndërpritet: nga ora 10:30 deri 15:00\nDalja 10 kV J01 Stublla me Kod 61067001\nVendet: Shoshare, Letnicë-Shtyllë, Letnicë, Vërnakollë, Kisha-Gërnçar, podgorc-shqiptart, Podgorc-Shkolla, GURËTHYES \"GURI COMPANY\" Arsim Rifat Rexhepi, 'BENTOKOSI - RI'' SH.P.K. Kadri Jakup Ibrahimi, Tekstili +Lekura, KRUK \"HIDROMORAVA\" Ujësjellësi Letnicë, Stublla-Shkolla, Stublla-Kisha, Goden, Stublla-Mihillët, Gërnqarë, Vërboc-te ura, Vërboc-Kulla, Pompa, Lubishtë P, ZHAVOR COMPANY SH.P.K. Sadri Tahir Rexhepi, Stubëll-te Shkolla, ELEKTROSTUBLLA Marjan Palë Ramaj, Te haxhi Beqa, FBM SH.P.K. Dodë Gjergj Toma, Zef Demaj, Stubëll (Te Elektrostublla), Stubëll e Epërme, Lubishtë (në hyrje - Imerovit)\nArsyeja: Vendosja e ndarësit linjor",
-        "outages": [
-          {
-            "start": "10:00",
-            "end": "15:00",
-            "locations": "Buxhenicë, Hajnoc, Krilevë, Strezoc, Tirincë, Bolec, Strezoc, Kosovicë, Carevc, Bushincë, Rr. Edit Durhami, Tirincë, Leshtar, Strezoc, Berivojcë, Krilevë, Zhegër, Krilevë, Leshtar, Bolec, Leshtar, Reçan, Kremenatë, Strezoc, Tugjec, Rahovicë, Gragjenik, Leshtar, Strezoc, Krilevë, Krilevë, Leshtar, Strezoc, Rahovicë",
-            "reason": "Vendosja e ndaresit linjor"
-          },
-          {
-            "start": "10:00",
-            "end": "15:00",
-            "locations": "Ts Poredini, Kufca, Kufca 1, Melcë, Draganca, Makreshi në Hyrje, Manastiri, Makreshi, Makresh i Epërm, Kufca, Makresh i Epërm, Makresh, Manastiri 2, Dragancë, TS-privat Ilmi Bajram Krasniqi, TS-privat Enver Zylfiu, TS-privat, Dibran Mehmeti, TS-privat, ,,Labi Alegro''shpk, TS-privat, Adem Ibrahimi",
-            "reason": "Vendosja e ndaresit linjor"
-          },
-          {
-            "start": "10:30",
-            "end": "15:00",
-            "locations": "Shoshare, Letnicë-Shtyllë, Letnicë, Vërnakollë, Kisha-Gërnçar, podgorc-shqiptart, Podgorc-Shkolla, GURËTHYES \"GURI COMPANY\" Arsim Rifat Rexhepi, 'BENTOKOSI - RI'' SH.P.K. Kadri Jakup Ibrahimi, Tekstili +Lekura, KRUK \"HIDROMORAVA\" Ujësjellësi Letnicë, Stublla-Shkolla, Stublla-Kisha, Goden, Stublla-Mihillët, Gërnqarë, Vërboc-te ura, Vërboc-Kulla, Pompa, Lubishtë P, ZHAVOR COMPANY SH.P.K. Sadri Tahir Rexhepi, Stubëll-te Shkolla, ELEKTROSTUBLLA Marjan Palë Ramaj, Te haxhi Beqa, FBM SH.P.K. Dodë Gjergj Toma, Zef Demaj, Stubëll (Te Elektrostublla), Stubëll e Epërme, Lubishtë (në hyrje - Imerovit)",
-            "reason": "Vendosja e ndarësit linjor"
-          }
-        ],
-        "status": "notice"
-      },
-      {
-        "region": "Prishtinë",
-        "date": "2026-12-20",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
-      {
-        "region": "Pejë",
-        "date": "2026-12-20",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
-      {
-        "region": "Prizren",
-        "date": "2026-12-20",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
-      {
-        "region": "Ferizaj",
-        "date": "2026-12-20",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
-      {
-        "region": "Mitrovicë",
-        "date": "2026-12-20",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
-      {
-        "region": "Gjakovë",
-        "date": "2026-12-20",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
-      {
-        "region": "Gjilan",
-        "date": "2026-12-20",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
       {
         "region": "Prishtinë",
         "date": "2026-12-21",
@@ -567,23 +118,56 @@
       {
         "region": "Prishtinë",
         "date": "2026-12-22",
-        "text": "",
-        "outages": [],
-        "status": "none"
+        "text": "Punime të domosdoshme për siguri të sistemit\nNga NS 35/10[kV] Koliqi do të ndërpritet:\nDalja 10[kV] J08 Keqekollë-Hajkobillë (kodi: 14016004) nga ora 11:00 deri në ora 15:30.\nVendet: Keqekollë, Prapashticë, Hajkobillë, Dabishevc, Mutivodë.\nArsyeja: Vendosja e ndarësit linjor.\nNga NS 35/10(20)[kV] Mazgiti do të ndërpritet:\nDalja 20[kV] J15 Breznicë (kodi: 15019009) nga ora 10:30 deri në ora 15:30\nVendet: Breznica, Kozarica dhe Barileva.\nArsyeja: Vendosja e ndarësit linjor.",
+        "outages": [
+          {
+            "start": "11:00",
+            "end": "15:30",
+            "locations": "Keqekollë, Prapashticë, Hajkobillë, Dabishevc, Mutivodë.",
+            "reason": "Vendosja e ndarësit linjor."
+          },
+          {
+            "start": "10:30",
+            "end": "15:30",
+            "locations": "Breznica, Kozarica dhe Barileva.",
+            "reason": "Vendosja e ndarësit linjor."
+          }
+        ],
+        "status": "notice"
       },
       {
         "region": "Pejë",
         "date": "2026-12-22",
-        "text": "",
-        "outages": [],
-        "status": "none"
+        "text": "Punime të domosdoshme për siguri të sistemit\nNga NS 110/10[kV] Klina do të ndërpritet:\nDalja 10[kV] J10 Jashanica (kodi: 52000003) nga ora 10:00 deri në ora 15:30\nVendet: Pograxh, Qupev, Jellovc, Resnik, Jashanica si dhe Led Light Tehnology-BRRE\nArsyeja: Vendosja e ndarësve linjorë.\nVërejtje: Ka BRRE!\nNga NS 110/10[kV] Klina do të ndërpritet:\nDalja 10[kV] Gllareva (kodi: 52000009) nga ora 09:30 deri në ora 10:00\nVendet: Dresniku, shkolla, Benita kompani, Gllareva 1, Veselajt 2, 3, 4, Morinët 5 shkolla, Rixheva 1 dhe 2, Stapanica 2, Zabërgja, Qabiqi 1, 2 dhe 3, Gllarevë Antena e Ipko-s, depo M. Jaha, Mirusha transport, Lagjja Buzalla.\nArsyeja: Shkyçje e konsumatorit për borxh.",
+        "outages": [
+          {
+            "start": "10:00",
+            "end": "15:30",
+            "locations": "Pograxh, Qupev, Jellovc, Resnik, Jashanica si dhe Led Light Tehnology-BRRE",
+            "reason": "Vendosja e ndarësve linjorë. Vërejtje: Ka BRRE!"
+          },
+          {
+            "start": "09:30",
+            "end": "10:00",
+            "locations": "Dresniku, shkolla, Benita kompani, Gllareva 1, Veselajt 2, 3, 4, Morinët 5 shkolla, Rixheva 1 dhe 2, Stapanica 2, Zabërgja, Qabiqi 1, 2 dhe 3, Gllarevë Antena e Ipko-s, depo M. Jaha, Mirusha transport, Lagjja Buzalla.",
+            "reason": "Shkyçje e konsumatorit për borxh."
+          }
+        ],
+        "status": "notice"
       },
       {
         "region": "Prizren",
         "date": "2026-12-22",
-        "text": "",
-        "outages": [],
-        "status": "none"
+        "text": "Punime të domosdoshme për siguri të sistemit\nNga NS 35/10[kV] Zhuri do të ndërpritet:\nDalja 10 [kV] Poslishta (kodi: 30035006) nga ora 10:00 deri në ora 15:00\nVendet: Fshatrat: Grazhdanik, Kobajë, Muradem, Nashec (një pjesë), Poslishtë dhe Vlashnjë.\nArsyeja: Vendosja e ndarësit linjor.",
+        "outages": [
+          {
+            "start": "10:00",
+            "end": "15:00",
+            "locations": "Fshatrat: Grazhdanik, Kobajë, Muradem, Nashec (një pjesë), Poslishtë dhe Vlashnjë.",
+            "reason": "Vendosja e ndarësit linjor."
+          }
+        ],
+        "status": "notice"
       },
       {
         "region": "Ferizaj",
@@ -595,30 +179,216 @@
       {
         "region": "Mitrovicë",
         "date": "2026-12-22",
+        "text": "Punime të domosdoshme për siguri të sistemit\nNga NS 110/10[kV] Skenderaj do të ndërpritet:\nDalja 10[kV] Turiqevci (kodi: 74000006) nga ora 10:00 deri në ora 15:00\nVendet: Fshatrat: Açarevë, Burojë, Burojë-Lagja: Beqani, Duraku, Haliti, Hoti, Kastrati, Man Hajdini, Shala, Thaqi dhe te Xhamia, Izbicë një pjesë, Klladernicë (një pjesë), Klinë e Ulët (një pjesë), Kopiliç, Kopiliç-Lagja: Marinëve, Hatalaku, Kadrija, Kuqani, Smaka dhe Veseli, Kopiliç i Epërm, Kopiliç i Poshtëm, Turiçevc, Turiçevc-Lagja: Abazi, Ali Obrija, Halimi, Hoti dhe Lutani, Llaushë, Rakinicë një pjesë, Resnik (një pjesë) dhe Vojnik.\nArsyeja: Vendosja e ndarësit linjor.",
+        "outages": [
+          {
+            "start": "10:00",
+            "end": "15:00",
+            "locations": "Fshatrat: Açarevë, Burojë, Burojë-Lagja: Beqani, Duraku, Haliti, Hoti, Kastrati, Man Hajdini, Shala, Thaqi dhe te Xhamia, Izbicë një pjesë, Klladernicë (një pjesë), Klinë e Ulët (një pjesë), Kopiliç, Kopiliç-Lagja: Marinëve, Hatalaku, Kadrija, Kuqani, Smaka dhe Veseli, Kopiliç i Epërm, Kopiliç i Poshtëm, Turiçevc, Turiçevc-Lagja: Abazi, Ali Obrija, Halimi, Hoti dhe Lutani, Llaushë, Rakinicë një pjesë, Resnik (një pjesë) dhe Vojnik.",
+            "reason": "Vendosja e ndarësit linjor."
+          }
+        ],
+        "status": "notice"
+      },
+      {
+        "region": "Gjakovë",
+        "date": "2026-12-22",
+        "text": "Punime të domosdoshme për siguri të sistemit\nNga NS 35/10[kV] Gjakova I do të ndërpritet:\nDalja 10[kV] J10 Ponosheci (kodi: 80080053) nga ora 10:00 deri në ora 15:00\nVendet: Fshatrat: Babaj Bokës, Dallashaj, Devë, Duzhnjë, Gusk, Jahoc, Korenicë, Madanaj, Mejë, Morinë, Nec, Orize, Ponoshec, Popoc, Ramoc, Rracaj, Rrypaj, Sheremet, Shishman, Smolicë.\nArsyeja: Vendosja e ndarësit linjor.\nNga NS 35/10 [kV] Xërxa do të ndërpritet:\nDalja 10[kV] J11 Ratkoci (kodi: 82081006) nga ora 10:00 deri në ora 12:00\nVendet: Gexhë, Radostë, Ratkoc, Xërxe (një pjesë)\nArsyeja: Ndërrimi i transformatorit TS Radoste V - 82081006024",
+        "outages": [
+          {
+            "start": "10:00",
+            "end": "15:00",
+            "locations": "Fshatrat: Babaj Bokës, Dallashaj, Devë, Duzhnjë, Gusk, Jahoc, Korenicë, Madanaj, Mejë, Morinë, Nec, Orize, Ponoshec, Popoc, Ramoc, Rracaj, Rrypaj, Sheremet, Shishman, Smolicë.",
+            "reason": "Vendosja e ndarësit linjor."
+          },
+          {
+            "start": "10:00",
+            "end": "12:00",
+            "locations": "Gexhë, Radostë, Ratkoc, Xërxe (një pjesë)",
+            "reason": "Ndërrimi i transformatorit TS Radoste V - 82081006024"
+          }
+        ],
+        "status": "notice"
+      },
+      {
+        "region": "Gjilan",
+        "date": "2026-12-22",
+        "text": "Punime të domosdoshme për siguri të sistemit\nNga NS 35/10 kV Gjilani I do të ndërpritet:\nDalja 10 [kV] J18 Malisheva (kodi: 60060018) nga ora 11:30 deri në ora 15:00\nVendet: Malisheva një pjesë\nArsyeja: Vendosja e ndarësit linjor.",
+        "outages": [
+          {
+            "start": "11:30",
+            "end": "15:00",
+            "locations": "Malisheva një pjesë",
+            "reason": "Vendosja e ndarësit linjor."
+          }
+        ],
+        "status": "notice"
+      },
+      {
+        "region": "Prishtinë",
+        "date": "2026-12-23",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Pejë",
+        "date": "2026-12-23",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Prizren",
+        "date": "2026-12-23",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Ferizaj",
+        "date": "2026-12-23",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Mitrovicë",
+        "date": "2026-12-23",
         "text": "",
         "outages": [],
         "status": "none"
       },
       {
         "region": "Gjakovë",
-        "date": "2026-12-22",
+        "date": "2026-12-23",
+        "text": "Punime të domosdoshme për siguri të sistemit\nNga Stabilimenti 10[kV] Gjakova II do të ndërpritet:\nDalja 10 [kV] Raq-Moglicë (kodi: 81000117) nga ora 10:00 deri në ora 10:30\nVendet: Lagjja Brekoc. Rrugët: Domenik Përgegaj, Drenica, Minatori, Shote Galica. Fshatrat: Moglicë, Goden, Jahoc, Prush, Raçë, Vogovë dhe Zhub.\nArsyeja: Shkyçja e konsumatorëve për shkak të borxhit\nPunime në projekte investive\nNga NS 35/10[kV] Xërxa do të ndërpritet:\nDalja 10[kV] J10 Denji (kodi: 82081007) nga ora 09:00 deri në ora 17:00.\nVendet: Çifllak, Denjë, Dobidol, Guri Kuq, Kaznik, Kramovik, Polluzhë, Rakovinë, Ratkoc (një pjesë).\nArsyeja: Vendosja e shtyllave të TM.",
+        "outages": [
+          {
+            "start": "10:00",
+            "end": "10:30",
+            "locations": "Lagjja Brekoc. Rrugët: Domenik Përgegaj, Drenica, Minatori, Shote Galica. Fshatrat: Moglicë, Goden, Jahoc, Prush, Raçë, Vogovë dhe Zhub.",
+            "reason": "Shkyçja e konsumatorëve për shkak të borxhit Punime në projekte investive"
+          },
+          {
+            "start": "09:00",
+            "end": "17:00",
+            "locations": "Çifllak, Denjë, Dobidol, Guri Kuq, Kaznik, Kramovik, Polluzhë, Rakovinë, Ratkoc (një pjesë).",
+            "reason": "Vendosja e shtyllave të TM."
+          }
+        ],
+        "status": "notice"
+      },
+      {
+        "region": "Gjilan",
+        "date": "2026-12-23",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Prishtinë",
+        "date": "2026-12-24",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Pejë",
+        "date": "2026-12-24",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Prizren",
+        "date": "2026-12-24",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Ferizaj",
+        "date": "2026-12-24",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Mitrovicë",
+        "date": "2026-12-24",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Gjakovë",
+        "date": "2026-12-24",
         "text": "",
         "outages": [],
         "status": "none"
       },
       {
         "region": "Gjilan",
-        "date": "2026-12-22",
+        "date": "2026-12-24",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Prishtinë",
+        "date": "2026-12-25",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Pejë",
+        "date": "2026-12-25",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Prizren",
+        "date": "2026-12-25",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Ferizaj",
+        "date": "2026-12-25",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Mitrovicë",
+        "date": "2026-12-25",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Gjakovë",
+        "date": "2026-12-25",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Gjilan",
+        "date": "2026-12-25",
         "text": "",
         "outages": [],
         "status": "none"
       }
     ],
-    "status": "error",
-    "collected_on": "2026-12-18",
-    "updated_at": "2026-12-18T22:03:55.903850+01:00",
-    "checked_at": "2026-12-20T23:48:34.016013+01:00",
-    "error_type": "HTTPError"
+    "status": "ok",
+    "collected_on": "2026-12-21",
+    "updated_at": "2026-12-21T21:33:59.766174+01:00",
+    "checked_at": "2026-12-21T21:33:59.766174+01:00"
   },
   "weather": {
     "source_url": "https://www.meteokosova.com/",
@@ -662,7 +432,7 @@
     "verified_on": "2026-12-21",
     "status": "ok",
     "collected_on": null,
-    "updated_at": "2026-12-21T08:04:11.923749+01:00",
-    "checked_at": "2026-12-21T08:04:11.923749+01:00"
+    "updated_at": "2026-12-21T21:33:59.766174+01:00",
+    "checked_at": "2026-12-21T21:33:59.766174+01:00"
   }
 }
