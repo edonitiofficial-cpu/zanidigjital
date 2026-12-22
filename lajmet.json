@@ -1,5 +1,550 @@
 [
   {
+    "titulli": "Lajm i mirë për shqiptarët në Kroaci, rikthehet linja direkte Prishtinë–Zagreb në vitin 2027 me tri fluturime në javë",
+    "permbajtja": "Kompania ajrore kroate Croatia Airlines ka njoftuar hapjen e 11 linjave të reja ndërkombëtare në kuadër të orarit veror të fluturimeve për vitin 2027, ndër të cilat përfshihet edhe linja direkte ndërmjet Prishtinës dhe Zagrebit.\nSipas televizionit publik kroat HRT, nëntë linja të reja direkte do të operojnë nga Zagrebi dhe dy nga Dubrovniku, ndërsa kompania do të rrisë edhe numrin e fluturimeve javore në disa destinacione ekzistuese, transmeton Telegrafi.\nRikthimi i linjës direkte ndërmjet kryeqyteteve të Kosovës dhe Kroacisë do të krijojë mundësi shtesë udhëtimi për shqiptarët që jetojnë dhe punojnë në Kroaci.\nSipas njoftimit zyrtar të Croatia Airlines, fluturimet në linjën Zagreb–Prishtinë do të realizohen tri herë në javë, përkatësisht të hënave, të mërkurave dhe të premteve.\nKompania ajrore kroate do të hapë gjithashtu linjën direkte Zagreb–Tiranë, me tri fluturime në javë, të martave, të premteve dhe të dielave.\nOrari veror i fluturimeve do të jetë në fuqi nga 28 marsi deri më 31 tetor 2027.\nPërveç Prishtinës dhe Tiranës, pasagjerët nga Aeroporti i Zagrebit do të kenë mundësi të fluturojnë drejtpërdrejt edhe drejt Dyseldorfit, Helsinkit, Stambollit, Lisbonës, Valencias, Athinës dhe Romës.\nNdërkohë, nga Dubrovniku do të hapen dy linja të reja sezonale drejt Lionit dhe Milanos, me nga dy fluturime në javë.\nGjatë sezonit veror të vitit 2027, Croatia Airlines planifikon të realizojë gjithsej 19,343 fluturime të rregullta ndërkombëtare, duke ofruar afro 2.82 milionë ulëse për pasagjerët.\nKrahasuar me sezonin veror të vitit 2026, kjo përfaqëson një rritje prej 11 për qind të numrit të fluturimeve dhe 29 për qind të numrit të ulëseve në dispozicion.\nGjithashtu, do të shtohet numri i fluturimeve në linjat ekzistuese nga Zagrebi drejt Madridit dhe Berlinit, nga tri në katër fluturime në javë.\nNga Spliti drejt Stambollit do të realizohen fluturime të përditshme, ndërsa numri i fluturimeve drejt Cyrihut do të rritet në pesë në javë dhe drejt Athinës në dy.\nNë njoftimin zyrtar, Croatia Airlines, e cila është anëtare e aleancës ndërkombëtare Star Alliance, ka bërë të ditur se zgjerimi i rrjetit të destinacioneve dhe rritja e kapaciteteve janë mundësuar nga rinovimi i flotës me aeroplanë të gjeneratës së re Airbus A220./Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Kompania ajrore kroate Croatia Airlines ka njoftuar hapjen e 11 linjave të reja ndërkombëtare në kuadër të orarit veror të fluturimeve për vitin 2027, ndër të cilat përfshihet edhe linja direkte ndërmjet Prishtinës dhe Zagrebit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas televizionit publik kroat HRT, nëntë linja të reja direkte do të operojnë nga Zagrebi dhe dy nga Dubrovniku, ndërsa kompania do të rrisë edhe numrin e fluturimeve javore në disa destinacione ekzistuese, transmeton Telegrafi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Rikthimi i linjës direkte ndërmjet kryeqyteteve të Kosovës dhe Kroacisë do të krijojë mundësi shtesë udhëtimi për shqiptarët që jetojnë dhe punojnë në Kroaci."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas njoftimit zyrtar të Croatia Airlines, fluturimet në linjën Zagreb–Prishtinë do të realizohen tri herë në javë, përkatësisht të hënave, të mërkurave dhe të premteve."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kompania ajrore kroate do të hapë gjithashtu linjën direkte Zagreb–Tiranë, me tri fluturime në javë, të martave, të premteve dhe të dielave."
+      },
+      {
+        "type": "paragraph",
+        "text": "Orari veror i fluturimeve do të jetë në fuqi nga 28 marsi deri më 31 tetor 2027."
+      },
+      {
+        "type": "paragraph",
+        "text": "Përveç Prishtinës dhe Tiranës, pasagjerët nga Aeroporti i Zagrebit do të kenë mundësi të fluturojnë drejtpërdrejt edhe drejt Dyseldorfit, Helsinkit, Stambollit, Lisbonës, Valencias, Athinës dhe Romës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndërkohë, nga Dubrovniku do të hapen dy linja të reja sezonale drejt Lionit dhe Milanos, me nga dy fluturime në javë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjatë sezonit veror të vitit 2027, Croatia Airlines planifikon të realizojë gjithsej 19,343 fluturime të rregullta ndërkombëtare, duke ofruar afro 2.82 milionë ulëse për pasagjerët."
+      },
+      {
+        "type": "paragraph",
+        "text": "Krahasuar me sezonin veror të vitit 2026, kjo përfaqëson një rritje prej 11 për qind të numrit të fluturimeve dhe 29 për qind të numrit të ulëseve në dispozicion."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjithashtu, do të shtohet numri i fluturimeve në linjat ekzistuese nga Zagrebi drejt Madridit dhe Berlinit, nga tri në katër fluturime në javë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nga Spliti drejt Stambollit do të realizohen fluturime të përditshme, ndërsa numri i fluturimeve drejt Cyrihut do të rritet në pesë në javë dhe drejt Athinës në dy."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në njoftimin zyrtar, Croatia Airlines, e cila është anëtare e aleancës ndërkombëtare Star Alliance, ka bërë të ditur se zgjerimi i rrjetit të destinacioneve dhe rritja e kapaciteteve janë mundësuar nga rinovimi i flotës me aeroplanë të gjeneratës së re Airbus A220./Telegrafi/"
+      }
+    ],
+    "kategoria": "Lajme",
+    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68979375&width=980",
+    "koha": "22/12/2026 11:05",
+    "published_at": "2026-12-22T11:05:47.910956+01:00",
+    "source_published_at": "2026-12-22T10:00:29Z",
+    "link_origjinal": "https://telegrafi.com/lajm-i-mire-per-shqiptaret-ne-kroaci-rikthehet-linja-direkte-prishtine-zagreb-ne-vitin-2027-me-tri-fluturime-ne-jave/",
+    "slug": "lajm-i-mire-per-shqiptaret-ne-kroaci-rikthehet-linja-direkte-prishtinezagreb-ne-vitin-2027-me-tri-fluturime-ne-jave",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/lajm-i-mire-per-shqiptaret-ne-kroaci-rikthehet-linja-direkte-prishtine-zagreb-ne-vitin-2027-me-tri-fluturime-ne-jave/",
+        "titulli": "Lajm i mirë për shqiptarët në Kroaci, rikthehet linja direkte Prishtinë–Zagreb në vitin 2027 me tri fluturime në javë"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [
+      "Prishtinë"
+    ]
+  },
+  {
+    "titulli": "Kosova bëhet me 98 MW kapacitete të reja të energjisë së erës, nënshkruhet marrëveshja me Akuo Energy",
+    "permbajtja": "Qeveria e Kosovës ka organizuar ceremoninë e nënshkrimit të marrëveshjeve për ndërtimin e parkut të erës në Çiçavicë të Vushtrrisë, me kapacitet prodhues prej 98 megavatësh.\nNë ceremoni morën pjesë kryeministri Albin Kurti dhe ministrja e Ekonomisë, Artane Rizvanolli.\nKryeministri Kurti tha se projekti vjen si vazhdim i investimeve në energjinë e ripërtëritshme, duke përmendur edhe parkun e erës në Zatriq të Rahovecit, me kapacitet prej 70 MW.\n“Me 10 shtator e përuruam parkun e erës me kapacitet 70 MW në Zatriq të Rahovecit. Aty ju kemi premtuar se do të takohemi së shpejti sërish për një park tjetër madhor. Ja ku jemi sot, nga 70 MW po i shtojmë edhe 98 MW në Çiçavicë të Vushtrrisë”, deklaroi Kurti.\nAi bëri të ditur se kompania franceze Akuo Energy kishte paraqitur ofertën më të ulët në ankandin e organizuar për këtë projekt, me çmim prej 75.94 euro për megavat-orë.\nKurti tha se investimi pritet të arrijë vlerën prej 153 milionë eurosh, ndërsa e cilësoi garën e drejtë si një nga arsyet që investitorët të zgjedhin Kosovën.\nFituese e ankandit të erës në Kosovë, Akuo Energy zbulon për Telegrafin detajet e investimit 150 milionë eurosh në Çiçavicë\n“Kur kemi hapur këtë ankand bashkë me ministren Rizvanolli para dy vitesh, pothuajse ditë më ditë kemi thënë që do t’u japim investitorëve 100 arsye për të investuar në Kosovë. Njëra nga këto padyshim që është edhe gara e drejtë”, u shpreh Kurti.\nKreu i Qeverisë foli edhe për investimet në kapacitetet ekzistuese energjetike, duke përmendur modernizimin e njësive B1 dhe B2 të Termocentralit Kosova B, si dhe ndërtimin e sistemeve të baterive në Istog dhe Ferizaj, me kapacitet të përgjithshëm prej 340 MWh.\nNdërkaq, ministrja e Ekonomisë, Artane Rizvanolli, tha se marrëveshjet përmbajnë dy zotime kryesore: ndërtimin e parkut të erës nga kompania investuese dhe sigurimin e tokës dhe blerjen e energjisë nga ana e Kosovës.\n“Po zotohet se do të ndërtojë një park të erës me kapacitet 98 MW në Çiçavicë, e ne po zotohemi që do t’ua ofrojmë tokën dhe do ta blejmë energjinë për qytetarët e Kosovës për 15 vitet e ardhshme, me një çmim të volitshëm prej 75.94 euro për megavat-orë”, deklaroi Rizvanolli.\nSipas saj, projekti parasheh një investim prej 153 milionë eurosh dhe synon rritjen e prodhimit vendor të energjisë së ripërtëritshme, si dhe mbulimin e nevojave që aktualisht përmbushen përmes importit.\nRizvanolli e cilësoi nënshkrimin e marrëveshjeve si përmbyllje të një procesi të gjatë institucional, duke theksuar rëndësinë e ankandit për zhvillimin e projekteve të reja energjetike në vend. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Qeveria e Kosovës ka organizuar ceremoninë e nënshkrimit të marrëveshjeve për ndërtimin e parkut të erës në Çiçavicë të Vushtrrisë, me kapacitet prodhues prej 98 megavatësh."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në ceremoni morën pjesë kryeministri Albin Kurti dhe ministrja e Ekonomisë, Artane Rizvanolli."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kryeministri Kurti tha se projekti vjen si vazhdim i investimeve në energjinë e ripërtëritshme, duke përmendur edhe parkun e erës në Zatriq të Rahovecit, me kapacitet prej 70 MW."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Me 10 shtator e përuruam parkun e erës me kapacitet 70 MW në Zatriq të Rahovecit. Aty ju kemi premtuar se do të takohemi së shpejti sërish për një park tjetër madhor. Ja ku jemi sot, nga 70 MW po i shtojmë edhe 98 MW në Çiçavicë të Vushtrrisë”, deklaroi Kurti."
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.png?id=68979368&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Ai bëri të ditur se kompania franceze Akuo Energy kishte paraqitur ofertën më të ulët në ankandin e organizuar për këtë projekt, me çmim prej 75.94 euro për megavat-orë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kurti tha se investimi pritet të arrijë vlerën prej 153 milionë eurosh, ndërsa e cilësoi garën e drejtë si një nga arsyet që investitorët të zgjedhin Kosovën."
+      },
+      {
+        "type": "heading",
+        "text": "Fituese e ankandit të erës në Kosovë, Akuo Energy zbulon për Telegrafin detajet e investimit 150 milionë eurosh në Çiçavicë"
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.jpg?id=68812282&width=300",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "“Kur kemi hapur këtë ankand bashkë me ministren Rizvanolli para dy vitesh, pothuajse ditë më ditë kemi thënë që do t’u japim investitorëve 100 arsye për të investuar në Kosovë. Njëra nga këto padyshim që është edhe gara e drejtë”, u shpreh Kurti."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kreu i Qeverisë foli edhe për investimet në kapacitetet ekzistuese energjetike, duke përmendur modernizimin e njësive B1 dhe B2 të Termocentralit Kosova B, si dhe ndërtimin e sistemeve të baterive në Istog dhe Ferizaj, me kapacitet të përgjithshëm prej 340 MWh."
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.png?id=68979367&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndërkaq, ministrja e Ekonomisë, Artane Rizvanolli, tha se marrëveshjet përmbajnë dy zotime kryesore: ndërtimin e parkut të erës nga kompania investuese dhe sigurimin e tokës dhe blerjen e energjisë nga ana e Kosovës."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Po zotohet se do të ndërtojë një park të erës me kapacitet 98 MW në Çiçavicë, e ne po zotohemi që do t’ua ofrojmë tokën dhe do ta blejmë energjinë për qytetarët e Kosovës për 15 vitet e ardhshme, me një çmim të volitshëm prej 75.94 euro për megavat-orë”, deklaroi Rizvanolli."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas saj, projekti parasheh një investim prej 153 milionë eurosh dhe synon rritjen e prodhimit vendor të energjisë së ripërtëritshme, si dhe mbulimin e nevojave që aktualisht përmbushen përmes importit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Rizvanolli e cilësoi nënshkrimin e marrëveshjeve si përmbyllje të një procesi të gjatë institucional, duke theksuar rëndësinë e ankandit për zhvillimin e projekteve të reja energjetike në vend. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Ekonomi",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68979373&width=980",
+    "koha": "22/12/2026 11:05",
+    "published_at": "2026-12-22T11:05:53.851079+01:00",
+    "source_published_at": "2026-12-22T09:56:49Z",
+    "link_origjinal": "https://telegrafi.com/kosova-behet-me-98-mw-kapacitete-te-reja-te-energjise-se-eres-nenshkruhet-marreveshja-me-akuo-energy/",
+    "slug": "kosova-behet-me-98-mw-kapacitete-te-reja-te-energjise-se-eres-nenshkruhet-marreveshja-me-akuo-energy",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/kosova-behet-me-98-mw-kapacitete-te-reja-te-energjise-se-eres-nenshkruhet-marreveshja-me-akuo-energy/",
+        "titulli": "Kosova bëhet me 98 MW kapacitete të reja të energjisë së erës, nënshkruhet marrëveshja me Akuo Energy"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [
+      "Vushtrri"
+    ],
+    "featured_rank": 1,
+    "selection_reasons": [
+      "Freskia: 39.74/40",
+      "Në ballinën e burimit: +12",
+      "Ndikim te qytetarët — Shërbime publike: +18",
+      "Referencë e qartë në Kosovë/komunë: +6",
+      "Tema: Shërbime publike",
+      "Larmi burimesh dhe temash"
+    ],
+    "hero_image": {
+      "source": "https://telegrafi.com/media-library/image.jpg?id=68979373&width=980",
+      "small": "/news-images/b104dee17c2e334d-480.webp",
+      "large": "/news-images/b104dee17c2e334d-1000.webp"
+    }
+  },
+  {
+    "titulli": "EURO me pamje të re - çfarë fshihet pas zogjve dhe lumenjve në kartëmonedhat e reja? Dizajnerët zbulojnë për Telegrafin simbolikën dhe frymëzimin",
+    "permbajtja": "Kartëmonedhat euro, të cilat janë pjesë e jetës së përditshme të miliona qytetarëve evropianë, përfshirë edhe ata të Kosovës, do të marrin një pamje të re. Pas këtij transformimi qëndrojnë dy dizajnerët gjermanë, Gisela Goppel dhe Florian Toperngpong, të cilët në një intervistë për Telegrafin kanë rrëfyer historinë pas dizajnit fitues, emocionet e përzgjedhjes dhe sfidat e realizimit të një projekti me rëndësi ndërkombëtare.\nMë 14 dhjetor 2026, Banka Qendrore Evropiane (BQE) njoftoi zyrtarisht përzgjedhjen e dizajnit për gjeneratën e ardhshme të kartëmonedhave euro.\nNga dhjetë propozimet finaliste, të emërtuara nga A deri në J, u përzgjodh propozimi H, i realizuar nga studioja Atelier Goppel-Toperngpong, me temën “Lumenjtë dhe zogjtë: qëndrueshmëria në diversitet”.\nDizajni i dyshes gjermane mori vlerësimet më pozitive nga publiku në të gjitha grupmoshat në eurozonë, në kuadër të dy anketave të realizuara nga Banka Qendrore Evropiane.\nVetëm pak ditë pas këtij njoftimi, Gisela Goppel dhe Florian Toperngpong zhvilluan një video-intervistë me Telegrafin, ku ndanë detaje nga rrugëtimi i tyre kreativ dhe zbuluan simbolikën që qëndron pas pamjes së ardhshme të monedhës evropiane.\nEmocionet e fitores dhe momenti i veçantë me Christine Lagarde\nPër Gisela Goppel, momenti kur mori lajmin se dizajni i tyre ishte përzgjedhur nga Banka Qendrore Evropiane ishte i mbushur me emocione të forta.\n“Ishte një moment me emocione jashtëzakonisht të forta për mua. Isha e emocionuar, vërtet e lumtur dhe ndjeva shumë gëzim”, rrëfen Goppel për Telegrafin.\nArtistja zbuloi gjithashtu një detaj të veçantë nga biseda që dyshja pati me presidenten e Bankës Qendrore Evropiane, Christine Lagarde.\n“Ishim në një videotelefonatë me Bankën Qendrore Evropiane dhe presidenten Lagarde. Ajo na tregoi se mbante një shall me figurën e bletëngrënësit, që është zogu i paraqitur në kartëmonedhën prej 20 eurosh. Ishte vërtet një moment shumë i bukur”, tha ajo.\nÇfarë simbolizojnë zogjtë dhe lumenjtë në kartëmonedhat e reja?\nDizajni i përzgjedhur për gjeneratën e ardhshme të kartëmonedhave euro.\nNatyra, diversiteti kulturor dhe lidhjet ndërmjet popujve evropianë përbëjnë thelbin e konceptit fitues.\nGoppel shpjegon se procesi artistik kishte nisur pikërisht nga ilustrimet e zogjve, duke synuar të pasqyronte karakteristikat e veçanta të secilit prej tyre.\n“U përpoqëm të gjenim silueta dhe pozicione të zogjve që do të pasqyronin identitetin unik të secilit prej tyre. Për ne, kjo është gjithashtu një metaforë e bukur për Bashkimin Evropian, i cili përbëhet nga shumë kultura të ndryshme, ku secila është unike dhe e veçantë”, deklaroi dizajnerja.\nNjë tjetër element domethënës i konceptit është rrugëtimi i ujit, nga burimet malore deri në detin e hapur, duke krijuar një lidhje vizuale ndërmjet kartëmonedhave të prerjeve të ndryshme.\n“Lumenjtë nuk njohin kufij, ndaj lidhin shumë vende të Evropës. Kjo është një metaforë shumë e përshtatshme për lidhjet ndërmjet vendeve evropiane. Ata gjithashtu lidhen me natyrën dhe lirinë”, shpjegoi Goppel.\nNga ilustrimet e para te dizajni i një monedhe që përdoret nga miliona njerëz\nBankënotat e reja Euro që do të dalin në treg nga viti 2030 (Foto: Gisela Goppel/Instagram)\nFlorian Toperngpong, ndërkaq, tregoi për Telegrafin se si dyshja kishte ndërthurur ekspertizën individuale për të realizuar konceptin fitues.\nPërderisa Gisela ishte përgjegjëse për ilustrimet artistike, Florian u përqendrua në dizajnin grafik, tipografinë, kompozimin dhe integrimin e elementeve të sigurisë.\n“Në këtë projekt, Gisela realizoi ilustrimet. Ajo i skanoi, i digjitalizoi dhe bëri përmirësimet e nevojshme. Më pas, m’i dorëzoi mua dhe unë u mora me dizajnin grafik, duke i bashkuar të gjitha elementet e tjera në një kompozim”, tregoi Toperngpong.\nProcesi përfshiu shkëmbime të vazhdueshme të materialeve dhe rishikime të përbashkëta, derisa të dy arritën te rezultati i dëshiruar.\nSipas tij, një nga sfidat më të mëdha ishte krijimi i një kartëmonedhe që do të ishte njëkohësisht tërheqëse në aspektin estetik, funksionale dhe e qasshme për të gjithë qytetarët.\n“Dëshironim të krijonim një kartëmonedhë që të gjithë do ta përdornin me kënaqësi. Sfida më e madhe ishte grupi i përdoruesve, sepse është jashtëzakonisht i madh. Ai përfshin vende të ndryshme, gjuhë të ndryshme, të gjitha grupmoshat dhe kultura të ndryshme”, theksoi ai.\nVëmendje e veçantë gjatë procesit të dizajnimit iu kushtua edhe personave me aftësi të kufizuara dhe atyre me shikim të dobësuar.\n“Dëshironim të krijonim një kartëmonedhë që edhe ata do të mund ta përdornin me lehtësi dhe siguri. Nga ana tjetër, dëshironim që ajo të kishte vlerë estetike, në mënyrë që njerëzit të kishin kënaqësi ta mbanin në kuletat e tyre. Ndërthurja e këtyre dy elementeve ishte, mendoj, sfida jonë më e madhe”, shtoi Toperngpong.\nKur arti bëhet pjesë e përditshmërisë së miliona qytetarëve\nPër dy dizajnerët, fakti se puna e tyre pritet të bëhet pjesë e jetës së përditshme të miliona njerëzve përbën një emocion të veçantë.\nGisela Goppel pranon se ende e ka të vështirë ta imagjinojë përmasën e ndikimit që mund të ketë puna e tyre.\n“Mendoj se është e vështirë ta imagjinosh, sepse bëhet fjalë për kaq shumë njerëz. Por shpresojmë që, kur kartëmonedhat tona të dalin në qarkullim, ato t’i bashkojnë njerëzit”, u shpreh ajo.\nNdërsa për Florianin, një nga momentet më shpërblyese të këtij rrugëtimi ishte pikërisht reagimi pozitiv i publikut pas përzgjedhjes së dizajnit.\n“Na kontaktuan edhe njerëz krejtësisht të panjohur, të cilët na shkruan email ose na telefonuan për të na treguar se sa shumë u pëlqente dizajni dhe se sa shumë e ndienin një lidhje me të. Na bëri shumë të lumtur fakti që diçka që kishim krijuar ne mund të ngjallte kaq shumë emocione pozitive te njerëzit”, rrëfeu ai.\nNdonëse Kosova nuk është anëtare e eurozonës, euroja është monedha që përdoret në jetën e përditshme të qytetarëve të saj, duke e bërë ridizajnimin e kartëmonedhave një zhvillim me interes edhe për vendin tonë.\nI pyetur nga Telegrafi se çfarë mesazhi do të dëshironte të ndante me qytetarët e Kosovës, të cilët në të ardhmen mund t’i mbajnë në duart e tyre kartëmonedhat e dizajnuara nga dyshja, Florian Toperngpong vuri theksin te rëndësia e unitetit dhe e vlerave të përbashkëta.\n“Shpresoj që kartëmonedhat e reja të euros të bëhen një simbol i bashkimit të njerëzve, ashtu si zogjtë dhe lumenjtë, sepse lumenjtë rrjedhin përmes vendeve të ndryshme”, tha ai.\n“Mendoj se kur përqendrohemi tek ajo që na bashkon, të gjithë bëhemi më të qëndrueshëm dhe më të fortë përballë sfidave. Prandaj, shpresoj që ato të bëhen një simbol që bashkon evropianët”, shtoi Toperngpong.\nNë përmbyllje të intervistës, dy dizajnerët shprehën mirënjohjen për mundësinë e komunikimit me publikun kosovar, duke përcjellë edhe një përshëndetje të ngrohtë: “U dërgojmë shumë dashuri qytetarëve të Kosovës”.\nSipas Bankës Qendrore Evropiane, dizajni i përzgjedhur do t’i nënshtrohet zhvillimit të mëtejshëm teknik përpara fillimit të prodhimit. Kartëmonedhat e para të serisë së re pritet të hyjnë në qarkullim në fillim të viteve 2030, ndërsa kartëmonedhat ekzistuese do të vazhdojnë ta ruajnë vlerën e tyre.\nIntervistën e plotë me Gisela Goppel dhe Florian Toperngpong, dy dizajnerët që qëndrojnë pas pamjes së ardhshme të euros, mund ta ndiqni në videon e mëposhtme. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Kartëmonedhat euro, të cilat janë pjesë e jetës së përditshme të miliona qytetarëve evropianë, përfshirë edhe ata të Kosovës, do të marrin një pamje të re. Pas këtij transformimi qëndrojnë dy dizajnerët gjermanë, Gisela Goppel dhe Florian Toperngpong, të cilët në një intervistë për Telegrafin kanë rrëfyer historinë pas dizajnit fitues, emocionet e përzgjedhjes dhe sfidat e realizimit të një projekti me rëndësi ndërkombëtare."
+      },
+      {
+        "type": "paragraph",
+        "text": "Më 14 dhjetor 2026, Banka Qendrore Evropiane (BQE) njoftoi zyrtarisht përzgjedhjen e dizajnit për gjeneratën e ardhshme të kartëmonedhave euro."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nga dhjetë propozimet finaliste, të emërtuara nga A deri në J, u përzgjodh propozimi H, i realizuar nga studioja Atelier Goppel-Toperngpong, me temën “Lumenjtë dhe zogjtë: qëndrueshmëria në diversitet”."
+      },
+      {
+        "type": "paragraph",
+        "text": "Dizajni i dyshes gjermane mori vlerësimet më pozitive nga publiku në të gjitha grupmoshat në eurozonë, në kuadër të dy anketave të realizuara nga Banka Qendrore Evropiane."
+      },
+      {
+        "type": "paragraph",
+        "text": "Vetëm pak ditë pas këtij njoftimi, Gisela Goppel dhe Florian Toperngpong zhvilluan një video-intervistë me Telegrafin, ku ndanë detaje nga rrugëtimi i tyre kreativ dhe zbuluan simbolikën që qëndron pas pamjes së ardhshme të monedhës evropiane."
+      },
+      {
+        "type": "paragraph",
+        "text": "Emocionet e fitores dhe momenti i veçantë me Christine Lagarde"
+      },
+      {
+        "type": "embed",
+        "url": "https://www.instagram.com/reel/Dg9gKbKI3ZU/?utm_source=ig_embed&utm_campaign=loading",
+        "label": "Shiko postimin origjinal"
+      },
+      {
+        "type": "paragraph",
+        "text": "Për Gisela Goppel, momenti kur mori lajmin se dizajni i tyre ishte përzgjedhur nga Banka Qendrore Evropiane ishte i mbushur me emocione të forta."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Ishte një moment me emocione jashtëzakonisht të forta për mua. Isha e emocionuar, vërtet e lumtur dhe ndjeva shumë gëzim”, rrëfen Goppel për Telegrafin."
+      },
+      {
+        "type": "paragraph",
+        "text": "Artistja zbuloi gjithashtu një detaj të veçantë nga biseda që dyshja pati me presidenten e Bankës Qendrore Evropiane, Christine Lagarde."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Ishim në një videotelefonatë me Bankën Qendrore Evropiane dhe presidenten Lagarde. Ajo na tregoi se mbante një shall me figurën e bletëngrënësit, që është zogu i paraqitur në kartëmonedhën prej 20 eurosh. Ishte vërtet një moment shumë i bukur”, tha ajo."
+      },
+      {
+        "type": "paragraph",
+        "text": "Çfarë simbolizojnë zogjtë dhe lumenjtë në kartëmonedhat e reja?"
+      },
+      {
+        "type": "embed",
+        "url": "https://www.instagram.com/reel/Dg751NANm4O/?utm_source=ig_embed&utm_campaign=loading",
+        "label": "Shiko postimin origjinal"
+      },
+      {
+        "type": "paragraph",
+        "text": "Dizajni i përzgjedhur për gjeneratën e ardhshme të kartëmonedhave euro."
+      },
+      {
+        "type": "paragraph",
+        "text": "Natyra, diversiteti kulturor dhe lidhjet ndërmjet popujve evropianë përbëjnë thelbin e konceptit fitues."
+      },
+      {
+        "type": "paragraph",
+        "text": "Goppel shpjegon se procesi artistik kishte nisur pikërisht nga ilustrimet e zogjve, duke synuar të pasqyronte karakteristikat e veçanta të secilit prej tyre."
+      },
+      {
+        "type": "paragraph",
+        "text": "“U përpoqëm të gjenim silueta dhe pozicione të zogjve që do të pasqyronin identitetin unik të secilit prej tyre. Për ne, kjo është gjithashtu një metaforë e bukur për Bashkimin Evropian, i cili përbëhet nga shumë kultura të ndryshme, ku secila është unike dhe e veçantë”, deklaroi dizajnerja."
+      },
+      {
+        "type": "paragraph",
+        "text": "Një tjetër element domethënës i konceptit është rrugëtimi i ujit, nga burimet malore deri në detin e hapur, duke krijuar një lidhje vizuale ndërmjet kartëmonedhave të prerjeve të ndryshme."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Lumenjtë nuk njohin kufij, ndaj lidhin shumë vende të Evropës. Kjo është një metaforë shumë e përshtatshme për lidhjet ndërmjet vendeve evropiane. Ata gjithashtu lidhen me natyrën dhe lirinë”, shpjegoi Goppel."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nga ilustrimet e para te dizajni i një monedhe që përdoret nga miliona njerëz"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bankënotat e reja Euro që do të dalin në treg nga viti 2030 (Foto: Gisela Goppel/Instagram)"
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.jpg?id=68975928&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Florian Toperngpong, ndërkaq, tregoi për Telegrafin se si dyshja kishte ndërthurur ekspertizën individuale për të realizuar konceptin fitues."
+      },
+      {
+        "type": "paragraph",
+        "text": "Përderisa Gisela ishte përgjegjëse për ilustrimet artistike, Florian u përqendrua në dizajnin grafik, tipografinë, kompozimin dhe integrimin e elementeve të sigurisë."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Në këtë projekt, Gisela realizoi ilustrimet. Ajo i skanoi, i digjitalizoi dhe bëri përmirësimet e nevojshme. Më pas, m’i dorëzoi mua dhe unë u mora me dizajnin grafik, duke i bashkuar të gjitha elementet e tjera në një kompozim”, tregoi Toperngpong."
+      },
+      {
+        "type": "paragraph",
+        "text": "Procesi përfshiu shkëmbime të vazhdueshme të materialeve dhe rishikime të përbashkëta, derisa të dy arritën te rezultati i dëshiruar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas tij, një nga sfidat më të mëdha ishte krijimi i një kartëmonedhe që do të ishte njëkohësisht tërheqëse në aspektin estetik, funksionale dhe e qasshme për të gjithë qytetarët."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Dëshironim të krijonim një kartëmonedhë që të gjithë do ta përdornin me kënaqësi. Sfida më e madhe ishte grupi i përdoruesve, sepse është jashtëzakonisht i madh. Ai përfshin vende të ndryshme, gjuhë të ndryshme, të gjitha grupmoshat dhe kultura të ndryshme”, theksoi ai."
+      },
+      {
+        "type": "paragraph",
+        "text": "Vëmendje e veçantë gjatë procesit të dizajnimit iu kushtua edhe personave me aftësi të kufizuara dhe atyre me shikim të dobësuar."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Dëshironim të krijonim një kartëmonedhë që edhe ata do të mund ta përdornin me lehtësi dhe siguri. Nga ana tjetër, dëshironim që ajo të kishte vlerë estetike, në mënyrë që njerëzit të kishin kënaqësi ta mbanin në kuletat e tyre. Ndërthurja e këtyre dy elementeve ishte, mendoj, sfida jonë më e madhe”, shtoi Toperngpong."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kur arti bëhet pjesë e përditshmërisë së miliona qytetarëve"
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.webp?id=68975941&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Për dy dizajnerët, fakti se puna e tyre pritet të bëhet pjesë e jetës së përditshme të miliona njerëzve përbën një emocion të veçantë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gisela Goppel pranon se ende e ka të vështirë ta imagjinojë përmasën e ndikimit që mund të ketë puna e tyre."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Mendoj se është e vështirë ta imagjinosh, sepse bëhet fjalë për kaq shumë njerëz. Por shpresojmë që, kur kartëmonedhat tona të dalin në qarkullim, ato t’i bashkojnë njerëzit”, u shpreh ajo."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndërsa për Florianin, një nga momentet më shpërblyese të këtij rrugëtimi ishte pikërisht reagimi pozitiv i publikut pas përzgjedhjes së dizajnit."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Na kontaktuan edhe njerëz krejtësisht të panjohur, të cilët na shkruan email ose na telefonuan për të na treguar se sa shumë u pëlqente dizajni dhe se sa shumë e ndienin një lidhje me të. Na bëri shumë të lumtur fakti që diçka që kishim krijuar ne mund të ngjallte kaq shumë emocione pozitive te njerëzit”, rrëfeu ai."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndonëse Kosova nuk është anëtare e eurozonës, euroja është monedha që përdoret në jetën e përditshme të qytetarëve të saj, duke e bërë ridizajnimin e kartëmonedhave një zhvillim me interes edhe për vendin tonë."
+      },
+      {
+        "type": "paragraph",
+        "text": "I pyetur nga Telegrafi se çfarë mesazhi do të dëshironte të ndante me qytetarët e Kosovës, të cilët në të ardhmen mund t’i mbajnë në duart e tyre kartëmonedhat e dizajnuara nga dyshja, Florian Toperngpong vuri theksin te rëndësia e unitetit dhe e vlerave të përbashkëta."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Shpresoj që kartëmonedhat e reja të euros të bëhen një simbol i bashkimit të njerëzve, ashtu si zogjtë dhe lumenjtë, sepse lumenjtë rrjedhin përmes vendeve të ndryshme”, tha ai."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Mendoj se kur përqendrohemi tek ajo që na bashkon, të gjithë bëhemi më të qëndrueshëm dhe më të fortë përballë sfidave. Prandaj, shpresoj që ato të bëhen një simbol që bashkon evropianët”, shtoi Toperngpong."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në përmbyllje të intervistës, dy dizajnerët shprehën mirënjohjen për mundësinë e komunikimit me publikun kosovar, duke përcjellë edhe një përshëndetje të ngrohtë: “U dërgojmë shumë dashuri qytetarëve të Kosovës”."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas Bankës Qendrore Evropiane, dizajni i përzgjedhur do t’i nënshtrohet zhvillimit të mëtejshëm teknik përpara fillimit të prodhimit. Kartëmonedhat e para të serisë së re pritet të hyjnë në qarkullim në fillim të viteve 2030, ndërsa kartëmonedhat ekzistuese do të vazhdojnë ta ruajnë vlerën e tyre."
+      },
+      {
+        "type": "paragraph",
+        "text": "Intervistën e plotë me Gisela Goppel dhe Florian Toperngpong, dy dizajnerët që qëndrojnë pas pamjes së ardhshme të euros, mund ta ndiqni në videon e mëposhtme. /Telegrafi/"
+      },
+      {
+        "type": "embed",
+        "url": "https://www.facebook.com/plugins/video.php?height=476&href=https%3A%2F%2Fwww.facebook.com%2Freel%2F1543199321037943%2F&show_text=false&width=267&t=0",
+        "label": "Shiko videon te burimi"
+      }
+    ],
+    "kategoria": "Ekonomi",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68976013&width=980",
+    "koha": "22/12/2026 11:05",
+    "published_at": "2026-12-22T11:05:57.691790+01:00",
+    "source_published_at": "2026-12-22T09:55:36Z",
+    "link_origjinal": "https://telegrafi.com/euro-me-pamje-te-re-cfare-fshihet-pas-zogjve-dhe-lumenjve-ne-kartemonedhat-e-reja-dizajneret-zbulojne-per-telegrafin-simboliken-dhe-frymezimin/",
+    "slug": "euro-me-pamje-te-re-cfare-fshihet-pas-zogjve-dhe-lumenjve-ne-kartemonedhat-e-reja-dizajneret-zbulojne-per-telegrafin-simboliken-dhe-frymezimin",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/euro-me-pamje-te-re-cfare-fshihet-pas-zogjve-dhe-lumenjve-ne-kartemonedhat-e-reja-dizajneret-zbulojne-per-telegrafin-simboliken-dhe-frymezimin/",
+        "titulli": "EURO me pamje të re - çfarë fshihet pas zogjve dhe lumenjve në kartëmonedhat e reja? Dizajnerët zbulojnë për Telegrafin simbolikën dhe frymëzimin"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Neymar vazhdon në klubin ku nisi gjithçka, Santosi konfirmon marrëveshjen e re",
+    "permbajtja": "Neymar ka vendosur të vazhdojë aventurën te Santos, pasi ka zgjatur kontratën me klubin brazilian deri në fund të dhjetorit të vitit 2027.\nLajmi është konfirmuar nga vetë klubi, duke bërë të ditur se sulmuesi 34-vjeçar do të mbetet pjesë e skuadrës edhe në sezonin e ardhshëm, në të cilin Santosi do të rikthehet në Copa Libertadores, garën më prestigjioze për klube në Amerikën e Jugut.\nKontrata e mëparshme e brazilianit skadonte në fund të këtij viti, ndërsa vazhdimi i bashkëpunimit i jep mundësinë atij të synojë suksese të reja me klubin ku nisi karrierën.\nNeymar u rikthye te Santosi në janar të vitit 2025, pas aventurave me Barcelonën, Paris Saint-Germainin dhe Al Hilalin në Arabinë Saudite.\nLegjendë e Santosit\nGjatë dy periudhave të tij te Santosi, Neymar ka realizuar 162 gola në 291 paraqitje, duke u renditur si golashënuesi i nëntë më i mirë në historinë e klubit.\nVetëm gjatë vitit 2026, ai ishte i përfshirë në 22 gola në 33 ndeshje, duke llogaritur realizimet dhe asistimet.\nSantosi siguroi pjesëmarrjen në Copa Libertadores pasi e përfundoi kampionatin brazilian në vendin e shtatë. Ndeshjen e parë ndërkombëtare në këtë garë do ta zhvillojë në shkurt, kur do të përballet me skuadrën kiliane Everton në raundin e dytë kualifikues.\nObjektivi i klubit është të sigurojë kalimin në fazën e grupeve.\nKarriera e Neymarit\nNeymar konsiderohet një prej futbollistëve më të talentuar të gjeneratës së tij. Ai shpërtheu në skenën botërore pikërisht me fanellën e Santosit, përpara se në vitin 2013 të transferohej te Barcelona.\nMe gjigantin katalanas fitoi Ligën e Kampionëve, dy tituj të La Ligës dhe trofe të tjerë, duke formuar së bashku me Lionel Messin dhe Luis Suarezin një prej tresheve më të njohura sulmuese në historinë e futbollit.\nNë vitin 2017, Neymar u transferua te Paris Saint-Germaini për shumën rekord prej 222 milionë eurosh. Pas gjashtë vjetësh në Francë, ai iu bashkua Al Hilalit, por periudha në Arabinë Saudite u ndikua nga problemet e shumta me lëndime.\nNë nivelin ndërkombëtar, Neymar ka realizuar 80 gola në 130 paraqitje për Brazilin, duke u bërë golashënuesi më i mirë në historinë e përfaqësueses braziliane. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Neymar ka vendosur të vazhdojë aventurën te Santos, pasi ka zgjatur kontratën me klubin brazilian deri në fund të dhjetorit të vitit 2027."
+      },
+      {
+        "type": "paragraph",
+        "text": "Lajmi është konfirmuar nga vetë klubi, duke bërë të ditur se sulmuesi 34-vjeçar do të mbetet pjesë e skuadrës edhe në sezonin e ardhshëm, në të cilin Santosi do të rikthehet në Copa Libertadores, garën më prestigjioze për klube në Amerikën e Jugut."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kontrata e mëparshme e brazilianit skadonte në fund të këtij viti, ndërsa vazhdimi i bashkëpunimit i jep mundësinë atij të synojë suksese të reja me klubin ku nisi karrierën."
+      },
+      {
+        "type": "paragraph",
+        "text": "Neymar u rikthye te Santosi në janar të vitit 2025, pas aventurave me Barcelonën, Paris Saint-Germainin dhe Al Hilalin në Arabinë Saudite."
+      },
+      {
+        "type": "embed",
+        "url": "https://x.com/SantosFC/status/2135180828460355633?ref_src=twsrc%5Etfw",
+        "label": "Shiko postimin origjinal"
+      },
+      {
+        "type": "paragraph",
+        "text": "Legjendë e Santosit"
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjatë dy periudhave të tij te Santosi, Neymar ka realizuar 162 gola në 291 paraqitje, duke u renditur si golashënuesi i nëntë më i mirë në historinë e klubit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Vetëm gjatë vitit 2026, ai ishte i përfshirë në 22 gola në 33 ndeshje, duke llogaritur realizimet dhe asistimet."
+      },
+      {
+        "type": "paragraph",
+        "text": "Santosi siguroi pjesëmarrjen në Copa Libertadores pasi e përfundoi kampionatin brazilian në vendin e shtatë. Ndeshjen e parë ndërkombëtare në këtë garë do ta zhvillojë në shkurt, kur do të përballet me skuadrën kiliane Everton në raundin e dytë kualifikues."
+      },
+      {
+        "type": "paragraph",
+        "text": "Objektivi i klubit është të sigurojë kalimin në fazën e grupeve."
+      },
+      {
+        "type": "embed",
+        "url": "https://x.com/SantosFC/status/2135173139701342386?ref_src=twsrc%5Etfw",
+        "label": "Shiko postimin origjinal"
+      },
+      {
+        "type": "paragraph",
+        "text": "Karriera e Neymarit"
+      },
+      {
+        "type": "paragraph",
+        "text": "Neymar konsiderohet një prej futbollistëve më të talentuar të gjeneratës së tij. Ai shpërtheu në skenën botërore pikërisht me fanellën e Santosit, përpara se në vitin 2013 të transferohej te Barcelona."
+      },
+      {
+        "type": "paragraph",
+        "text": "Me gjigantin katalanas fitoi Ligën e Kampionëve, dy tituj të La Ligës dhe trofe të tjerë, duke formuar së bashku me Lionel Messin dhe Luis Suarezin një prej tresheve më të njohura sulmuese në historinë e futbollit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në vitin 2017, Neymar u transferua te Paris Saint-Germaini për shumën rekord prej 222 milionë eurosh. Pas gjashtë vjetësh në Francë, ai iu bashkua Al Hilalit, por periudha në Arabinë Saudite u ndikua nga problemet e shumta me lëndime."
+      },
+      {
+        "type": "embed",
+        "url": "https://x.com/SantosFC/status/2135167162549674094?ref_src=twsrc%5Etfw",
+        "label": "Shiko postimin origjinal"
+      },
+      {
+        "type": "paragraph",
+        "text": "Në nivelin ndërkombëtar, Neymar ka realizuar 80 gola në 130 paraqitje për Brazilin, duke u bërë golashënuesi më i mirë në historinë e përfaqësueses braziliane. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Sport",
+    "imazhi": "https://telegrafi.com/media-library/image.png?id=68979363&width=980",
+    "koha": "22/12/2026 11:06",
+    "published_at": "2026-12-22T11:06:01.548107+01:00",
+    "source_published_at": "2026-12-22T09:45:34Z",
+    "link_origjinal": "https://telegrafi.com/neymar-vazhdon-ne-klubin-ku-nisi-gjithcka-santosi-konfirmon-marreveshjen-e-re/",
+    "slug": "neymar-vazhdon-ne-klubin-ku-nisi-gjithcka-santosi-konfirmon-marreveshjen-e-re",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/neymar-vazhdon-ne-klubin-ku-nisi-gjithcka-santosi-konfirmon-marreveshjen-e-re/",
+        "titulli": "Neymar vazhdon në klubin ku nisi gjithçka, Santosi konfirmon marrëveshjen e re"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "“Ngrihet në këmbë dhe i afrohet viktimës nga prapa” – një muaj paraburgim për të miturën e dyshuar për vrasjen e xhaxhait në Gjykatën e Malishevës",
+    "permbajtja": "Gjykata Themelore në Gjakovë ka aprovuar kërkesën e Prokurorisë Themelore të Gjakovës, duke caktuar masën e paraburgimit në kohëzgjatje prej tridhjetë (30) ditësh ndaj të miturës, shtetase e Republikës së Kosovës, për shkak të dyshimit të bazuar se ka kryer veprën penale “Vrasja e rëndë”, si dhe veprën penale “Mbajtja në pronësi, kontroll ose posedim të paautorizuar të armëve”.\nNë njoftim thuhet se sipas kërkesës së Prokurorisë, ndër të tjera, ceket se më 21.12.2026, rreth orës 09:50, në objektin e Gjykatës Themelore në Gjakovë, dega në Malishevë, e mitura, me dashje, ka privuar nga jeta xhaxhain e saj, tani të ndjerin P. I., duke vënë në rrezik edhe jetën e personave të tjerë që kanë qenë të pranishëm në sallën e gjykimit, përkatësisht gjyqtarin, zyrtarët ligjorë, zyrtarët e QPS-së, psikologen, dëshmitarët dhe avokatin e të akuzuarit.\n\"Në atë mënyrë që, ditën kritike, ishte caktuar seanca gjyqësore P.nr.01/26 për një rast kanosjeje, ku i akuzuar ishte tanimë viktima, ndërsa e dëmtuar ishte e mitura. Para seancës, e mitura kishte siguruar armën e tipit TT, të cilën e kishte repetitur, me fishekun në tytë. Ajo ishte e ulur në anën e majtë të sallës së gjykimit, së bashku me nënën dhe motrën e saj, ndërsa i ndjeri ishte i ulur në anën e djathtë, në skaj të dritares. Derisa po përgatitej fillimi i seancës, e mitura shfrytëzon momentin kur njëri nga zyrtarët policorë largohet nga i ndjeri dhe, me shpejtësi, ngrihet në këmbë dhe i afrohet të ndjerit nga prapa, me armë në duar, duke e qëlluar një herë në pjesën e qafës. Menjëherë ndërhyjnë zyrtarët policorë, e ndalojnë të miturën dhe ia marrin armën nga duart\", thuhet në njoftim.\nTutje në njoftim thuhet se gjyqtarja e procedurës për të mitur, Besarta Doli, pas mbajtjes së seancës dëgjimore mbrëmë, ka vlerësuar se janë përmbushur kushtet ligjore për caktimin e masës së paraburgimit ndaj të miturës.\n\"Me këtë vendim, e mitura do të mbahet në paraburgim për tridhjetë (30) ditë, periudhë kjo që do të llogaritet nga data e arrestimit, më 21 dhjetor 2026, deri më 20 janar 2027. Palët kanë të drejtë ankese kundër këtij vendimi në Gjykatën e Apelit të Kosovës\", thuhet në njoftim. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Gjykata Themelore në Gjakovë ka aprovuar kërkesën e Prokurorisë Themelore të Gjakovës, duke caktuar masën e paraburgimit në kohëzgjatje prej tridhjetë (30) ditësh ndaj të miturës, shtetase e Republikës së Kosovës, për shkak të dyshimit të bazuar se ka kryer veprën penale “Vrasja e rëndë”, si dhe veprën penale “Mbajtja në pronësi, kontroll ose posedim të paautorizuar të armëve”."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në njoftim thuhet se sipas kërkesës së Prokurorisë, ndër të tjera, ceket se më 21.12.2026, rreth orës 09:50, në objektin e Gjykatës Themelore në Gjakovë, dega në Malishevë, e mitura, me dashje, ka privuar nga jeta xhaxhain e saj, tani të ndjerin P. I., duke vënë në rrezik edhe jetën e personave të tjerë që kanë qenë të pranishëm në sallën e gjykimit, përkatësisht gjyqtarin, zyrtarët ligjorë, zyrtarët e QPS-së, psikologen, dëshmitarët dhe avokatin e të akuzuarit."
+      },
+      {
+        "type": "paragraph",
+        "text": "\"Në atë mënyrë që, ditën kritike, ishte caktuar seanca gjyqësore P.nr.01/26 për një rast kanosjeje, ku i akuzuar ishte tanimë viktima, ndërsa e dëmtuar ishte e mitura. Para seancës, e mitura kishte siguruar armën e tipit TT, të cilën e kishte repetitur, me fishekun në tytë. Ajo ishte e ulur në anën e majtë të sallës së gjykimit, së bashku me nënën dhe motrën e saj, ndërsa i ndjeri ishte i ulur në anën e djathtë, në skaj të dritares. Derisa po përgatitej fillimi i seancës, e mitura shfrytëzon momentin kur njëri nga zyrtarët policorë largohet nga i ndjeri dhe, me shpejtësi, ngrihet në këmbë dhe i afrohet të ndjerit nga prapa, me armë në duar, duke e qëlluar një herë në pjesën e qafës. Menjëherë ndërhyjnë zyrtarët policorë, e ndalojnë të miturën dhe ia marrin armën nga duart\", thuhet në njoftim."
+      },
+      {
+        "type": "paragraph",
+        "text": "Tutje në njoftim thuhet se gjyqtarja e procedurës për të mitur, Besarta Doli, pas mbajtjes së seancës dëgjimore mbrëmë, ka vlerësuar se janë përmbushur kushtet ligjore për caktimin e masës së paraburgimit ndaj të miturës."
+      },
+      {
+        "type": "paragraph",
+        "text": "\"Me këtë vendim, e mitura do të mbahet në paraburgim për tridhjetë (30) ditë, periudhë kjo që do të llogaritet nga data e arrestimit, më 21 dhjetor 2026, deri më 20 janar 2027. Palët kanë të drejtë ankese kundër këtij vendimi në Gjykatën e Apelit të Kosovës\", thuhet në njoftim. /Telegrafi/"
+      },
+      {
+        "type": "embed",
+        "url": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fgjthgjakove%2Fposts%2Fpfbid036QEMPEtGkWr9EuLJWek5xrm4dpRvub5Cgukdfq9oih7e1yMgdV1hCMRNpHX3GM38l&show_text=true&width=500",
+        "label": "Shiko videon te burimi"
+      }
+    ],
+    "kategoria": "Lajme",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68979348&width=980",
+    "koha": "22/12/2026 11:06",
+    "published_at": "2026-12-22T11:06:05.198821+01:00",
+    "source_published_at": "2026-12-22T09:34:40Z",
+    "link_origjinal": "https://telegrafi.com/nje-muaj-paraburgim-ndaj-te-mitures-per-vrasjen-e-xhaxhait-te-saj-brenda-gjykates-ne-malisheve/",
+    "slug": "ngrihet-ne-kembe-dhe-i-afrohet-viktimes-nga-prapa-nje-muaj-paraburgim-per-te-mituren-e-dyshuar-per-vrasjen-e-xhaxhait-ne-gjykaten-e-malisheves",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/nje-muaj-paraburgim-ndaj-te-mitures-per-vrasjen-e-xhaxhait-te-saj-brenda-gjykates-ne-malisheve/",
+        "titulli": "“Ngrihet në këmbë dhe i afrohet viktimës nga prapa” – një muaj paraburgim për të miturën e dyshuar për vrasjen e xhaxhait në Gjykatën e Malishevës"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [
+      "Gjakovë",
+      "Malishevë"
+    ],
+    "featured_rank": 2,
+    "selection_reasons": [
+      "Freskia: 39.13/40",
+      "Në ballinën e burimit: +12",
+      "Ndikim te qytetarët — Siguri dhe emergjenca: +16",
+      "Referencë e qartë në Kosovë/komunë: +6",
+      "Tema: Siguri dhe emergjenca",
+      "Larmi burimesh dhe temash"
+    ]
+  },
+  {
     "titulli": "Kancelari gjerman: Mundësia për paqe në Ukrainë mund të shfaqet që në pranverë",
     "permbajtja": "Kancelari gjerman, Friedrich Merz, ka deklaruar se mundësia për arritjen e paqes në luftën e Rusisë kundër Ukrainës mund të shfaqet brenda disa muajsh.\nAi iu referua humbjeve të mëdha të forcave ruse në fushëbetejë, kostos së lartë të luftës dhe presionit të fortë politik ndaj Moskës, transmeton Telegrafi.\nMerz i bëri këto deklarata gjatë një interviste në podkastin Machtwechsel, siç raportoi European Pravda, duke iu referuar televizionit gjerman ntv.\n“Kam përshtypjen se një mundësi e tillë mund të shfaqet pranverën e ardhshme, por me gjasë jo gjatë këtij dimri”, tha kancelari gjerman.\nMerz vlerësoi se Rusia mund t'i afrohet pikës kur nuk do të jetë më në gjendje ta përballojë ekonomikisht vazhdimin e luftës.\nAi shtoi se deri në 50 mijë ushtarë rusë vriten ose plagosen aq rëndë çdo muaj, saqë nuk mund të rikthehen në fushëbetejë në një të ardhme të afërt.\n“Në një moment, numri i viktimave, shpresoj, do të bëhet tepër i lartë edhe për udhëheqjen ruse, edhe për vetë popullin rus”, deklaroi Merz. /Telegrafi/",
     "content_blocks": [
@@ -904,7 +1449,7 @@
     ],
     "featured_rank": 4,
     "selection_reasons": [
-      "Freskia: 38.9/40",
+      "Freskia: 38.42/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Vendime publike: +10",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -1288,7 +1833,7 @@
     "komunat": [],
     "featured_rank": 3,
     "selection_reasons": [
-      "Freskia: 38.18/40",
+      "Freskia: 37.71/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shëndetësi: +14",
       "Tema: Shëndetësi",
@@ -1508,7 +2053,7 @@
     "komunat": [],
     "featured_rank": 5,
     "selection_reasons": [
-      "Freskia: 37.56/40",
+      "Freskia: 37.09/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Ekonomia familjare: +14",
       "Tema: Ekonomia familjare",
@@ -1629,16 +2174,7 @@
       "source": "https://telegrafi.com/media-library/gjendet-pa-shenja-jete-nje-grua-ne-prishtine.jpg?id=68813824&width=980",
       "small": "/news-images/35711f8ddb983db4-480.webp",
       "large": "/news-images/35711f8ddb983db4-1000.webp"
-    },
-    "featured_rank": 1,
-    "selection_reasons": [
-      "Freskia: 37.32/40",
-      "Në ballinën e burimit: +12",
-      "Ndikim te qytetarët — Siguri dhe emergjenca: +16",
-      "Referencë e qartë në Kosovë/komunë: +6",
-      "Tema: Siguri dhe emergjenca",
-      "Larmi burimesh dhe temash"
-    ]
+    }
   },
   {
     "titulli": "Kriza energjetike, importi i rrymës dhe përgjegjësia e Qeverisë – Burim Ejupi | Përballje #57",
@@ -1659,15 +2195,7 @@
       }
     ],
     "source_count": 1,
-    "komunat": [],
-    "featured_rank": 2,
-    "selection_reasons": [
-      "Freskia: 36.73/40",
-      "Në ballinën e burimit: +12",
-      "Ndikim te qytetarët — Shërbime publike: +18",
-      "Tema: Shërbime publike",
-      "Larmi burimesh dhe temash"
-    ]
+    "komunat": []
   },
   {
     "titulli": "Ari synon të rifitojë shkëlqimin, a do të rikthehet tregu i metaleve të çmuara në rritje?",
@@ -395939,210 +396467,5 @@
     ],
     "source_count": 1,
     "komunat": []
-  },
-  {
-    "titulli": "Gjithçka gati, Nelson Hysa dhe Agit Kabayel dalin “përballë njëri-tjetrit”",
-    "permbajtja": "Nelson Hysa dhe Agit Kabayel janë takuar për herë të parë përballë njëri-tjetrit para meçit të madh.\nHysa po kërkon ta fitojë titullin e kampionit të botës ËBC më 28 nëntor në Gjermani, ndaj të pamposhturit Kabayel.\nTashmë, takimi përballë njëri-tjetrit në stadium është kryer, aty ku do të jenë të pranishëm plot 50 mijë shikues.\nPërndryshe, boksieri shqiptar është mëse i sigurt se do ta fitojë këtë meç, ku para ndeshjes deklaroi se është përballur me disa boksierë më të mirë se kundërshtari aktual.\n“Kam luftuar me boksierë më të mirë se Kabayel. Cammarelle, Pulev dhe David Price. Të gjithë ata janë më të mirë se Kabayel. Nuk është thjesht diçka që e mendoj, është 100 për qind fakt”, kishte deklaruar Hysa.\nNelson Hysa befason me deklaratën para meçit me Kabayelin: Kam luftuar me boksierë më të mirë se ai\nHysa gjithashtu e ka sfiduar edhe Tyson Furyn në rast që fiton ndaj Anthony Joshuas, me shpresën që të bëhet boksieri i vetëm me tituj të unifikuar./Telegrafi/",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Nelson Hysa dhe Agit Kabayel janë takuar për herë të parë përballë njëri-tjetrit para meçit të madh."
-      },
-      {
-        "type": "paragraph",
-        "text": "Hysa po kërkon ta fitojë titullin e kampionit të botës ËBC më 28 nëntor në Gjermani, ndaj të pamposhturit Kabayel."
-      },
-      {
-        "type": "paragraph",
-        "text": "Tashmë, takimi përballë njëri-tjetrit në stadium është kryer, aty ku do të jenë të pranishëm plot 50 mijë shikues."
-      },
-      {
-        "type": "embed",
-        "url": "https://www.instagram.com/reel/DgKvhXVqf9H/?utm_source=ig_embed&utm_campaign=loading",
-        "label": "Shiko postimin origjinal"
-      },
-      {
-        "type": "paragraph",
-        "text": "Përndryshe, boksieri shqiptar është mëse i sigurt se do ta fitojë këtë meç, ku para ndeshjes deklaroi se është përballur me disa boksierë më të mirë se kundërshtari aktual."
-      },
-      {
-        "type": "paragraph",
-        "text": "“Kam luftuar me boksierë më të mirë se Kabayel. Cammarelle, Pulev dhe David Price. Të gjithë ata janë më të mirë se Kabayel. Nuk është thjesht diçka që e mendoj, është 100 për qind fakt”, kishte deklaruar Hysa."
-      },
-      {
-        "type": "heading",
-        "text": "Nelson Hysa befason me deklaratën para meçit me Kabayelin: Kam luftuar me boksierë më të mirë se ai"
-      },
-      {
-        "type": "image",
-        "url": "https://telegrafi.com/media-library/image.jpg?id=68777425&width=300",
-        "alt": "",
-        "caption": ""
-      },
-      {
-        "type": "paragraph",
-        "text": "Hysa gjithashtu e ka sfiduar edhe Tyson Furyn në rast që fiton ndaj Anthony Joshuas, me shpresën që të bëhet boksieri i vetëm me tituj të unifikuar./Telegrafi/"
-      }
-    ],
-    "kategoria": "Sport",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68780841&width=980",
-    "koha": "26/11/2026 16:17",
-    "published_at": "2026-11-26T16:17:35.020225+01:00",
-    "source_published_at": "2026-11-26T15:13:30Z",
-    "link_origjinal": "https://telegrafi.com/gjithcka-gati-nelson-hysa-dhe-agit-kabayel-dalin-perballe-njeri-tjetrit/",
-    "slug": "gjithcka-gati-nelson-hysa-dhe-agit-kabayel-dalin-perballe-njeri-tjetrit",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/gjithcka-gati-nelson-hysa-dhe-agit-kabayel-dalin-perballe-njeri-tjetrit/",
-        "titulli": "Gjithçka gati, Nelson Hysa dhe Agit Kabayel dalin “përballë njëri-tjetrit”"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Kukësi përfshihet nga stuhi të forta, banorëve u vështirësohet qarkullimi",
-    "permbajtja": "Kukësi është përfshirë nga një stuhi e fortë ere dhe shiu këtë mesditë, duke sjellë probleme në disa zona të pellgut dhe në njësitë administrative. Reshjet intensive dhe era e fortë vijojnë prej rreth dy orësh, ndërsa situata mbetet problematike.\nSi pasojë e reshjeve të dendura, shumë rrugë në zonat rurale, por edhe në lagje të ndryshme të qytetit të Kukësit, kanë prezencë uji, duke vështirësuar qarkullimin.\nProbleme raportohen edhe në akset malore, ku vijon të ketë rrezik për rënien e gurëve dhe rrëshqitjen e dherave. Në këto kushte, drejtuesit e mjeteve këshillohen të tregojnë kujdes të shtuar gjatë lëvizjes në akset e Qafë Shllakut, Bushtricës, Shishtavecit, Valbonës dhe Qafë Morinës, ku reshjet kanë sjellë prezencë uji dhe rënie gurësh në rrugë.\nKjo situatë rikthen shqetësimin për pasojat e motit të keq në këtë zonë, pasi vetëm një javë më parë, era e fortë dhe rritja e prurjeve të lumenjve shkaktuan dëme në disa ura si ajo e Mërturit . Si pasojë, u dëmtuan disa ura, si dhe një shkollë në Njësinë Administrative Zapod./Tch/",
-    "content_blocks": [],
-    "kategoria": "Lajme",
-    "imazhi": "https://www.gazetaexpress.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-26-at-3.35.55-PM.jpeg",
-    "koha": "26/11/2026 16:17",
-    "published_at": "2026-11-26T16:17:38.835783+01:00",
-    "source_published_at": "2026-11-26T14:51:07Z",
-    "link_origjinal": "https://www.gazetaexpress.com/kukesi-perfshihet-nga-stuhi-te-forta-banoreve-u-veshtiresohet-qarkullimi/",
-    "slug": "kukesi-perfshihet-nga-stuhi-te-forta-banoreve-u-veshtiresohet-qarkullimi",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://www.gazetaexpress.com/kukesi-perfshihet-nga-stuhi-te-forta-banoreve-u-veshtiresohet-qarkullimi/",
-        "titulli": "Kukësi përfshihet nga stuhi të forta, banorëve u vështirësohet qarkullimi"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Zbulohet kush do të jetë shefi i ri i Bankës Qendrore Evropiane",
-    "permbajtja": "Ekonomisti spanjoll Pablo Hernández de Cos është zgjedhur pasardhës i Christine Lagarde në krye të Bankës Qendrore Evropiane (BQE), pas arritjes së një marrëveshjeje mes liderëve të vendeve të eurozonës në samitin e mbajtur në Bruksel.\nAi pritet ta marrë zyrtarisht detyrën më 7 shkurt 2027, kur Lagarde do të largohet nga posti, rreth nëntë muaj para përfundimit të mandatit të saj tetëvjeçar.\nDe Cos, 56 vjeç, ishte në garë me ish-guvernatorin e Bankës Qendrore të Holandës, Klaas Knot. Megjithatë, kandidatura e ekonomistit spanjoll siguroi mbështetjen e shumicës së vendeve të eurozonës, ndërsa Holanda përfundimisht u pajtua me konsensusin e krijuar rreth tij.\nMe këtë emërim, Spanja do të marrë për herë të parë drejtimin e institucionit që përcakton politikën monetare për vendet që përdorin euron, shkruajnë mediat.\nDe Cos ka shërbyer si guvernator i Bankës së Spanjës nga viti 2018 deri më 2024, ndërsa aktualisht është drejtor i përgjithshëm i Bankës për Shlyerjet Ndërkombëtare (BIS). Gjatë karrierës së tij ka qenë gjithashtu i përfshirë në punën e organeve ndërkombëtare për mbikëqyrjen bankare dhe stabilitetin financiar.\nPresidentja e Bankës Qendrore Evropiane largohet nga detyra: Nuk po mund të shprehem lirshëm\nMarrëveshja për emërimin e tij është pjesë e një dakordimi më të gjerë mes Francës dhe Gjermanisë për plotësimin e tri pozitave të rëndësishme në BQE.\nGjermania pritet të marrë pozitën e kryeekonomistit, përmes ekonomistit Markus Brunnermeier, ndërsa Franca atë të përgjegjësit për operacionet e tregut, përmes Laurence Boone.\nDe Cos do të marrë drejtimin e institucionit në një periudhë të ndërlikuar për ekonominë evropiane, me inflacionin sërish në rritje, pasojat e krizës energjetike dhe shqetësimet për borxhin publik të disa vendeve të eurozonës.\nNjë nga detyrat kryesore do të jetë rikthimi i inflacionit drejt objektivit prej dy për qind, pa dëmtuar rritjen ekonomike të vendeve anëtare.\nAi do të duhet të merret edhe me çështje të tjera strategjike, përfshirë projektin e euros digjitale, stabilitetin e tregjeve financiare dhe menaxhimin e borxheve shtetërore.\nEmërimi i tij duhet të kalojë edhe nëpër procedurat përkatëse të institucioneve evropiane, përpara konfirmimit përfundimtar në dhjetor. /Telegrafi/",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Ekonomisti spanjoll Pablo Hernández de Cos është zgjedhur pasardhës i Christine Lagarde në krye të Bankës Qendrore Evropiane (BQE), pas arritjes së një marrëveshjeje mes liderëve të vendeve të eurozonës në samitin e mbajtur në Bruksel."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ai pritet ta marrë zyrtarisht detyrën më 7 shkurt 2027, kur Lagarde do të largohet nga posti, rreth nëntë muaj para përfundimit të mandatit të saj tetëvjeçar."
-      },
-      {
-        "type": "paragraph",
-        "text": "De Cos, 56 vjeç, ishte në garë me ish-guvernatorin e Bankës Qendrore të Holandës, Klaas Knot. Megjithatë, kandidatura e ekonomistit spanjoll siguroi mbështetjen e shumicës së vendeve të eurozonës, ndërsa Holanda përfundimisht u pajtua me konsensusin e krijuar rreth tij."
-      },
-      {
-        "type": "paragraph",
-        "text": "Me këtë emërim, Spanja do të marrë për herë të parë drejtimin e institucionit që përcakton politikën monetare për vendet që përdorin euron, shkruajnë mediat."
-      },
-      {
-        "type": "paragraph",
-        "text": "De Cos ka shërbyer si guvernator i Bankës së Spanjës nga viti 2018 deri më 2024, ndërsa aktualisht është drejtor i përgjithshëm i Bankës për Shlyerjet Ndërkombëtare (BIS). Gjatë karrierës së tij ka qenë gjithashtu i përfshirë në punën e organeve ndërkombëtare për mbikëqyrjen bankare dhe stabilitetin financiar."
-      },
-      {
-        "type": "heading",
-        "text": "Presidentja e Bankës Qendrore Evropiane largohet nga detyra: Nuk po mund të shprehem lirshëm"
-      },
-      {
-        "type": "image",
-        "url": "https://telegrafi.com/media-library/image.webp?id=68555940&width=300",
-        "alt": "",
-        "caption": ""
-      },
-      {
-        "type": "paragraph",
-        "text": "Marrëveshja për emërimin e tij është pjesë e një dakordimi më të gjerë mes Francës dhe Gjermanisë për plotësimin e tri pozitave të rëndësishme në BQE."
-      },
-      {
-        "type": "paragraph",
-        "text": "Gjermania pritet të marrë pozitën e kryeekonomistit, përmes ekonomistit Markus Brunnermeier, ndërsa Franca atë të përgjegjësit për operacionet e tregut, përmes Laurence Boone."
-      },
-      {
-        "type": "paragraph",
-        "text": "De Cos do të marrë drejtimin e institucionit në një periudhë të ndërlikuar për ekonominë evropiane, me inflacionin sërish në rritje, pasojat e krizës energjetike dhe shqetësimet për borxhin publik të disa vendeve të eurozonës."
-      },
-      {
-        "type": "paragraph",
-        "text": "Një nga detyrat kryesore do të jetë rikthimi i inflacionit drejt objektivit prej dy për qind, pa dëmtuar rritjen ekonomike të vendeve anëtare."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ai do të duhet të merret edhe me çështje të tjera strategjike, përfshirë projektin e euros digjitale, stabilitetin e tregjeve financiare dhe menaxhimin e borxheve shtetërore."
-      },
-      {
-        "type": "paragraph",
-        "text": "Emërimi i tij duhet të kalojë edhe nëpër procedurat përkatëse të institucioneve evropiane, përpara konfirmimit përfundimtar në dhjetor. /Telegrafi/"
-      }
-    ],
-    "kategoria": "Ekonomi",
-    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68780785&width=980",
-    "koha": "26/11/2026 16:02",
-    "published_at": "2026-11-26T16:02:37.376915+01:00",
-    "source_published_at": "2026-11-26T14:57:21Z",
-    "link_origjinal": "https://telegrafi.com/zbulohet-kush-do-te-jete-shefi-i-ri-i-bankes-qendrore-evropiane/",
-    "slug": "zbulohet-kush-do-te-jete-shefi-i-ri-i-bankes-qendrore-evropiane",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/zbulohet-kush-do-te-jete-shefi-i-ri-i-bankes-qendrore-evropiane/",
-        "titulli": "Zbulohet kush do të jetë shefi i ri i Bankës Qendrore Evropiane"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Ari nuk po gjen stabilitet, çmimi ndryshon disa herë brenda ditës",
-    "permbajtja": "Çmimi i arit në tregun e Kosovës ka shënuar rënie krahasuar me vitin e kaluar, ndërsa luhatjet e shpeshta të tij po u shkaktojnë vështirësi si shitësve, ashtu edhe blerësve.\nKryetari i Shoqatës së Artarëve të Kosovës, Enver Pakashtica, ka thënë për IndeksOnline se çmimi i arit nuk është fare stabil dhe mund të ndryshojë ndjeshëm edhe brenda një dite.\nSipas tij, çmimi për një gram mund të bjerë për tre deri në pesë euro, e më pas të shënojë rritje prej gjashtë apo shtatë eurosh.\nPakashtica ka bërë të ditur se, krahasuar me periudhën dhjetor-janar të vitit të kaluar, çmimi i arit ka rënë për rreth 20 për qind.\nAi ka dhënë si shembull edhe çmimin e një lire ari, e cila vitin e kaluar kishte arritur deri në 1 mijë euro, ndërsa aktualisht kushton rreth 800 euro, me luhatje të vazhdueshme.\nEdhe çmimi për një kilogram ari ka pësuar rënie. Nëse vitin e kaluar arrinte në rreth 145 mijë euro, aktualisht sillet rreth 105 mijë euro.\n“Po variron çmimi. Brenda ditës mundet me ra për 5 euro në gram, apo 3 euro në gram dhe me u ngrit 6 a 7 euro. Nuk është stabil çmimi. Vështirësinë më të madhe po e kemi puna e çmimit. S’po mundemi me e stabilizu çmimin tonë dhe po bijmë keq te klientët. Ka rënie në krahasim me vitin e kaluar, diku me përqindje ka rënie nga dhjetori- janari i vitit të kaluar diku 20 përqind. Tek ne traditë është me marrë dhuratë për dasma me marr një lirë. Një lirë ka shku deri në 1 mijë euro vitin e kaluar. Sot e ke 800, mund të bie në 790- 780, 800- 810. Prej një mijë ka rënie. Edhe në kilogram vitin e kaluar ka qenë 145 mijë euro, sot është 105. Sot për momentin, s’do të thotë që deri në mbrëmje nuk shkon deri në 108 ose 110 mijë”, thotë ai.\nKreu i Shoqatës së Artarëve thotë se paqëndrueshmëria e çmimeve po ua vështirëson punën shitësve, pasi nuk mund t’ua garantojnë klientëve një çmim të qëndrueshëm.\nKjo situatë, sipas tij, ka ndikuar edhe në rënien e numrit të blerësve, të cilët janë të pasigurt për shkak të ndryshimeve të vazhdueshme të çmimeve.\nAi ka folur edhe për traditën e blerjes së arit për dasma, duke thënë se krahasuar me të kaluarën, kosovarët tashmë po zgjedhin stoli më të thjeshta dhe praktike. Megjithatë, Pakashtica vlerëson se ari vazhdon të mbetet një nga format më të qëlluara të investimit./Indeksonline/.",
-    "content_blocks": [],
-    "kategoria": "Ekonomi",
-    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/11/Enver-Pakashtica-ari.jpg",
-    "koha": "26/11/2026 16:02",
-    "published_at": "2026-11-26T16:02:41.993295+01:00",
-    "source_published_at": "2026-11-26T15:00:41Z",
-    "link_origjinal": "https://indeksonline.net/ari-nuk-po-gjen-stabilitet-cmimi-ndryshon-disa-here-brenda-dites/",
-    "slug": "ari-nuk-po-gjen-stabilitet-cmimi-ndryshon-disa-here-brenda-dites",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://indeksonline.net/ari-nuk-po-gjen-stabilitet-cmimi-ndryshon-disa-here-brenda-dites/",
-        "titulli": "Ari nuk po gjen stabilitet, çmimi ndryshon disa herë brenda ditës"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "‘‘Seksi, orientimi seksual’’, Kurti-Rrahmanit: Provo t’i mbash mëndet diku tjetër, ndoshta të ndihmon",
-    "permbajtja": "Kryeministri Albin Kurti, dhe deputeti nga radhët e Partisë Demokratike të Kosovës, Eman Rrahmani, janë përfshirë në një debat sot në seancën e Kuvendit.\nKurti, i është drejtuar Rrahmanit duke i thënë atij se po e risjell një ‘’variant tjetër të së njëjtës temë’’.\n‘‘Edhe një herë deputeti Rrahmani, të arriturat për arsim i gjeni në faqen 20 dhe 21 të kësaj përmbledhje të cilën e kam publikuar dje. Këtu ka shumë gjëra, por unë po e kuptoj, edhe njëherë po e riktheksoj që nuk e mirëkuptoj që ju e risillni edhe një variant tjetër të së njëjtës temë, gjithmonë seksi, gjinia, orientimi seksual, provoni ndoshta t’i mbani mëndet diku tjetër se ndoshta ndihmon’’, ka thënë Kurti.",
-    "content_blocks": [],
-    "kategoria": "Politikë",
-    "imazhi": "https://www.gazetaexpress.com/wp-content/uploads/2026/10/albin-kurti.png",
-    "koha": "26/11/2026 16:02",
-    "published_at": "2026-11-26T16:02:46.481958+01:00",
-    "source_published_at": "2026-11-26T14:59:27Z",
-    "link_origjinal": "https://www.gazetaexpress.com/seksi-orientimi-seksual-kurti-rrahmanit-provo-ti-mbash-mendet-diku-tjeter-ndoshta-te-ndihmon/",
-    "slug": "seksi-orientimi-seksual-kurti-rrahmanit-provo-ti-mbash-mendet-diku-tjeter-ndoshta-te-ndihmon",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://www.gazetaexpress.com/seksi-orientimi-seksual-kurti-rrahmanit-provo-ti-mbash-mendet-diku-tjeter-ndoshta-te-ndihmon/",
-        "titulli": "‘‘Seksi, orientimi seksual’’, Kurti-Rrahmanit: Provo t’i mbash mëndet diku tjetër, ndoshta të ndihmon"
-      },
-      {
-        "url": "https://www.gazetaexpress.com/seksi1-orientimi-seksual-kurti-rrahmanit-provo-ti-mbash-mendte-diku-tjeter-ndoshta-te-ndihmon/",
-        "titulli": "‘‘Seksi, orientimi seksual’’, Kurti-Rrahmanit: Provo t’i mbash mendtë diku tjetër, ndoshta të ndihmon"
-      }
-    ],
-    "source_count": 1,
-    "komunat": [],
-    "last_seen_at": "2026-11-26T16:17:24.005772+01:00"
   }
 ]
