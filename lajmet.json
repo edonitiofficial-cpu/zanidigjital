@@ -1,5 +1,375 @@
 [
   {
+    "titulli": "Çka bën Algorithma për biznesin tuaj?",
+    "permbajtja": "Sa kohë shpenzon ekipi juaj çdo ditë duke kontrolluar fatura, kërkuar dokumente apo duke bartur të njëjtat të dhëna nga një program në tjetrin?\nPo sikur një pjesë e këtyre detyrave të kryhej automatikisht?\nAlgorithma është kompani e specializuar në zgjidhje softuerike dhe inteligjencë artificiale, që ndihmon bizneset e vogla dhe të mesme të automatizojnë proceset e përditshme përmes agjentëve AI.\nQëllimi është i thjeshtë: më pak punë manuale dhe më shumë kohë për klientët, zhvillimin dhe rritjen e biznesit.\nÇfarë mund të automatizoni me Algorithma?\nNga administrata dhe financat deri te shitja dhe menaxhimi i stokut, Algorithma zhvillon zgjidhje sipas nevojave të secilit biznes.\nAgjentët AI mund të ndihmojnë në:\nPërpunimin dhe kontrollimin e faturave;\nPërgatitjen e ofertave për klientët;\nOrganizimin dhe sistemimin e dokumenteve;\nIdentifikimin e kërkesave urgjente;\nMonitorimin e stokut dhe përgatitjen e porosive;\nMbledhjen e informacioneve për takimet me klientë.\nPër shembull, kur një faturë mbërrin me email, agjenti AI lexon dokumentin, e arkivon, e krahason me porosinë përkatëse dhe identifikon mospërputhjet eventuale. Ekipit të financave i mbetet kontrolli dhe miratimi përfundimtar.\nNga identifikimi i problemit deri te zgjidhja\nBashkëpunimi me Algorithma nis me analizimin e mënyrës se si funksionon biznesi juaj, për të identifikuar detyrat që marrin kohë dhe proceset që mund të përmirësohen.\nMë pas, Algorithma:\nAnalizon dhe dokumenton proceset e punës;\nHarton një plan të personalizuar për automatizim;\nIntegron agjentët AI me sistemet ekzistuese;\nZhvillon dhe teston zgjidhjen;\nTrajnon ekipin për përdorimin e saj;\nKujdeset për mirëmbajtjen dhe zhvillimin e mëtejshëm.\nKështu, biznesi nuk ka nevojë të ndryshojë të gjithë infrastrukturën teknologjike për të përfituar nga inteligjenca artificiale.\nAutomatizoni detyrat, mbani kontrollin\nPërmes dokumentacionit të personalizuar, të njohur si Blueprint, biznesi ka një pasqyrë të qartë se si funksionojnë automatizimet, cilat të dhëna përdoren, si komunikojnë sistemet dhe cilat vendime mbeten përgjegjësi e ekipit.\nKy plan mbetet në pronësi të biznesit, duke i mundësuar atij të ruajë fleksibilitetin edhe nëse në të ardhmen dëshiron të ndryshojë ofruesin e teknologjisë AI.\nMe cilën detyrë do t'ia nisnit?\nNuk keni nevojë të automatizoni gjithçka menjëherë. Mjafton të identifikoni një detyrë që përsëritet çdo ditë dhe që i merr kohë ekipit tuaj.\nPërmes një konsultimi fillestar prej 30 minutash, Algorithma ju ndihmon të kuptoni se ku ia vlen të investoni në automatizim.\nVizitoni algorithma.app dhe zbuloni se çfarë mund të bëjë inteligjenca artificiale për biznesin tuaj.",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Sa kohë shpenzon ekipi juaj çdo ditë duke kontrolluar fatura, kërkuar dokumente apo duke bartur të njëjtat të dhëna nga një program në tjetrin?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Po sikur një pjesë e këtyre detyrave të kryhej automatikisht?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Algorithma është kompani e specializuar në zgjidhje softuerike dhe inteligjencë artificiale, që ndihmon bizneset e vogla dhe të mesme të automatizojnë proceset e përditshme përmes agjentëve AI."
+      },
+      {
+        "type": "paragraph",
+        "text": "Qëllimi është i thjeshtë: më pak punë manuale dhe më shumë kohë për klientët, zhvillimin dhe rritjen e biznesit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Çfarë mund të automatizoni me Algorithma?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Nga administrata dhe financat deri te shitja dhe menaxhimi i stokut, Algorithma zhvillon zgjidhje sipas nevojave të secilit biznes."
+      },
+      {
+        "type": "paragraph",
+        "text": "Agjentët AI mund të ndihmojnë në:"
+      },
+      {
+        "type": "paragraph",
+        "text": "Përpunimin dhe kontrollimin e faturave;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Përgatitjen e ofertave për klientët;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Organizimin dhe sistemimin e dokumenteve;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Identifikimin e kërkesave urgjente;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Monitorimin e stokut dhe përgatitjen e porosive;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mbledhjen e informacioneve për takimet me klientë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Për shembull, kur një faturë mbërrin me email, agjenti AI lexon dokumentin, e arkivon, e krahason me porosinë përkatëse dhe identifikon mospërputhjet eventuale. Ekipit të financave i mbetet kontrolli dhe miratimi përfundimtar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nga identifikimi i problemit deri te zgjidhja"
+      },
+      {
+        "type": "paragraph",
+        "text": "Bashkëpunimi me Algorithma nis me analizimin e mënyrës se si funksionon biznesi juaj, për të identifikuar detyrat që marrin kohë dhe proceset që mund të përmirësohen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Më pas, Algorithma:"
+      },
+      {
+        "type": "paragraph",
+        "text": "Analizon dhe dokumenton proceset e punës;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Harton një plan të personalizuar për automatizim;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Integron agjentët AI me sistemet ekzistuese;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Zhvillon dhe teston zgjidhjen;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Trajnon ekipin për përdorimin e saj;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kujdeset për mirëmbajtjen dhe zhvillimin e mëtejshëm."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kështu, biznesi nuk ka nevojë të ndryshojë të gjithë infrastrukturën teknologjike për të përfituar nga inteligjenca artificiale."
+      },
+      {
+        "type": "paragraph",
+        "text": "Automatizoni detyrat, mbani kontrollin"
+      },
+      {
+        "type": "paragraph",
+        "text": "Përmes dokumentacionit të personalizuar, të njohur si Blueprint, biznesi ka një pasqyrë të qartë se si funksionojnë automatizimet, cilat të dhëna përdoren, si komunikojnë sistemet dhe cilat vendime mbeten përgjegjësi e ekipit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ky plan mbetet në pronësi të biznesit, duke i mundësuar atij të ruajë fleksibilitetin edhe nëse në të ardhmen dëshiron të ndryshojë ofruesin e teknologjisë AI."
+      },
+      {
+        "type": "paragraph",
+        "text": "Me cilën detyrë do t'ia nisnit?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Nuk keni nevojë të automatizoni gjithçka menjëherë. Mjafton të identifikoni një detyrë që përsëritet çdo ditë dhe që i merr kohë ekipit tuaj."
+      },
+      {
+        "type": "paragraph",
+        "text": "Përmes një konsultimi fillestar prej 30 minutash, Algorithma ju ndihmon të kuptoni se ku ia vlen të investoni në automatizim."
+      },
+      {
+        "type": "paragraph",
+        "text": "Vizitoni algorithma.app dhe zbuloni se çfarë mund të bëjë inteligjenca artificiale për biznesin tuaj."
+      }
+    ],
+    "kategoria": "Teknologji",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68987370&width=980",
+    "koha": "23/12/2026 11:19",
+    "published_at": "2026-12-23T11:19:08.971935+01:00",
+    "source_published_at": "2026-12-23T10:10:31Z",
+    "link_origjinal": "https://telegrafi.com/cka-ben-algorithma-per-biznesin-tuaj/",
+    "slug": "cka-ben-algorithma-per-biznesin-tuaj",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/cka-ben-algorithma-per-biznesin-tuaj/",
+        "titulli": "Çka bën Algorithma për biznesin tuaj?"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Skiatorja e Shqipërisë, Lara Colturi shkëlqen në Courchevel, rrit epërsinë në klasifikimin e Kupës së Botës",
+    "permbajtja": "Lara Colturi ka dhuruar një tjetër paraqitje të jashtëzakonshme në Kupën e Botës në Skitë Alpine, duke triumfuar në garën e slalomit të zhvilluar në Courchevel të Francës.\nSkiatorja që përfaqëson Shqipërinë dominoi në të dyja zbritjet, duke lënë pas rivalet e saj dhe duke u bërë sportistja më e re që fiton në pistën franceze.\nColturi ishte më e shpejta që në zbritjen e parë, të cilën e përfundoi me kohën 49 sekonda e 3 të qindtat. Pas saj u rendit zvicerania Camille Rast, me 31 të qindtat më shumë, ndërsa vendin e tretë e zuri Katharina Truppe.\nEdhe në zbritjen e dytë, skiatorja kuqezi tregoi epërsi të qartë. Ajo e përshkoi pistën për 46 sekonda e 83 të qindtat, duke regjistruar kohën e përgjithshme prej 1 minute, 38 sekondash e 5 të qindtash.\nCamille Rast u rendit sërish e dyta, këtë herë me një sekondë më shumë se Colturi, ndërsa Katharina Truppe përfundoi në pozitën e tretë, me një sekondë e 15 të qindtat prapa fitueses.\nKjo është fitorja e dytë e Lara Colturit në këtë edicion të Kupës së Botës, ndërsa triumfi në Courchevel i jep asaj edhe më shumë siguri në krye të klasifikimit të përgjithshëm.\nSkiatorja shqiptare ka grumbulluar 466 pikë, 126 më shumë se gjermania Emma Aicher, e cila renditet e dyta me 340 pikë, ndërsa në pozitën e tretë ndodhet Camille Rast me 334 pikë. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Lara Colturi ka dhuruar një tjetër paraqitje të jashtëzakonshme në Kupën e Botës në Skitë Alpine, duke triumfuar në garën e slalomit të zhvilluar në Courchevel të Francës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Skiatorja që përfaqëson Shqipërinë dominoi në të dyja zbritjet, duke lënë pas rivalet e saj dhe duke u bërë sportistja më e re që fiton në pistën franceze."
+      },
+      {
+        "type": "paragraph",
+        "text": "Colturi ishte më e shpejta që në zbritjen e parë, të cilën e përfundoi me kohën 49 sekonda e 3 të qindtat. Pas saj u rendit zvicerania Camille Rast, me 31 të qindtat më shumë, ndërsa vendin e tretë e zuri Katharina Truppe."
+      },
+      {
+        "type": "embed",
+        "url": "https://x.com/Eurosport_IT/status/2135487015265198485?ref_src=twsrc%5Etfw",
+        "label": "Shiko postimin origjinal"
+      },
+      {
+        "type": "paragraph",
+        "text": "Edhe në zbritjen e dytë, skiatorja kuqezi tregoi epërsi të qartë. Ajo e përshkoi pistën për 46 sekonda e 83 të qindtat, duke regjistruar kohën e përgjithshme prej 1 minute, 38 sekondash e 5 të qindtash."
+      },
+      {
+        "type": "paragraph",
+        "text": "Camille Rast u rendit sërish e dyta, këtë herë me një sekondë më shumë se Colturi, ndërsa Katharina Truppe përfundoi në pozitën e tretë, me një sekondë e 15 të qindtat prapa fitueses."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kjo është fitorja e dytë e Lara Colturit në këtë edicion të Kupës së Botës, ndërsa triumfi në Courchevel i jep asaj edhe më shumë siguri në krye të klasifikimit të përgjithshëm."
+      },
+      {
+        "type": "embed",
+        "url": "https://x.com/tntsports/status/2135498340921999424?ref_src=twsrc%5Etfw",
+        "label": "Shiko postimin origjinal"
+      },
+      {
+        "type": "paragraph",
+        "text": "Skiatorja shqiptare ka grumbulluar 466 pikë, 126 më shumë se gjermania Emma Aicher, e cila renditet e dyta me 340 pikë, ndërsa në pozitën e tretë ndodhet Camille Rast me 334 pikë. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Sport",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68987358&width=980",
+    "koha": "23/12/2026 11:19",
+    "published_at": "2026-12-23T11:19:14.944282+01:00",
+    "source_published_at": "2026-12-23T10:06:38Z",
+    "link_origjinal": "https://telegrafi.com/skiatorja-e-shqiperise-lara-colturi-shkelqen-ne-courchevel-rrit-epersine-ne-klasifikimin-e-kupes-se-botes/",
+    "slug": "skiatorja-e-shqiperise-lara-colturi-shkelqen-ne-courchevel-rrit-epersine-ne-klasifikimin-e-kupes-se-botes",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/skiatorja-e-shqiperise-lara-colturi-shkelqen-ne-courchevel-rrit-epersine-ne-klasifikimin-e-kupes-se-botes/",
+        "titulli": "Skiatorja e Shqipërisë, Lara Colturi shkëlqen në Courchevel, rrit epërsinë në klasifikimin e Kupës së Botës"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Rama nuk e përjashton anëtarësimin në LDK: Mund të ndodhë në të ardhmen e afërt",
+    "permbajtja": "Kryetari i Prishtinës, Përparim Rama, nuk e ka përjashtuar mundësinë e anëtarësimit në Lidhjen Demokratike të Kosovës (LDK).\nMe rastin e 37-vjetorit të themelimit të LDK-së, Rama ka vizituar familjen e ish-presidentit Ibrahim Rugova në Velani të Prishtinës, së bashku me kryetarët e disa degëve të kësaj partie.\nPas vizitës, në një prononcim për media, Rama ka vlerësuar kontributin e Rugovës në krijimin e filozofisë politike paqësore dhe ndërkombëtarizimin e çështjes së Kosovës.\n“Njëherit me i falënderu për kontributin e madh kombëtar të presidentit Rugova, për krijimin e një filozofie politike paqësore, e cila e ndërkombëtarizoi çështjen e Kosovës në vende botërore, në Evropë e në Amerikë dhe i dha rrugë krijimit të shtetit të lirë e demokratik të Republikës së Kosovës”, tha Rama.\nI pyetur për mundësinë e anëtarësimit në LDK, Rama nuk ka dhënë një përgjigje konkrete, por ka lënë të hapur mundësinë që kjo të ndodhë në të ardhmen e afërt, raporton Kp.\n“Nuk e kam thënë jo asnjëherë; është një proces që ndodh ndoshta në të ardhmen e afërt. Sot jemi këtu për me respektu familjen Rugova, me i uru 37-vjetorin e Lidhjes Demokratike të Kosovës, e për çështje të tjera vazhdojmë me punë. Puna është kryesore: vizioni, transformimi, rruga të cilën neve na e ka krijuar presidenti Rugova duhet të ndërtojmë, ta zhvillojmë edhe më tej”, tha Rama. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Kryetari i Prishtinës, Përparim Rama, nuk e ka përjashtuar mundësinë e anëtarësimit në Lidhjen Demokratike të Kosovës (LDK)."
+      },
+      {
+        "type": "paragraph",
+        "text": "Me rastin e 37-vjetorit të themelimit të LDK-së, Rama ka vizituar familjen e ish-presidentit Ibrahim Rugova në Velani të Prishtinës, së bashku me kryetarët e disa degëve të kësaj partie."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pas vizitës, në një prononcim për media, Rama ka vlerësuar kontributin e Rugovës në krijimin e filozofisë politike paqësore dhe ndërkombëtarizimin e çështjes së Kosovës."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Njëherit me i falënderu për kontributin e madh kombëtar të presidentit Rugova, për krijimin e një filozofie politike paqësore, e cila e ndërkombëtarizoi çështjen e Kosovës në vende botërore, në Evropë e në Amerikë dhe i dha rrugë krijimit të shtetit të lirë e demokratik të Republikës së Kosovës”, tha Rama."
+      },
+      {
+        "type": "paragraph",
+        "text": "I pyetur për mundësinë e anëtarësimit në LDK, Rama nuk ka dhënë një përgjigje konkrete, por ka lënë të hapur mundësinë që kjo të ndodhë në të ardhmen e afërt, raporton Kp."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Nuk e kam thënë jo asnjëherë; është një proces që ndodh ndoshta në të ardhmen e afërt. Sot jemi këtu për me respektu familjen Rugova, me i uru 37-vjetorin e Lidhjes Demokratike të Kosovës, e për çështje të tjera vazhdojmë me punë. Puna është kryesore: vizioni, transformimi, rruga të cilën neve na e ka krijuar presidenti Rugova duhet të ndërtojmë, ta zhvillojmë edhe më tej”, tha Rama. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/foto-nga-arkivi.jpg?id=68987357&width=980",
+    "koha": "23/12/2026 11:19",
+    "published_at": "2026-12-23T11:19:18.454618+01:00",
+    "source_published_at": "2026-12-23T10:05:34Z",
+    "link_origjinal": "https://telegrafi.com/rama-nuk-e-perjashton-anetaresimin-ne-ldk-mund-te-ndodhe-ne-te-ardhmen-e-afert/",
+    "slug": "rama-nuk-e-perjashton-anetaresimin-ne-ldk-mund-te-ndodhe-ne-te-ardhmen-e-afert",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/rama-nuk-e-perjashton-anetaresimin-ne-ldk-mund-te-ndodhe-ne-te-ardhmen-e-afert/",
+        "titulli": "Rama nuk e përjashton anëtarësimin në LDK: Mund të ndodhë në të ardhmen e afërt"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [
+      "Prishtinë"
+    ]
+  },
+  {
+    "titulli": "Ministri i Jashtëm gjerman dyshon se armëpushimi i festave do të çojë drejt negociatave të paqes mes Rusisë dhe Ukrainës",
+    "permbajtja": "Ministri i Jashtëm gjerman, Johann Wadephul, nuk pret që negociatat e paqes mes Rusisë dhe Ukrainës të fillojnë së shpejti, pavarësisht marrëveshjes për një armëpushim të përkohshëm gjatë festave të fundvitit.\nWadephul deklaroi se nuk pret “negociata serioze në një të ardhme shumë të afërt”, në një intervistë për agjencinë gjermane të lajmeve dpa në Berlin, ku u pyet nëse armëpushimi dhe shkëmbimi i fundit i të burgosurve mund të hapin rrugën drejt një armëpushimi të qëndrueshëm.\n“Kam frikë se Rusia po e përdor këtë për të krijuar përshtypjen se dëshiron të negociojë”, tha ai, transmeton Telegrafi.\nKryediplomati gjerman kritikoi presidentin rus, Vladimir Putin, për refuzimin e ofertave të shumta për t'u ulur në tryezën e negociatave.\nMegjithatë, Wadephul i cilësoi armëpushimin e Krishtlindjeve dhe shkëmbimin e fundit të të burgosurve si zhvillime pozitive, pasi ato kanë lehtësuar “një pjesë të vogël të barrës së jashtëzakonshme që duhet të përballojnë të dy popujt”.\nI pyetur nëse beson se lufta në Ukrainë do të përfundojë në vitin 2027, ministri gjerman u përgjigj se përfundimi i saj mund të ndodhë shumë më shpejt.\n“Lufta mund të përfundojë që nesër, nëse Rusia ndalon luftimet”, deklaroi Wadephul.\nMegjithatë, ai paralajmëroi për rrezikun e një tjetër dimri me humbje të mëdha njerëzore.\n“Përballemi me perspektivën e zymtë të një tjetër dimri vdekjesh”, tha ai.\nNdërkohë, Rusia dhe Ukraina kanë rënë dakord për tri armëpushime të përkohshme gjatë periudhës së Krishtlindjeve dhe Vitit të Ri, për herë të parë.\nPresidenti ukrainas, Volodymyr Zelensky, e ka cilësuar këtë marrëveshje si një pikënisje të mundshme drejt një armëpushimi të përhershëm. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Ministri i Jashtëm gjerman, Johann Wadephul, nuk pret që negociatat e paqes mes Rusisë dhe Ukrainës të fillojnë së shpejti, pavarësisht marrëveshjes për një armëpushim të përkohshëm gjatë festave të fundvitit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Wadephul deklaroi se nuk pret “negociata serioze në një të ardhme shumë të afërt”, në një intervistë për agjencinë gjermane të lajmeve dpa në Berlin, ku u pyet nëse armëpushimi dhe shkëmbimi i fundit i të burgosurve mund të hapin rrugën drejt një armëpushimi të qëndrueshëm."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Kam frikë se Rusia po e përdor këtë për të krijuar përshtypjen se dëshiron të negociojë”, tha ai, transmeton Telegrafi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kryediplomati gjerman kritikoi presidentin rus, Vladimir Putin, për refuzimin e ofertave të shumta për t'u ulur në tryezën e negociatave."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, Wadephul i cilësoi armëpushimin e Krishtlindjeve dhe shkëmbimin e fundit të të burgosurve si zhvillime pozitive, pasi ato kanë lehtësuar “një pjesë të vogël të barrës së jashtëzakonshme që duhet të përballojnë të dy popujt”."
+      },
+      {
+        "type": "paragraph",
+        "text": "I pyetur nëse beson se lufta në Ukrainë do të përfundojë në vitin 2027, ministri gjerman u përgjigj se përfundimi i saj mund të ndodhë shumë më shpejt."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Lufta mund të përfundojë që nesër, nëse Rusia ndalon luftimet”, deklaroi Wadephul."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, ai paralajmëroi për rrezikun e një tjetër dimri me humbje të mëdha njerëzore."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Përballemi me perspektivën e zymtë të një tjetër dimri vdekjesh”, tha ai."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndërkohë, Rusia dhe Ukraina kanë rënë dakord për tri armëpushime të përkohshme gjatë periudhës së Krishtlindjeve dhe Vitit të Ri, për herë të parë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Presidenti ukrainas, Volodymyr Zelensky, e ka cilësuar këtë marrëveshje si një pikënisje të mundshme drejt një armëpushimi të përhershëm. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68987348&width=980",
+    "koha": "23/12/2026 11:19",
+    "published_at": "2026-12-23T11:19:22.157434+01:00",
+    "source_published_at": "2026-12-23T10:04:55Z",
+    "link_origjinal": "https://telegrafi.com/ministri-i-jashtem-gjerman-dyshon-se-armepushimi-i-festave-do-te-coje-drejt-negociatave-te-paqes-mes-rusise-dhe-ukraines/",
+    "slug": "ministri-i-jashtem-gjerman-dyshon-se-armepushimi-i-festave-do-te-coje-drejt-negociatave-te-paqes-mes-rusise-dhe-ukraines",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/ministri-i-jashtem-gjerman-dyshon-se-armepushimi-i-festave-do-te-coje-drejt-negociatave-te-paqes-mes-rusise-dhe-ukraines/",
+        "titulli": "Ministri i Jashtëm gjerman dyshon se armëpushimi i festave do të çojë drejt negociatave të paqes mes Rusisë dhe Ukrainës"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Kusari-Lila: Janë evidentuar mangësi në pagesa, menaxhimin e kontratave dhe administrimin e pasurisë",
+    "permbajtja": "Ministrja e Industrisë, Ndërmarrësisë, Tregtisë dhe Inovacionit (MINTI), Mimoza Kusari-Lila, ka prezantuar para deputetëve raportin e auditimit për pasqyrat financiare vjetore të ministrisë për vitin 2025.\nGjatë paraqitjes së raportit, Kusari-Lila para deputetëve në Komisionin për Mbikëqyrjen e Financave Publike ka thënë se auditimi paraqet një vlerësim të rëndësishëm të menaxhimit financiar, funksionimit të kontrolleve të brendshme dhe respektimit të kërkesave ligjore në administrimin e parasë publike.\nAjo ka bërë të ditur se Zyra Kombëtare e Auditimit ka dhënë opinion të kualifikuar për pasqyrat financiare, duke evidentuar disa çështje që kërkojnë përmirësim.\n“Raporti i auditimit për pasqyrat financiare vjetore të ministrisë për vitin 2025 paraqet një vlerësim të rëndësishëm të mënyrës së menaxhimit financiar, funksionimit të kontrolleve të brendshme dhe respektimit të kërkesave ligjore në administrimin e parasë publike. Në raport, Zyra Kombëtare e Auditimit ka dhënë opinion të kualifikuar për pasqyrat financiare, duke evidentuar disa çështje që kërkojnë përmirësim, veçanërisht në raportimin e detyrimeve kontingjente dhe obligimeve të papaguara”, ka deklaruar Kusari-Lila.\nMinistrja ka përmendur gjithashtu mangësitë e evidentuara në pranimin e faturave, ekzekutimin e pagesave, menaxhimin e kontratave, administrimin e pasurisë dhe plotësimin e pozitave të punës.\nAjo ka theksuar se pas pranimit të raportit është hartuar një plan për zbatimin e rekomandimeve të auditorit.\n“Raporti gjithashtu ka evidentuar mangësi në pranimin e faturave, ekzekutimin e pagesave, menaxhimin e kontratave, administrimin e pasurisë dhe plotësimin e pozitave të punës. Pas pranimit të raportit, kemi hartuar planin e zbatimit të rekomandimeve, duke përcaktuar përgjegjësitë dhe afatet për secilën çështje”, ka thënë Kusari-Lila. /KP/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Ministrja e Industrisë, Ndërmarrësisë, Tregtisë dhe Inovacionit (MINTI), Mimoza Kusari-Lila, ka prezantuar para deputetëve raportin e auditimit për pasqyrat financiare vjetore të ministrisë për vitin 2025."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjatë paraqitjes së raportit, Kusari-Lila para deputetëve në Komisionin për Mbikëqyrjen e Financave Publike ka thënë se auditimi paraqet një vlerësim të rëndësishëm të menaxhimit financiar, funksionimit të kontrolleve të brendshme dhe respektimit të kërkesave ligjore në administrimin e parasë publike."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ajo ka bërë të ditur se Zyra Kombëtare e Auditimit ka dhënë opinion të kualifikuar për pasqyrat financiare, duke evidentuar disa çështje që kërkojnë përmirësim."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Raporti i auditimit për pasqyrat financiare vjetore të ministrisë për vitin 2025 paraqet një vlerësim të rëndësishëm të mënyrës së menaxhimit financiar, funksionimit të kontrolleve të brendshme dhe respektimit të kërkesave ligjore në administrimin e parasë publike. Në raport, Zyra Kombëtare e Auditimit ka dhënë opinion të kualifikuar për pasqyrat financiare, duke evidentuar disa çështje që kërkojnë përmirësim, veçanërisht në raportimin e detyrimeve kontingjente dhe obligimeve të papaguara”, ka deklaruar Kusari-Lila."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ministrja ka përmendur gjithashtu mangësitë e evidentuara në pranimin e faturave, ekzekutimin e pagesave, menaxhimin e kontratave, administrimin e pasurisë dhe plotësimin e pozitave të punës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ajo ka theksuar se pas pranimit të raportit është hartuar një plan për zbatimin e rekomandimeve të auditorit."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Raporti gjithashtu ka evidentuar mangësi në pranimin e faturave, ekzekutimin e pagesave, menaxhimin e kontratave, administrimin e pasurisë dhe plotësimin e pozitave të punës. Pas pranimit të raportit, kemi hartuar planin e zbatimit të rekomandimeve, duke përcaktuar përgjegjësitë dhe afatet për secilën çështje”, ka thënë Kusari-Lila. /KP/"
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68987347&width=980",
+    "koha": "23/12/2026 11:19",
+    "published_at": "2026-12-23T11:19:25.888190+01:00",
+    "source_published_at": "2026-12-23T10:01:20Z",
+    "link_origjinal": "https://telegrafi.com/kusari-lila-jane-evidentuar-mangesi-ne-pagesa-menaxhimin-e-kontratave-dhe-administrimin-e-pasurise/",
+    "slug": "kusari-lila-jane-evidentuar-mangesi-ne-pagesa-menaxhimin-e-kontratave-dhe-administrimin-e-pasurise",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/kusari-lila-jane-evidentuar-mangesi-ne-pagesa-menaxhimin-e-kontratave-dhe-administrimin-e-pasurise/",
+        "titulli": "Kusari-Lila: Janë evidentuar mangësi në pagesa, menaxhimin e kontratave dhe administrimin e pasurisë"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
     "titulli": "Nis aksioni i kërkim-shpëtimit për Lumni Zabelajn nga Malisheva, angazhohen disa njësi dhe qytetarë vullnetarë",
     "permbajtja": "Ka nisur zyrtarisht operacioni i kërkim-shpëtimit për Lumni Zabelajn nga fshati Temeqinë i Komunës së Malishevës, i cili është larguar nga shtëpia të martën, më 22 dhjetor, dhe ende nuk dihet vendndodhja e tij.\nKomuna e Malishevës ka njoftuar se në operacionin e kërkimit janë mobilizuar disa njësi institucionale, si dhe qytetarë vullnetarë.\n“Në operacionin e kërkimit janë angazhuar të gjitha njësitë relevante, përfshirë Komunën e Malishevës, Drejtorinë për Mbrojtje dhe Shpëtim, Njësinë e Zjarrfikësve në Malishevë, Shoqatën e Kërkim-Shpëtimit të Kosovës, si dhe qytetarë të shumtë vullnetarë”, thuhet në njoftimin e komunës.\nNë nisje të aksionit ka qenë i pranishëm edhe kryetari i Komunës së Malishevës, Ekrem Kastrati, i cili ka përcjellë nga afër mobilizimin e ekipeve dhe është informuar për situatën dhe operacionin e kërkimit.\nZhduket i riu nga Malisheva, familja kërkon ndihmën e qytetarëve\nAutoritetet komunale u kanë bërë thirrje qytetarëve që të bashkëpunojnë me ekipet e angazhuara në terren, duke ofruar çdo informacion që mund të ndihmojë në gjetjen e Zabelajt.\n“Lusim të gjithë ata që kanë ndonjë informacion për vendndodhjen e tij që ta njoftojnë menjëherë Policinë e Kosovës ose ekipet e kërkim-shpëtimit”, thuhet më tej në njoftim.\nNdryshe, gjatë ditës së djeshme, drejtori i Shëndetësisë në Malishevë, Amrush Helshani, kishte bërë thirrje për ndihmën e qytetarëve, duke njoftuar se Zabelaj ishte larguar nga shtëpia rreth orës 09:00 dhe nuk ishte kthyer.\nSipas njoftimit të fundit të komunës, vendndodhja e tij vazhdon të mbetet e panjohur. /Telegrafi/",
     "content_blocks": [
@@ -992,7 +1362,7 @@
     "komunat": [],
     "featured_rank": 5,
     "selection_reasons": [
-      "Freskia: 38.76/40",
+      "Freskia: 38.35/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shërbime publike: +18",
       "Tema: Shërbime publike",
@@ -1058,7 +1428,7 @@
     },
     "featured_rank": 1,
     "selection_reasons": [
-      "Freskia: 38.71/40",
+      "Freskia: 38.3/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shërbime publike: +18",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -1313,7 +1683,7 @@
     "komunat": [],
     "featured_rank": 3,
     "selection_reasons": [
-      "Freskia: 38.3/40",
+      "Freskia: 37.89/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Ekonomia familjare: +14",
       "Tema: Ekonomia familjare",
@@ -2342,7 +2712,7 @@
     },
     "featured_rank": 2,
     "selection_reasons": [
-      "Freskia: 37.23/40",
+      "Freskia: 36.82/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Siguri dhe emergjenca: +16",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -3201,7 +3571,7 @@
     "komunat": [],
     "featured_rank": 4,
     "selection_reasons": [
-      "Freskia: 36.46/40",
+      "Freskia: 36.05/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Arsim: +14",
       "Tema: Arsim",
@@ -405139,153 +405509,6 @@
     "source_count": 1,
     "komunat": [
       "Prishtinë"
-    ]
-  },
-  {
-    "titulli": "Raportohet rast i dhunës në familje në Fushë Kosovë, nëna kishte mosmarrëveshje me djalin",
-    "permbajtja": "Një rast i dhunës në familje është raportuar në Fushë Kosovë.\nSipas raportit 24-orësh të Policisë së Kosovës, rasti ka ndodhur më 26 nëntor, rreth orës 08:30, kur është raportuar se një grua kishte pasur mosmarrëveshje me djalin e saj.\nI dyshuari është mashkull kosovar.\nLidhur me rastin është njoftuar prokurori, ndërsa procedurat do të vazhdojnë në rrugë të rregullt. /Gazeta Express\nRaporti 24 orësh i Policisë:\nDHUNË Në FAMILJE\n· Fushë Kosovë 26.11.2026-08:30. Është raportuar se nëna kishte mosmarrëveshje me djalin e saj të dyshuarin mashkull kosovar. Lidhur me rastin është njoftuar prokurori, rasti shkon në procedurë të rregullt.",
-    "content_blocks": [],
-    "kategoria": "Lajme",
-    "imazhi": "https://www.gazetaexpress.com/wp-content/uploads/2026/11/dhune-1.jpg",
-    "koha": "27/11/2026 11:47",
-    "published_at": "2026-11-27T11:47:37.956306+01:00",
-    "source_published_at": "2026-11-27T10:38:58Z",
-    "link_origjinal": "https://www.gazetaexpress.com/raportohet-rast-i-dhunes-ne-familje-ne-fushe-kosove-nena-kishte-mosmarreveshje-me-djalin/",
-    "slug": "raportohet-rast-i-dhunes-ne-familje-ne-fushe-kosove-nena-kishte-mosmarreveshje-me-djalin",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://www.gazetaexpress.com/raportohet-rast-i-dhunes-ne-familje-ne-fushe-kosove-nena-kishte-mosmarreveshje-me-djalin/",
-        "titulli": "Raportohet rast i dhunës në familje në Fushë Kosovë, nëna kishte mosmarrëveshje me djalin"
-      }
-    ],
-    "source_count": 1,
-    "komunat": [
-      "Fushë Kosovë"
-    ]
-  },
-  {
-    "titulli": "Kos-Kurtit për fondet e Planit të Rritjes: Do vij në dhjetor në Kosovë meqë keni institucione",
-    "permbajtja": "Kosova, Serbia dhe Bosnje e Hercegovina mbeten pa fonde nga Plani i Rritjes, bëri me dije sot Komisionerja për Zgjerim e BE’së, Marta Kos, në samitin që po mbahet në Tiranë.\nNdërkohë, BE ndau miliona të tjera për Shqipërinë, Malin e Zi e Maqedoninë e Veriut që kanë përmbushur reformat e kërkuara për të marrë këto fonde.\nNë këtë tryezë ku janë mbledhur Kos e liderët rajonalë, ajo iu drejtua kryeministrit Albin Kurti, me njoftimin së në fillim të dhjetorit do të vijë në Kosovë.\n“Në Kosovë, i dashur Albin, qeveria e re është gjithashtu mundësi e re për të pasë një fokus të ri për rrugëtimin e Kosovës drejt BE’së. Kjo është një mundësi për të arritur reforma dhe për të marrë më shumë fonde dhe me shumë kënaqësi në fillim të dhjetorit do të vij në Kosovë për të folur se si mund ta çojmë më tej këtë proces dhe se si mund ta zgjerojmë atë meqë tashmë ju i keni të gjitha institucionet e formuara”, tha Kos.\nNë fjalimin e saj hapës, Kos dha rezultatet e shteteve të Ballkanit Perëndimor dhe shprehu se Shqipëria, Mali i Zi dhe Maqedonia e Veriut kanë performuar më mirë gjatë, ndaj dhe do të shpërblehen me më shumë fonde.\nNdërkohë, Kos i tha zëvendëskryetarit të Kuvendit të Serbisë, i cili po përfaqëson shtetin e tij në këtë samit, se qeveria e kaluar përkundër që është dakorduar për reformat, nuk i ka përmbushur ato./Express/",
-    "content_blocks": [],
-    "kategoria": "Politikë",
-    "imazhi": "https://www.gazetaexpress.com/wp-content/uploads/2026/11/rr-3.png",
-    "koha": "27/11/2026 11:47",
-    "published_at": "2026-11-27T11:47:46.308406+01:00",
-    "source_published_at": "2026-11-27T10:31:56Z",
-    "link_origjinal": "https://www.gazetaexpress.com/kos-kurtit-per-fondet-e-planit-te-rritjes-do-vij-ne-dhjetor-ne-kosove-meqe-keni-institucione/",
-    "slug": "kos-kurtit-per-fondet-e-planit-te-rritjes-do-vij-ne-dhjetor-ne-kosove-meqe-keni-institucione",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://www.gazetaexpress.com/kos-kurtit-per-fondet-e-planit-te-rritjes-do-vij-ne-dhjetor-ne-kosove-meqe-keni-institucione/",
-        "titulli": "Kos-Kurtit për fondet e Planit të Rritjes: Do vij në dhjetor në Kosovë meqë keni institucione"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Dita e Forcës, pjesëtarët e FSK marrin komplimente nga fëmijët: Po dokni si FBI",
-    "permbajtja": "- LajmeShqiperi Maqedoni Shkurt e Shqip Foleja.com Impresum  - Op/Ed\n- Sport\n- Roze Arte Muzike Yjet TV/Film AutoTech Fun Shneta\n- Te tjera\n- Lajme\n- Lajme\nstring(77) \"dita-e-forces-pjesetaret-e-fsk-marrin-komplimente-nga-femijet-po-dokni-si-fbi\" Lajme Gazeta Express 27/11/2026 11:23 Dita e Forcës, pjesëtarët e FSK marrin komplimente nga fëmijët: Po dokni si FBI Lajme Gazeta Express 27/11/2026 11:23 Po shënohet Dita e Forcës në Kosovë, ku pjesëtarë të Forcave të Sigurisë së Kosovës (FSK) kanë dalë në qytet. Ata po marrin komplimente nga më të ndryshmet, siç shihet nga video e publikuar në “IndeksOnline”. Një nga komplimentet nga një fëmijë është edhe “po dukeni si FBI”. /Gazeta Express Advertisement Të tjera nga rubrika Kos-Kurtit për fondet e Planit të Rritjes: Do vij në dhjetor në Kosovë meqë keni institucione Dita e Forcës, pjesëtarët e FSK marrin komplimente nga fëmijët: Po dokni si FBI Plani i Rritjes: Shqipëria, Mali i Zi dhe RMV marrin fonde të tjera nga BE, Kosova, Serbia e Bosnja jo Prebreza thotë se një pjesë e kolektivit të shkollës nuk mori pjesë në ceremoninë e komunës për 28 Nëntor, publikisht kërkon dorëheqjen e drejtorit Sot nis xhiroja e 15-të në Superligë, Llapi e sfidon Malishevën Ngjarje e rëndë në Shkup, i mituri nga një institucion për përkujdesjen e fëmijëve është shfrytëzuar seksualisht nga persona të rritur Advertisement Te fundit Kos-Kurtit për fondet e Planit të Rritjes: Do vij në dhjetor në Kosovë meqë keni institucione Dita e Forcës, pjesëtarët e FSK marrin komplimente nga fëmijët: Po dokni si FBI Plani i Rritjes: Shqipëria, Mali i Zi dhe RMV marrin fonde të tjera nga BE, Kosova, Serbia e Bosnja jo Prebreza thotë se një pjesë e kolektivit të shkollës nuk mori pjesë në ceremoninë e komunës për 28 Nëntor, publikisht kërkon dorëheqjen e drejtorit Sot nis xhiroja e 15-të në Superligë, Llapi e sfidon Malishevën Ngjarje e rëndë në Shkup, i mituri nga një institucion për përkujdesjen e fëmijëve është shfrytëzuar seksualisht nga persona të rritur Advertisement✕",
-    "content_blocks": [],
-    "kategoria": "Lajme",
-    "imazhi": "https://www.gazetaexpress.com/wp-content/uploads/2026/11/fbi.png",
-    "koha": "27/11/2026 11:32",
-    "published_at": "2026-11-27T11:32:39.203227+01:00",
-    "source_published_at": "2026-11-27T10:23:04Z",
-    "link_origjinal": "https://www.gazetaexpress.com/dita-e-forces-pjesetaret-e-fsk-marrin-komplimente-nga-femijet-po-dokni-si-fbi/",
-    "slug": "dita-e-forces-pjesetaret-e-fsk-marrin-komplimente-nga-femijet-po-dokni-si-fbi",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://www.gazetaexpress.com/dita-e-forces-pjesetaret-e-fsk-marrin-komplimente-nga-femijet-po-dokni-si-fbi/",
-        "titulli": "Dita e Forcës, pjesëtarët e FSK marrin komplimente nga fëmijët: Po dokni si FBI"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Samiti Brdo-Brioni bashkon figurat e reja politike të rajonit - Kosova, Serbia dhe Bosnja me përfaqësues të rinj",
-    "permbajtja": "Presidentja e Kosovës, Justina Shiroka-Pula dhe ushtruesi i detyrës së presidentit të Serbisë dhe njëkohësisht kryetari i Kuvendit, Aleksandar Çupiq, gjenden në Ohër, në kuadër të aktiviteteve që po zhvillohen të samitit të Procesit Brdo-Brioni.\nTë dy përfaqësuesit ishin pjesë e një darke të organizuar nga presidentja e Maqedonisë së Veriut, Gordana Siljanovska-Davkova, ku morën pjesë edhe liderë të tjerë të Ballkanit Perëndimor.\nPjesëmarrja e Çupiqit në këtë takim shënon edhe udhëtimin e tij të parë zyrtar jashtë Serbisë që prej marrjes së detyrës së ushtruesit të presidentit.\nTë pranishëm në darkë ishin edhe presidenti i Malit të Zi, Jakov Milatoviq, kryeministri i Maqedonisë së Veriut, Hristijan Mickoski, si dhe përfaqësues të Presidencës së Bosnjë-Hercegovinës.\nTakimi u zhvillua në prag të samitit të 15-të të Procesit Brdo-Brioni, ku Kosova dhe Serbia janë pjesë e së njëjtës nismë rajonale, e cila synon forcimin e bashkëpunimit dhe përshpejtimin e integrimit evropian të vendeve të Ballkanit Perëndimor.\nSamiti mbahet këtë të premte në Ohër, nën organizimin e presidentes së Maqedonisë së Veriut, Gordana Siljanovska-Davkova, ndërsa bashkëorganizatorë janë presidentja e Sllovenisë, Natasha Pirc Musar, dhe presidenti i Kroacisë, Zoran Milanoviq.\nNë fokus të diskutimeve janë perspektiva evropiane e rajonit, reformat e nevojshme, bashkëpunimi rajonal dhe marrëdhëniet e fqinjësisë së mirë.\nNuk është bërë e ditur nëse Shiroka-Pula dhe Çupiqi do të zhvillojnë një takim të veçantë dypalësh gjatë qëndrimit në Ohër. /Telegrafi/",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Presidentja e Kosovës, Justina Shiroka-Pula dhe ushtruesi i detyrës së presidentit të Serbisë dhe njëkohësisht kryetari i Kuvendit, Aleksandar Çupiq, gjenden në Ohër, në kuadër të aktiviteteve që po zhvillohen të samitit të Procesit Brdo-Brioni."
-      },
-      {
-        "type": "paragraph",
-        "text": "Të dy përfaqësuesit ishin pjesë e një darke të organizuar nga presidentja e Maqedonisë së Veriut, Gordana Siljanovska-Davkova, ku morën pjesë edhe liderë të tjerë të Ballkanit Perëndimor."
-      },
-      {
-        "type": "paragraph",
-        "text": "Pjesëmarrja e Çupiqit në këtë takim shënon edhe udhëtimin e tij të parë zyrtar jashtë Serbisë që prej marrjes së detyrës së ushtruesit të presidentit."
-      },
-      {
-        "type": "paragraph",
-        "text": "Të pranishëm në darkë ishin edhe presidenti i Malit të Zi, Jakov Milatoviq, kryeministri i Maqedonisë së Veriut, Hristijan Mickoski, si dhe përfaqësues të Presidencës së Bosnjë-Hercegovinës."
-      },
-      {
-        "type": "paragraph",
-        "text": "Takimi u zhvillua në prag të samitit të 15-të të Procesit Brdo-Brioni, ku Kosova dhe Serbia janë pjesë e së njëjtës nismë rajonale, e cila synon forcimin e bashkëpunimit dhe përshpejtimin e integrimit evropian të vendeve të Ballkanit Perëndimor."
-      },
-      {
-        "type": "paragraph",
-        "text": "Samiti mbahet këtë të premte në Ohër, nën organizimin e presidentes së Maqedonisë së Veriut, Gordana Siljanovska-Davkova, ndërsa bashkëorganizatorë janë presidentja e Sllovenisë, Natasha Pirc Musar, dhe presidenti i Kroacisë, Zoran Milanoviq."
-      },
-      {
-        "type": "paragraph",
-        "text": "Në fokus të diskutimeve janë perspektiva evropiane e rajonit, reformat e nevojshme, bashkëpunimi rajonal dhe marrëdhëniet e fqinjësisë së mirë."
-      },
-      {
-        "type": "paragraph",
-        "text": "Nuk është bërë e ditur nëse Shiroka-Pula dhe Çupiqi do të zhvillojnë një takim të veçantë dypalësh gjatë qëndrimit në Ohër. /Telegrafi/"
-      }
-    ],
-    "kategoria": "Politikë",
-    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68784285&width=980",
-    "koha": "27/11/2026 11:32",
-    "published_at": "2026-11-27T11:32:42.879658+01:00",
-    "source_published_at": "2026-11-27T10:20:20Z",
-    "link_origjinal": "https://telegrafi.com/samiti-brdo-brioni-bashkon-figurat-e-reja-politike-te-rajonit-kosova-serbia-dhe-bosnja-me-perfaqesues-te-rinj/",
-    "slug": "samiti-brdo-brioni-bashkon-figurat-e-reja-politike-te-rajonit-kosova-serbia-dhe-bosnja-me-perfaqesues-te-rinj",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/samiti-brdo-brioni-bashkon-figurat-e-reja-politike-te-rajonit-kosova-serbia-dhe-bosnja-me-perfaqesues-te-rinj/",
-        "titulli": "Samiti Brdo-Brioni bashkon figurat e reja politike të rajonit - Kosova, Serbia dhe Bosnja me përfaqësues të rinj"
-      },
-      {
-        "url": "https://www.gazetaexpress.com/samiti-brdo-brioni-bashkon-figurat-e-reja-politike-te-rajonit-kosova-serbia-dhe-bosnja-me-perfaqesues-te-rinj/",
-        "titulli": "Samiti Brdo-Brioni bashkon figurat e reja politike të rajonit – Kosova, Serbia dhe Bosnja me përfaqësues të rinj"
-      }
-    ],
-    "source_count": 2,
-    "komunat": [],
-    "last_seen_at": "2026-11-27T14:48:01.669570+01:00"
-  },
-  {
-    "titulli": "Prebreza thotë se një pjesë e kolektivit të shkollës nuk mori pjesë në ceremoninë e komunës për 28 Nëntor, publikisht kërkon dorëheqjen e drejtorit",
-    "permbajtja": "Kryetari i Komunës së Fushë Kosovës, Valon Prebreza, ka kërkuar dorëheqjen e drejtorit të gjimnazit “Hivzi Sylejmani” dhe ka kërkuar masa ndaj një pjese të personelit të kësaj shkolle, për shkak të mospjesëmarrjes në ceremoninë komunale për shënimin e 28 Nëntorit.\nGjatë adresimit të tij në ceremoninë e organizuar të enjten në këtë shkollë, Prebeza e ka cilësuar mungesën e drejtorit dhe një pjese të stafit si bojkot dhe nënçmim për festën e madhe kombëtare.\nAi ka thënë se mungesa e tyre është e papranueshme, veçanërisht në një aktivitet ku ishin të pranishëm edhe veteranë e invalidë të luftës.\n“Siç po e vëreni në këtë manifest, salla nuk është e mbushur plot. Konsideroj se gjithë kolektivi që gjendet në këtë shkollë, e që duhet të jetë një numër i caktuar, mospjesëmarrja e tyre është bojkot në këtë datë të madhe të historisë së popullit shqiptar. Nga kjo foltore kërkoj dorëheqjen e drejtorit të kësaj shkolle dhe vërejtje për gjithë personelin e kësaj shkolle… Këtu po shohim veteranë, po shohim invalidë të luftës që gjymtyrët i kanë lënë për këtë vend…. Mungesa e tyre, njerëzve të cilët ish dashtë që gjeneratave të ardhme te ua mësojnë historinë, mungesa e tyre është nënçmim për gjakun e derdhur”, ka thënë Prebreza.\nAi ka shtuar se dorëheqja e drejtorit nuk është e mjaftueshme, duke i kërkuar drejtorit të Arsimit në komunë që të ndërmarrë masa ndaj personelit që mungoi në ceremoni.\n“Dorëheqje mendoj se nuk mjafton, drejtorin e Drejtorisë së Arsimit po e shoh atje. Të lutem drejtor t’i marrësh përgjegjësitë dhe të gjitha masat për këto mungesa të paarsyeshme dhe të panevojshme, të cilat institucionin e komunës dhe gjithë të pranishmit këtu i kanë nënçmuar”, ka deklaruar ai. /Gazeta Express",
-    "content_blocks": [],
-    "kategoria": "Politikë",
-    "imazhi": "https://www.gazetaexpress.com/wp-content/uploads/2026/11/visar.webp",
-    "koha": "27/11/2026 11:32",
-    "published_at": "2026-11-27T11:32:47.150107+01:00",
-    "source_published_at": "2026-11-27T10:14:00Z",
-    "link_origjinal": "https://www.gazetaexpress.com/prebreza-kerkon-doreheqjene-drejtorit-te-gjimnazit-hivzi-sylejmani-per-mungesen-ne-ceremonine-e-28-nentorit/",
-    "slug": "prebreza-thote-se-nje-pjese-e-kolektivit-te-shkolles-nuk-mori-pjese-ne-ceremonine-e-komunes-per-28-nentor-publikisht-kerkon-doreheqjen-e-drejtorit",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://www.gazetaexpress.com/prebreza-kerkon-doreheqjene-drejtorit-te-gjimnazit-hivzi-sylejmani-per-mungesen-ne-ceremonine-e-28-nentorit/",
-        "titulli": "Prebreza thotë se një pjesë e kolektivit të shkollës nuk mori pjesë në ceremoninë e komunës për 28 Nëntor, publikisht kërkon dorëheqjen e drejtorit"
-      }
-    ],
-    "source_count": 1,
-    "komunat": [
-      "Fushë Kosovë"
     ]
   }
 ]
