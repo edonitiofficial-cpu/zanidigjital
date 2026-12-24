@@ -12,159 +12,13 @@
       "Gjilan"
     ],
     "dates": [
-      "2026-12-23",
       "2026-12-24",
       "2026-12-25",
       "2026-12-26",
-      "2026-12-27"
+      "2026-12-27",
+      "2026-12-28"
     ],
     "notices": [
-      {
-        "region": "Prishtinë",
-        "date": "2026-12-23",
-        "text": "Punime të domosdoshme për siguri të sistemit\nNga TS Drenasi 220/10 [kV] do të ndërpritet: nga ora 10:30 deri 15:30\nDalja 10 kV J28 Llapushniku me Kod 16100028\nVendet: Vućak-Vuqak, Terpezë, Orllat, Negrovc, Negroc, Llapushnik, Kleqk, Gjurgjicë, Fshati i Ri, Fshati i Ri - Malishevë, Fsh. Llapushnik magjistrale PR-PE, Fsh. Terpez, Fsh. Llapushnik, Fatos, Drenasi II, Drenas, Divilak, Burim Gashi, Berish, Arllat\nArsyeja: Vendosja e një ndarësi linjor të TM\nNga TS TS 35/10kV Batllava do të ndërpritet: nga ora 10:00 deri 14:30\nDalja 10 kV J03 Orllani me Kod 14015002\nVendet: Orllan-Galab, Orllan Batllavë, Orllan, Kullë, Kreshtë, Kalatic, Gallab, Galab, Braina, Bederianë, Batllavë, Barainë, Balëz\nArsyeja: Vendosja e ndarësit linjor\nNga TS Fushe Kosova 110/35/10 [kV] do të ndërpritet: nga ora 09:00 deri 14:00\nDalja 10 kV J14 Bardhi i Madh me Kod 15100018\nVendet: Rruga për Kuzmin, Rr. Sharrit, Rruga për Kuzmin, Hekurudha 14, Fushe Kosove, Bardh i Madh, Bardh I madh, Ahmet Berbatovci Nr. 3, 324. Rugova, 28 Nëntori p.n., 28 Nëntori, 28 Nëndori\nArsyeja: Vendosja e ndarësit linjor TM\nPunime nga pala e tretë\nNga TS Prishtina 5 110/10 [kV] do të ndërpritet: nga ora 09:00 deri 12:00\nDalja 10 kV J07 Baci Petroll me Kod 13000003\nVendet: Vëllezërit Fazliu, Bernicë e Epërme, 23. Rr. Vëllezërit Fazliu, 202. Kuksi\nArsyeja: Përfundimi i punimeve sipas ZT.",
-        "outages": [
-          {
-            "start": "10:30",
-            "end": "15:30",
-            "locations": "Vućak-Vuqak, Terpezë, Orllat, Negrovc, Negroc, Llapushnik, Kleqk, Gjurgjicë, Fshati i Ri, Fshati i Ri - Malishevë, Fsh. Llapushnik magjistrale PR-PE, Fsh. Terpez, Fsh. Llapushnik, Fatos, Drenasi II, Drenas, Divilak, Burim Gashi, Berish, Arllat",
-            "reason": "Vendosja e një ndarësi linjor të TM"
-          },
-          {
-            "start": "10:00",
-            "end": "14:30",
-            "locations": "Orllan-Galab, Orllan Batllavë, Orllan, Kullë, Kreshtë, Kalatic, Gallab, Galab, Braina, Bederianë, Batllavë, Barainë, Balëz",
-            "reason": "Vendosja e ndarësit linjor"
-          },
-          {
-            "start": "09:00",
-            "end": "14:00",
-            "locations": "Rruga për Kuzmin, Rr. Sharrit, Rruga për Kuzmin, Hekurudha 14, Fushe Kosove, Bardh i Madh, Bardh I madh, Ahmet Berbatovci Nr. 3, 324. Rugova, 28 Nëntori p.n., 28 Nëntori, 28 Nëndori",
-            "reason": "Vendosja e ndarësit linjor TM Punime nga pala e tretë"
-          },
-          {
-            "start": "09:00",
-            "end": "12:00",
-            "locations": "Vëllezërit Fazliu, Bernicë e Epërme, 23. Rr. Vëllezërit Fazliu, 202. Kuksi",
-            "reason": "Përfundimi i punimeve sipas ZT."
-          }
-        ],
-        "status": "notice"
-      },
-      {
-        "region": "Pejë",
-        "date": "2026-12-23",
-        "text": "Punime të domosdoshme për siguri të sistemit\nNga TS Peja 1 110/35/10 [kV] do të ndërpritet: nga ora 09:00 deri 14:00\nDalja 10 kV J02 Vitomirica me Kod 50000010\nVendet: Vitomericë 3, Vitomericë 2, Vitomericë, Vitomeric III, Vitomeric, Vitemericë, Tranzit, Selmon Lajqi, Ozdrim, Novosellë, Mbretëresha Teutë, Katundi i Ri, Katundi i Ri, Dubovë e Vogël, Dubovë e Madhe, Dubov e Madhe, Dubava e Madhe, Abedin Rexha\nArsyeja: Vendosja e ndarësit linjor\nNga TS TS 35/10kV Gurrakoci do të ndërpritet: nga ora 09:00 deri 14:00\nDalja 10 kV J10 Dobrusha me Kod 50052001\nVendet: Saradran, Ruhot, Prigodë, Prigod, Prekallë, PREKALL, Lubozhd, Lubovë, Lubov, Llukavci Begut, Llukavc I Begut, Llukavc, Llukafc I begut, Kashicë, Gurakoc, Dobrushë\nArsyeja: Montimi i ndarësit linjor\nNga TS Klina 110/10 [kV] do të ndërpritet: nga ora 10:30 deri 15:30\nDalja 10 kV J08 Gllareva me Kod 52000009\nVendet: Zabergjë, Stapanicë, Rixhevë, Rixhev, Qabiq, Klinë, Gremnik, Gllarevë, Dresnik, Dollc, Cerovikë, Cerovik\nArsyeja: Vendosja e ndarësve linjorë.",
-        "outages": [
-          {
-            "start": "09:00",
-            "end": "14:00",
-            "locations": "Vitomericë 3, Vitomericë 2, Vitomericë, Vitomeric III, Vitomeric, Vitemericë, Tranzit, Selmon Lajqi, Ozdrim, Novosellë, Mbretëresha Teutë, Katundi i Ri, Katundi i Ri, Dubovë e Vogël, Dubovë e Madhe, Dubov e Madhe, Dubava e Madhe, Abedin Rexha",
-            "reason": "Vendosja e ndarësit linjor"
-          },
-          {
-            "start": "09:00",
-            "end": "14:00",
-            "locations": "Saradran, Ruhot, Prigodë, Prigod, Prekallë, PREKALL, Lubozhd, Lubovë, Lubov, Llukavci Begut, Llukavc I Begut, Llukavc, Llukafc I begut, Kashicë, Gurakoc, Dobrushë",
-            "reason": "Montimi i ndarësit linjor"
-          },
-          {
-            "start": "10:30",
-            "end": "15:30",
-            "locations": "Zabergjë, Stapanicë, Rixhevë, Rixhev, Qabiq, Klinë, Gremnik, Gllarevë, Dresnik, Dollc, Cerovikë, Cerovik",
-            "reason": "Vendosja e ndarësve linjorë."
-          }
-        ],
-        "status": "notice"
-      },
-      {
-        "region": "Prizren",
-        "date": "2026-12-23",
-        "text": "Punime të domosdoshme për siguri të sistemit\nNga TS Prizreni 3 110/10 [kV] do të ndërpritet: nga ora 10:00 deri 15:00\nDalja 10 kV J10 Korisha me Kod 31000010\nVendet: Ukë Bytyçi, Tranzitit, Malësi e Re, Lutogllavë, Lubizhdë, Korishë, Kabash i Hasit\nArsyeja: Vendosja e ndarësit linjor\nNga TS Prizreni 3 110/10 [kV] do të ndërpritet nga ora 10:00 deri në 15:00. Dalja 10 kV J30 Malësia e Re me kod 31000030. Vendet: Ukë Bytyçi, Tranziti, Malësia e Re, Lutogllavë, Lubizhdë, Lexhend, Korishë, Greikoc, Ali Pashë Tepelena. Arsyeja: Vendosja e ndarësit linjor.",
-        "outages": [
-          {
-            "start": "10:00",
-            "end": "15:00",
-            "locations": "Ukë Bytyçi, Tranzitit, Malësi e Re, Lutogllavë, Lubizhdë, Korishë, Kabash i Hasit",
-            "reason": "Vendosja e ndarësit linjor"
-          },
-          {
-            "start": "10:00",
-            "end": "15:00",
-            "locations": "Ukë Bytyçi, Tranziti, Malësia e Re, Lutogllavë, Lubizhdë, Lexhend, Korishë, Greikoc, Ali Pashë Tepelena.",
-            "reason": "Vendosja e ndarësit linjor."
-          }
-        ],
-        "status": "notice"
-      },
-      {
-        "region": "Ferizaj",
-        "date": "2026-12-23",
-        "text": "Punime të domosdoshme për siguri të sistemit\nNga TS Lipjani 110/35/10 [kV] do të ndërpritet: nga ora 09:00 deri 14:30\nDalja 10 kV J11 Konjuh me Kod 41000004\nVendet: Udhëkryqi Janjevë-Lipjan, Smallushë, Sadik Shala, Qallapek, Magj. Prishtinë - Ferizaj Banull, Magj. Prishtinë - Ferizaj, Magj. Lipjan -Prishtinë Te xella, Magj. Lipjan -Prishtinë, Magj. Lipjan - Janjevë Afer fermes pulave, Lagjja e Burimit, Konjuh, Gumnasellë, Gracanica, Ganimete Tërbeshi, Dobratin, Banullë\nArsyeja: Vendosja e ndarësit linjor",
-        "outages": [
-          {
-            "start": "09:00",
-            "end": "14:30",
-            "locations": "Udhëkryqi Janjevë-Lipjan, Smallushë, Sadik Shala, Qallapek, Magj. Prishtinë - Ferizaj Banull, Magj. Prishtinë - Ferizaj, Magj. Lipjan -Prishtinë Te xella, Magj. Lipjan -Prishtinë, Magj. Lipjan - Janjevë Afer fermes pulave, Lagjja e Burimit, Konjuh, Gumnasellë, Gracanica, Ganimete Tërbeshi, Dobratin, Banullë",
-            "reason": "Vendosja e ndarësit linjor"
-          }
-        ],
-        "status": "notice"
-      },
-      {
-        "region": "Mitrovicë",
-        "date": "2026-12-23",
-        "text": "Punime të domosdoshme për siguri të sistemit\nNga TS TS 110/10 kV Mitrovica II\nNë Daljen 10 kV J24 Shipoli do të ndërpritet: nga ora 09:00 deri 15:00\nTS 10/0.4 kV 70000001024-Vernice (te kanali)\nTS 10/0.4 kV 70000001011-Pirq\nTS 10/0.4 kV 70000001023-Pirq 2\nTS 10/0.4 kV 70000001013-Vërnicë-2 (Alushi)\nTS 10/0.4 kV 70000001014-Vërnicë-3 (Dani)\nTS 10/0.4 kV 70000001015-Vërnicë-4\nTS 10/0.4 kV 70000001021-Gurthyes-2 (Zmiq)\nTS 10/0.4 kV 70000001018-Gurthyes-1\nVendet: Vërnicë, Pirç, Pirç, Zmiq\nArsyeja: Vendosja e ndarësit linjor",
-        "outages": [
-          {
-            "start": "09:00",
-            "end": "15:00",
-            "locations": "Vërnicë, Pirç, Pirç, Zmiq",
-            "reason": "Vendosja e ndarësit linjor"
-          }
-        ],
-        "status": "notice"
-      },
-      {
-        "region": "Gjakovë",
-        "date": "2026-12-23",
-        "text": "Punime të domosdoshme për siguri të sistemit\nNga Stabilimenti 10[kV] Gjakova II do të ndërpritet:\nDalja 10 [kV] Raq-Moglicë (kodi: 81000117) nga ora 10:00 deri në ora 10:30\nVendet: Lagjja Brekoc. Rrugët: Domenik Përgegaj, Drenica, Minatori, Shote Galica. Fshatrat: Moglicë, Goden, Jahoc, Prush, Raçë, Vogovë dhe Zhub.\nArsyeja: Shkyçja e konsumatorëve për shkak të borxhit\nNga TS Rahoveci 110/35/10 [kV] do të ndërpritet: nga ora 12:00 deri 13:00\nDalja 10 kV J20 Bizneset me Kod 82000020\nVendet: Zatriq, Xhelal Hajda-Toni, Vëllezërit Frashëri, Rruga e UÇK-së, Hasan Prishtina, Eshrafedin Kastrati, Edit Durham\nArsyeja: Rikyçja e konsumatorit për borxh.\nPunime në projekte investive\nNga NS 35/10[kV] Xërxa do të ndërpritet:\nDalja 10[kV] J10 Denji (kodi: 82081007) nga ora 09:00 deri në ora 17:00.\nVendet: Çifllak, Denjë, Dobidol, Guri Kuq, Kaznik, Kramovik, Polluzhë, Rakovinë, Ratkoc (një pjesë).\nArsyeja: Vendosja e shtyllave të TM.",
-        "outages": [
-          {
-            "start": "10:00",
-            "end": "10:30",
-            "locations": "Lagjja Brekoc. Rrugët: Domenik Përgegaj, Drenica, Minatori, Shote Galica. Fshatrat: Moglicë, Goden, Jahoc, Prush, Raçë, Vogovë dhe Zhub.",
-            "reason": "Shkyçja e konsumatorëve për shkak të borxhit"
-          },
-          {
-            "start": "12:00",
-            "end": "13:00",
-            "locations": "Zatriq, Xhelal Hajda-Toni, Vëllezërit Frashëri, Rruga e UÇK-së, Hasan Prishtina, Eshrafedin Kastrati, Edit Durham",
-            "reason": "Rikyçja e konsumatorit për borxh. Punime në projekte investive"
-          },
-          {
-            "start": "09:00",
-            "end": "17:00",
-            "locations": "Çifllak, Denjë, Dobidol, Guri Kuq, Kaznik, Kramovik, Polluzhë, Rakovinë, Ratkoc (një pjesë).",
-            "reason": "Vendosja e shtyllave të TM."
-          }
-        ],
-        "status": "notice"
-      },
-      {
-        "region": "Gjilan",
-        "date": "2026-12-23",
-        "text": "Punime të domosdoshme për siguri të sistemit\nNga TS TS 35/10 kV Gjilani III do të ndërpritet: nga ora 10:30 deri 15:00\nDalja 10 kV J18 Dalja e Industrial-it me Kod 60062018\nVendet: rr. Bujanocit, qarkore, Kufcë e Epërme\nArsyeja: Vendosja e ndarësit linjor",
-        "outages": [
-          {
-            "start": "10:30",
-            "end": "15:00",
-            "locations": "rr. Bujanocit, qarkore, Kufcë e Epërme",
-            "reason": "Vendosja e ndarësit linjor"
-          }
-        ],
-        "status": "notice"
-      },
       {
         "region": "Prishtinë",
         "date": "2026-12-24",
@@ -246,14 +100,8 @@
       {
         "region": "Ferizaj",
         "date": "2026-12-24",
-        "text": "Punime të domosdoshme për siguri të sistemit\nNga NS 110/6[kV] Hani i Elezit do të ndërpritet: Dalja 6[kV] G01 Glloboqica (kodi: 42000002) nga ora 10:00 deri në ora 14:00. Vendet: Fshatrat: Seçishtë, Fusha e Seçishtës, Glloboqicë, Gorancë, Hani i Elezit (një pjesë), Krivenik, Lagjja e Maliqëve (një pjesë), Lagjja e Re dhe Rezhancë, si dhe rrugët: Të Përndjekurve dhe një pjesë e rrugës UÇK. Arsyeja: Vendosja e ndarësit linjor.\nNga TS TS 110/35/10kV Ferizaj 1 Dalja 10 kV J09 Drejtimi i Komogllavës (kodi: 40000009) do të ndërpritet nga ora 09:00 deri në 13:00. Vendet: Magj. Ferizaj-Kaçanik, Komogllavë, Gërlicë, Fshat i Vjetër. Arsyeja: Vendosja e ndarësit linjor.",
+        "text": "Punime të domosdoshme për siguri të sistemit\nNga TS TS 110/35/10kV Ferizaj 1 Dalja 10 kV J09 Drejtimi i Komogllavës (kodi: 40000009) do të ndërpritet nga ora 09:00 deri në 13:00. Vendet: Magj. Ferizaj-Kaçanik, Komogllavë, Gërlicë, Fshat i Vjetër. Arsyeja: Vendosja e ndarësit linjor.",
         "outages": [
-          {
-            "start": "10:00",
-            "end": "14:00",
-            "locations": "Fshatrat: Seçishtë, Fusha e Seçishtës, Glloboqicë, Gorancë, Hani i Elezit (një pjesë), Krivenik, Lagjja e Maliqëve (një pjesë), Lagjja e Re dhe Rezhancë, si dhe rrugët: Të Përndjekurve dhe një pjesë e rrugës UÇK.",
-            "reason": "Vendosja e ndarësit linjor."
-          },
           {
             "start": "09:00",
             "end": "13:00",
@@ -487,16 +335,72 @@
         "text": "",
         "outages": [],
         "status": "none"
+      },
+      {
+        "region": "Prishtinë",
+        "date": "2026-12-28",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Pejë",
+        "date": "2026-12-28",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Prizren",
+        "date": "2026-12-28",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Ferizaj",
+        "date": "2026-12-28",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Mitrovicë",
+        "date": "2026-12-28",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Gjakovë",
+        "date": "2026-12-28",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Gjilan",
+        "date": "2026-12-28",
+        "text": "",
+        "outages": [],
+        "status": "none"
       }
     ],
     "status": "ok",
-    "collected_on": "2026-12-23",
-    "updated_at": "2026-12-23T21:33:28.575774+01:00",
-    "checked_at": "2026-12-23T21:33:28.575774+01:00"
+    "collected_on": "2026-12-24",
+    "updated_at": "2026-12-24T21:34:52.263036+01:00",
+    "checked_at": "2026-12-24T21:34:52.263036+01:00"
   },
   "weather": {
     "source_url": "https://www.meteokosova.com/",
     "forecasts": [
+      {
+        "title": "Parashikimi i motit për të premten, 25.12.2026",
+        "date": "2026-12-25",
+        "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-premten-25-12-2026/",
+        "published_at": "2026-12-24T19:58:46+00:00",
+        "excerpt": "Të premten parashikohet mot kryesisht i vranët dhe herë pas here me reshje lokale shiu, bore dhe shqotë, kryesisht në sasi të pakta. Era do të fryjë kryesisht nga drejtimi i veriut, me shpejtësi prej 10-35 km/h. Temperaturat me minimale do të lëvizin prej 0 deri në 2°C, ndërsa maksimalet prej 4 deri në 7°C. /MeteoKosova/"
+      },
       {
         "title": "Parashikimi i motit për të enjten, 24.12.2026",
         "date": "2026-12-24",
@@ -524,19 +428,12 @@
         "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-henen-21-12-2026/",
         "published_at": "2026-12-20T21:03:33+00:00",
         "excerpt": "Të hënën parashikohet të mbajë mot me vranësira dhe intervale me diell. Fillimisht mund të ketë reshje të izoluara shiu në zonën jugperëndimore, më pas vonë pasdite dhe në mbrëmje pritet të ketë intensifikim të reshjeve, të cilat lokalisht do të jenë në formë të rrebesheve. Ka mundësi të ketë ndonjë vetëtimë dhe bubullimë, kryesisht në zonën jugperëndimore."
-      },
-      {
-        "title": "Parashikimi i motit për të dielën, 20.12.2026",
-        "date": "2026-12-20",
-        "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-dielen-20-12-2026/",
-        "published_at": "2026-12-19T20:28:03+00:00",
-        "excerpt": "Të dielën parashikohet të mbajë mot me diell dhe vranësira. Ka mundësi të ketë ndonjë reshje të izoluar shiu, kryesisht në Rrafshin e Dukagjinit, sidomos gjatë orëve të para të 24-orëshit. Era do të fryjë nga drejtimesh të ndryshme, me shpejtësi prej 15-38 km/h."
       }
     ],
     "verified_on": "2026-12-24",
     "status": "ok",
-    "collected_on": null,
-    "updated_at": "2026-12-24T08:04:16.702870+01:00",
-    "checked_at": "2026-12-24T08:04:16.702870+01:00"
+    "collected_on": "2026-12-24",
+    "updated_at": "2026-12-24T21:34:52.263036+01:00",
+    "checked_at": "2026-12-24T21:34:52.263036+01:00"
   }
 }
