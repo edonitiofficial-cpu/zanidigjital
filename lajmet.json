@@ -1,5 +1,115 @@
 [
   {
+    "titulli": "WhatsApp po forcon mbrojtjen e mesazheve",
+    "permbajtja": "WhatsApp ka filluar të zbatojë një sistem të ri enkriptimi, i cili synon t’i mbrojë mesazhet edhe nga kompjuterët kuantikë të së ardhmes.\nFillimisht, kjo mbrojtje do të jetë e disponueshme për bisedat mes dy personave, në telefonat mobilë dhe në versionin për ueb, ka bërë të ditur kompania Meta në blogun e saj inxhinierik.\nBëhet fjalë për një shtresë shtesë sigurie në sistemin ekzistues të enkriptimit nga skaji në skaj (end-to-end), i cili mundëson që përmbajtjen e mesazheve ta lexojnë vetëm dërguesi dhe pranuesi.\nMeta e cilëson sistemin e ri si enkriptim hibrid, pasi kombinon algoritmet aktuale me teknologji të reja të krijuara për t’i rezistuar sulmeve nga kompjuterët kuantikë. Kjo do të thotë se mesazhet mbeten të mbrojtura për sa kohë që të paktën njëri prej këtyre sistemeve të enkriptimit është i sigurt.\nNjë kompjuter kuantik mjaftueshëm i fuqishëm mund të jetë në gjendje që një ditë të thyejë sistemet e sotme të enkriptimit. Për këtë arsye, Meta po paralajmëron për një lloj sulmi të njohur si “ruaje tani, deshifroje më vonë”.\n“Një sulmues mund të mbledhë sot të dhëna të koduara dhe të përpiqet t’i deshifrojë ato në të ardhmen”, thuhet në njoftimin e kompanisë.\nLidhja ndërmjet aplikacionit WhatsApp dhe serverëve të tij tashmë përdor një mbrojtje të tillë, ndërsa tani kjo teknologji po zgjerohet edhe te vetë mesazhet.\nMeta planifikon që mbrojtja e re të shtrihet edhe në pjesët e tjera të shërbimit dhe në platforma të tjera gjatë gjysmës së parë të vitit 2027.\nNë njoftimin e publikuar më 21 dhjetor, kompania nuk ka saktësuar se kur do të përfshihen edhe bisedat në grup. Po ashtu, nuk ka dhënë detaje nëse përdoruesit duhet të ndërmarrin ndonjë veprim për ta aktivizuar këtë funksion.\nMeta synon që deri në fund të vitit 2027 t’i përfundojë masat e planifikuara për mbrojtjen e sistemeve të saj nga kërcënimet e mundshme të kompjuterëve kuantikë, duke u përqendruar fillimisht te sistemet dhe produktet më kritike. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "WhatsApp ka filluar të zbatojë një sistem të ri enkriptimi, i cili synon t’i mbrojë mesazhet edhe nga kompjuterët kuantikë të së ardhmes."
+      },
+      {
+        "type": "paragraph",
+        "text": "Fillimisht, kjo mbrojtje do të jetë e disponueshme për bisedat mes dy personave, në telefonat mobilë dhe në versionin për ueb, ka bërë të ditur kompania Meta në blogun e saj inxhinierik."
+      },
+      {
+        "type": "paragraph",
+        "text": "Bëhet fjalë për një shtresë shtesë sigurie në sistemin ekzistues të enkriptimit nga skaji në skaj (end-to-end), i cili mundëson që përmbajtjen e mesazheve ta lexojnë vetëm dërguesi dhe pranuesi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Meta e cilëson sistemin e ri si enkriptim hibrid, pasi kombinon algoritmet aktuale me teknologji të reja të krijuara për t’i rezistuar sulmeve nga kompjuterët kuantikë. Kjo do të thotë se mesazhet mbeten të mbrojtura për sa kohë që të paktën njëri prej këtyre sistemeve të enkriptimit është i sigurt."
+      },
+      {
+        "type": "paragraph",
+        "text": "Një kompjuter kuantik mjaftueshëm i fuqishëm mund të jetë në gjendje që një ditë të thyejë sistemet e sotme të enkriptimit. Për këtë arsye, Meta po paralajmëron për një lloj sulmi të njohur si “ruaje tani, deshifroje më vonë”."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Një sulmues mund të mbledhë sot të dhëna të koduara dhe të përpiqet t’i deshifrojë ato në të ardhmen”, thuhet në njoftimin e kompanisë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Lidhja ndërmjet aplikacionit WhatsApp dhe serverëve të tij tashmë përdor një mbrojtje të tillë, ndërsa tani kjo teknologji po zgjerohet edhe te vetë mesazhet."
+      },
+      {
+        "type": "paragraph",
+        "text": "Meta planifikon që mbrojtja e re të shtrihet edhe në pjesët e tjera të shërbimit dhe në platforma të tjera gjatë gjysmës së parë të vitit 2027."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në njoftimin e publikuar më 21 dhjetor, kompania nuk ka saktësuar se kur do të përfshihen edhe bisedat në grup. Po ashtu, nuk ka dhënë detaje nëse përdoruesit duhet të ndërmarrin ndonjë veprim për ta aktivizuar këtë funksion."
+      },
+      {
+        "type": "paragraph",
+        "text": "Meta synon që deri në fund të vitit 2027 t’i përfundojë masat e planifikuara për mbrojtjen e sistemeve të saj nga kërcënimet e mundshme të kompjuterëve kuantikë, duke u përqendruar fillimisht te sistemet dhe produktet më kritike. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Teknologji",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=69003928&width=980",
+    "koha": "24/12/2026 21:49",
+    "published_at": "2026-12-24T21:49:33.900835+01:00",
+    "source_published_at": "2026-12-24T20:30:04Z",
+    "link_origjinal": "https://telegrafi.com/whatsapp-po-forcon-mbrojtjen-e-mesazheve/",
+    "slug": "whatsapp-po-forcon-mbrojtjen-e-mesazheve",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/whatsapp-po-forcon-mbrojtjen-e-mesazheve/",
+        "titulli": "WhatsApp po forcon mbrojtjen e mesazheve"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Gjakovë: Ndalohen për 48 orë një person pas postimeve kërcënuese në rrjetet sociale",
+    "permbajtja": "Policia e Kosovës ka ndaluar për 48 orë një person të dyshuar për kanosje, pas disa postimeve me përmbajtje nxitëse, fyese dhe kërcënuese në rrjetet sociale.\nRasti është raportuar në Stacionin Policor në Gjakovë përmes aplikacionit mobil “Lajmëro Policinë”, pas bashkëpunimit me qytetarët.\nSipas njoftimit të Policisë së Kosovës, postimet dyshohet se janë publikuar nga një person në llogarinë e tij private në rrjetet sociale.\nPas ndërmarrjes së veprimeve hetimore dhe koordinimit me Prokurorinë, është iniciuar rasti penal “Kanosje”, ndërsa i dyshuari është ndaluar për 48 orë.\nPolicia e Kosovës ka falënderuar qytetarët për bashkëpunimin dhe i ka inkurajuar që të raportojnë çdo veprim të kundërligjshëm përmes aplikacionit “Lajmëro Policinë”, adresës elektronike info@kosovopolice.com, numrit 192 ose në stacionin më të afërt policor.\nSipas Policisë, raportimi i qytetarëve është kontribut i drejtpërdrejtë në parandalimin e veprave penale dhe rritjen e sigurisë publike.",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Policia e Kosovës ka ndaluar për 48 orë një person të dyshuar për kanosje, pas disa postimeve me përmbajtje nxitëse, fyese dhe kërcënuese në rrjetet sociale."
+      },
+      {
+        "type": "paragraph",
+        "text": "Rasti është raportuar në Stacionin Policor në Gjakovë përmes aplikacionit mobil “Lajmëro Policinë”, pas bashkëpunimit me qytetarët."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas njoftimit të Policisë së Kosovës, postimet dyshohet se janë publikuar nga një person në llogarinë e tij private në rrjetet sociale."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pas ndërmarrjes së veprimeve hetimore dhe koordinimit me Prokurorinë, është iniciuar rasti penal “Kanosje”, ndërsa i dyshuari është ndaluar për 48 orë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Policia e Kosovës ka falënderuar qytetarët për bashkëpunimin dhe i ka inkurajuar që të raportojnë çdo veprim të kundërligjshëm përmes aplikacionit “Lajmëro Policinë”, adresës elektronike info@kosovopolice.com, numrit 192 ose në stacionin më të afërt policor."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas Policisë, raportimi i qytetarëve është kontribut i drejtpërdrejtë në parandalimin e veprave penale dhe rritjen e sigurisë publike."
+      }
+    ],
+    "kategoria": "Lajme",
+    "imazhi": "https://telegrafi.com/media-library/image.webp?id=69005508&width=980",
+    "koha": "24/12/2026 21:49",
+    "published_at": "2026-12-24T21:49:39.763491+01:00",
+    "source_published_at": "2026-12-24T20:29:47Z",
+    "link_origjinal": "https://telegrafi.com/gjakove-ndalohen-per-48-ore-nje-person-pas-postimeve-kercenuese-ne-rrjetet-sociale/",
+    "slug": "gjakove-ndalohen-per-48-ore-nje-person-pas-postimeve-kercenuese-ne-rrjetet-sociale",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/gjakove-ndalohen-per-48-ore-nje-person-pas-postimeve-kercenuese-ne-rrjetet-sociale/",
+        "titulli": "Gjakovë: Ndalohen për 48 orë një person pas postimeve kërcënuese në rrjetet sociale"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [
+      "Gjakovë"
+    ]
+  },
+  {
     "titulli": "Çfarë vërejti mjekja nga diaspora gjatë praktikave në spitalet e Kosovës?",
     "permbajtja": "Sumea Plakolli, 26-vjeçarja me prejardhje nga Kosova, e cila ka përfunduar studimet e mjekësisë në Universitetin “Julius-Maximilians” të Würzburgut në Gjermani, gjatë formimit të saj akademik pati mundësinë të realizonte praktika profesionale edhe në institucionet shëndetësore të Kosovës, shkruan Telegrafi.\nNë një intervistë për Telegrafi Diasporë, ajo ka treguar për dallimet që ka vërejtur ndërmjet dy sistemeve shëndetësore, përkushtimin e personelit mjekësor në Kosovë, komunikimin me pacientët dhe rëndësinë e mjekësisë familjare.\nPërmes organizatës IPPNW, Plakolli fillimisht realizoi praktikën në repartin e kirurgjisë në Spitalin e Përgjithshëm të Mitrovicës, ndërsa një vit më vonë u rikthye në Kosovë për të realizuar praktikën në njësinë e kujdesit intensiv për fëmijë në Qendrën Klinike Universitare të Kosovës (QKUK).\nU diplomua në mjekësi në Gjermani, Sumea Plakolli nga diaspora synon të ndërtojë ura bashkëpunimi me Kosovën\nAjo thotë se, pavarësisht dallimeve në infrastrukturë dhe pajisje mjekësore, i ka bërë përshtypje përkushtimi i profesionistëve shëndetësorë në Kosovë.\n“Në spital, më la përshtypje sidomos sa përkushtim dhe shpikësi tregojnë ekipet mjekësore dhe si arrijnë të sigurojnë kujdes të mirë edhe në kushte pjesërisht të vështira. Njëkohësisht pashë se çfarë kontributi të rëndësishëm mund të japë bashkëpunimi ndërkombëtar”, ka treguar Plakolli për Telegrafin.\nAfërsia njerëzore dhe komunikimi me pacientët\nDuke krahasuar përvojat e saj në Gjermani dhe Kosovë, mjekja e re ka veçuar atmosferën e ngrohtë dhe marrëdhëniet ndërmjet personelit shëndetësor dhe pacientëve në Kosovë.\n“Ajo që më ra veçanërisht në sy personalisht, megjithatë, ishte marrëdhënia mes njerëzve. Atmosferën në Kosovë e përjetova shumë të ngrohtë dhe familjare. Si personeli mjekësor, ashtu edhe mjekët ishin shumë të hapur ndaj meje. Shpesh më ftonin për drekë së bashku apo për një kafe dhe shpejt u ndjeva e mirëpritur dhe pjesë e ekipit. Edhe sjelljen me pacientët shpesh e përjetova shumë personale. Kjo ishte për mua një përvojë shumë e bukur”, është shprehur ajo.\nMegjithatë, një aspekt që e ka shtyrë të reflektojë ishte mënyra e komunikimit me pacientët në rastet e sëmundjeve të rënda.\nPlakolli tregon se gjatë formimit të saj në Gjermani i është kushtuar rëndësi e veçantë informimit të plotë të pacientëve dhe përfshirjes së tyre në vendimmarrje për trajtimin.\n“Gjatë praktikave në Kosovë, kam përjetuar ndonjë situatë ku, në rast sëmundjesh të rënda, fillimisht informoheshin të afërmit, me sa duket me qëllim që të mbroheshin pacientët. Kjo më shtyu të mendoj, sepse personalisht jam e bindur se një komunikim empatik dhe i hapur mund t'i ndihmojë pacientët dhe familjet e tyre që të përgatiten së bashku për një situatë të vështirë dhe të marrin vendime”, ka theksuar ajo.\nRoli i mjekësisë familjare në shmangien e shpenzimeve të panevojshme\nPlakolli, e cila pas diplomimit synon të specializohet në mjekësi familjare, ka treguar se gjatë qëndrimit në Kosovë ka kuptuar edhe më shumë rëndësinë e koordinimit të kujdesit shëndetësor.\nSipas përshtypjeve të saj gjatë praktikave, pacientët në Kosovë shpesh përballen vetë me koordinimin e vizitave te specialistët, ekzaminimeve dhe trajtimeve të ndryshme.\n“Atje kisha përshtypjen se pacientët shpesh e marrin vetë përsipër koordinimin e kujdesit të tyre mjekësor. Vizitat te mjekë të ndryshëm specialistë, ekzaminimet dhe gjetjet mund të bëhen shpejt të pakuptueshme për pacientët dhe të afërmit e tyre”, ka deklaruar Plakolli.\nAjo vlerëson se një kujdes familjar i koordinuar mirë mund t'u ofrojë pacientëve më shumë siguri, por edhe t'i ndihmojë ata të shmangin shpenzimet e panevojshme.\n“Sidomos kur shërbimet mjekësore dhe barnat duhet të financohen vetë, shoh potencial të madh në një kujdes familjar të koordinuar mirë. Ai mund t'u japë pacientëve orientim dhe siguri, të shmangë ekzaminime dhe shpenzime të panevojshme dhe të kontribuojë që burimet ekzistuese mjekësore të përdoren në mënyrë më të përqendruar”, është shprehur ajo.\nPavarësisht dallimeve ndërmjet dy sistemeve shëndetësore, Plakolli beson se Kosova dhe Gjermania kanë shumë për të mësuar nga njëra-tjetra.\n“Përvoja të tilla më tregojnë sa e vlefshme është të shikosh përtej përditshmërisë tënde mjekësore. Të dyja vendet kanë pikat e tyre të forta dhe sfidat e veta, dhe pikërisht nga këto dallime mund të mësojmë shumë”, ka thënë Plakolli për Telegrafin.\nMjekja e re synon që në të ardhmen, krahas zhvillimit të karrierës së saj në Gjermani, të kontribuojë në zgjerimin e bashkëpunimit profesional ndërmjet dy vendeve, si dhe të sjellë njohuritë dhe përvojën e saj në shërbim të kujdesit shëndetësor në Kosovë./Telegrafi/",
     "content_blocks": [
@@ -122,20 +232,20 @@
     ],
     "source_count": 1,
     "komunat": [],
+    "hero_image": {
+      "source": "https://telegrafi.com/media-library/image.png?id=69005509&width=980",
+      "small": "/news-images/b64f404c202fa278-480.webp",
+      "large": "/news-images/b64f404c202fa278-1000.webp"
+    },
     "featured_rank": 1,
     "selection_reasons": [
-      "Freskia: 39.75/40",
+      "Freskia: 39.35/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shëndetësi: +14",
       "Referencë e qartë në Kosovë/komunë: +6",
       "Tema: Shëndetësi",
       "Larmi burimesh dhe temash"
-    ],
-    "hero_image": {
-      "source": "https://telegrafi.com/media-library/image.png?id=69005509&width=980",
-      "small": "/news-images/b64f404c202fa278-480.webp",
-      "large": "/news-images/b64f404c202fa278-1000.webp"
-    }
+    ]
   },
   {
     "titulli": "Adis Beciragic bëri histori me Trepçën, në Bosnjë e quajnë “njeri të ndeshjeve të mëdha”",
@@ -768,7 +878,7 @@
     "komunat": [],
     "featured_rank": 3,
     "selection_reasons": [
-      "Freskia: 38.29/40",
+      "Freskia: 37.9/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Ekonomia familjare: +14",
       "Tema: Ekonomia familjare",
@@ -889,7 +999,7 @@
     },
     "featured_rank": 2,
     "selection_reasons": [
-      "Freskia: 37.81/40",
+      "Freskia: 37.41/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shërbime publike: +18",
       "Tema: Shërbime publike",
@@ -2898,7 +3008,7 @@
     "komunat": [],
     "featured_rank": 5,
     "selection_reasons": [
-      "Freskia: 34.34/40",
+      "Freskia: 33.94/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Vendime publike: +10",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -4547,7 +4657,7 @@
     },
     "featured_rank": 4,
     "selection_reasons": [
-      "Freskia: 30.85/40",
+      "Freskia: 30.46/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Siguri dhe emergjenca: +16",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -416419,95 +416529,6 @@
       {
         "url": "https://telegrafi.com/minjte-gjigante-pushtojne-pozicionet-ukrainase-ushtaret-perballen-me-nje-armik-te-pazakonte/",
         "titulli": "Minjtë gjigantë pushtojnë pozicionet ukrainase, ushtarët përballen me një armik të pazakontë"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Prokuroria ndaloi punimet për muralin, Rama: Hapësirat publike janë në kompetencë të Kryeqytetit",
-    "permbajtja": "Punimet për vendosjen e muralit të Nënë Terezës në Prishtinë janë pezulluar pas një vendimi të pranuar nga Prokurori i Shtetit, me të cilin ndalohet vazhdimi i punimeve deri në një vendim të gjykatës.\nKomandanti i Policisë bëri të ditur se vendimi është marrë për shkak të një kontesti mes dy palëve.\n“Ne pranuam zyrtarisht prej Prokurorit të Shtetit një vendim që, deri në një vendim të gjykatës, të mos lejohet zhvillimi i punimeve për shkak të problematikave mes dy palëve”, deklaroi ai.\nI pyetur nga kryetari i Prishtinës se cilat janë dy palët në këtë kontest, komandanti sqaroi:\n“Prokurori i Shtetit e ka vlerësuar ashtu që në këtë rast janë dy palë: Komuna e Prishtinës edhe Ministria e Digjitalizimit dhe Administratës Publike”.\nNga ana tjetër, kryetari i Prishtinës kundërshtoi përfshirjen e ministrisë në këtë çështje, duke pretenduar se hapësirat publike dhe fasadat janë në kompetencë të Kryeqytetit.\n“Unë e dëgjova që Prokurori paska marrë një vendim mos me leju punën derisa të vendosë gjykata. Domethënë, një vendim i cili është marrë prej Asamblesë së Kryeqytetit për me vazhduar këtë punim, një vendim i plotfuqishëm, me të gjitha lejet, me të gjitha të drejtat ligjore, me të drejtat e Kushtetutës, si qeverisje lokale, është bllokuar tash po thotë sepse ka kontest mes dy palëve. Këta të cilët e bëjnë: Komuna e Prishtinës edhe ministria.\nPse ministria? Ministria kjo nuk është ndërtesë e ministrisë. Domethënë, nuk është në kompetencë asgjë këtu, këto hapësira publike, fasadat janë në kompetencë të Kryeqytetit.\nPra, ne i kemi kryer të gjitha veprimet, i kemi prezantuar të gjitha dokumentet, që është në formë tërësisht ligjore, me të drejtën e kësaj ekipe këtu për me vendosur muralin e Nënë Terezës edhe me votën e Asamblesë së Kryeqytetit, me fondet e qytetarëve të Kryeqytetit, për festën e madhe të 28 Nëntorit me vendosur muralin e Nënës Terezë”, tha ai.\nVendimi për ndërprerje vjen pas disa orësh tensionesh në sheshin “Zahir Pajaziti”, ku Rama dhe zyrtarët komunalë kanë qëndruar në pritje të përgjigjes së Prokurorisë, përkundër reshjeve të borës.\nMozaiku kushtuar Nënës Terezë ishte paraparë të përurohej sot, në Ditën e Flamurit Kombëtar.",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Punimet për vendosjen e muralit të Nënë Terezës në Prishtinë janë pezulluar pas një vendimi të pranuar nga Prokurori i Shtetit, me të cilin ndalohet vazhdimi i punimeve deri në një vendim të gjykatës."
-      },
-      {
-        "type": "paragraph",
-        "text": "Komandanti i Policisë bëri të ditur se vendimi është marrë për shkak të një kontesti mes dy palëve."
-      },
-      {
-        "type": "paragraph",
-        "text": "“Ne pranuam zyrtarisht prej Prokurorit të Shtetit një vendim që, deri në një vendim të gjykatës, të mos lejohet zhvillimi i punimeve për shkak të problematikave mes dy palëve”, deklaroi ai."
-      },
-      {
-        "type": "paragraph",
-        "text": "I pyetur nga kryetari i Prishtinës se cilat janë dy palët në këtë kontest, komandanti sqaroi:"
-      },
-      {
-        "type": "paragraph",
-        "text": "“Prokurori i Shtetit e ka vlerësuar ashtu që në këtë rast janë dy palë: Komuna e Prishtinës edhe Ministria e Digjitalizimit dhe Administratës Publike”."
-      },
-      {
-        "type": "paragraph",
-        "text": "Nga ana tjetër, kryetari i Prishtinës kundërshtoi përfshirjen e ministrisë në këtë çështje, duke pretenduar se hapësirat publike dhe fasadat janë në kompetencë të Kryeqytetit."
-      },
-      {
-        "type": "paragraph",
-        "text": "“Unë e dëgjova që Prokurori paska marrë një vendim mos me leju punën derisa të vendosë gjykata. Domethënë, një vendim i cili është marrë prej Asamblesë së Kryeqytetit për me vazhduar këtë punim, një vendim i plotfuqishëm, me të gjitha lejet, me të gjitha të drejtat ligjore, me të drejtat e Kushtetutës, si qeverisje lokale, është bllokuar tash po thotë sepse ka kontest mes dy palëve. Këta të cilët e bëjnë: Komuna e Prishtinës edhe ministria."
-      },
-      {
-        "type": "paragraph",
-        "text": "Pse ministria? Ministria kjo nuk është ndërtesë e ministrisë. Domethënë, nuk është në kompetencë asgjë këtu, këto hapësira publike, fasadat janë në kompetencë të Kryeqytetit."
-      },
-      {
-        "type": "paragraph",
-        "text": "Pra, ne i kemi kryer të gjitha veprimet, i kemi prezantuar të gjitha dokumentet, që është në formë tërësisht ligjore, me të drejtën e kësaj ekipe këtu për me vendosur muralin e Nënë Terezës edhe me votën e Asamblesë së Kryeqytetit, me fondet e qytetarëve të Kryeqytetit, për festën e madhe të 28 Nëntorit me vendosur muralin e Nënës Terezë”, tha ai."
-      },
-      {
-        "type": "paragraph",
-        "text": "Vendimi për ndërprerje vjen pas disa orësh tensionesh në sheshin “Zahir Pajaziti”, ku Rama dhe zyrtarët komunalë kanë qëndruar në pritje të përgjigjes së Prokurorisë, përkundër reshjeve të borës."
-      },
-      {
-        "type": "paragraph",
-        "text": "Mozaiku kushtuar Nënës Terezë ishte paraparë të përurohej sot, në Ditën e Flamurit Kombëtar."
-      }
-    ],
-    "kategoria": "Politikë",
-    "imazhi": "https://telegrafi.com/media-library/image.png?id=68789887&width=980",
-    "koha": "28/11/2026 14:02",
-    "published_at": "2026-11-28T14:02:40.713535+01:00",
-    "source_published_at": "2026-11-28T12:45:14Z",
-    "link_origjinal": "https://telegrafi.com/prokuroria-ndaloi-punimet-per-muralin-rama-hapesirat-publike-jane-ne-kompetence-te-kryeqytetit/",
-    "slug": "prokuroria-ndaloi-punimet-per-muralin-rama-hapesirat-publike-jane-ne-kompetence-te-kryeqytetit",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/prokuroria-ndaloi-punimet-per-muralin-rama-hapesirat-publike-jane-ne-kompetence-te-kryeqytetit/",
-        "titulli": "Prokuroria ndaloi punimet për muralin, Rama: Hapësirat publike janë në kompetencë të Kryeqytetit"
-      }
-    ],
-    "source_count": 1,
-    "komunat": [
-      "Prishtinë"
-    ]
-  },
-  {
-    "titulli": "Mitrovica ia jep lamtumirën e fundit intelektualit Adem Ademi",
-    "permbajtja": "Kryetari i Mitrovicës, Faton Peci i ka dhënë lamtumirën e fundit intelektualit Adem Ademi, mbetjet mortore të të cilit u gjendën 27 vite pas zhdukjes së tij.\nPërmes një postimi në Facebook, Peci tha se Adem Ademi ishte një prej figurave që personifikonte intelektualin, atdhetarin dhe humanistin, transmeton IndeksOnline.\n“Lamtumirë, doktor Adem Ademi! Dr. Adem Ademi ishte një prej figurave që personifikonte intelektualin, atdhetarin dhe humanistin. Ai shëroi e mbylli shumë plagë, por për 27 vite la të hapur plagën e tij, për familjen, Mitrovicën dhe gjithë Kosovën! Sot me 28 Nentor, lamtumirë doktor!”.",
-    "content_blocks": [],
-    "kategoria": "Lajme",
-    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/11/Faton-Peci.jpg",
-    "koha": "28/11/2026 14:02",
-    "published_at": "2026-11-28T14:02:45.489270+01:00",
-    "source_published_at": "2026-11-28T13:02:26Z",
-    "link_origjinal": "https://indeksonline.net/mitrovica-ia-jep-lamtumiren-e-fundit-intelektualit-adem-ademi/",
-    "slug": "mitrovica-ia-jep-lamtumiren-e-fundit-intelektualit-adem-ademi",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://indeksonline.net/mitrovica-ia-jep-lamtumiren-e-fundit-intelektualit-adem-ademi/",
-        "titulli": "Mitrovica ia jep lamtumirën e fundit intelektualit Adem Ademi"
       }
     ],
     "source_count": 1,
