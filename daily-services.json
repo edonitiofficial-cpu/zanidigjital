@@ -12,185 +12,15 @@
       "Gjilan"
     ],
     "dates": [
-      "2026-12-24",
       "2026-12-25",
       "2026-12-26",
       "2026-12-27",
-      "2026-12-28"
+      "2026-12-28",
+      "2026-12-29"
     ],
     "notices": [
       {
         "region": "Prishtinë",
-        "date": "2026-12-24",
-        "text": "Punime të domosdoshme për sigurinë e sistemit\nNga TS TS 35/10kV Koliqi do të ndërpritet nga ora 09:00 deri në 13:00. Dalja 10 kV J06 Koliqi (kodi: 14016002)\nVendet: Fshatrat: Koliq, Ballaban dhe Nishevci.\nArsyeja: Vendosja e ndarësve linjorë.\nNga NS 220/10[kV] Drenasi do të ndërpritet:\nDalja 10[kV] J 03 Baicë (kodi: 16100008) nga ora 09:00 deri në ora 13:00.\nVendet: Baincë, Domanek, Tërdevc, Abri.\nArsyeja: Ndërrimi i TMRR-ve.\nNga TS TS 110/35/10(20)kV Fushë Kosova\nDalja 10 kV J17 Zona Industriale Vragoli me kodin: 15100014 do të ndërpritet nga ora 09:00 deri në ora 13:00.\nVendet: Vragoli afër Q. Homologimit, Vragoli, Vragoli afër Q. Homologimit, Peja, Miradi e Epërme, Miradi e Ulët, Miradi, L. Pejës, Bresje, 1. Dardania.\nArsyeja: Ndërrimi i TMRR-ve.\nNga TS 35/10kV Mazgiti do të ndërpritet: Dalja 10[kV] J09 Qyteti (Obiliq) (kodi: 15019001) nga ora 09:00 deri në 13:00.\nVendet: Mazgit te tyrbja, Prestresht, Boshnjakët, Klinakët, Ujësjellësi, Berisht dhe Fakulteti i Gazetarisë.\nArsyeja: Vendosja e një ndarësi linjor të TM.",
-        "outages": [
-          {
-            "start": "09:00",
-            "end": "13:00",
-            "locations": "Fshatrat: Koliq, Ballaban dhe Nishevci.",
-            "reason": "Vendosja e ndarësve linjorë."
-          },
-          {
-            "start": "09:00",
-            "end": "13:00",
-            "locations": "Baincë, Domanek, Tërdevc, Abri.",
-            "reason": "Ndërrimi i TMRR-ve."
-          },
-          {
-            "start": "09:00",
-            "end": "13:00",
-            "locations": "Vragoli afër Q. Homologimit, Vragoli, Vragoli afër Q. Homologimit, Peja, Miradi e Epërme, Miradi e Ulët, Miradi, L. Pejës, Bresje, 1. Dardania.",
-            "reason": "Ndërrimi i TMRR-ve."
-          },
-          {
-            "start": "09:00",
-            "end": "13:00",
-            "locations": "Mazgit te tyrbja, Prestresht, Boshnjakët, Klinakët, Ujësjellësi, Berisht dhe Fakulteti i Gazetarisë.",
-            "reason": "Vendosja e një ndarësi linjor të TM."
-          }
-        ],
-        "status": "notice"
-      },
-      {
-        "region": "Pejë",
-        "date": "2026-12-24",
-        "text": "Punime të domosdoshme për siguri të sistemit\nNë TS 110/10kV Deçani\nNga dalja 10[kV] Barani do të nderprehen TS-at nga ora nga ora 09:00 - 13:00:\nNS 10/04kV kodi: 53000002037 – Gjergj Velaj\nNS 10/04kV 53000002039 – Gllogjan 2 Kodra\nNS 10/04kV 53000002040 - Gllogjan 4\nNS 10/04kV 53000002041 - Gllogjan 2 pompe benzine\nNS 10/04kV 53000002042 - Nepole 1\nNS 10/04kV 53000002043 - Nepole 2\nVendet: Gllogjan\nArsyeja: Vendosja e ndaresit linjor\nNë TS 110/10kV Deçani\nNga dalja 10 kV Lumbardhi do te nderprehet degëzimi Dashinoc dhe pa tension mbesim Ts-at nga ora nga ora 09:00 - 13:00:\nTS 10/04kV Ratishë 3-Private (kodi: 53000005020)\nTS 10/04kV Ratish I Epërm (kodi: 53000005021)\nTS 10/04kV Ratishë 1- Qendra [e vjetra] (kodi: 53000005022)\nTS 10/04kV Ratishë I Ultë 2 (kodi: 53000005023)\nTS 10/04kV Dashinoc 3 (kodi: 53000005025)\nTS 10/04kV Dashinoc 1 (kodi: 53000005026)\nTS 10/04kV Dashinoc 2 (kodi: 53000005027)\nTS 10/04kV Mazniku 3 (kodi: 53000005028)\nTS 10/04kV Maznik 2 (kodi: 53000005029)\nTS 10/04kV Mazniku I Ri-Sylajt (kodi: 53000005030)\nTS 10/04kV Maznik 1 [I Vjeter] (kodi: 53000005031)\nTS 10/04kV Ratishë I Ultë (kodi: 53000005033)\nTS 10/04kV Lot 6 (kodi: 53000005034)\nVendet:,Ratish e ultë dhe e epër,Dashinoc,Maznik,\nArsyeja: Vendosja e ndaresit linjor",
-        "outages": [
-          {
-            "start": "09:00",
-            "end": "13:00",
-            "locations": "Gllogjan",
-            "reason": "Vendosja e ndaresit linjor Në TS 110/10kV Deçani Nga dalja 10 kV Lumbardhi do te nderprehet degëzimi Dashinoc dhe pa tension mbesim Ts-at nga ora"
-          },
-          {
-            "start": "09:00",
-            "end": "13:00",
-            "locations": ",Ratish e ultë dhe e epër,Dashinoc,Maznik,",
-            "reason": "Vendosja e ndaresit linjor"
-          }
-        ],
-        "status": "notice"
-      },
-      {
-        "region": "Prizren",
-        "date": "2026-12-24",
-        "text": "Punime të domosdoshme për sigurinë e sistemit\nNga NS 110/35/10kV Theranda do të ndërpritet: Dalja 10 kV J03 Mamusha (kodi: 32000006) nga ora 10:00 deri në 15:00.\nVendet: Leshan, Tërrnjë, Neprebishtë, Mamushë, Zojzë, Medvec, Sërbicë e Ulët, afariste: Mulliri Rizam, Mulliri i Ri, Mulliri Xhevdet Mazreku.\nArsyeja: Vendosja e ndarësit linjor.\nNga TS TS 35/10[kV] Sharri (Dragash) Dalja 10 kV J02 Restelica me (kodi:30036002) do të ndërprehet nga ora 09:00 deri 13:00\nVendet: Zlipotok, Vranishtë, Restelicë, Orqushë, Mlikë, Lubovishtë, Kukjan, Krushevë, Glloboçicë\nArsyeja: Vendosja e ndaresit linjor.\nPunime në projekte investive\nNga TS 35/10 kV Prizreni IV do të ndërprehet:\nLP 10 [kV] Shkolla Normale J04 (kodi: 30033004) nga ora 09:00-13:00\nVendet: Lagjja Tusus 1, Lagjja Tusus 2, Lagjja Tusus 3, Lagjja Tusus 4, Lagjja Tusus 5, Shkolla Normale, KFOR-i turk, Lagjja e Trimave\nArsyeja: Energjizimi i kabllove tokësore TS Tususi III Ri Projekti Lot 13 2026 (Vazhdimi i kabllove nëntokësore)",
-        "outages": [
-          {
-            "start": "10:00",
-            "end": "15:00",
-            "locations": "Leshan, Tërrnjë, Neprebishtë, Mamushë, Zojzë, Medvec, Sërbicë e Ulët, afariste: Mulliri Rizam, Mulliri i Ri, Mulliri Xhevdet Mazreku.",
-            "reason": "Vendosja e ndarësit linjor."
-          },
-          {
-            "start": "09:00",
-            "end": "13:00",
-            "locations": "Zlipotok, Vranishtë, Restelicë, Orqushë, Mlikë, Lubovishtë, Kukjan, Krushevë, Glloboçicë",
-            "reason": "Vendosja e ndaresit linjor. Punime në projekte investive"
-          },
-          {
-            "start": "09:00",
-            "end": "13:00",
-            "locations": "Lagjja Tusus 1, Lagjja Tusus 2, Lagjja Tusus 3, Lagjja Tusus 4, Lagjja Tusus 5, Shkolla Normale, KFOR-i turk, Lagjja e Trimave",
-            "reason": "Energjizimi i kabllove tokësore TS Tususi III Ri Projekti Lot 13 2026 (Vazhdimi i kabllove nëntokësore)"
-          }
-        ],
-        "status": "notice"
-      },
-      {
-        "region": "Ferizaj",
-        "date": "2026-12-24",
-        "text": "Punime të domosdoshme për siguri të sistemit\nNga TS TS 110/35/10kV Ferizaj 1 Dalja 10 kV J09 Drejtimi i Komogllavës (kodi: 40000009) do të ndërpritet nga ora 09:00 deri në 13:00. Vendet: Magj. Ferizaj-Kaçanik, Komogllavë, Gërlicë, Fshat i Vjetër. Arsyeja: Vendosja e ndarësit linjor.",
-        "outages": [
-          {
-            "start": "09:00",
-            "end": "13:00",
-            "locations": "Magj. Ferizaj-Kaçanik, Komogllavë, Gërlicë, Fshat i Vjetër.",
-            "reason": "Vendosja e ndarësit linjor."
-          }
-        ],
-        "status": "notice"
-      },
-      {
-        "region": "Mitrovicë",
-        "date": "2026-12-24",
-        "text": "Punime të domosdoshme për sigurinë e sistemit\nNS 110/10[kV] Vushtrria 2 Nga dalja 10[kV] Nadakovci do të ndërpritet, pa tension mbesin këta TS nga ora 09:00 deri në 13:00.\nNS 10/0.4[kV] Sfaraqak (Musiqt) (Kodi: 73000014006)\nNS 10/0.4[kV] Lagjja Xhafaj (Kodi: 73000014008)\nNS 10/0.4[kV] Sfaraqak i Ulët (Kodi: 73000014007)\nNS 10/0.4[kV] Ropicë (Kodi: 73000014012)\nNS 10/0.4[kV] Ropicë (Malokt) (Kodi: 73000014011) NS 10/0.4[kV] Ropicë, Lagjja Gashi (Kodi: 73000014010) NS 10/0.4[kV] Bashollët (Kodi: 73000014014) NS 10/0.4[kV] Samadregjë (Kodi: 73000014013)\nNS 10/0.4[kV] Sopjanët (Kodi: 73000014016) NS 10/0.4[kV] TSSH Shalakt (Kodi: 73000014015)\nNS 10/0.4[kV] Samadregjë (Shkolla) (Kodi: 73000014018) NS 10/0.4[kV] Gurthyesi (Ceceli) (Kodi: 73000014021)\nNS 10/0.4[kV] Samadregjë (Malokt) (Kodi: 73000014019)\nNS 10/0.4[kV] Ceceli (Kodi: 73000014020) NS 10/0.4[kV] Sllakovcë (Kodi: 73000014022)\nNS 10/0.4[kV] Zagori (Kodi: 73000014017)\nNS 10/0.4[kV] ANI COMPANY\" SH.P.K (Kodi: 73000014005)\nNS 10/0.4[kV] NOVOLANI SH.P.K (Kodi: 73000014009)\nVendet: Samadrexhë, Ropicë, Maxhunaj, Samadrexhë, Zagori, Ceceli, Sllakovcë, Sfaraqak, ANI COMPANY\" SH.P.K, NOVOLANI SH.P.K.\nArsyeja: Vendosja e ndarësit linjor.\nTS 110/10(20) kV Skenderaj do të ndërpritet:\nNga dalja 10 kV Likovci nga ora 09:00-13:00\ndo të ndërpriten këta NS-at 10/04 kV:\nNS 10/04 kV kodi: 74000001001-Morinë - Kryshefc\nNS 10/04 kV kodi: 74000001002-Morinë 2- Vorrezat\nNS 10/04 kV kodi: 74000001003-Morinë - 3 Shkolla\nNS 10/04 kV kodi: 74000001004-Morinë - 4 Xhamia\nNS 10/04 kV kodi: 74000001005-Makerrmal - Gogjuli\nNS 10/04 kV kodi: 74000001006-Makerrmal Xhinofci - 1\nNS 10/04 kV kodi: 74000001007-Likofci i Ri (Bexheniq)\nNS 10/04 kV kodi: 74000001013-Rezallë lagja Deliu\nNS 10/04 kV kodi: 74000001014-Rezallë Zabeli 1\nNS 10/04 kV kodi: 74000001015-Rezallë Zabeli 2\nNS 10/04 kV kodi: 74000001018-Rezallë Ahmeti\nNS 10/04 kV kodi: 74000001019-Rezallë Rukolli\nNS 10/04 kV kodi: 74000001020-Rezallë Aruqi\nNS 10/04 kV kodi: 74000001021-Likofc Veseli\nNS 10/04 kV kodi: 74000001022-Likofc Musliu\nNS 10/04 kV kodi: 74000001023-Likofc Zymeri 1\nNS 10/04 kV kodi: 74000001024-Likofc Zymeri\nNS 10/04 kV kodi: 74000001025-Likofc Zymeri 2\nNS 10/04 kV kodi: 74000001026-Likofc Qendra\nNS 10/04 kV kodi: 74000001027-Plluzhinë Xhamia\nNS 10/04 kV kodi: 74000001028-Polluzhë Bajraktari\nNS 10/04 kV kodi: 74000001029-Ticë Hasani\nNS 10/04 kV kodi: 74000001030-Ticë Shkolla\nNS 10/04 kV kodi: 74000001031-Ticë Kecolli\nNS 10/04 kV kodi: 74000001032-Obri e Ulët Asllani\nNS 10/04 kV kodi: 74000001033-Obri e Ulët Smakiqi\nNS 10/04 kV kodi: 74000001034-Obri e Ulët Shkolla\nNS 10/04 kV kodi: 74000001035-Obri e Ulët Xhamia\nNS 10/04 kV kodi: 74000001037-Murg 2\nNS 10/04 kV kodi: 74000001038-Murg 1\nNS 10/04 kV kodi: 74000001040-Plluzhinë lagj. Nuraku\nNS 10/04 kV kodi: 74000001047-Makerrmal Xhinofci - 2\nNS 10/04 kV kodi: 74000001048-Makerrmal Xhinofvi - 3\nNS 10/04 kV kodi: 74000001052-Rezallë Vala\nNS 10/04 kV kodi: 74000001053-Rezallë Ipko\nNS 10/04 kV kodi: 74000001056-Likofc Arif Aliu\nNS 10/04 kV kodi: 74000001057-Betonjerka Arif Aliu\nNS 10/04 kV kodi: 74000001058-Rreze Komerc\nNS 10/04 kV kodi: 74000001061-Nezir Ahmeti\nNS 10/04 kV kodi: 74000001064-Abri e Ulët, afër Xhamisë\nVendet: Kryshefc, Morinë, Makermal, Polluzha, Shtuticë, Likofci i Ri, Rezallë, Tushil, Rezallë e Re, Likofci, Obri e Ulët, Murgë, Plluzhinë dhe Ticë\nArsyeja: Montimi i ndarësit linjor",
-        "outages": [
-          {
-            "start": "09:00",
-            "end": "13:00",
-            "locations": "Samadrexhë, Ropicë, Maxhunaj, Samadrexhë, Zagori, Ceceli, Sllakovcë, Sfaraqak, ANI COMPANY\" SH.P.K, NOVOLANI SH.P.K.",
-            "reason": "Vendosja e ndarësit linjor. TS 110/10(20) kV Skenderaj do të ndërpritet: Nga dalja 10 kV Likovci"
-          },
-          {
-            "start": "09:00",
-            "end": "13:00",
-            "locations": "Kryshefc, Morinë, Makermal, Polluzha, Shtuticë, Likofci i Ri, Rezallë, Tushil, Rezallë e Re, Likofci, Obri e Ulët, Murgë, Plluzhinë dhe Ticë",
-            "reason": "Montimi i ndarësit linjor"
-          }
-        ],
-        "status": "notice"
-      },
-      {
-        "region": "Gjakovë",
-        "date": "2026-12-24",
-        "text": "Punime të domosdoshme për sigurinë e sistemit\nNga NS 110/10[kV] Gjakova 2 do të ndërpritet:\nDalja 10[kV] J44 Ura Terezive (kodi: 81000052) nga ora 10:00 deri në 15:00. Vendet: Fshatrat: Damjan (një pjesë), Fshaj, Kushavec, Muhader, Pnish, Rogovë, Smaq, Ujz.\nArsyeja: Vendosja e ndarësit linjor.\nNga NS 110/35/10 kV Rahoveci do të ndërpritet:\nDalja 10 kV J04 Qyteti II (kodi: 82000004) nga ora 09:00 deri 13:00\nVendet: Rr.409 Sylejman Vokshi, Rr.486 Xhelal Hajda-Toni, Rr.487 UÇK-së, Rr.488 Mizair Isma, Rr.489 Avdullah Bugari, Rr.490 Gëzim Hamza-Piktori, Rr.491 Vëllezërit Frashëri, Rr.492 Agom Çelaj, Rr.493 Hasan Prishtina, Rr.494 Bekim Sylka, Rr.496 Mexhit Mustafa, Rr.497 Shkelzen Krasniqi, Rr.500 28 Nëntori, Rr.502 Sylejman Vokshi, Rr.510 Bujar Thaqi, Rr.512 Ali Sokoli, Rr.513 Sheh Hilmi Maliqi, Rr.514 Bajram Veliu, Rr.516 Vëllezërit Frashëri, Rr.525 Kuvendi i Manastirit, Rr.526 Rifat Dina, Rr.527 Sabit Shabandula, Rr.528 Fitim e Enver Duraku, Rr.529 Ramiz e Xhevdet Krasniqi, Rr.530 Agim Kelmendi, Rr.531 Selim Berisha, Rr.532 Bekim Isma, Rr.533 Sakip Bellaga, Rr.534 Viktimat e Korrikut, Rr.535 Prof. Hamdi Berisha, Rr.540 Jeton e Besim Kabashi, Rr.541 Dëshmorët e Zatriqit, Rr.542 Musë Rahoveci, Rr.544 Shkelzen e Luan Krasniqi, Rr.545 Ismail e Besim Gashi, Rr.546 Fahredin Hoxha, Rr.547 Tafil Zyberi, Rr.548 Mark Sopjani, Rr.554 Viljam Voker, Rr.555 Shkelzen Zllanoga, Rr.557 Bedri Berisha, Rr.558 Jahë Hoti, Rr.608 Hamdi Berisha, Rr. Luftëtari.\nArsyeja: Vendosja e ndarësit linjor\nPunime ne projekte investive\nNga 110/10(20) [kV] Gjakova 2 do të ndërpritet:\nDalja 10 [kV] Acetileni (kodi: 81000001) nga ora 08:00 deri në orën 13:00\nVendet: Rrugët: Abedin Tërbeshi, Ali Pashë Tepelena, Armand Pier Pailad, Bajram Daklani, Besim Bistrazhini (1 konsumator), Bujar Syla, Çamëria, Dëshmorët e Lirisë (një pjesë), Edit Durham, Elton Zherka (një pjesë), Haki\nArsyeja: Energjizimi i linjave të reja\nNga 110/10(20) [kV] Gjakova 2 do të ndërpritet:\nDalja 10 [kV] J12 Çarshija e Vogël I (kodi: 81000038) nga ora 08:00 deri në orën 13:00\nVendet: Rrugët në afërsi të Çarshisë së Vogël\nArsyeja: Energjizimi i linjave të reja\nNga Stabilimenti 10 [kV] Gjakova II do të ndërprehet:\nDalja 10 [kV] J13 Tranziti (kodi: 81000112) nga ora 08:00 deri në orën 13:00\nVendet: Rr. Petro Nini Luarasi, rr. Skënderbeu, rr. Dëshmorët e Rogovës, rr. Tirana.\nArsyeja: Energjizimi i linjave të reja\nNga TS Gjakova 2 110/10(20) [kV] do të ndërpritet:\nDalja 10 kV J29 Qendra (kodi: 81000002) nga ora 08:00 deri në orën 13:00\nVendet: Skënderbeu, rr. Tirana, Ismail Qemajli, Dol, rr. Fan Noli, rr. Nëna Terezë, rr. Pashko Vasa, Sopot, Vogovë, Isa Boletini, Petro Nino Luarasi, rr. Anton Çeta, Ali Ibra, rr. Aleksandër Moisiu, rr. Washington, Zona Industriale, rr. Marin Barleti, rr. Mbretëresha Teuta, rr. U.Ç.K., Shefki Shasivari, Abedin Tërbeshi, Mazllum Lakuci, rr. Vëllezërit Frashëri, Ferhat Binishi, rr. Tefik Çanga, Dërgut Vokshi, rr. Pjetër Budi, rr. Sylejman Vokshi, Mleqan\nArsyeja: Energjizimi i linjave të reja",
-        "outages": [
-          {
-            "start": "10:00",
-            "end": "15:00",
-            "locations": "Fshatrat: Damjan (një pjesë), Fshaj, Kushavec, Muhader, Pnish, Rogovë, Smaq, Ujz.",
-            "reason": "Vendosja e ndarësit linjor."
-          },
-          {
-            "start": "09:00",
-            "end": "13:00",
-            "locations": "Rr.409 Sylejman Vokshi, Rr.486 Xhelal Hajda-Toni, Rr.487 UÇK-së, Rr.488 Mizair Isma, Rr.489 Avdullah Bugari, Rr.490 Gëzim Hamza-Piktori, Rr.491 Vëllezërit Frashëri, Rr.492 Agom Çelaj, Rr.493 Hasan Prishtina, Rr.494 Bekim Sylka, Rr.496 Mexhit Mustafa, Rr.497 Shkelzen Krasniqi, Rr.500 28 Nëntori, Rr.502 Sylejman Vokshi, Rr.510 Bujar Thaqi, Rr.512 Ali Sokoli, Rr.513 Sheh Hilmi Maliqi, Rr.514 Bajram Veliu, Rr.516 Vëllezërit Frashëri, Rr.525 Kuvendi i Manastirit, Rr.526 Rifat Dina, Rr.527 Sabit Shabandula, Rr.528 Fitim e Enver Duraku, Rr.529 Ramiz e Xhevdet Krasniqi, Rr.530 Agim Kelmendi, Rr.531 Selim Berisha, Rr.532 Bekim Isma, Rr.533 Sakip Bellaga, Rr.534 Viktimat e Korrikut, Rr.535 Prof. Hamdi Berisha, Rr.540 Jeton e Besim Kabashi, Rr.541 Dëshmorët e Zatriqit, Rr.542 Musë Rahoveci, Rr.544 Shkelzen e Luan Krasniqi, Rr.545 Ismail e Besim Gashi, Rr.546 Fahredin Hoxha, Rr.547 Tafil Zyberi, Rr.548 Mark Sopjani, Rr.554 Viljam Voker, Rr.555 Shkelzen Zllanoga, Rr.557 Bedri Berisha, Rr.558 Jahë Hoti, Rr.608 Hamdi Berisha, Rr. Luftëtari.",
-            "reason": "Vendosja e ndarësit linjor Punime ne projekte investive Nga 110/10(20) [kV] Gjakova 2 do të ndërpritet: Dalja 10 [kV] Acetileni (kodi: 81000001)"
-          },
-          {
-            "start": "08:00",
-            "end": "13:00",
-            "locations": "Rrugët: Abedin Tërbeshi, Ali Pashë Tepelena, Armand Pier Pailad, Bajram Daklani, Besim Bistrazhini (1 konsumator), Bujar Syla, Çamëria, Dëshmorët e Lirisë (një pjesë), Edit Durham, Elton Zherka (një pjesë), Haki",
-            "reason": "Energjizimi i linjave të reja Nga 110/10(20) [kV] Gjakova 2 do të ndërpritet: Dalja 10 [kV] J12 Çarshija e Vogël I (kodi: 81000038)"
-          },
-          {
-            "start": "08:00",
-            "end": "13:00",
-            "locations": "Rrugët në afërsi të Çarshisë së Vogël",
-            "reason": "Energjizimi i linjave të reja Nga Stabilimenti 10 [kV] Gjakova II do të ndërprehet: Dalja 10 [kV] J13 Tranziti (kodi: 81000112)"
-          },
-          {
-            "start": "08:00",
-            "end": "13:00",
-            "locations": "Rr. Petro Nini Luarasi, rr. Skënderbeu, rr. Dëshmorët e Rogovës, rr. Tirana.",
-            "reason": "Energjizimi i linjave të reja"
-          },
-          {
-            "start": "08:00",
-            "end": "13:00",
-            "locations": "Skënderbeu, rr. Tirana, Ismail Qemajli, Dol, rr. Fan Noli, rr. Nëna Terezë, rr. Pashko Vasa, Sopot, Vogovë, Isa Boletini, Petro Nino Luarasi, rr. Anton Çeta, Ali Ibra, rr. Aleksandër Moisiu, rr. Washington, Zona Industriale, rr. Marin Barleti, rr. Mbretëresha Teuta, rr. U.Ç.K., Shefki Shasivari, Abedin Tërbeshi, Mazllum Lakuci, rr. Vëllezërit Frashëri, Ferhat Binishi, rr. Tefik Çanga, Dërgut Vokshi, rr. Pjetër Budi, rr. Sylejman Vokshi, Mleqan",
-            "reason": "Energjizimi i linjave të reja"
-          }
-        ],
-        "status": "notice"
-      },
-      {
-        "region": "Gjilan",
-        "date": "2026-12-24",
-        "text": "Punime të domosdoshme për siguri të sistemit\nNga TS 110/35/10kV Gjilani 1 Dalja 10[kV] J02 Përlepnica (kodi: 60062002) do të ndërpritet nga ora 11:00 deri në 14:00. Vendet: Përlepnica Progres, Tafa, Pro Eng, Remi, Kosova Komerc, Kafja e Bunarit, Evropa, sera, T.S. Privat fshat. Kmetovac Kabi, Planeti, T.S. Repetitor - Maja e Gjelbër, Përlepnica, Kosaqi, Silova, Muhaxheri. Arsyeja: Vendosja e ndarësit linjor, projekti M.26.06.004.",
-        "outages": [
-          {
-            "start": "11:00",
-            "end": "14:00",
-            "locations": "Përlepnica Progres, Tafa, Pro Eng, Remi, Kosova Komerc, Kafja e Bunarit, Evropa, sera, T.S. Privat fshat. Kmetovac Kabi, Planeti, T.S. Repetitor - Maja e Gjelbër, Përlepnica, Kosaqi, Silova, Muhaxheri.",
-            "reason": "Vendosja e ndarësit linjor, projekti M.26.06.004."
-          }
-        ],
-        "status": "notice"
-      },
-      {
-        "region": "Prishtinë",
         "date": "2026-12-25",
         "text": "",
         "outages": [],
@@ -381,15 +211,64 @@
       {
         "region": "Gjilan",
         "date": "2026-12-28",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Prishtinë",
+        "date": "2026-12-29",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Pejë",
+        "date": "2026-12-29",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Prizren",
+        "date": "2026-12-29",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Ferizaj",
+        "date": "2026-12-29",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Mitrovicë",
+        "date": "2026-12-29",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Gjakovë",
+        "date": "2026-12-29",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Gjilan",
+        "date": "2026-12-29",
         "text": "",
         "outages": [],
         "status": "none"
       }
     ],
     "status": "ok",
-    "collected_on": "2026-12-24",
-    "updated_at": "2026-12-24T21:34:52.263036+01:00",
-    "checked_at": "2026-12-24T21:34:52.263036+01:00"
+    "collected_on": "2026-12-25",
+    "updated_at": "2026-12-25T21:35:24.842815+01:00",
+    "checked_at": "2026-12-25T21:35:24.842815+01:00"
   },
   "weather": {
     "source_url": "https://www.meteokosova.com/",
@@ -433,7 +312,7 @@
     "verified_on": "2026-12-25",
     "status": "ok",
     "collected_on": null,
-    "updated_at": "2026-12-25T08:05:13.987481+01:00",
-    "checked_at": "2026-12-25T08:05:13.987481+01:00"
+    "updated_at": "2026-12-25T21:35:24.842815+01:00",
+    "checked_at": "2026-12-25T21:35:24.842815+01:00"
   }
 }
