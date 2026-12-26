@@ -274,6 +274,13 @@
     "source_url": "https://www.meteokosova.com/",
     "forecasts": [
       {
+        "title": "Parashikimi i motit për të dielën, 27.12.2026",
+        "date": "2026-12-27",
+        "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-dielen-27-12-2026/",
+        "published_at": "2026-12-26T22:00:49+00:00",
+        "excerpt": "Të dielën parashikohet mot me vranësira dhe intervale me diell, ku gjatë orëve të pasditës pritet vranësirat të tërhiqen gradualisht në pjesën më të madhe të vendit. Era do të fryjë nga drejtimesh të ndryshme, me shpejtësi prej 5-20 km/h. Temperaturat minimale do të lëvizin prej 0 deri në 2°C, ndërsa maksimalet prej 4 deri në 7°C. /MeteoKosova/"
+      },
+      {
         "title": "Parashikimi i motit për të shtunën, 26.12.2026",
         "date": "2026-12-26",
         "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-shtunen-26-12-2026/",
@@ -300,19 +307,12 @@
         "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-merkuren-23-12-2026/",
         "published_at": "2026-12-22T20:55:53+00:00",
         "excerpt": "Të mërkurën parashikohet që gjatë orëve të para të 24-orëshit dhe mëngjesit të ketë mjegull lokalisht nëpër lugina dhe ultësira. Dita do të vijojë me vranësira dhe intervale me diell, ndërsa kryesisht në orët e mbrëmjes pritet të ketë reshje lokale shiu, e në zonat malore reshje bore. Era do të fryjë nga veriu, me shpejtësi prej 10-29 km/h."
-      },
-      {
-        "title": "Parashikimi i motit për të martën, 22.12.2026",
-        "date": "2026-12-22",
-        "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-marten-22-12-2026/",
-        "published_at": "2026-12-21T21:20:33+00:00",
-        "excerpt": "Të martën parashikohet që gjatë orëve të para të 24-orëshit dhe në mëngjes të ketë rrebeshe lokale shiu, ndërsa dita do të vijojë me vranësira dhe intervale me diell, përderisa lokalisht do të paraqiten rrebeshet kalimtare gjatë orëve të pasditës. Ka mundësi për ndonjë shkarkesë elektrike. Në mbrëmje priten kthjellime të pjesshme dhe zhvillim i mjegullës…"
       }
     ],
     "verified_on": "2026-12-26",
     "status": "ok",
-    "collected_on": null,
-    "updated_at": "2026-12-26T22:48:43.738861+01:00",
-    "checked_at": "2026-12-26T22:48:43.738861+01:00"
+    "collected_on": "2026-12-26",
+    "updated_at": "2026-12-26T23:04:20.629412+01:00",
+    "checked_at": "2026-12-26T23:04:20.629412+01:00"
   }
 }
