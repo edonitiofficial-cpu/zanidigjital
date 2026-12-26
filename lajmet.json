@@ -1,5 +1,39 @@
 [
   {
+    "titulli": "Policia i gjeti mbi 1.500 copë mjete piroteknike, privohet nga liria 25 vjeçari nga Gostivari",
+    "permbajtja": "Në Gostivar, mbrëmë gjatë kontrollit të bagazhit janë gjetur mbi 1.500 copë mjete piroteknike, ndërsa një person është privuar nga liria, njofton Ministria e Punëve të Brendshme.\n“Më 25.12.2026, në ora 23:30, nëpunës policorë nga NJPB Gostivar realizuan aksion kontrollues të tezgave në kryqëzimin e rrugëve “Vëllezërit Ginovski” dhe “Goce Dellçev” në Gostivar. Me këtë rast, nga liria e privuan M.H. (25) nga Gostivari. Gjatë kontrollit të bagazhit të saj, janë gjetur dhe me vërtetim janë konfiskuar gjithsej 1.528 copë mjete të llojllojshme piroteknike – petarda dhe fishekzjarrë.\nPas dokumentimit të plotë të rastit, ndaj saj do të vijojë kallëzimi përkatës.",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Në Gostivar, mbrëmë gjatë kontrollit të bagazhit janë gjetur mbi 1.500 copë mjete piroteknike, ndërsa një person është privuar nga liria, njofton Ministria e Punëve të Brendshme."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Më 25.12.2026, në ora 23:30, nëpunës policorë nga NJPB Gostivar realizuan aksion kontrollues të tezgave në kryqëzimin e rrugëve “Vëllezërit Ginovski” dhe “Goce Dellçev” në Gostivar. Me këtë rast, nga liria e privuan M.H. (25) nga Gostivari. Gjatë kontrollit të bagazhit të saj, janë gjetur dhe me vërtetim janë konfiskuar gjithsej 1.528 copë mjete të llojllojshme piroteknike – petarda dhe fishekzjarrë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pas dokumentimit të plotë të rastit, ndaj saj do të vijojë kallëzimi përkatës."
+      }
+    ],
+    "kategoria": "Lajme",
+    "imazhi": "https://telegrafi.com/media-library/2024-12-piroteknike-jpg.jpg?id=58362714&width=980",
+    "koha": "26/12/2026 13:19",
+    "published_at": "2026-12-26T13:19:53.766468+01:00",
+    "source_published_at": "2026-12-26T12:00:05Z",
+    "link_origjinal": "https://telegrafi.com/policia-i-gjeti-mbi-1-500-cope-mjete-piroteknike-privohet-nga-liria-25-vjecari-nga-gostivari/",
+    "slug": "policia-i-gjeti-mbi-1500-cope-mjete-piroteknike-privohet-nga-liria-25-vjecari-nga-gostivari",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/policia-i-gjeti-mbi-1-500-cope-mjete-piroteknike-privohet-nga-liria-25-vjecari-nga-gostivari/",
+        "titulli": "Policia i gjeti mbi 1.500 copë mjete piroteknike, privohet nga liria 25 vjeçari nga Gostivari"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
     "titulli": "\"Musialas duhet t’i kërkojnë falje\", ylli i Bayernit kritikon hapur drejtuesit e klubit",
     "permbajtja": "Mbrojtësi i Bayernit, Jonathan Tah, ka kritikuar drejtuesit e klubit për trajtimin që i kanë bërë Jamal Musialas gjatë sëmundjes së tij, duke thënë se duhet ta pranojnë gabimin e tyre dhe t'i kërkojnë falje shokut të tij të skuadrës.\nTah foli për rastin në podkastin \"Alles gesagt?\" nga gazeta gjermane Zeit. Ai thotë se askush nuk është perfekt dhe se e kupton anën biznesore të futbollit, por se Bayern nuk e trajtoi Musialën në mënyrë të drejtë. Ai shton se kërkimfalja nuk është e thënë të jetë publike.\n\"Nuk pres që të ndodhë publikisht, por brenda vetes dhe drejtpërdrejt me Jamalin\", ka thënë Tah.\nKimmich del në mbrojtje të Musialas dhe kritikon drejtuesit e Bayern Munichut\nAi e krahasoi Bayernin me një familje ku njerëzve u lejohet të bëjnë gabime, por edhe mund t’i pranojnë. Ai thotë se është e rëndësishme për të që Musiala të dijë se ka mbështetjen e ekipit gjatë kësaj periudhe.\nPubliku mësoi për problemet neurologjike të Musiala në gusht, kur ai pati humbje të shkurtra të vetëdijes gjatë dy ndeshjeve miqësore.\nTah nuk përmendi askënd. Në nëntor, presidenti nderi i klubit Uli Hoeness dhe anëtari i bordit mbikëqyrës Karl-Heinz Rummenigge folën publikisht për pasojat e sëmundjes. Hoeness dyshonte se Musiala do të mund të luante përsëri si më parë dhe Rummenigge mbështeti uljen e pagës së tij.\nRummenigge shokon me deklaratën e tij për Musiala, për shkak të sëmundjes së tij dëshiron t'i ulë pagën\nJoshua Kimmich gjithashtu i kritikoi ata, ndërsa drejtori sportiv Max Eberl e quajti të gjithë rastin një tragjedi njerëzore.\nMusiala aktualisht është jashtë fushave për shkak të një dëmtimi muskulor dhe data e rikthimit të tij nuk dihet. /Telegrafi/",
     "content_blocks": [
@@ -522,7 +556,7 @@
     ],
     "featured_rank": 2,
     "selection_reasons": [
-      "Freskia: 38.82/40",
+      "Freskia: 38.42/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shëndetësi: +14",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -637,7 +671,7 @@
     "komunat": [],
     "featured_rank": 5,
     "selection_reasons": [
-      "Freskia: 38.7/40",
+      "Freskia: 38.29/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Vendime publike: +10",
       "Tema: Vendime publike",
@@ -2103,7 +2137,7 @@
     },
     "featured_rank": 1,
     "selection_reasons": [
-      "Freskia: 35.68/40",
+      "Freskia: 35.28/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shërbime publike: +18",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -2478,7 +2512,7 @@
     },
     "featured_rank": 4,
     "selection_reasons": [
-      "Freskia: 34.86/40",
+      "Freskia: 34.45/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Siguri dhe emergjenca: +16",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -2647,7 +2681,7 @@
     "komunat": [],
     "featured_rank": 3,
     "selection_reasons": [
-      "Freskia: 34.77/40",
+      "Freskia: 34.36/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Ekonomia familjare: +14",
       "Tema: Ekonomia familjare",
@@ -424857,73 +424891,6 @@
       {
         "url": "https://www.gazetaexpress.com/ndalohet-edhe-personi-i-trete-i-dyshuar-per-pergatitje-te-vrasjes-se-rende-ne-prishtine-ne-hetim-po-merr-pjese-edhe-aki/",
         "titulli": "Në 04:30 të mëngjesit po hynte në Kosovë, arrestohet edhe personi i tretë i dyshuar për përgatitje të një vrasjeje"
-      }
-    ],
-    "source_count": 1,
-    "komunat": [
-      "Hani i Elezit"
-    ]
-  },
-  {
-    "titulli": "Parandalimi i vrasjes së rëndë, kapet në Han të Elezit edhe i dyshuari i tretë",
-    "permbajtja": "Policia e Kosovës ka ndaluar edhe personin e tretë të dyshuar në kuadër të hetimeve për përgatitjen e një vrasjeje të rëndë, rast ky që ishte parandaluar nga Policia dhe Agjencia e Kosovës për Inteligjencë (AKI).\nSipas njoftimit të Policisë, i dyshuari i tretë është ndaluar të dielën, më 29 nëntor, rreth orës 04:30, në pikën kufitare në Han të Elezit, në hyrje të Kosovës.\nAi ishte në kërkim policor në kuadër të këtij rasti. Pas identifikimit dhe veprimeve procedurale, i dyshuari është dërguar në mbajtje me vendim të Prokurorisë Themelore në Prishtinë.\nPolicia dhe AKI-ja parandalojnë një vrasje të dyshuar, sekuestrohen armë me shurdhues\nMe ndalimin e tij, numri i personave të ndaluar në këtë rast ka shkuar në tre.\nRasti lidhet me operacionin e përbashkët të Policisë së Kosovës dhe AKI-së, gjatë të cilit ishte parandaluar një vrasje e dyshuar dhe ishin sekuestruar armë zjarri, përfshirë armë me silenciator.\nPolicia ka bërë të ditur se hetimet dhe veprimet operative po vazhdojnë në koordinim me Prokurorinë Themelore në Prishtinë dhe AKI-në.\nTë dyshuarit po hetohen për përgatitje të vrasjes së rëndë në bashkëkryerje dhe për armëmbajtje të paautorizuar. /Telegrafi/",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Policia e Kosovës ka ndaluar edhe personin e tretë të dyshuar në kuadër të hetimeve për përgatitjen e një vrasjeje të rëndë, rast ky që ishte parandaluar nga Policia dhe Agjencia e Kosovës për Inteligjencë (AKI)."
-      },
-      {
-        "type": "paragraph",
-        "text": "Sipas njoftimit të Policisë, i dyshuari i tretë është ndaluar të dielën, më 29 nëntor, rreth orës 04:30, në pikën kufitare në Han të Elezit, në hyrje të Kosovës."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ai ishte në kërkim policor në kuadër të këtij rasti. Pas identifikimit dhe veprimeve procedurale, i dyshuari është dërguar në mbajtje me vendim të Prokurorisë Themelore në Prishtinë."
-      },
-      {
-        "type": "heading",
-        "text": "Policia dhe AKI-ja parandalojnë një vrasje të dyshuar, sekuestrohen armë me shurdhues"
-      },
-      {
-        "type": "image",
-        "url": "https://telegrafi.com/media-library/image.jpg?id=68793200&width=300",
-        "alt": "",
-        "caption": ""
-      },
-      {
-        "type": "paragraph",
-        "text": "Me ndalimin e tij, numri i personave të ndaluar në këtë rast ka shkuar në tre."
-      },
-      {
-        "type": "paragraph",
-        "text": "Rasti lidhet me operacionin e përbashkët të Policisë së Kosovës dhe AKI-së, gjatë të cilit ishte parandaluar një vrasje e dyshuar dhe ishin sekuestruar armë zjarri, përfshirë armë me silenciator."
-      },
-      {
-        "type": "paragraph",
-        "text": "Policia ka bërë të ditur se hetimet dhe veprimet operative po vazhdojnë në koordinim me Prokurorinë Themelore në Prishtinë dhe AKI-në."
-      },
-      {
-        "type": "paragraph",
-        "text": "Të dyshuarit po hetohen për përgatitje të vrasjes së rëndë në bashkëkryerje dhe për armëmbajtje të paautorizuar. /Telegrafi/"
-      },
-      {
-        "type": "embed",
-        "url": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2FKosovoPolice%2Fposts%2Fpfbid02hgGeePZ3zsrhMDAZBvwu4mEoHfBadwkp8RAsckNkdPKnbWpKiTU3JtVVXLyYrH14l&show_text=true&width=500",
-        "label": "Shiko videon te burimi"
-      }
-    ],
-    "kategoria": "Lajme",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=67066416&width=980",
-    "koha": "29/11/2026 10:33",
-    "published_at": "2026-11-29T10:33:00.442682+01:00",
-    "source_published_at": "2026-11-29T09:22:23Z",
-    "link_origjinal": "https://telegrafi.com/parandalimi-i-vrasjes-se-rende-kapet-ne-han-te-elezit-edhe-i-dyshuari-i-trete/",
-    "slug": "parandalimi-i-vrasjes-se-rende-kapet-ne-han-te-elezit-edhe-i-dyshuari-i-trete",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/parandalimi-i-vrasjes-se-rende-kapet-ne-han-te-elezit-edhe-i-dyshuari-i-trete/",
-        "titulli": "Parandalimi i vrasjes së rëndë, kapet në Han të Elezit edhe i dyshuari i tretë"
       }
     ],
     "source_count": 1,
