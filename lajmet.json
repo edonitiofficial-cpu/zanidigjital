@@ -1,5 +1,495 @@
 [
   {
+    "titulli": "Tri cilësime të Google Maps që duhet t'i ndryshoni para udhëtimit të ardhshë",
+    "permbajtja": "Aplikacioni Google Maps mund ta bëjë dukshëm më të lehtë orientimin gjatë udhëtimeve, veçanërisht kur vizitoni një qytet apo shtet që nuk e njihni.\nMegjithatë, shumë përdorues nuk i shfrytëzojnë të gjitha mundësitë e aplikacionit dhe gjatë udhëtimit përballen me probleme që mund t'i shmangnin me vetëm disa minuta përgatitje.\nEkzistojnë tri cilësime që ia vlen t'i kontrolloni para nisjes, nga opsionet e navigimit deri te shkarkimi i hartave që mund t'i përdorni edhe pa internet.1. Shmangia e rrugëve me pagesë dhe autostradave\nGoogle Maps mundëson që gjatë planifikimit të itinerarit të zgjidhni shmangien e rrugëve me pagesë dhe autostradave.\nKëto opsione mund të jenë të dobishme nëse dëshironi të ulni shpenzimet e udhëtimit ose të eksploroni rrugë dhe vende më pak të njohura gjatë rrugës.\nMegjithatë, nëse synoni të arrini sa më shpejt në destinacion, shmangia e autostradave dhe rrugëve me pagesë mund ta zgjasë ndjeshëm udhëtimin.\nGjithashtu, ia vlen të kontrolloni opsionin që u jep përparësi rrugëve me konsum më të ulët të karburantit.2. Mësoni si funksionon navigimi me transport publik\nNëse udhëtoni drejt një qyteti me rrjet të zhvilluar të metrosë, autobusëve dhe tramvajëve, Google Maps mund t'ju ndihmojë të lëvizni pa pasur nevojë për veturë.\nAplikacioni shfaq linjat e transportit publik dhe ju mundëson të kontrolloni paraprakisht se si të arrini nga një lokacion në tjetrin.\nËshtë mirë që këtë mundësi ta provoni para udhëtimit, veçanërisht nëse nuk jeni mësuar me transportin publik në metropolet e mëdha.\nNë këtë mënyrë, do të keni një ide më të qartë për linjat dhe ndërrimet e transportit, në vend që të përpiqeni të mësoni si funksionon sistemi ndërkohë që jeni me nxitim drejt destinacionit.3. Shkarkoni hartat për përdorim pa internet\nHartat offline mund të jenë veçanërisht të dobishme kur udhëtoni në zona ku sinjali i telefonisë mobile është i dobët.\nGoogle Maps mundëson shkarkimin e hartave të zonave të caktuara, në mënyrë që t'i përdorni edhe kur nuk keni qasje në internet.\nMegjithatë, nuk mjafton vetëm shkarkimi i hartës. Kontrolloni edhe cilësimin për përditësimin automatik të hartave offline, në mënyrë që të shmangni përdorimin e të dhënave të vjetruara gjatë udhëtimit.\nGoogle Maps nuk është i vetmi aplikacion për navigim. Nëse pjesën më të madhe të kohës do ta kaloni duke vozitur, mund të shqyrtoni edhe përdorimin e Waze, i cili është i orientuar drejt shoferëve dhe ofron një qasje tjetër ndaj navigimit. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Aplikacioni Google Maps mund ta bëjë dukshëm më të lehtë orientimin gjatë udhëtimeve, veçanërisht kur vizitoni një qytet apo shtet që nuk e njihni."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, shumë përdorues nuk i shfrytëzojnë të gjitha mundësitë e aplikacionit dhe gjatë udhëtimit përballen me probleme që mund t'i shmangnin me vetëm disa minuta përgatitje."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ekzistojnë tri cilësime që ia vlen t'i kontrolloni para nisjes, nga opsionet e navigimit deri te shkarkimi i hartave që mund t'i përdorni edhe pa internet.1. Shmangia e rrugëve me pagesë dhe autostradave"
+      },
+      {
+        "type": "paragraph",
+        "text": "Google Maps mundëson që gjatë planifikimit të itinerarit të zgjidhni shmangien e rrugëve me pagesë dhe autostradave."
+      },
+      {
+        "type": "paragraph",
+        "text": "Këto opsione mund të jenë të dobishme nëse dëshironi të ulni shpenzimet e udhëtimit ose të eksploroni rrugë dhe vende më pak të njohura gjatë rrugës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, nëse synoni të arrini sa më shpejt në destinacion, shmangia e autostradave dhe rrugëve me pagesë mund ta zgjasë ndjeshëm udhëtimin."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjithashtu, ia vlen të kontrolloni opsionin që u jep përparësi rrugëve me konsum më të ulët të karburantit.2. Mësoni si funksionon navigimi me transport publik"
+      },
+      {
+        "type": "paragraph",
+        "text": "Nëse udhëtoni drejt një qyteti me rrjet të zhvilluar të metrosë, autobusëve dhe tramvajëve, Google Maps mund t'ju ndihmojë të lëvizni pa pasur nevojë për veturë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Aplikacioni shfaq linjat e transportit publik dhe ju mundëson të kontrolloni paraprakisht se si të arrini nga një lokacion në tjetrin."
+      },
+      {
+        "type": "paragraph",
+        "text": "Është mirë që këtë mundësi ta provoni para udhëtimit, veçanërisht nëse nuk jeni mësuar me transportin publik në metropolet e mëdha."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në këtë mënyrë, do të keni një ide më të qartë për linjat dhe ndërrimet e transportit, në vend që të përpiqeni të mësoni si funksionon sistemi ndërkohë që jeni me nxitim drejt destinacionit.3. Shkarkoni hartat për përdorim pa internet"
+      },
+      {
+        "type": "paragraph",
+        "text": "Hartat offline mund të jenë veçanërisht të dobishme kur udhëtoni në zona ku sinjali i telefonisë mobile është i dobët."
+      },
+      {
+        "type": "paragraph",
+        "text": "Google Maps mundëson shkarkimin e hartave të zonave të caktuara, në mënyrë që t'i përdorni edhe kur nuk keni qasje në internet."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, nuk mjafton vetëm shkarkimi i hartës. Kontrolloni edhe cilësimin për përditësimin automatik të hartave offline, në mënyrë që të shmangni përdorimin e të dhënave të vjetruara gjatë udhëtimit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Google Maps nuk është i vetmi aplikacion për navigim. Nëse pjesën më të madhe të kohës do ta kaloni duke vozitur, mund të shqyrtoni edhe përdorimin e Waze, i cili është i orientuar drejt shoferëve dhe ofron një qasje tjetër ndaj navigimit. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Teknologji",
+    "imazhi": "https://telegrafi.com/media-library/image.webp?id=69009024&width=980",
+    "koha": "26/12/2026 08:03",
+    "published_at": "2026-12-26T08:03:30.899960+01:00",
+    "source_published_at": "2026-12-26T06:50:06Z",
+    "link_origjinal": "https://telegrafi.com/tri-cilesime-te-google-maps-qe-duhet-t-i-ndryshoni-para-udhetimit-te-ardhshe/",
+    "slug": "tri-cilesime-te-google-maps-qe-duhet-ti-ndryshoni-para-udhetimit-te-ardhshe",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/tri-cilesime-te-google-maps-qe-duhet-t-i-ndryshoni-para-udhetimit-te-ardhshe/",
+        "titulli": "Tri cilësime të Google Maps që duhet t'i ndryshoni para udhëtimit të ardhshë"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [],
+    "featured_rank": 3,
+    "selection_reasons": [
+      "Freskia: 39.62/40",
+      "Në ballinën e burimit: +12",
+      "Tema: Teknologji",
+      "Larmi burimesh dhe temash"
+    ]
+  },
+  {
+    "titulli": "BE-ja synon të zëvendësojë gazin rus me LNG amerikan",
+    "permbajtja": "Shtetet e Bashkuara planifikojnë t’i shesin Evropës gaz natyror të lëngshëm (LNG) në vlerë prej 45 miliardë dollarësh gjatë 13 viteve të ardhshme, në kohën kur muajin e ardhshëm hyn në fuqi ndalimi i ri i importit të gazit rus në Bashkimin Evropian.\nKëtë plan e ka bërë të ditur ambasadori amerikan në Belgjikë, Bill White, në një intervistë për Financial Times. Ai pritet që në ditët në vijim të prezantojë ofertën e Uashingtonit për të marrë përsipër furnizimin që deri më tani e ka siguruar kompania ruse Novatek.\nBE-ja pritet që nga 1 janari të ndërpresë plotësisht blerjen e gazit natyror të lëngshëm nga Rusia. Ky vendim vjen si përgjigje ndaj luftës që Moska po zhvillon në Ukrainë dhe synon të zvogëlojë varësinë e Evropës nga energjia ruse.Novatek, prodhuesi më i madh rus i LNG-së, ka siguruar kontrata që i mundësojnë që nga viti i ardhshëm dërgesat e planifikuara fillimisht për Evropën t’i ridrejtojë drejt blerësve të tjerë, kryesisht në Kinë.\n“Do të krijohet një boshllëk i madh, të cilin Amerika do ta mbushë në 99.9 për qind”, deklaroi White.\nSipas tij, vlerësimet konservatore tregojnë se nga Shtetet e Bashkuara në Belgjikë do të mbërrijë LNG në vlerë prej 45 miliardë dollarësh. Një pjesë e këtij gazi do të mbetet në Belgjikë, ndërsa pjesa tjetër do të shpërndahet në vendet e tjera evropiane.\nVitin e kaluar, në kuadër të një marrëveshjeje tregtare me presidentin amerikan, Donald Trump, BE-ja u zotua të blejë energji amerikane në vlerë prej 750 miliardë dollarësh, si pjesë e përpjekjeve për t’u shkëputur nga varësia prej burimeve energjetike ruse.\nWhite tha se ka kontaktuar drejtuesit e kompanive Chevron, Texaco, ExxonMobil, ConocoPhillips dhe Woodbridge, si dhe kompani të tjera, për të hartuar ofertën amerikane që do të zëvendësonte furnizimet ruse.\nAi paralajmëroi se në këtë proces mund të ketë konkurrencë, pasi pret oferta edhe nga kompanitë aziatike dhe ato të Lindjes së Mesme. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Shtetet e Bashkuara planifikojnë t’i shesin Evropës gaz natyror të lëngshëm (LNG) në vlerë prej 45 miliardë dollarësh gjatë 13 viteve të ardhshme, në kohën kur muajin e ardhshëm hyn në fuqi ndalimi i ri i importit të gazit rus në Bashkimin Evropian."
+      },
+      {
+        "type": "paragraph",
+        "text": "Këtë plan e ka bërë të ditur ambasadori amerikan në Belgjikë, Bill White, në një intervistë për Financial Times. Ai pritet që në ditët në vijim të prezantojë ofertën e Uashingtonit për të marrë përsipër furnizimin që deri më tani e ka siguruar kompania ruse Novatek."
+      },
+      {
+        "type": "paragraph",
+        "text": "BE-ja pritet që nga 1 janari të ndërpresë plotësisht blerjen e gazit natyror të lëngshëm nga Rusia. Ky vendim vjen si përgjigje ndaj luftës që Moska po zhvillon në Ukrainë dhe synon të zvogëlojë varësinë e Evropës nga energjia ruse.Novatek, prodhuesi më i madh rus i LNG-së, ka siguruar kontrata që i mundësojnë që nga viti i ardhshëm dërgesat e planifikuara fillimisht për Evropën t’i ridrejtojë drejt blerësve të tjerë, kryesisht në Kinë."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Do të krijohet një boshllëk i madh, të cilin Amerika do ta mbushë në 99.9 për qind”, deklaroi White."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas tij, vlerësimet konservatore tregojnë se nga Shtetet e Bashkuara në Belgjikë do të mbërrijë LNG në vlerë prej 45 miliardë dollarësh. Një pjesë e këtij gazi do të mbetet në Belgjikë, ndërsa pjesa tjetër do të shpërndahet në vendet e tjera evropiane."
+      },
+      {
+        "type": "paragraph",
+        "text": "Vitin e kaluar, në kuadër të një marrëveshjeje tregtare me presidentin amerikan, Donald Trump, BE-ja u zotua të blejë energji amerikane në vlerë prej 750 miliardë dollarësh, si pjesë e përpjekjeve për t’u shkëputur nga varësia prej burimeve energjetike ruse."
+      },
+      {
+        "type": "paragraph",
+        "text": "White tha se ka kontaktuar drejtuesit e kompanive Chevron, Texaco, ExxonMobil, ConocoPhillips dhe Woodbridge, si dhe kompani të tjera, për të hartuar ofertën amerikane që do të zëvendësonte furnizimet ruse."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ai paralajmëroi se në këtë proces mund të ketë konkurrencë, pasi pret oferta edhe nga kompanitë aziatike dhe ato të Lindjes së Mesme. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=69008041&width=980",
+    "koha": "26/12/2026 08:03",
+    "published_at": "2026-12-26T08:03:34.591164+01:00",
+    "source_published_at": "2026-12-26T06:44:18Z",
+    "link_origjinal": "https://telegrafi.com/be-ja-synon-te-zevendesoje-gazin-rus-me-lng-amerikan/",
+    "slug": "be-ja-synon-te-zevendesoje-gazin-rus-me-lng-amerikan",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/be-ja-synon-te-zevendesoje-gazin-rus-me-lng-amerikan/",
+        "titulli": "BE-ja synon të zëvendësojë gazin rus me LNG amerikan"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [],
+    "featured_rank": 5,
+    "selection_reasons": [
+      "Freskia: 39.46/40",
+      "Në ballinën e burimit: +12",
+      "Tema: Politikë",
+      "Plotësim me kandidatët e mbetur"
+    ]
+  },
+  {
+    "titulli": "A janë personat me këtë grup gjaku vërtet mbretër në shtrat?",
+    "permbajtja": "Një teori popullore, veçanërisht e përhapur në disa vende aziatike, pretendon se grupi i gjakut mund të ndikojë në personalitetin, temperamentin dhe madje edhe në sjelljen seksuale të individit\nSipas kësaj teorie, personat me grupin 0 të gjakut konsiderohen energjikë, ambiciozë, të vendosur dhe të prirur për të marrë iniciativën edhe në marrëdhëniet intime.\nPasioni dhe dëshira për të eksperimentuar\nPersonat me këtë grup gjaku përshkruhen shpesh si individë që nuk e pëlqejnë monotoninë, kërkojnë përvoja të reja dhe përpiqen të ruajnë gjallërinë e marrëdhënies.\nNë intimitet, atyre u atribuohen spontaniteti, vetëbesimi dhe gatishmëria për t'u kushtuar vëmendje dëshirave të partnerit.\nMegjithatë, këto përshkrime mbështeten kryesisht në besime popullore dhe përgjithësime, jo në prova të qëndrueshme shkencore.\nÇfarë thotë shkenca?\nDisa studime kanë shqyrtuar lidhjen ndërmjet grupeve të gjakut dhe funksionit erektil, duke marrë parasysh ndikimin e mundshëm të faktorëve vaskularë në shëndetin seksual.\nMegjithatë, funksioni erektil dhe aftësia për të kënaqur partnerin janë dy çështje të ndryshme. Rezultatet e këtyre studimeve nuk provojnë se personat me grupin 0 janë dashnorë më të mirë se personat me grupet A, B apo AB.\nDeri më sot, nuk ka dëshmi bindëse se grupi i gjakut përcakton dëshirën seksuale, pasionin, besnikërinë apo cilësinë e marrëdhënieve intime, transmeton Telegrafi.\nÇfarë i dallon në të vërtetë dashnorët e mirë?\nKënaqësia seksuale varet nga një ndërthurje faktorësh fizikë, psikologjikë dhe emocionalë.\nNdër karakteristikat që kontribuojnë në një jetë intime të kënaqshme janë:\nVetëbesimi, pa egoizëm;\nGatishmëria për të dëgjuar partnerin;\nKomunikimi i hapur për dëshirat dhe preferencat;\nRespektimi i kufijve dhe nevojave reciproke;\nAfërsia emocionale dhe besimi;\nSpontaniteti dhe gatishmëria për të shmangur rutinën.\nPo aq të rëndësishme janë gjendja e përgjithshme shëndetësore, ekuilibri hormonal, cilësia e gjumit dhe menaxhimi i stresit.\nTërheqja nuk përcaktohet nga grupi i gjakut\nEdhe pse ideja se grupi i gjakut mund të zbulojë sekretet e sjelljes seksuale tingëllon intriguese, përputhshmëria intime nuk mund të parashikohet përmes një analize laboratorike.\nNjë dashnor i mirë nuk dallohet nga grupi i gjakut, por nga aftësia për ta kuptuar partnerin, për t'i kushtuar vëmendje dhe për të krijuar një intimitet në të cilin kënaqësia është reciproke. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Një teori popullore, veçanërisht e përhapur në disa vende aziatike, pretendon se grupi i gjakut mund të ndikojë në personalitetin, temperamentin dhe madje edhe në sjelljen seksuale të individit"
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas kësaj teorie, personat me grupin 0 të gjakut konsiderohen energjikë, ambiciozë, të vendosur dhe të prirur për të marrë iniciativën edhe në marrëdhëniet intime."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pasioni dhe dëshira për të eksperimentuar"
+      },
+      {
+        "type": "paragraph",
+        "text": "Personat me këtë grup gjaku përshkruhen shpesh si individë që nuk e pëlqejnë monotoninë, kërkojnë përvoja të reja dhe përpiqen të ruajnë gjallërinë e marrëdhënies."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në intimitet, atyre u atribuohen spontaniteti, vetëbesimi dhe gatishmëria për t'u kushtuar vëmendje dëshirave të partnerit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, këto përshkrime mbështeten kryesisht në besime popullore dhe përgjithësime, jo në prova të qëndrueshme shkencore."
+      },
+      {
+        "type": "paragraph",
+        "text": "Çfarë thotë shkenca?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Disa studime kanë shqyrtuar lidhjen ndërmjet grupeve të gjakut dhe funksionit erektil, duke marrë parasysh ndikimin e mundshëm të faktorëve vaskularë në shëndetin seksual."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, funksioni erektil dhe aftësia për të kënaqur partnerin janë dy çështje të ndryshme. Rezultatet e këtyre studimeve nuk provojnë se personat me grupin 0 janë dashnorë më të mirë se personat me grupet A, B apo AB."
+      },
+      {
+        "type": "paragraph",
+        "text": "Deri më sot, nuk ka dëshmi bindëse se grupi i gjakut përcakton dëshirën seksuale, pasionin, besnikërinë apo cilësinë e marrëdhënieve intime, transmeton Telegrafi."
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.jpg?id=69013867&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Çfarë i dallon në të vërtetë dashnorët e mirë?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kënaqësia seksuale varet nga një ndërthurje faktorësh fizikë, psikologjikë dhe emocionalë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndër karakteristikat që kontribuojnë në një jetë intime të kënaqshme janë:"
+      },
+      {
+        "type": "paragraph",
+        "text": "Vetëbesimi, pa egoizëm;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Gatishmëria për të dëgjuar partnerin;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Komunikimi i hapur për dëshirat dhe preferencat;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Respektimi i kufijve dhe nevojave reciproke;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Afërsia emocionale dhe besimi;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Spontaniteti dhe gatishmëria për të shmangur rutinën."
+      },
+      {
+        "type": "paragraph",
+        "text": "Po aq të rëndësishme janë gjendja e përgjithshme shëndetësore, ekuilibri hormonal, cilësia e gjumit dhe menaxhimi i stresit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Tërheqja nuk përcaktohet nga grupi i gjakut"
+      },
+      {
+        "type": "paragraph",
+        "text": "Edhe pse ideja se grupi i gjakut mund të zbulojë sekretet e sjelljes seksuale tingëllon intriguese, përputhshmëria intime nuk mund të parashikohet përmes një analize laboratorike."
+      },
+      {
+        "type": "paragraph",
+        "text": "Një dashnor i mirë nuk dallohet nga grupi i gjakut, por nga aftësia për ta kuptuar partnerin, për t'i kushtuar vëmendje dhe për të krijuar një intimitet në të cilin kënaqësia është reciproke. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Lajme",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=69013866&width=980",
+    "koha": "26/12/2026 08:03",
+    "published_at": "2026-12-26T08:03:42.166218+01:00",
+    "source_published_at": "2026-12-25T23:37:20Z",
+    "link_origjinal": "https://telegrafi.com/nese-keni-kete-grup-gjaku-nuk-eshte-per-tu-habitur-qe-jeni-mbret-ne-krevat/",
+    "slug": "a-jane-personat-me-kete-grup-gjaku-vertet-mbreter-ne-shtrat",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/nese-keni-kete-grup-gjaku-nuk-eshte-per-tu-habitur-qe-jeni-mbret-ne-krevat/",
+        "titulli": "A janë personat me këtë grup gjaku vërtet mbretër në shtrat?"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "Kallot në shputa: Mos i hiqni kurrë në këtë mënyrë, mund të shkaktoni komplikime serioze",
+    "permbajtja": "Këpucët e papërshtatshme, fërkimi i vazhdueshëm dhe presioni mbi shputa favorizojnë trashjen e lëkurës. Megjithëse kallot zakonisht janë të padëmshme, trajtimi i gabuar mund të shkaktojë plagë të dhimbshme dhe infeksione\nKallot në shputa janë ndër problemet më të zakonshme të këmbëve, të cilat mund të shfaqen në çdo stinë të vitit. Përveçse përbëjnë një shqetësim estetik, ato mund të shkaktojnë dhimbje, ndjesi djegieje dhe vështirësi gjatë ecjes.\nKrijimi i tyre është në fakt një mekanizëm mbrojtës i organizmit. Kur një zonë e lëkurës i nënshtrohet vazhdimisht presionit ose fërkimit, shtresa e saj sipërfaqësore trashet për të mbrojtur indet më të thella.\nMegjithatë, kur trashja bëhet e tepërt, presioni mbi indet përreth mund të shkaktojë dhimbje dhe parehati.\nPse kallot shfaqen edhe gjatë dimrit?\nEkziston mendimi se kallot krijohen kryesisht gjatë verës, kur këmbët djersiten më shumë. Megjithatë, edhe gjatë dimrit ekzistojnë faktorë të shumtë që favorizojnë formimin e tyre.\nÇizmet e ngushta, këpucët me shollë të fortë, çorapet me tegela të trashë dhe qëndrimi për orë të tëra në këmbë mund të ushtrojnë presion të vazhdueshëm mbi zona të caktuara të shputës.\nFormimin e kallove mund ta favorizojnë edhe deformimet e gishtave, ndryshimet anatomike të shputës, mënyra e ecjes dhe shpërndarja jo e njëtrajtshme e peshës trupore.\nGabimi që nuk duhet ta bëni kurrë\nSado e bezdisshme të jetë një kallo, mos u përpiqni ta prisni ose ta hiqni me brisk, gërshërë, gjilpërë apo mjete të tjera të mprehta.\nHeqja agresive e lëkurës së trashur mund të dëmtojë indet e shëndetshme, të shkaktojë gjakderdhje dhe të krijojë një portë hyrëse për bakteret.\nVeçanërisht të rrezikuar janë personat me diabet, neuropati periferike dhe çrregullime të qarkullimit të gjakut, tek të cilët edhe një plagë e vogël mund të zhvillohet në një problem serioz shëndetësor, transmeton Telegrafi.\nSi t’i trajtoni kallot në mënyrë të sigurt?\nNë shumicën e rasteve, kallot mund të zbuten gradualisht, duke eliminuar njëkohësisht shkakun e formimit të tyre.\nMbajini këmbët në ujë të vakët për 10 deri në 15 minuta.\nPërdorni me kujdes gurin shtuf për të larguar gradualisht lëkurën e trashur, pa shkaktuar dhimbje.\nAplikoni rregullisht kremra hidratues që përmbajnë ure.\nPërdorni mbrojtëse silikoni ose shtroja ortopedike për të reduktuar presionin.\nZgjidhni këpucë të rehatshme, me hapësirë të mjaftueshme për gishtat.\nPreparatet me acid salicilik mund të ndihmojnë në zbutjen e kallove, por duhet të përdoren sipas udhëzimeve. Ato nuk duhen aplikuar mbi lëkurë të dëmtuar, ndërsa personat me diabet, neuropati ose qarkullim të dobët të gjakut nuk duhet t'i përdorin pa këshillën e mjekut.\nKujdes me metodat popullore\nLëngu i limonit, uthulla, qepa dhe preparatet e tjera shtëpiake përmenden shpesh si mënyra për largimin e kallove. Megjithatë, efektiviteti i tyre nuk është vërtetuar mjaftueshëm dhe përdorimi i zgjatur mund të shkaktojë irritim ose dëmtim të lëkurës.\nVeçanërisht duhet shmangur aplikimi i tyre mbi zona të çara, të inflamuara ose të gjakosura.\nKur kalloja mund të jetë diçka tjetër?\nJo çdo trashje e lëkurës në shputë është kallo. Lythat plantarë, të shkaktuar nga papillomavirusi human (HPV), mund të kenë pamje të ngjashme, por kërkojnë trajtim tjetër.\nNdryshe nga kallot, lythat plantarë mund të përmbajnë pika të vogla të zeza dhe të shkaktojnë dhimbje kur shtypen nga anët.\nGjithashtu, një flluskë e mbushur me lëng, e krijuar nga fërkimi, nuk është kallo dhe nuk duhet shpuar qëllimisht.\nKur duhet të kërkoni ndihmë mjekësore?\nNëse zona bëhet e kuqe, e ënjtur, e nxehtë, fillon të gjakoset ose të nxjerrë qelb, duhet të konsultoheni me mjekun. Vlerësimi profesional rekomandohet edhe kur dhimbja pengon ecjen ose kur kalloja rikthehet vazhdimisht.\nPersonat me diabet, neuropati ose probleme të qarkullimit të gjakut duhet të shmangin vetëtrajtimin e kallove.\nNë rastet kur formimi i tyre lidhet me deformime anatomike të këmbës, mund të nevojiten shtroja ortopedike të personalizuara ose, më rrallë, ndërhyrje kirurgjikale për korrigjimin e shkakut.\nMos harroni: largimi i kallos nuk e zgjidh përfundimisht problemin nëse nuk eliminohet presioni që e ka shkaktuar. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Këpucët e papërshtatshme, fërkimi i vazhdueshëm dhe presioni mbi shputa favorizojnë trashjen e lëkurës. Megjithëse kallot zakonisht janë të padëmshme, trajtimi i gabuar mund të shkaktojë plagë të dhimbshme dhe infeksione"
+      },
+      {
+        "type": "paragraph",
+        "text": "Kallot në shputa janë ndër problemet më të zakonshme të këmbëve, të cilat mund të shfaqen në çdo stinë të vitit. Përveçse përbëjnë një shqetësim estetik, ato mund të shkaktojnë dhimbje, ndjesi djegieje dhe vështirësi gjatë ecjes."
+      },
+      {
+        "type": "paragraph",
+        "text": "Krijimi i tyre është në fakt një mekanizëm mbrojtës i organizmit. Kur një zonë e lëkurës i nënshtrohet vazhdimisht presionit ose fërkimit, shtresa e saj sipërfaqësore trashet për të mbrojtur indet më të thella."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, kur trashja bëhet e tepërt, presioni mbi indet përreth mund të shkaktojë dhimbje dhe parehati."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pse kallot shfaqen edhe gjatë dimrit?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ekziston mendimi se kallot krijohen kryesisht gjatë verës, kur këmbët djersiten më shumë. Megjithatë, edhe gjatë dimrit ekzistojnë faktorë të shumtë që favorizojnë formimin e tyre."
+      },
+      {
+        "type": "paragraph",
+        "text": "Çizmet e ngushta, këpucët me shollë të fortë, çorapet me tegela të trashë dhe qëndrimi për orë të tëra në këmbë mund të ushtrojnë presion të vazhdueshëm mbi zona të caktuara të shputës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Formimin e kallove mund ta favorizojnë edhe deformimet e gishtave, ndryshimet anatomike të shputës, mënyra e ecjes dhe shpërndarja jo e njëtrajtshme e peshës trupore."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gabimi që nuk duhet ta bëni kurrë"
+      },
+      {
+        "type": "paragraph",
+        "text": "Sado e bezdisshme të jetë një kallo, mos u përpiqni ta prisni ose ta hiqni me brisk, gërshërë, gjilpërë apo mjete të tjera të mprehta."
+      },
+      {
+        "type": "paragraph",
+        "text": "Heqja agresive e lëkurës së trashur mund të dëmtojë indet e shëndetshme, të shkaktojë gjakderdhje dhe të krijojë një portë hyrëse për bakteret."
+      },
+      {
+        "type": "paragraph",
+        "text": "Veçanërisht të rrezikuar janë personat me diabet, neuropati periferike dhe çrregullime të qarkullimit të gjakut, tek të cilët edhe një plagë e vogël mund të zhvillohet në një problem serioz shëndetësor, transmeton Telegrafi."
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.jpg?id=69013863&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Si t’i trajtoni kallot në mënyrë të sigurt?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Në shumicën e rasteve, kallot mund të zbuten gradualisht, duke eliminuar njëkohësisht shkakun e formimit të tyre."
+      },
+      {
+        "type": "paragraph",
+        "text": "Mbajini këmbët në ujë të vakët për 10 deri në 15 minuta."
+      },
+      {
+        "type": "paragraph",
+        "text": "Përdorni me kujdes gurin shtuf për të larguar gradualisht lëkurën e trashur, pa shkaktuar dhimbje."
+      },
+      {
+        "type": "paragraph",
+        "text": "Aplikoni rregullisht kremra hidratues që përmbajnë ure."
+      },
+      {
+        "type": "paragraph",
+        "text": "Përdorni mbrojtëse silikoni ose shtroja ortopedike për të reduktuar presionin."
+      },
+      {
+        "type": "paragraph",
+        "text": "Zgjidhni këpucë të rehatshme, me hapësirë të mjaftueshme për gishtat."
+      },
+      {
+        "type": "paragraph",
+        "text": "Preparatet me acid salicilik mund të ndihmojnë në zbutjen e kallove, por duhet të përdoren sipas udhëzimeve. Ato nuk duhen aplikuar mbi lëkurë të dëmtuar, ndërsa personat me diabet, neuropati ose qarkullim të dobët të gjakut nuk duhet t'i përdorin pa këshillën e mjekut."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kujdes me metodat popullore"
+      },
+      {
+        "type": "paragraph",
+        "text": "Lëngu i limonit, uthulla, qepa dhe preparatet e tjera shtëpiake përmenden shpesh si mënyra për largimin e kallove. Megjithatë, efektiviteti i tyre nuk është vërtetuar mjaftueshëm dhe përdorimi i zgjatur mund të shkaktojë irritim ose dëmtim të lëkurës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Veçanërisht duhet shmangur aplikimi i tyre mbi zona të çara, të inflamuara ose të gjakosura."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kur kalloja mund të jetë diçka tjetër?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Jo çdo trashje e lëkurës në shputë është kallo. Lythat plantarë, të shkaktuar nga papillomavirusi human (HPV), mund të kenë pamje të ngjashme, por kërkojnë trajtim tjetër."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndryshe nga kallot, lythat plantarë mund të përmbajnë pika të vogla të zeza dhe të shkaktojnë dhimbje kur shtypen nga anët."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjithashtu, një flluskë e mbushur me lëng, e krijuar nga fërkimi, nuk është kallo dhe nuk duhet shpuar qëllimisht."
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.webp?id=69013862&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Kur duhet të kërkoni ndihmë mjekësore?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Nëse zona bëhet e kuqe, e ënjtur, e nxehtë, fillon të gjakoset ose të nxjerrë qelb, duhet të konsultoheni me mjekun. Vlerësimi profesional rekomandohet edhe kur dhimbja pengon ecjen ose kur kalloja rikthehet vazhdimisht."
+      },
+      {
+        "type": "paragraph",
+        "text": "Personat me diabet, neuropati ose probleme të qarkullimit të gjakut duhet të shmangin vetëtrajtimin e kallove."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në rastet kur formimi i tyre lidhet me deformime anatomike të këmbës, mund të nevojiten shtroja ortopedike të personalizuara ose, më rrallë, ndërhyrje kirurgjikale për korrigjimin e shkakut."
+      },
+      {
+        "type": "paragraph",
+        "text": "Mos harroni: largimi i kallos nuk e zgjidh përfundimisht problemin nëse nuk eliminohet presioni që e ka shkaktuar. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Lajme",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=69013864&width=980",
+    "koha": "26/12/2026 08:03",
+    "published_at": "2026-12-26T08:03:46.033377+01:00",
+    "source_published_at": "2026-12-25T23:31:06Z",
+    "link_origjinal": "https://telegrafi.com/nje-gje-assesi-nuk-duhet-ta-beni-kur-ne-shputa-shfaqen-kallot-mjeket-paralajmerojne-komplikime-ja-cfare-ndihmon-termi-kallo-referohet-nje-vrage-kockore-te-bere-nga-indi-lidhor-qe-formohet-ne-ven/",
+    "slug": "kallot-ne-shputa-mos-i-hiqni-kurre-ne-kete-menyre-mund-te-shkaktoni-komplikime-serioze",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/nje-gje-assesi-nuk-duhet-ta-beni-kur-ne-shputa-shfaqen-kallot-mjeket-paralajmerojne-komplikime-ja-cfare-ndihmon-termi-kallo-referohet-nje-vrage-kockore-te-bere-nga-indi-lidhor-qe-formohet-ne-ven/",
+        "titulli": "Kallot në shputa: Mos i hiqni kurrë në këtë mënyrë, mund të shkaktoni komplikime serioze"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
+    "titulli": "A mund të çojë armëpushimi i festave drejt përfundimit të luftës në Ukrainë?",
+    "permbajtja": "Liderët e pesë vendeve evropiane dhe drejtuesit e institucioneve të Bashkimit Evropian kanë mirëpritur armëpushimet e përkohshme mes Ukrainës dhe Rusisë gjatë festave të fundvitit, duke bërë thirrje për ndërprerjen e plotë dhe të vazhdueshme të luftimeve.\nNë një deklaratë të përbashkët, liderët evropianë e cilësuan ndërprerjen e luftimeve si një mundësi për të ecur drejt një paqeje të qëndrueshme.\n“Kjo paraqet një mundësi unike për të ecur drejt një paqeje më të qëndrueshme. Prandaj, bëjmë thirrje për vendosjen e një armëpushimi të plotë dhe të vazhdueshëm, në tokë, në ajër dhe në det, gjatë gjithë periudhës së festave”, thuhet në deklaratë.\nDeklarata është nënshkruar nga presidentët e Këshillit Evropian dhe Komisionit Evropian, si dhe liderët e Francës, Gjermanisë, Italisë, Polonisë dhe Mbretërisë së Bashkuar, raporton Kyiv Independent.\nPresidenti ukrainas, Volodymyr Zelensky, e ka mirëpritur këtë thirrje, duke theksuar se Ukraina dëshiron që armëpushimi të vazhdojë pa ndërprerje.\n“Do të ishte e drejtë që kjo heshtje të vazhdonte pa ndërprerje dhe të mos i riktheheshim luftës pas fazës së tretë. Ukraina e ka propozuar këtë dhe partnerët tanë janë në dijeni të qëndrimit tonë. Ekziston një mundësi për t’i dhënë fund kësaj lufte”, deklaroi Zelensky.\nTri armëpushimet e përkohshme, secili me kohëzgjatje prej 48 orësh, janë parashikuar për periudhat 23–25 dhjetor, 30 dhjetor–1 janar dhe 5–7 janar.\nMegjithatë, Rusia ka refuzuar vazhdimisht thirrjet e Kievit për një armëpushim të plotë, duke argumentuar se një ndërprerje e përkohshme e luftimeve nuk do të adresonte ato që Kremlini i cilëson si shkaqet themelore të luftës.\nMoska, ndërkohë, vazhdon të kërkojë që Ukraina të heqë dorë nga pjesët e rajoneve të Donetskut dhe Luhanskut, të cilat forcat ruse nuk kanë arritur t’i pushtojnë ushtarakisht. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Liderët e pesë vendeve evropiane dhe drejtuesit e institucioneve të Bashkimit Evropian kanë mirëpritur armëpushimet e përkohshme mes Ukrainës dhe Rusisë gjatë festave të fundvitit, duke bërë thirrje për ndërprerjen e plotë dhe të vazhdueshme të luftimeve."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në një deklaratë të përbashkët, liderët evropianë e cilësuan ndërprerjen e luftimeve si një mundësi për të ecur drejt një paqeje të qëndrueshme."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Kjo paraqet një mundësi unike për të ecur drejt një paqeje më të qëndrueshme. Prandaj, bëjmë thirrje për vendosjen e një armëpushimi të plotë dhe të vazhdueshëm, në tokë, në ajër dhe në det, gjatë gjithë periudhës së festave”, thuhet në deklaratë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Deklarata është nënshkruar nga presidentët e Këshillit Evropian dhe Komisionit Evropian, si dhe liderët e Francës, Gjermanisë, Italisë, Polonisë dhe Mbretërisë së Bashkuar, raporton Kyiv Independent."
+      },
+      {
+        "type": "paragraph",
+        "text": "Presidenti ukrainas, Volodymyr Zelensky, e ka mirëpritur këtë thirrje, duke theksuar se Ukraina dëshiron që armëpushimi të vazhdojë pa ndërprerje."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Do të ishte e drejtë që kjo heshtje të vazhdonte pa ndërprerje dhe të mos i riktheheshim luftës pas fazës së tretë. Ukraina e ka propozuar këtë dhe partnerët tanë janë në dijeni të qëndrimit tonë. Ekziston një mundësi për t’i dhënë fund kësaj lufte”, deklaroi Zelensky."
+      },
+      {
+        "type": "paragraph",
+        "text": "Tri armëpushimet e përkohshme, secili me kohëzgjatje prej 48 orësh, janë parashikuar për periudhat 23–25 dhjetor, 30 dhjetor–1 janar dhe 5–7 janar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, Rusia ka refuzuar vazhdimisht thirrjet e Kievit për një armëpushim të plotë, duke argumentuar se një ndërprerje e përkohshme e luftimeve nuk do të adresonte ato që Kremlini i cilëson si shkaqet themelore të luftës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Moska, ndërkohë, vazhdon të kërkojë që Ukraina të heqë dorë nga pjesët e rajoneve të Donetskut dhe Luhanskut, të cilat forcat ruse nuk kanë arritur t’i pushtojnë ushtarakisht. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.webp?id=69013378&width=980",
+    "koha": "26/12/2026 08:03",
+    "published_at": "2026-12-26T08:03:49.819968+01:00",
+    "source_published_at": "2026-12-25T22:59:02Z",
+    "link_origjinal": "https://telegrafi.com/a-mund-te-coje-armepushimi-i-festave-drejt-perfundimit-te-luftes-ne-ukraine/",
+    "slug": "a-mund-te-coje-armepushimi-i-festave-drejt-perfundimit-te-luftes-ne-ukraine",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/a-mund-te-coje-armepushimi-i-festave-drejt-perfundimit-te-luftes-ne-ukraine/",
+        "titulli": "A mund të çojë armëpushimi i festave drejt përfundimit të luftës në Ukrainë?"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
     "titulli": "Të shtëna me armë në Velipojë, plagoset 36-vjeçari",
     "permbajtja": "Një 36-vjeçar ka mbetur i plagosur me armë zjarri në këmbë, pas një konflikti të çastit në Velipojë. Ngjarja është regjistruar rreth orës 20:30, në fshatin Gomsiqe.\nSipas njoftimit të Policisë, i dyshuar për plagosjen është një 24-vjeçar me inicialet A. L., i cili dyshohet se ka qëlluar me armë zjarri ndaj 36-vjeçarit K. Gj., banues në të njëjtin fshat.\nKy i fundit ndodhet jashtë rrezikut për jetën.\nNdërkohë, autori i dyshuar është larguar dhe Policia vijon kontrollet në zonë për lokalizimin dhe kapjen e tij.\nGrupi hetimor, nën drejtimin e Prokurorisë, po punon për sqarimin dhe dokumentimin e plotë të rrethanave të ngjarjes./Tv Klan",
     "content_blocks": [
@@ -80,20 +570,20 @@
     "komunat": [
       "Prishtinë"
     ],
+    "hero_image": {
+      "source": "https://telegrafi.com/media-library/image.png?id=69013387&width=980",
+      "small": "/news-images/fb16c98f80769320-480.webp",
+      "large": "/news-images/fb16c98f80769320-1000.webp"
+    },
     "featured_rank": 1,
     "selection_reasons": [
-      "Freskia: 37.34/40",
+      "Freskia: 23.65/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Siguri dhe emergjenca: +16",
       "Referencë e qartë në Kosovë/komunë: +6",
       "Tema: Siguri dhe emergjenca",
       "Larmi burimesh dhe temash"
-    ],
-    "hero_image": {
-      "source": "https://telegrafi.com/media-library/image.png?id=69013387&width=980",
-      "small": "/news-images/fb16c98f80769320-480.webp",
-      "large": "/news-images/fb16c98f80769320-1000.webp"
-    }
+    ]
   },
   {
     "titulli": "Ferran Torresit i ofrohet mundësia e rikthimit në La Liga, merr vendimin për të ardhmen",
@@ -270,13 +760,13 @@
     ],
     "source_count": 1,
     "komunat": [],
-    "featured_rank": 3,
+    "featured_rank": 4,
     "selection_reasons": [
-      "Freskia: 39.01/40",
+      "Freskia: 25.32/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Vendime publike: +10",
       "Tema: Vendime publike",
-      "Larmi burimesh dhe temash"
+      "Plotësim me kandidatët e mbetur"
     ]
   },
   {
@@ -1146,7 +1636,7 @@
     "komunat": [],
     "featured_rank": 2,
     "selection_reasons": [
-      "Freskia: 36.96/40",
+      "Freskia: 23.26/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shërbime publike: +18",
       "Tema: Shërbime publike",
@@ -1781,15 +2271,7 @@
       }
     ],
     "source_count": 1,
-    "komunat": [],
-    "featured_rank": 4,
-    "selection_reasons": [
-      "Freskia: 34.98/40",
-      "Në ballinën e burimit: +12",
-      "Ndikim te qytetarët — Shëndetësi: +14",
-      "Tema: Shëndetësi",
-      "Plotësim me kandidatët e mbetur"
-    ]
+    "komunat": []
   },
   {
     "titulli": "Jose Mourinho i dërgon mesazh të qartë Real Madridit për merkaton e janarit",
@@ -2643,15 +3125,7 @@
       }
     ],
     "source_count": 1,
-    "komunat": [],
-    "featured_rank": 5,
-    "selection_reasons": [
-      "Freskia: 33.17/40",
-      "Në ballinën e burimit: +12",
-      "Ndikim te qytetarët — Ekonomia familjare: +14",
-      "Tema: Ekonomia familjare",
-      "Plotësim me kandidatët e mbetur"
-    ]
+    "komunat": []
   },
   {
     "titulli": "Florentino Perez përgatit listën: I do tre yjet e Ligës Premier që do të jenë agjent të lirë në verë",
@@ -422819,271 +423293,6 @@
       {
         "url": "https://telegrafi.com/haxhiu-ne-pritjen-shteterore-te-begajt-shqiperine-e-kishim-ne-zemer-edhe-kur-nuk-na-lejohej-ta-kalonim-kufirin/",
         "titulli": "Haxhiu në pritjen shtetërore të Begajt: Shqipërinë e kishim në zemër edhe kur nuk na lejohej ta kalonim kufirin"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Netanyahu bën lëvizjen e papritur, pranon që opozitari Eisenkot të bëhet kryeministër i pari në një qeveri me rotacion",
-    "permbajtja": "Kryeministri izraelit Benjamin Netanyahu ka deklaruar se është i gatshëm të pranojë që lideri i opozitës, Gadi Eisenkot të marrë fillimisht postin e kryeministrit, në kuadër të krijimit të një qeverie të unitetit kombëtar me rotacion.\nNë një reagim të publikuar në rrjetet sociale të shtunën, Netanyahu tha se përgjegjësia e tij si lider e detyron të lërë mënjanë gjithçka, përfshirë edhe parimin që kryeministri duhet të vijë nga partia më e madhe.\nAi bëri të ditur se në këtë skenar do të shërbente fillimisht si zëvendëskryeministër.\nEisenkot, të cilit presidenti izraelit Isaac Herzog i kishte besuar më herët këtë muaj mandatin për formimin e qeverisë brenda 28 ditëve, reagoi menjëherë duke ftuar Netanyahun në negociata reale dhe të përshpejtuara.\nZhvillimet vijnë pasi të premten Eisenkot akuzoi partinë e djathtë Likud të Netanyahut se po zvarriste negociatat për krijimin e koalicionit, në prag të afatit përfundimtar të 6 dhjetorit.\nNë zgjedhjet e zhvilluara në tetor, partia centriste Yashar e Eisenkotit dhe tre parti të tjera opozitare hebraike siguruan gjithsej 48 vende në Knesset.\nNdërkohë, blloku i Netanyahut fitoi 53 vende. Asnjëri prej kampeve nuk arriti shumicën prej 61 mandatesh në parlamentin me 120 vende. /Panorama",
-    "content_blocks": [],
-    "kategoria": "Politikë",
-    "imazhi": "https://www.gazetaexpress.com/wp-content/uploads/2026/11/ii.jpg",
-    "koha": "28/11/2026 23:32",
-    "published_at": "2026-11-28T23:32:46.896193+01:00",
-    "source_published_at": "2026-11-28T22:17:38Z",
-    "link_origjinal": "https://www.gazetaexpress.com/netanyahu-ben-levizjen-e-papritur-pranon-qe-opozitari-eisenkot-te-behet-kryeminister-i-pari-ne-nje-qeveri-me-rotacion/",
-    "slug": "netanyahu-ben-levizjen-e-papritur-pranon-qe-opozitari-eisenkot-te-behet-kryeminister-i-pari-ne-nje-qeveri-me-rotacion",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://www.gazetaexpress.com/netanyahu-ben-levizjen-e-papritur-pranon-qe-opozitari-eisenkot-te-behet-kryeminister-i-pari-ne-nje-qeveri-me-rotacion/",
-        "titulli": "Netanyahu bën lëvizjen e papritur, pranon që opozitari Eisenkot të bëhet kryeministër i pari në një qeveri me rotacion"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "“Nuk fliste fare me mua”, ish-ylli i Barcelonës shpërthen ndaj Xavit për mënyrën si e trajtoi",
-    "permbajtja": "Sulmuesi brazilian Vitor Roque ka kritikuar periudhën e tij te Barcelona, duke zbuluar se nuk kishte marrë mbështetjen e nevojshme nga trajneri i atëhershëm, Xavi Hernandez.\nFutbollisti 21-vjeçar, i cili aktualisht është pjesë e Palmeirasit, ka rrëfyer për gazetën spanjolle AS vështirësitë që kishte përjetuar gjatë aventurës në Kataloni.\n“Është e rëndësishme që ndonjëherë ta kesh mbështetjen e trajnerit, por unë nuk e pata atë kur u transferova te Barcelona. Pothuajse askush nuk fliste me mua, e kuptoni?”, deklaroi Roque.\nBraziliani iu bashkua Barcelonës në janar të vitit 2024, në moshën vetëm 18-vjeçare, pasi klubi katalanas kishte vepruar shpejt për ta siguruar transferimin e tij.\nMegjithatë, aventura e tij në Spanjë nuk shkoi sipas pritshmërive, pasi problemet fizike ia vështirësuan që në fillim përshtatjen me skuadrën.\nDuke kujtuar atë periudhë, Roque theksoi se transferimi te Barcelona kishte qenë realizim i një ëndrre, por përvoja në fund doli të ishte shumë më e vështirë nga sa kishte imagjinuar.\n“U transferova te Barcelona kur isha 18 vjeç. Ishte një ëndërr e bërë realitet për mua të luaja për një nga klubet më të mëdha në botë, por përvoja ishte paksa e vështirë”, u shpreh ai.\n“Mbërrita me shumë dhimbje. Gjatë asaj periudhe bëra fizioterapi dhe u përpoqa të arrija gjendjen më të mirë fizike, por në fund nuk ia dolëm. Nuk arrita të performoja në nivelin që kërkohet në futboll”, shtoi braziliani.\nZbulohen tre objektivat kryesorë të Barcelonës për ta përforcuar mbrojtjen në janar\nRoque gjithashtu theksoi se futbollistëve të rinj duhet t'u jepet kohë për t'u përshtatur, sidomos kur bëhet fjalë për kalimin në një kampionat dhe ambient krejtësisht të ri.\n“Njerëzit mendojnë se kur mbërrijmë duhet të fillojmë menjëherë të luajmë në 100 për qind të kapaciteteve tona dhe të japim gjithçka, por nuk funksionon kështu. Na duhet durim.\n“Ndonjëherë nuk na jepet koha e nevojshme për t'u përshtatur. Jemi shumë të rinj dhe mësimi i një gjuhe të re është jashtëzakonisht i vështirë”, përfundoi ai./Telegrafi/",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Sulmuesi brazilian Vitor Roque ka kritikuar periudhën e tij te Barcelona, duke zbuluar se nuk kishte marrë mbështetjen e nevojshme nga trajneri i atëhershëm, Xavi Hernandez."
-      },
-      {
-        "type": "paragraph",
-        "text": "Futbollisti 21-vjeçar, i cili aktualisht është pjesë e Palmeirasit, ka rrëfyer për gazetën spanjolle AS vështirësitë që kishte përjetuar gjatë aventurës në Kataloni."
-      },
-      {
-        "type": "paragraph",
-        "text": "“Është e rëndësishme që ndonjëherë ta kesh mbështetjen e trajnerit, por unë nuk e pata atë kur u transferova te Barcelona. Pothuajse askush nuk fliste me mua, e kuptoni?”, deklaroi Roque."
-      },
-      {
-        "type": "paragraph",
-        "text": "Braziliani iu bashkua Barcelonës në janar të vitit 2024, në moshën vetëm 18-vjeçare, pasi klubi katalanas kishte vepruar shpejt për ta siguruar transferimin e tij."
-      },
-      {
-        "type": "image",
-        "url": "https://telegrafi.com/media-library/image.jpg?id=68790711&width=980",
-        "alt": "",
-        "caption": ""
-      },
-      {
-        "type": "paragraph",
-        "text": "Megjithatë, aventura e tij në Spanjë nuk shkoi sipas pritshmërive, pasi problemet fizike ia vështirësuan që në fillim përshtatjen me skuadrën."
-      },
-      {
-        "type": "paragraph",
-        "text": "Duke kujtuar atë periudhë, Roque theksoi se transferimi te Barcelona kishte qenë realizim i një ëndrre, por përvoja në fund doli të ishte shumë më e vështirë nga sa kishte imagjinuar."
-      },
-      {
-        "type": "paragraph",
-        "text": "“U transferova te Barcelona kur isha 18 vjeç. Ishte një ëndërr e bërë realitet për mua të luaja për një nga klubet më të mëdha në botë, por përvoja ishte paksa e vështirë”, u shpreh ai."
-      },
-      {
-        "type": "paragraph",
-        "text": "“Mbërrita me shumë dhimbje. Gjatë asaj periudhe bëra fizioterapi dhe u përpoqa të arrija gjendjen më të mirë fizike, por në fund nuk ia dolëm. Nuk arrita të performoja në nivelin që kërkohet në futboll”, shtoi braziliani."
-      },
-      {
-        "type": "heading",
-        "text": "Zbulohen tre objektivat kryesorë të Barcelonës për ta përforcuar mbrojtjen në janar"
-      },
-      {
-        "type": "image",
-        "url": "https://telegrafi.com/media-library/image.webp?id=68790156&width=300",
-        "alt": "",
-        "caption": ""
-      },
-      {
-        "type": "paragraph",
-        "text": "Roque gjithashtu theksoi se futbollistëve të rinj duhet t'u jepet kohë për t'u përshtatur, sidomos kur bëhet fjalë për kalimin në një kampionat dhe ambient krejtësisht të ri."
-      },
-      {
-        "type": "paragraph",
-        "text": "“Njerëzit mendojnë se kur mbërrijmë duhet të fillojmë menjëherë të luajmë në 100 për qind të kapaciteteve tona dhe të japim gjithçka, por nuk funksionon kështu. Na duhet durim."
-      },
-      {
-        "type": "paragraph",
-        "text": "“Ndonjëherë nuk na jepet koha e nevojshme për t'u përshtatur. Jemi shumë të rinj dhe mësimi i një gjuhe të re është jashtëzakonisht i vështirë”, përfundoi ai./Telegrafi/"
-      }
-    ],
-    "kategoria": "Sport",
-    "imazhi": "https://telegrafi.com/media-library/image.webp?id=68790703&width=980",
-    "koha": "28/11/2026 23:32",
-    "published_at": "2026-11-28T23:32:52.675701+01:00",
-    "source_published_at": "2026-11-28T22:18:02Z",
-    "link_origjinal": "https://telegrafi.com/nuk-fliste-fare-me-mua-ish-ylli-i-barcelones-shperthen-ndaj-xavit-per-menyren-si-e-trajtoi/",
-    "slug": "nuk-fliste-fare-me-mua-ish-ylli-i-barcelones-shperthen-ndaj-xavit-per-menyren-si-e-trajtoi",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/nuk-fliste-fare-me-mua-ish-ylli-i-barcelones-shperthen-ndaj-xavit-per-menyren-si-e-trajtoi/",
-        "titulli": "“Nuk fliste fare me mua”, ish-ylli i Barcelonës shpërthen ndaj Xavit për mënyrën si e trajtoi"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Tri ngjyra të pazakonta që kombinohen në mënyrë perfekte me nuancën më të dëshiruar të dimrit",
-    "permbajtja": "Ngjyra bordo mbetet klasiku i sezonit të ftohtë, por këtë herë kombinimet e papritura i japin një dimension krejtësisht të ri\nPavarësisht se cilat ngjyra dominojnë koleksionet e modës, bordo rikthehet çdo vjeshtë dhe dimër, duke iu përshtatur në mënyrë të natyrshme atmosferës së sezonit të ftohtë.\nMegjithatë, kombinimi i vazhdueshëm me të zezën apo veshjet monokromatike mund ta bëjë këtë nuancë disi monotone.\nKëtë sezon, modelja Emily Ratajkowski tregoi se sa interesante mund të duket ngjyra bordo kur kombinohet me nuanca më të guximshme.\nAjo bashkoi çizmet bordo me një bodi të zi prej dantelle dhe një fund lëkure në ngjyrë të verdhë mustardë. Rezultati ishte një kombinim elegant, modern dhe plot karakter.\nFrymëzuar nga koleksionet e shtëpive të njohura të modës, ne veçojnë tri kombinime që meritojnë vëmendje këtë sezon, transmeton Telegrafi.\nBordo me të verdhën mustardë\nNgrohtësia e ngjyrës mustardë dhe thellësia e bordosë krijojnë një kontrast të sofistikuar, me një prekje retro.\nNjë pulovër në ngjyrë mustardë, e kombinuar me pantallona bordo, apo një fund i verdhë me çizme në ngjyrë vere, krijon një paraqitje elegante dhe të veçantë.\nAksesorët e zinj ose në ngjyrë kafe të errët e plotësojnë natyrshëm këtë kombinim.\nBordo me rozën\nEdhe pse i përkasin së njëjtës familje kromatike, bordo dhe roza krijojnë një kontrast tërheqës mes intensitetit dhe delikatesës.\nRoza e pudrosur zbut karakterin dramatik të bordosë, ndërsa nuancat më intensive krijojnë një pamje ekspresive dhe bashkëkohore.\nProvoni një pallto bordo me një pulovër rozë të çelët ose një fund saten rozë me çizme bordo.\nKy kombinim është ideal për ata që dëshirojnë t’i japin gardërobës dimërore një karakter romantik, pa humbur elegancën.\nBordo me portokallinë\nNdoshta kombinimi më i guximshëm nga të tre, bordo dhe portokallia krijojnë një harmoni vizuale plot energji.\nNuancat e portokallisë së djegur, bakrit dhe terrakotës harmonizohen veçanërisht bukur me tonet e thella të bordosë.\nNjë çantë portokalli me një pallto bordo ose një pulovër portokalli me një fund në ngjyrë vere mjaftojnë për të krijuar një paraqitje origjinale.\nKëtë dimër, bordo nuk ka pse të mbetet vetëm sinonim i elegancës klasike. Me kombinimet e duhura, ajo mund të bëhet edhe ngjyra më ekspresive e gardërobës suaj. /Telegrafi/",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Ngjyra bordo mbetet klasiku i sezonit të ftohtë, por këtë herë kombinimet e papritura i japin një dimension krejtësisht të ri"
-      },
-      {
-        "type": "paragraph",
-        "text": "Pavarësisht se cilat ngjyra dominojnë koleksionet e modës, bordo rikthehet çdo vjeshtë dhe dimër, duke iu përshtatur në mënyrë të natyrshme atmosferës së sezonit të ftohtë."
-      },
-      {
-        "type": "paragraph",
-        "text": "Megjithatë, kombinimi i vazhdueshëm me të zezën apo veshjet monokromatike mund ta bëjë këtë nuancë disi monotone."
-      },
-      {
-        "type": "paragraph",
-        "text": "Këtë sezon, modelja Emily Ratajkowski tregoi se sa interesante mund të duket ngjyra bordo kur kombinohet me nuanca më të guximshme."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ajo bashkoi çizmet bordo me një bodi të zi prej dantelle dhe një fund lëkure në ngjyrë të verdhë mustardë. Rezultati ishte një kombinim elegant, modern dhe plot karakter."
-      },
-      {
-        "type": "paragraph",
-        "text": "Frymëzuar nga koleksionet e shtëpive të njohura të modës, ne veçojnë tri kombinime që meritojnë vëmendje këtë sezon, transmeton Telegrafi."
-      },
-      {
-        "type": "paragraph",
-        "text": "Bordo me të verdhën mustardë"
-      },
-      {
-        "type": "image",
-        "url": "https://telegrafi.com/media-library/image.jpg?id=68793263&width=980",
-        "alt": "",
-        "caption": ""
-      },
-      {
-        "type": "paragraph",
-        "text": "Ngrohtësia e ngjyrës mustardë dhe thellësia e bordosë krijojnë një kontrast të sofistikuar, me një prekje retro."
-      },
-      {
-        "type": "paragraph",
-        "text": "Një pulovër në ngjyrë mustardë, e kombinuar me pantallona bordo, apo një fund i verdhë me çizme në ngjyrë vere, krijon një paraqitje elegante dhe të veçantë."
-      },
-      {
-        "type": "paragraph",
-        "text": "Aksesorët e zinj ose në ngjyrë kafe të errët e plotësojnë natyrshëm këtë kombinim."
-      },
-      {
-        "type": "paragraph",
-        "text": "Bordo me rozën"
-      },
-      {
-        "type": "image",
-        "url": "https://telegrafi.com/media-library/image.jpg?id=68793265&width=980",
-        "alt": "",
-        "caption": ""
-      },
-      {
-        "type": "paragraph",
-        "text": "Edhe pse i përkasin së njëjtës familje kromatike, bordo dhe roza krijojnë një kontrast tërheqës mes intensitetit dhe delikatesës."
-      },
-      {
-        "type": "paragraph",
-        "text": "Roza e pudrosur zbut karakterin dramatik të bordosë, ndërsa nuancat më intensive krijojnë një pamje ekspresive dhe bashkëkohore."
-      },
-      {
-        "type": "paragraph",
-        "text": "Provoni një pallto bordo me një pulovër rozë të çelët ose një fund saten rozë me çizme bordo."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ky kombinim është ideal për ata që dëshirojnë t’i japin gardërobës dimërore një karakter romantik, pa humbur elegancën."
-      },
-      {
-        "type": "paragraph",
-        "text": "Bordo me portokallinë"
-      },
-      {
-        "type": "image",
-        "url": "https://telegrafi.com/media-library/image.png?id=68793272&width=980",
-        "alt": "",
-        "caption": ""
-      },
-      {
-        "type": "paragraph",
-        "text": "Ndoshta kombinimi më i guximshëm nga të tre, bordo dhe portokallia krijojnë një harmoni vizuale plot energji."
-      },
-      {
-        "type": "paragraph",
-        "text": "Nuancat e portokallisë së djegur, bakrit dhe terrakotës harmonizohen veçanërisht bukur me tonet e thella të bordosë."
-      },
-      {
-        "type": "paragraph",
-        "text": "Një çantë portokalli me një pallto bordo ose një pulovër portokalli me një fund në ngjyrë vere mjaftojnë për të krijuar një paraqitje origjinale."
-      },
-      {
-        "type": "paragraph",
-        "text": "Këtë dimër, bordo nuk ka pse të mbetet vetëm sinonim i elegancës klasike. Me kombinimet e duhura, ajo mund të bëhet edhe ngjyra më ekspresive e gardërobës suaj. /Telegrafi/"
-      }
-    ],
-    "kategoria": "Lajme",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68793264&width=980",
-    "koha": "28/11/2026 23:32",
-    "published_at": "2026-11-28T23:32:56.933492+01:00",
-    "source_published_at": "2026-11-28T22:17:43Z",
-    "link_origjinal": "https://telegrafi.com/tri-ngjyra-te-pazakonta-qe-kombinohen-ne-menyre-perfekte-me-nuancen-me-te-deshiruar-te-dimrit/",
-    "slug": "tri-ngjyra-te-pazakonta-qe-kombinohen-ne-menyre-perfekte-me-nuancen-me-te-deshiruar-te-dimrit",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/tri-ngjyra-te-pazakonta-qe-kombinohen-ne-menyre-perfekte-me-nuancen-me-te-deshiruar-te-dimrit/",
-        "titulli": "Tri ngjyra të pazakonta që kombinohen në mënyrë perfekte me nuancën më të dëshiruar të dimrit"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Fillon përballja në Dyseldorf, Nelson Hysa në ring me “mora fjale”, kundër kampionit të botës, Agit Kabayel",
-    "permbajtja": "Ka filluar dueli i shumëpritur i peshave të rënda në “Merkur Spiel-Arena” të Dyseldorfit, ku boksieri shqiptar Nelson Hysa po përballet me gjermanin Agit Kabayel për titullin e kampionit botëror në versionin WBC.\nPër 42-vjeçarin shqiptar, i cili hyn në këtë sfidë i pamposhtur me një rekord prej 25 fitoresh (23 me nokaut) dhe 0 humbjesh, kjo është mundësia e parë në karrierë për një brez botëror. Nga ana tjetër, Kabayel po zhvillon mbrojtjen e parë të titullit kampion në shtëpinë e tij.\nFitorja sonte do ta bënte Nelson Hysën kampionin e parë botëror shqiptar në historinë e peshave të rënda, një sukses historik pikërisht në Ditën e Pavarësisë. Ndeshja po transmetohet drejtpërdrejt në platformën DAZN./IndeksOnline/",
-    "content_blocks": [],
-    "kategoria": "Sport",
-    "imazhi": "https://indeksonline.net/wp-content/uploads/2026/11/934476941_1748961896663773_2647649405504666625_n.png",
-    "koha": "28/11/2026 23:17",
-    "published_at": "2026-11-28T23:17:24.578261+01:00",
-    "source_published_at": "2026-11-28T22:11:33Z",
-    "link_origjinal": "https://indeksonline.net/fillon-perballja-ne-dyseldorf-nelson-hysa-ne-ring-me-mora-fjale-kunder-kampionit-te-botes-agit-kabayel/",
-    "slug": "fillon-perballja-ne-dyseldorf-nelson-hysa-ne-ring-me-mora-fjale-kunder-kampionit-te-botes-agit-kabayel",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://indeksonline.net/fillon-perballja-ne-dyseldorf-nelson-hysa-ne-ring-me-mora-fjale-kunder-kampionit-te-botes-agit-kabayel/",
-        "titulli": "Fillon përballja në Dyseldorf, Nelson Hysa në ring me “mora fjale”, kundër kampionit të botës, Agit Kabayel"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Ndalet Reali pas 10 fitoreve radhazi, Alavesi e ‘shokon’ midis “Bernabeut”",
-    "permbajtja": "Alavesi ka shkaktuar befasinë e madhe në La Liga, duke e mposhtur Real Madridin me rezultat 2-1 në “Santiago Bernabeu” dhe duke i dhënë fund serisë prej nëntë humbjesh radhazi në këtë stadium.\nReal Madridi e nisi mirë takimin dhe krijoi disa raste shënimi, por ishte Alavesi që kaloi në epërsi në minutën e 22-të. Toni Martinez përfitoi nga një gabim i Dean Huijsenit dhe e dërgoi topin në rrjetë.\n“Los Blancos” tentuan të riktheheshin në lojë, por rastet e Jude Bellinghamit dhe Kylian Mbappes nuk u konkretizuan.\nNë pjesën e dytë, Alavesi e tronditi sërish skuadrën e Jose Mourinhos, duke shënuar golin e dytë përmes Angel Perezit, i cili pasoi një asistim të Mariano Diazit dhe mposhti Thibaut Courtois.\nMbappe e ngushtoi epërsinë në 2-1 tetë minuta më vonë, duke rikthyer shpresat e vendasve.\nReal Madridi kërkoi me ngulm golin e barazimit, por portieri Antonio Sivera ishte vendimtar me disa pritje, ndërsa Carlos Espi goditi edhe shtyllën.\nNë minutën e 86-të, Jude Bellingham u ndëshkua me kartonin e dytë të verdhë për simulim brenda zonës, pas rishikimit të rastit me VAR, duke e lënë Real Madridin me një lojtar më pak.\nAlavesi e ruajti epërsinë deri në fund dhe siguroi një fitore historike në “Bernabeu”.\nKjo është humbja e parë e Real Madridit që nga mesi i shtatorit dhe një goditje e rëndë në garën për titullin e La Ligës, derisa kjo humbje e ndali serinë prej 10 fitoreve radhazi të Realit.\nReali tashmë mbetet tri pikë mbrapa Barcelonës në garën për titull, me skuadrën katalunase që e ka një ndeshje më pak./GazetaExpress/",
-    "content_blocks": [],
-    "kategoria": "Sport",
-    "imazhi": "https://www.gazetaexpress.com/wp-content/uploads/2026/11/images-2026-11-28T230017.545.jpg",
-    "koha": "28/11/2026 23:17",
-    "published_at": "2026-11-28T23:17:29.058779+01:00",
-    "source_published_at": "2026-11-28T22:03:01Z",
-    "link_origjinal": "https://www.gazetaexpress.com/ndalet-reali-pas-10-fitoreve-radhazi-alavesi-e-shokon-midis-bernabeut/",
-    "slug": "ndalet-reali-pas-10-fitoreve-radhazi-alavesi-e-shokon-midis-bernabeut",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://www.gazetaexpress.com/ndalet-reali-pas-10-fitoreve-radhazi-alavesi-e-shokon-midis-bernabeut/",
-        "titulli": "Ndalet Reali pas 10 fitoreve radhazi, Alavesi e ‘shokon’ midis “Bernabeut”"
       }
     ],
     "source_count": 1,
