@@ -12,64 +12,15 @@
       "Gjilan"
     ],
     "dates": [
-      "2026-12-25",
       "2026-12-26",
       "2026-12-27",
       "2026-12-28",
-      "2026-12-29"
+      "2026-12-29",
+      "2026-12-30"
     ],
     "notices": [
       {
         "region": "Prishtinë",
-        "date": "2026-12-25",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
-      {
-        "region": "Pejë",
-        "date": "2026-12-25",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
-      {
-        "region": "Prizren",
-        "date": "2026-12-25",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
-      {
-        "region": "Ferizaj",
-        "date": "2026-12-25",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
-      {
-        "region": "Mitrovicë",
-        "date": "2026-12-25",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
-      {
-        "region": "Gjakovë",
-        "date": "2026-12-25",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
-      {
-        "region": "Gjilan",
-        "date": "2026-12-25",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
-      {
-        "region": "Prishtinë",
         "date": "2026-12-26",
         "text": "",
         "outages": [],
@@ -260,15 +211,64 @@
       {
         "region": "Gjilan",
         "date": "2026-12-29",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Prishtinë",
+        "date": "2026-12-30",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Pejë",
+        "date": "2026-12-30",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Prizren",
+        "date": "2026-12-30",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Ferizaj",
+        "date": "2026-12-30",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Mitrovicë",
+        "date": "2026-12-30",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Gjakovë",
+        "date": "2026-12-30",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Gjilan",
+        "date": "2026-12-30",
         "text": "",
         "outages": [],
         "status": "none"
       }
     ],
     "status": "ok",
-    "collected_on": "2026-12-25",
-    "updated_at": "2026-12-25T21:35:24.842815+01:00",
-    "checked_at": "2026-12-25T21:35:24.842815+01:00"
+    "collected_on": "2026-12-26",
+    "updated_at": "2026-12-26T21:33:39.780471+01:00",
+    "checked_at": "2026-12-26T21:33:39.780471+01:00"
   },
   "weather": {
     "source_url": "https://www.meteokosova.com/",
@@ -312,7 +312,7 @@
     "verified_on": "2026-12-26",
     "status": "ok",
     "collected_on": null,
-    "updated_at": "2026-12-26T08:03:25.087277+01:00",
-    "checked_at": "2026-12-26T08:03:25.087277+01:00"
+    "updated_at": "2026-12-26T21:33:39.780471+01:00",
+    "checked_at": "2026-12-26T21:33:39.780471+01:00"
   }
 }
