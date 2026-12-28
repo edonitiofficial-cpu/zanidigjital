@@ -1,5 +1,390 @@
 [
   {
+    "titulli": "Gjysma e të punësuarve në Zvicër përdorin inteligjencën artificiale çdo ditë në punë, por frika nga humbja e vendeve të punës mbetet e lartë",
+    "permbajtja": "Inteligjenca artificiale po bëhet gjithnjë e më e pranishme në vendet e punës në Zvicër.\nNjë anketë e realizuar nga portali zviceran Watson në bashkëpunim me institutin e hulumtimit të opinionit DemoSCOPE tregon se më shumë se gjysma e personave të punësuar që morën pjesë në studim e përdorin inteligjencën artificiale të paktën një herë në ditë gjatë punës.\nSipas rezultateve të publikuara më 28 dhjetor 2026, 52% e të anketuarve përdorin mjete si ChatGPT dhe aplikacione të tjera të inteligjencës artificiale çdo ditë, ndërsa 41 për qind i përdorin ato disa herë gjatë ditës.\nPërdorimi është veçanërisht i përhapur te personat me arsim të lartë dhe në sektorin e teknologjisë informative.\nNë këtë të fundit, 71% e të anketuarve deklarojnë se përdorin inteligjencën artificiale disa herë në ditë. Në sektorin e shëndetësisë dhe atë social, kjo përqindje është dukshëm më e ulët, me 25%.\nPunonjësit e përdorin kryesisht teknologjinë për kërkimin dhe përmbledhjen e informacioneve, shkrimin dhe redaktimin e teksteve, si dhe për përkthime.\nRreth 65% e përdorin për kërkim informacioni, 59% për përpunimin e teksteve dhe 49% për përkthime, transmeton Telegrafi.\nAnketa tregon se inteligjenca artificiale po ndikon drejtpërdrejt edhe në mënyrën e organizimit të punës.\nGjysma e personave që e përdorin thonë se tashmë u nevojitet më pak kohë për t'i përfunduar detyrat, ndërsa 38% deklarojnë se teknologjia ka marrë përsipër disa punë që më parë i kryenin vetë.\nMegjithatë, përfitimet shoqërohen edhe me shqetësime.\nRreth 37% e të punësuarve që përdorin inteligjencën artificiale kanë frikë se ajo mund të rrezikojë vendin e tyre të punës.\nKjo përqindje rritet në 41% te ata që e përdorin teknologjinë çdo ditë.\nShqetësimet janë veçanërisht të mëdha në sektorin e mediave, komunikimit dhe marketingut, ku 59 për qind e përdoruesve të inteligjencës artificiale druajnë për humbjen e vendit të punës.\nNjë tjetër e dhënë interesante është se 31% e të punësuarve që përdorin inteligjencën artificiale kanë menduar të ndryshojnë profesion për shkak të zhvillimit të kësaj teknologjie.\n6% kanë ndërmarrë tashmë hapa konkretë, ndërsa dy për qind kanë ndryshuar profesion.\nStudimi zbulon edhe raste të përdorimit të inteligjencës artificiale pa dijeninë ose lejen e punëdhënësit.\nPothuajse një në tetë përdorues pranon se e ka përdorur teknologjinë edhe kur e dinte ose dyshonte se kjo nuk lejohej nga kompania.\nAnketa është realizuar nga 23 nëntori deri më 3 dhjetor 2026, në bashkëpunim me DemoSCOPE, dhe përfshin 6.534 përgjigje nga Zvicra gjermanofolëse dhe ajo frankofone.\nRezultatet tregojnë se, ndonëse inteligjenca artificiale po e përshpejton punën, ajo po shton njëkohësisht pasigurinë për të ardhmen profesionale të shumë punonjësve./Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Inteligjenca artificiale po bëhet gjithnjë e më e pranishme në vendet e punës në Zvicër."
+      },
+      {
+        "type": "paragraph",
+        "text": "Një anketë e realizuar nga portali zviceran Watson në bashkëpunim me institutin e hulumtimit të opinionit DemoSCOPE tregon se më shumë se gjysma e personave të punësuar që morën pjesë në studim e përdorin inteligjencën artificiale të paktën një herë në ditë gjatë punës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas rezultateve të publikuara më 28 dhjetor 2026, 52% e të anketuarve përdorin mjete si ChatGPT dhe aplikacione të tjera të inteligjencës artificiale çdo ditë, ndërsa 41 për qind i përdorin ato disa herë gjatë ditës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Përdorimi është veçanërisht i përhapur te personat me arsim të lartë dhe në sektorin e teknologjisë informative."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në këtë të fundit, 71% e të anketuarve deklarojnë se përdorin inteligjencën artificiale disa herë në ditë. Në sektorin e shëndetësisë dhe atë social, kjo përqindje është dukshëm më e ulët, me 25%."
+      },
+      {
+        "type": "paragraph",
+        "text": "Punonjësit e përdorin kryesisht teknologjinë për kërkimin dhe përmbledhjen e informacioneve, shkrimin dhe redaktimin e teksteve, si dhe për përkthime."
+      },
+      {
+        "type": "paragraph",
+        "text": "Rreth 65% e përdorin për kërkim informacioni, 59% për përpunimin e teksteve dhe 49% për përkthime, transmeton Telegrafi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Anketa tregon se inteligjenca artificiale po ndikon drejtpërdrejt edhe në mënyrën e organizimit të punës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjysma e personave që e përdorin thonë se tashmë u nevojitet më pak kohë për t'i përfunduar detyrat, ndërsa 38% deklarojnë se teknologjia ka marrë përsipër disa punë që më parë i kryenin vetë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, përfitimet shoqërohen edhe me shqetësime."
+      },
+      {
+        "type": "paragraph",
+        "text": "Rreth 37% e të punësuarve që përdorin inteligjencën artificiale kanë frikë se ajo mund të rrezikojë vendin e tyre të punës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kjo përqindje rritet në 41% te ata që e përdorin teknologjinë çdo ditë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Shqetësimet janë veçanërisht të mëdha në sektorin e mediave, komunikimit dhe marketingut, ku 59 për qind e përdoruesve të inteligjencës artificiale druajnë për humbjen e vendit të punës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Një tjetër e dhënë interesante është se 31% e të punësuarve që përdorin inteligjencën artificiale kanë menduar të ndryshojnë profesion për shkak të zhvillimit të kësaj teknologjie."
+      },
+      {
+        "type": "paragraph",
+        "text": "6% kanë ndërmarrë tashmë hapa konkretë, ndërsa dy për qind kanë ndryshuar profesion."
+      },
+      {
+        "type": "paragraph",
+        "text": "Studimi zbulon edhe raste të përdorimit të inteligjencës artificiale pa dijeninë ose lejen e punëdhënësit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Pothuajse një në tetë përdorues pranon se e ka përdorur teknologjinë edhe kur e dinte ose dyshonte se kjo nuk lejohej nga kompania."
+      },
+      {
+        "type": "paragraph",
+        "text": "Anketa është realizuar nga 23 nëntori deri më 3 dhjetor 2026, në bashkëpunim me DemoSCOPE, dhe përfshin 6.534 përgjigje nga Zvicra gjermanofolëse dhe ajo frankofone."
+      },
+      {
+        "type": "paragraph",
+        "text": "Rezultatet tregojnë se, ndonëse inteligjenca artificiale po e përshpejton punën, ajo po shton njëkohësisht pasigurinë për të ardhmen profesionale të shumë punonjësve./Telegrafi/"
+      }
+    ],
+    "kategoria": "Teknologji",
+    "imazhi": "https://telegrafi.com/media-library/image.webp?id=69026909&width=980",
+    "koha": "28/12/2026 10:04",
+    "published_at": "2026-12-28T10:04:46.372000+01:00",
+    "source_published_at": "2026-12-28T08:58:03Z",
+    "link_origjinal": "https://telegrafi.com/gjysma-e-te-punesuarve-ne-zvicer-perdorin-inteligjencen-artificiale-cdo-dite-ne-pune-por-frika-nga-humbja-e-vendeve-te-punes-mbetet-e-larte/",
+    "slug": "gjysma-e-te-punesuarve-ne-zvicer-perdorin-inteligjencen-artificiale-cdo-dite-ne-pune-por-frika-nga-humbja-e-vendeve-te-punes-mbetet-e-larte",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/gjysma-e-te-punesuarve-ne-zvicer-perdorin-inteligjencen-artificiale-cdo-dite-ne-pune-por-frika-nga-humbja-e-vendeve-te-punes-mbetet-e-larte/",
+        "titulli": "Gjysma e të punësuarve në Zvicër përdorin inteligjencën artificiale çdo ditë në punë, por frika nga humbja e vendeve të punës mbetet e lartë"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [],
+    "featured_rank": 3,
+    "selection_reasons": [
+      "Freskia: 39.81/40",
+      "Në ballinën e burimit: +12",
+      "Tema: Teknologji",
+      "Larmi burimesh dhe temash"
+    ]
+  },
+  {
+    "titulli": "Hegseth kërcënon Kubën me sulme më të fuqishme në rast hakmarrjeje",
+    "permbajtja": "Sekretari amerikan i Mbrojtjes, Pete Hegseth, ka dhënë detaje të reja lidhur me operacionin ushtarak të raportuar të Shteteve të Bashkuara ndaj Kubës, duke paralajmëruar autoritetet në Havanë për pasojat e një kundërpërgjigjeje të mundshme ushtarake.\nHegseth deklaroi se sulmet precize amerikane ndaj një kantieri detar në portin e Havanës kishin rezultuar në shkatërrimin e dronëve sulmues ajrorë dhe detarë.\nSipas tij, autoritetet kubane kishin siguruar, montuar, dhe testuar fshehurazi këta dronë, të cilët administrata amerikane i konsideron kërcënim për sigurinë kombëtare.\n“SHBA-ja nuk do të tolerojë praninë e armëve të tilla brenda rrezes së goditjes së brigjeve dhe territorit tonë”, deklaroi Hegseth.\nSekretari amerikan i Mbrojtjes i dërgoi gjithashtu një paralajmërim të drejtpërdrejtë ushtrisë kubane, duke theksuar se Uashingtoni është i gatshëm të përgjigjet ndaj çdo veprimi hakmarrës.\n“Ushtria kubane e di se çdo kundërpërgjigje do të përballet me forcë dërrmuese”, shtoi ai.\nDeklarata e Hegsethit vjen pasi presidenti amerikan, Donald Trump, njoftoi se kishte urdhëruar një sulm ushtarak ndaj Kubës, me qëllim eliminimin e programit të saj të dronëve dhe raketave sulmuese.\nEdhe sekretari amerikan i Shtetit, Marco Rubio, e ka mbrojtur vendimin e Trumpit, duke pretenduar se programi ushtarak i dronëve të Kubës përbënte kërcënim për sigurinë kombëtare të SHBA-së. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Sekretari amerikan i Mbrojtjes, Pete Hegseth, ka dhënë detaje të reja lidhur me operacionin ushtarak të raportuar të Shteteve të Bashkuara ndaj Kubës, duke paralajmëruar autoritetet në Havanë për pasojat e një kundërpërgjigjeje të mundshme ushtarake."
+      },
+      {
+        "type": "paragraph",
+        "text": "Hegseth deklaroi se sulmet precize amerikane ndaj një kantieri detar në portin e Havanës kishin rezultuar në shkatërrimin e dronëve sulmues ajrorë dhe detarë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas tij, autoritetet kubane kishin siguruar, montuar, dhe testuar fshehurazi këta dronë, të cilët administrata amerikane i konsideron kërcënim për sigurinë kombëtare."
+      },
+      {
+        "type": "paragraph",
+        "text": "“SHBA-ja nuk do të tolerojë praninë e armëve të tilla brenda rrezes së goditjes së brigjeve dhe territorit tonë”, deklaroi Hegseth."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sekretari amerikan i Mbrojtjes i dërgoi gjithashtu një paralajmërim të drejtpërdrejtë ushtrisë kubane, duke theksuar se Uashingtoni është i gatshëm të përgjigjet ndaj çdo veprimi hakmarrës."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Ushtria kubane e di se çdo kundërpërgjigje do të përballet me forcë dërrmuese”, shtoi ai."
+      },
+      {
+        "type": "paragraph",
+        "text": "Deklarata e Hegsethit vjen pasi presidenti amerikan, Donald Trump, njoftoi se kishte urdhëruar një sulm ushtarak ndaj Kubës, me qëllim eliminimin e programit të saj të dronëve dhe raketave sulmuese."
+      },
+      {
+        "type": "paragraph",
+        "text": "Edhe sekretari amerikan i Shtetit, Marco Rubio, e ka mbrojtur vendimin e Trumpit, duke pretenduar se programi ushtarak i dronëve të Kubës përbënte kërcënim për sigurinë kombëtare të SHBA-së. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Politikë",
+    "imazhi": "https://telegrafi.com/media-library/image.webp?id=69027264&width=980",
+    "koha": "28/12/2026 10:04",
+    "published_at": "2026-12-28T10:04:49.930175+01:00",
+    "source_published_at": "2026-12-28T08:56:51Z",
+    "link_origjinal": "https://telegrafi.com/hegseth-kercenon-kuben-me-sulme-me-te-fuqishme-ne-rast-hakmarrjeje/",
+    "slug": "hegseth-kercenon-kuben-me-sulme-me-te-fuqishme-ne-rast-hakmarrjeje",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/hegseth-kercenon-kuben-me-sulme-me-te-fuqishme-ne-rast-hakmarrjeje/",
+        "titulli": "Hegseth kërcënon Kubën me sulme më të fuqishme në rast hakmarrjeje"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [],
+    "featured_rank": 4,
+    "selection_reasons": [
+      "Freskia: 39.77/40",
+      "Në ballinën e burimit: +12",
+      "Tema: Politikë",
+      "Plotësim me kandidatët e mbetur"
+    ]
+  },
+  {
+    "titulli": "Mourinho e ka fjalën përfundimtare: Edhe ylli tjetër i Realit kërkon largimin",
+    "permbajtja": "Thiago Pitarch mund të largohet nga Real Madridi në formë huazimi gjatë afatit kalimtar të janarit, me Racing Santanderin që aktualisht prin në garën për shërbimet e mesfushorit të ri.\nMegjithatë, realizimi i këtij transferimi varet nga vendimi i trajnerit Jose Mourinho, i cili duhet të japë miratimin për largimin e tij. Sipas AS, si Real Madridi, ashtu edhe futbollisti 19-vjeçar janë të hapur për një largim të përkohshëm deri në fund të sezonit.\nNegociatat mes dy klubeve kanë avancuar, ndërsa Racing Santander po bën përpjekje të mëdha për ta bindur klubin madrilen që ta lejojë transferimin e tij.\nMungesa e minutave ka rritur mundësinë e largimit të Pitarchit. Ai këtë sezon ka luajtur vetëm 75 minuta, duke u aktivizuar në vetëm tri nga 21 ndeshjet në të cilat ishte në dispozicion.\nParaqitjet e tij kanë qenë shumë të kufizuara, me një minutë ndaj Valencias, 10 minuta kundër Osasunës dhe 64 minuta në ndeshjen ndaj Real Avilas.\nPër të ruajtur formën dhe ritmin e ndeshjeve, mesfushori ka kaluar një pjesë të sezonit edhe te Real Madrid Castilla, por dëshira e tij është të luajë rregullisht në ekipin e parë.\nMegjithatë, Mourinho ka bërë vazhdimisht të ditur se dëshiron ta mbajë atë në Santiago Bernabeu. Kur ishte pyetur nëse do ta lejonte largimin e tij në janar, në rast se vetë lojtari do ta kërkonte një gjë të tillë, trajneri portugez ishte përgjigjur prerazi.\n“Jo, jo. Shikoni, unë kam katër mesfushorë: Tchouameni, Camavinga, Bernardo dhe Thiago. Katër. Nëse Tchouameni ndëshkohet me kartonë, atëherë më mbesin tre. Nëse njëri lëndohet, përsëri më mbesin tre...”, kishte deklaruar Mourinho.\nTrajneri kishte mbrojtur gjithashtu mënyrën e tij të punës me futbollistët e rinj, duke argumentuar se ata mund të përparojnë përmes stërvitjeve të përditshme te Real Madridi, edhe nëse nuk luajnë rregullisht.\nMourinho kishte bllokuar edhe një mundësi të largimit të Pitarchit gjatë verës, kur interesim për të kishin shfaqur Malaga dhe Fulham. Qëndrimi i trajnerit mbetet pengesa kryesore për arritjen e një marrëveshjeje në janar.\nNë anën tjetër, Racing Santander është veçanërisht i interesuar për mesfushorin, pasi beson se ai mund të bëhet një pjesë e rëndësishme e repartit të mesfushës./Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Thiago Pitarch mund të largohet nga Real Madridi në formë huazimi gjatë afatit kalimtar të janarit, me Racing Santanderin që aktualisht prin në garën për shërbimet e mesfushorit të ri."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, realizimi i këtij transferimi varet nga vendimi i trajnerit Jose Mourinho, i cili duhet të japë miratimin për largimin e tij. Sipas AS, si Real Madridi, ashtu edhe futbollisti 19-vjeçar janë të hapur për një largim të përkohshëm deri në fund të sezonit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Negociatat mes dy klubeve kanë avancuar, ndërsa Racing Santander po bën përpjekje të mëdha për ta bindur klubin madrilen që ta lejojë transferimin e tij."
+      },
+      {
+        "type": "paragraph",
+        "text": "Mungesa e minutave ka rritur mundësinë e largimit të Pitarchit. Ai këtë sezon ka luajtur vetëm 75 minuta, duke u aktivizuar në vetëm tri nga 21 ndeshjet në të cilat ishte në dispozicion."
+      },
+      {
+        "type": "paragraph",
+        "text": "Paraqitjet e tij kanë qenë shumë të kufizuara, me një minutë ndaj Valencias, 10 minuta kundër Osasunës dhe 64 minuta në ndeshjen ndaj Real Avilas."
+      },
+      {
+        "type": "paragraph",
+        "text": "Për të ruajtur formën dhe ritmin e ndeshjeve, mesfushori ka kaluar një pjesë të sezonit edhe te Real Madrid Castilla, por dëshira e tij është të luajë rregullisht në ekipin e parë."
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.jpg?id=69027262&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, Mourinho ka bërë vazhdimisht të ditur se dëshiron ta mbajë atë në Santiago Bernabeu. Kur ishte pyetur nëse do ta lejonte largimin e tij në janar, në rast se vetë lojtari do ta kërkonte një gjë të tillë, trajneri portugez ishte përgjigjur prerazi."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Jo, jo. Shikoni, unë kam katër mesfushorë: Tchouameni, Camavinga, Bernardo dhe Thiago. Katër. Nëse Tchouameni ndëshkohet me kartonë, atëherë më mbesin tre. Nëse njëri lëndohet, përsëri më mbesin tre...”, kishte deklaruar Mourinho."
+      },
+      {
+        "type": "paragraph",
+        "text": "Trajneri kishte mbrojtur gjithashtu mënyrën e tij të punës me futbollistët e rinj, duke argumentuar se ata mund të përparojnë përmes stërvitjeve të përditshme te Real Madridi, edhe nëse nuk luajnë rregullisht."
+      },
+      {
+        "type": "paragraph",
+        "text": "Mourinho kishte bllokuar edhe një mundësi të largimit të Pitarchit gjatë verës, kur interesim për të kishin shfaqur Malaga dhe Fulham. Qëndrimi i trajnerit mbetet pengesa kryesore për arritjen e një marrëveshjeje në janar."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në anën tjetër, Racing Santander është veçanërisht i interesuar për mesfushorin, pasi beson se ai mund të bëhet një pjesë e rëndësishme e repartit të mesfushës./Telegrafi/"
+      }
+    ],
+    "kategoria": "Sport",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=69027261&width=980",
+    "koha": "28/12/2026 10:04",
+    "published_at": "2026-12-28T10:04:55.567999+01:00",
+    "source_published_at": "2026-12-28T08:56:34Z",
+    "link_origjinal": "https://telegrafi.com/mourinho-e-ka-fjalen-perfundimtare-edhe-ylli-tjeter-i-realit-kerkon-largimin/",
+    "slug": "mourinho-e-ka-fjalen-perfundimtare-edhe-ylli-tjeter-i-realit-kerkon-largimin",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/mourinho-e-ka-fjalen-perfundimtare-edhe-ylli-tjeter-i-realit-kerkon-largimin/",
+        "titulli": "Mourinho e ka fjalën përfundimtare: Edhe ylli tjetër i Realit kërkon largimin"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [],
+    "featured_rank": 5,
+    "selection_reasons": [
+      "Freskia: 39.76/40",
+      "Në ballinën e burimit: +12",
+      "Tema: Sport",
+      "Plotësim me kandidatët e mbetur"
+    ]
+  },
+  {
+    "titulli": "Nga lindjet te operimet, Spitali i Pejës publikon statistikat javore",
+    "permbajtja": "Në Spitalin e Përgjithshëm në Pejë gjatë javës së kaluar janë realizuar 30 lindje, ndërsa kanë ardhur në jetë gjithsej 31 foshnja, prej tyre 19 djem dhe 12 vajza.\nSipas raportit javor të publikuar nga spitali, gjatë kësaj periudhe është regjistruar edhe një lindje binjake.\nGjatë javës së kaluar janë realizuar 2,850 vizita mjekësore, ndërsa 259 pacientë janë pranuar për trajtim të mëtejmë. Mesatarisht, në këtë institucion shëndetësor kanë qenë të hospitalizuar 157 pacientë në ditë.\nNë kuadër të shërbimeve laboratorike, 1,586 pacientë kanë kryer gjithsej 17,923 analiza, ndërsa janë realizuar edhe 69 operime dhe 229 seanca të hemodializës.\nSa u përket shërbimeve të imazherisë dhe diagnostikës, gjatë javës janë realizuar:\n626 ekzaminime me rëntgen;\n296 ekzaminime EHO;\n156 ekzaminime me tomografi të kompjuterizuar (CT);\n40 ekzaminime me rezonancë magnetike (MRI);\n5 ekzaminime EMNG;\n32 ekografi;\n19 ehokardiografi;\n19 ergometri;\n19 gastroskopi;\n9 kolonoskopi.\nGjithashtu, janë realizuar 157 procedura fiziatrike dhe 44 vizita në fizioterapi.\n“Spitali i Përgjithshëm në Pejë mbetet i përkushtuar në ofrimin e shërbimeve shëndetësore profesionale dhe kujdesit cilësor për të gjithë pacientët, 24 orë në ditë, 7 ditë në javë”, thuhet në njoftimin e spitalit. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Në Spitalin e Përgjithshëm në Pejë gjatë javës së kaluar janë realizuar 30 lindje, ndërsa kanë ardhur në jetë gjithsej 31 foshnja, prej tyre 19 djem dhe 12 vajza."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas raportit javor të publikuar nga spitali, gjatë kësaj periudhe është regjistruar edhe një lindje binjake."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjatë javës së kaluar janë realizuar 2,850 vizita mjekësore, ndërsa 259 pacientë janë pranuar për trajtim të mëtejmë. Mesatarisht, në këtë institucion shëndetësor kanë qenë të hospitalizuar 157 pacientë në ditë."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në kuadër të shërbimeve laboratorike, 1,586 pacientë kanë kryer gjithsej 17,923 analiza, ndërsa janë realizuar edhe 69 operime dhe 229 seanca të hemodializës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sa u përket shërbimeve të imazherisë dhe diagnostikës, gjatë javës janë realizuar:"
+      },
+      {
+        "type": "paragraph",
+        "text": "626 ekzaminime me rëntgen;"
+      },
+      {
+        "type": "paragraph",
+        "text": "296 ekzaminime EHO;"
+      },
+      {
+        "type": "paragraph",
+        "text": "156 ekzaminime me tomografi të kompjuterizuar (CT);"
+      },
+      {
+        "type": "paragraph",
+        "text": "40 ekzaminime me rezonancë magnetike (MRI);"
+      },
+      {
+        "type": "paragraph",
+        "text": "5 ekzaminime EMNG;"
+      },
+      {
+        "type": "paragraph",
+        "text": "32 ekografi;"
+      },
+      {
+        "type": "paragraph",
+        "text": "19 ehokardiografi;"
+      },
+      {
+        "type": "paragraph",
+        "text": "19 ergometri;"
+      },
+      {
+        "type": "paragraph",
+        "text": "19 gastroskopi;"
+      },
+      {
+        "type": "paragraph",
+        "text": "9 kolonoskopi."
+      },
+      {
+        "type": "paragraph",
+        "text": "Gjithashtu, janë realizuar 157 procedura fiziatrike dhe 44 vizita në fizioterapi."
+      },
+      {
+        "type": "paragraph",
+        "text": "“Spitali i Përgjithshëm në Pejë mbetet i përkushtuar në ofrimin e shërbimeve shëndetësore profesionale dhe kujdesit cilësor për të gjithë pacientët, 24 orë në ditë, 7 ditë në javë”, thuhet në njoftimin e spitalit. /Telegrafi/"
+      },
+      {
+        "type": "embed",
+        "url": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fspitalipeje%2Fposts%2Fpfbid02aLuw9wAhuLJJXFpew5mzm1HbLVSMTzDNNYfaSx44eeBTEke1kcTKRRUwz8xWquXwl&show_text=true&width=500",
+        "label": "Shiko videon te burimi"
+      }
+    ],
+    "kategoria": "Lajme",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=69027259&width=980",
+    "koha": "28/12/2026 10:04",
+    "published_at": "2026-12-28T10:04:59.173447+01:00",
+    "source_published_at": "2026-12-28T08:55:29Z",
+    "link_origjinal": "https://telegrafi.com/nga-lindjet-te-operimet-spitali-i-pejes-publikon-statistikat-javore/",
+    "slug": "nga-lindjet-te-operimet-spitali-i-pejes-publikon-statistikat-javore",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/nga-lindjet-te-operimet-spitali-i-pejes-publikon-statistikat-javore/",
+        "titulli": "Nga lindjet te operimet, Spitali i Pejës publikon statistikat javore"
+      }
+    ],
+    "source_count": 1,
+    "komunat": [
+      "Pejë"
+    ],
+    "featured_rank": 2,
+    "selection_reasons": [
+      "Freskia: 39.73/40",
+      "Në ballinën e burimit: +12",
+      "Ndikim te qytetarët — Shëndetësi: +14",
+      "Referencë e qartë në Kosovë/komunë: +6",
+      "Tema: Shëndetësi",
+      "Larmi burimesh dhe temash"
+    ]
+  },
+  {
+    "titulli": "Sekuestrohen rreth 1800 fishekzjarrë, ndalohen dy persona",
+    "permbajtja": "MPB Maqedoni njofton se dje (27.12.2026), nga ora 10:00 deri në 16:00, oficerët e Njësisë për Tregti të Paligjshme në SPB Shkup ndërmorën masa dhe aktivitete përkatëse duke vepruar në kuadër të Aksionit Operativ Piroteknik, gjatë të cilit u krye identifikimi dhe kontrolli i gjashtë personave, ndërsa u privuan nga liria: N.K., te i cili gjatë kontrollit u gjetën dhe u sekuestruan dy çanta me shtatë kuti me materiale të ndryshme piroteknike, dhe E.I., nga i cili gjatë kontrollit u gjetën dhe u sekuestruan tre kuti me materiale piroteknike.\n\"Për më tepër, pas aktiviteteve operative të ndërmarra, u gjetën dy objekte metalike të improvizuara në të cilat u gjetën dhe u sekuestruan disa kuti me materiale piroteknike, 66 fishekzjarrë dhe 1783 copë fishekzjarrë\".\n\"Personat u ndaluan në Stacionin e Policisë dhe pas dokumentimit të plotë, do të dorëzohet një raport përkatës\", thonë nga MPB.",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "MPB Maqedoni njofton se dje (27.12.2026), nga ora 10:00 deri në 16:00, oficerët e Njësisë për Tregti të Paligjshme në SPB Shkup ndërmorën masa dhe aktivitete përkatëse duke vepruar në kuadër të Aksionit Operativ Piroteknik, gjatë të cilit u krye identifikimi dhe kontrolli i gjashtë personave, ndërsa u privuan nga liria: N.K., te i cili gjatë kontrollit u gjetën dhe u sekuestruan dy çanta me shtatë kuti me materiale të ndryshme piroteknike, dhe E.I., nga i cili gjatë kontrollit u gjetën dhe u sekuestruan tre kuti me materiale piroteknike."
+      },
+      {
+        "type": "paragraph",
+        "text": "\"Për më tepër, pas aktiviteteve operative të ndërmarra, u gjetën dy objekte metalike të improvizuara në të cilat u gjetën dhe u sekuestruan disa kuti me materiale piroteknike, 66 fishekzjarrë dhe 1783 copë fishekzjarrë\"."
+      },
+      {
+        "type": "paragraph",
+        "text": "\"Personat u ndaluan në Stacionin e Policisë dhe pas dokumentimit të plotë, do të dorëzohet një raport përkatës\", thonë nga MPB."
+      }
+    ],
+    "kategoria": "Lajme",
+    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=69027255&width=980",
+    "koha": "28/12/2026 10:05",
+    "published_at": "2026-12-28T10:05:02.897557+01:00",
+    "source_published_at": "2026-12-28T08:54:12Z",
+    "link_origjinal": "https://telegrafi.com/sekuestrohen-rreth-1800-fishekzjarre-ndalohen-dy-persona/",
+    "slug": "sekuestrohen-rreth-1800-fishekzjarre-ndalohen-dy-persona",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/sekuestrohen-rreth-1800-fishekzjarre-ndalohen-dy-persona/",
+        "titulli": "Sekuestrohen rreth 1800 fishekzjarrë, ndalohen dy persona"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
     "titulli": "Kryetarja e të Gjelbërve në Zvicër kërkon bileta më të lira të trenit dhe udhëtime falas për fëmijët",
     "permbajtja": "Kryetarja e të Gjelbërve në Zvicër, Lisa Mazzone, ka kërkuar uljen e çmimeve të transportit hekurudhor, duke propozuar që të gjithë udhëtarët të përfitojnë nga tarifat e abonimit Halbtax, ndërsa fëmijët dhe të rinjtë të udhëtojnë falas me tren.\nNë një kolumnë të publikuar në portalin zviceran Nau.ch, Mazzone ka kritikuar rritjen e fundit të çmimeve të biletave dhe abonimeve të Hekurudhave Federale Zvicerane (SBB), duke vlerësuar se transporti publik po bëhet gjithnjë e më pak i përballueshëm për një pjesë të popullsisë.\nSipas saj, abonimi vjetor i përgjithshëm GA tashmë e ka kaluar për herë të parë kufirin prej 4.000 frangash, ndërsa abonimi për të moshuarit është shtrenjtuar për më shumë se 7%.\nEdhe udhëtimi në linjën Bernë–Cyrih tani kushton 56 franga, që paraqet një rritje prej gati 6%.\nMazzone thekson se udhëtimi me tren duhet të mbetet një shërbim publik i qasshëm për të gjithë dhe jo një mundësi që mund ta përballojnë vetëm personat me të ardhura më të larta.\nSi zgjidhje konkrete, ajo propozon që të gjitha biletat e trenit të ofrohen me tarifën e Halbtax, abonimit që aktualisht u mundëson pronarëve të tij të udhëtojnë me gjysmën e çmimit të zakonshëm në shumë linja të transportit publik.\nPropozimi i saj shkon edhe më tej, duke kërkuar që fëmijët dhe të rinjtë të kenë mundësi të udhëtojnë falas me tren.\nSipas Mazzones, kjo do të ishte një mbështetje e rëndësishme për familjet dhe do të krijonte mundësi më të barabarta për të gjithë.\nAjo argumenton se qasja e hershme në transportin publik është e rëndësishme për krijimin e shprehive të qëndrueshme të udhëtimit, duke nxitur të rinjtë të përdorin trenin në vend të automjeteve private.\nMazzone vlerëson se ulja e çmimeve të transportit hekurudhor do të kontribuonte jo vetëm në lehtësimin financiar të qytetarëve, por edhe në mbrojtjen e mjedisit, reduktimin e trafikut dhe të bllokimeve në rrugët e Zvicrës./Telegrafi/",
     "content_blocks": [
@@ -59,14 +444,7 @@
       }
     ],
     "source_count": 1,
-    "komunat": [],
-    "featured_rank": 3,
-    "selection_reasons": [
-      "Freskia: 39.96/40",
-      "Në ballinën e burimit: +12",
-      "Tema: Politikë",
-      "Larmi burimesh dhe temash"
-    ]
+    "komunat": []
   },
   {
     "titulli": "Sekretari amerikan i Luftës zbulon arsyen e sulmit ndaj Kubës",
@@ -239,14 +617,7 @@
       }
     ],
     "source_count": 1,
-    "komunat": [],
-    "featured_rank": 4,
-    "selection_reasons": [
-      "Freskia: 39.32/40",
-      "Në ballinën e burimit: +12",
-      "Tema: Sport",
-      "Plotësim me kandidatët e mbetur"
-    ]
+    "komunat": []
   },
   {
     "titulli": "Pse Trump po e sulmon Kubën? A përbën ajo vërtet kërcënim për SHBA-në?",
@@ -374,14 +745,7 @@
       }
     ],
     "source_count": 1,
-    "komunat": [],
-    "featured_rank": 5,
-    "selection_reasons": [
-      "Freskia: 38.73/40",
-      "Në ballinën e burimit: +12",
-      "Tema: Ekonomi",
-      "Plotësim me kandidatët e mbetur"
-    ]
+    "komunat": []
   },
   {
     "titulli": "Hajnat vjedhin gjësende në një shtëpi në Prishtinë, rasti po hetohet",
@@ -565,7 +929,7 @@
     },
     "featured_rank": 1,
     "selection_reasons": [
-      "Freskia: 38.89/40",
+      "Freskia: 38.07/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Siguri dhe emergjenca: +16",
       "Referencë e qartë në Kosovë/komunë: +6",
@@ -2073,15 +2437,7 @@
       "source": "https://telegrafi.com/media-library/adem-sahiti-dhe-doruntina-morina-sahiti-gjate-podcastit-shendeti-ne-rend-te-pare.jpg?id=69026595&width=980",
       "small": "/news-images/ee95e8e80911ea46-480.webp",
       "large": "/news-images/ee95e8e80911ea46-1000.webp"
-    },
-    "featured_rank": 2,
-    "selection_reasons": [
-      "Freskia: 37.12/40",
-      "Në ballinën e burimit: +12",
-      "Ndikim te qytetarët — Shëndetësi: +14",
-      "Tema: Shëndetësi",
-      "Larmi burimesh dhe temash"
-    ]
+    }
   },
   {
     "titulli": "“E dimë kush qëndron pas protestave”,Rama për median gjermane: Krimi i organizuar rekrutoi të mitur",
@@ -434238,202 +434594,6 @@
       "Graçanicë",
       "Lipjan",
       "Prishtinë"
-    ]
-  },
-  {
-    "titulli": "Arrestohen dy persona në Prizren pas një përleshjeje, njëri dyshohet se hodhi armën nën veturë",
-    "permbajtja": "Dy persona janë arrestuar në Prizren pas një përleshjeje në një lokal dhe një mosmarrëveshjeje që kishin pasur në bodrumin e parkingut të një qendre tregtare.\nSipas raportit të Policisë, rasti ka ndodhur më 29 nëntor, rreth orës 01:38, në rrugën “Ekrem Rexha”.\nGjatë ndërhyrjes policore, njëri nga të dyshuarit dyshohet se e ka hedhur një armë zjarri nën një veturë në parking. Arma është gjetur dhe konfiskuar nga njësiti policor.\nTë dyshuarit janë intervistuar nga Policia dhe, me vendim të prokurorit, janë dërguar në mbajtje.\nRasti është iniciuar si “Armëmbajtje pa leje dhe manipulim me prova”. /Telegrafi/",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Dy persona janë arrestuar në Prizren pas një përleshjeje në një lokal dhe një mosmarrëveshjeje që kishin pasur në bodrumin e parkingut të një qendre tregtare."
-      },
-      {
-        "type": "paragraph",
-        "text": "Sipas raportit të Policisë, rasti ka ndodhur më 29 nëntor, rreth orës 01:38, në rrugën “Ekrem Rexha”."
-      },
-      {
-        "type": "paragraph",
-        "text": "Gjatë ndërhyrjes policore, njëri nga të dyshuarit dyshohet se e ka hedhur një armë zjarri nën një veturë në parking. Arma është gjetur dhe konfiskuar nga njësiti policor."
-      },
-      {
-        "type": "paragraph",
-        "text": "Të dyshuarit janë intervistuar nga Policia dhe, me vendim të prokurorit, janë dërguar në mbajtje."
-      },
-      {
-        "type": "paragraph",
-        "text": "Rasti është iniciuar si “Armëmbajtje pa leje dhe manipulim me prova”. /Telegrafi/"
-      }
-    ],
-    "kategoria": "Lajme",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68766678&width=980",
-    "koha": "30/11/2026 09:32",
-    "published_at": "2026-11-30T09:32:57.510725+01:00",
-    "source_published_at": "2026-11-30T08:17:38Z",
-    "link_origjinal": "https://telegrafi.com/arrestohen-dy-persona-ne-prizren-pas-nje-perleshjeje-njeri-dyshohet-se-hodhi-armen-nen-veture/",
-    "slug": "arrestohen-dy-persona-ne-prizren-pas-nje-perleshjeje-njeri-dyshohet-se-hodhi-armen-nen-veture",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/arrestohen-dy-persona-ne-prizren-pas-nje-perleshjeje-njeri-dyshohet-se-hodhi-armen-nen-veture/",
-        "titulli": "Arrestohen dy persona në Prizren pas një përleshjeje, njëri dyshohet se hodhi armën nën veturë"
-      }
-    ],
-    "source_count": 1,
-    "komunat": [
-      "Prizren"
-    ]
-  },
-  {
-    "titulli": "LSDM: Sot shitet Alta Banka për të shpëtuar Mickoskin, një veprim për të fshehur transaksionet dhe llogaritë",
-    "permbajtja": "Duke filluar nga sot, Banka Popullore fillon shitjen e 95.336% të aksioneve të Alta Bankës përmes ankandeve të bursës. Çmimi fillestar është 3,777 denarë për aksion.\nNga LSDM thonë se nëse nuk shiten këto aksione, në çdo ankand pasues çmimi do të bjerë me 10%.\n\"\"Gjithçka ose asgjë\". Pse tani? Pse me rrezikun e zhvlerësimit? Pse me nxitim? Sepse Mickoski dhe Slaveski duan ta fshehin bankën para se të hapen hetime për llogaritë dhe transaksionet. Para se të shihet se sa para nga ndërmarrjet publike dhe komunat u transferuan në Alta. Para se të shihet se ku shkuan paratë nga pastrimi i parave të Vuçiçit. Para se të shihet nëse ka llogari të Mickoskit, bandës apo njerëzve të lidhur me ta\".\n\"Slaveski deklaroi - \"gjithçka është në rregull\" - dhe të nesërmen futi administrimin e detyruar. Ai tha \"do ta shpëtojmë\", dhe tani po e shet me një rënie çmimi prej 10% në çdo ankand pasues. Ai tha se ky ishte një \"problem i importuar\", megjithëse Mickoski personalisht e importoi atë nga shefi Vuçiç - kështu që tani është një problem i brendshëm, kombëtar\".\n\"Ai tha se kishte 5-6 banka të interesuara - dhe tani vetëm një bankë ka njoftuar pjesëmarrjen e saj. Askush nuk dëshiron një portofol kriminal nga një njeri me një zyrë këmbimi në Zemun, me një pronar në paraburgim, me hetime në Serbi, Mal të Zi, Kroaci dhe BE. Shitja me një ulje të vlerës është një mbulim dhe shpëtim i Mickoskit dhe Slaveskit\", thonë nga LSDM.",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Duke filluar nga sot, Banka Popullore fillon shitjen e 95.336% të aksioneve të Alta Bankës përmes ankandeve të bursës. Çmimi fillestar është 3,777 denarë për aksion."
-      },
-      {
-        "type": "paragraph",
-        "text": "Nga LSDM thonë se nëse nuk shiten këto aksione, në çdo ankand pasues çmimi do të bjerë me 10%."
-      },
-      {
-        "type": "paragraph",
-        "text": "\"\"Gjithçka ose asgjë\". Pse tani? Pse me rrezikun e zhvlerësimit? Pse me nxitim? Sepse Mickoski dhe Slaveski duan ta fshehin bankën para se të hapen hetime për llogaritë dhe transaksionet. Para se të shihet se sa para nga ndërmarrjet publike dhe komunat u transferuan në Alta. Para se të shihet se ku shkuan paratë nga pastrimi i parave të Vuçiçit. Para se të shihet nëse ka llogari të Mickoskit, bandës apo njerëzve të lidhur me ta\"."
-      },
-      {
-        "type": "paragraph",
-        "text": "\"Slaveski deklaroi - \"gjithçka është në rregull\" - dhe të nesërmen futi administrimin e detyruar. Ai tha \"do ta shpëtojmë\", dhe tani po e shet me një rënie çmimi prej 10% në çdo ankand pasues. Ai tha se ky ishte një \"problem i importuar\", megjithëse Mickoski personalisht e importoi atë nga shefi Vuçiç - kështu që tani është një problem i brendshëm, kombëtar\"."
-      },
-      {
-        "type": "paragraph",
-        "text": "\"Ai tha se kishte 5-6 banka të interesuara - dhe tani vetëm një bankë ka njoftuar pjesëmarrjen e saj. Askush nuk dëshiron një portofol kriminal nga një njeri me një zyrë këmbimi në Zemun, me një pronar në paraburgim, me hetime në Serbi, Mal të Zi, Kroaci dhe BE. Shitja me një ulje të vlerës është një mbulim dhe shpëtim i Mickoskit dhe Slaveskit\", thonë nga LSDM."
-      }
-    ],
-    "kategoria": "Politikë",
-    "imazhi": "https://telegrafi.com/media-library/2024-04-lsdm-1-jpg.jpg?id=58274285&width=980",
-    "koha": "30/11/2026 09:17",
-    "published_at": "2026-11-30T09:17:23.941083+01:00",
-    "source_published_at": "2026-11-30T08:10:03Z",
-    "link_origjinal": "https://telegrafi.com/lsdm-sot-shitet-alta-banka-per-te-shpetuar-mickoskin-nje-veprim-per-te-fshehur-transaksionet-dhe-llogarite/",
-    "slug": "lsdm-sot-shitet-alta-banka-per-te-shpetuar-mickoskin-nje-veprim-per-te-fshehur-transaksionet-dhe-llogarite",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/lsdm-sot-shitet-alta-banka-per-te-shpetuar-mickoskin-nje-veprim-per-te-fshehur-transaksionet-dhe-llogarite/",
-        "titulli": "LSDM: Sot shitet Alta Banka për të shpëtuar Mickoskin, një veprim për të fshehur transaksionet dhe llogaritë"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Identifikohet shqiptari që humbi jetën gjatë operacionit policor në Itali, policia në kërkim të 37 vjeçarit që ishte cak i aksionit",
-    "permbajtja": "Është identifikuar shqiptari që humbi jetën gjatë një operacioni policor në Cavarzere, në provincën e Venecias, në Itali. Bëhet fjalë për 30 vjeçarin S.C, me origjinë shqiptare, identiteti i të cilit është konfirmuar përmes gjurmëve të gishtërinjve dhe verifikimit të të dhënave personale.\nLajmi është bërë i ditur nga agjencia italiane e lajmeve ANSA, e cila raporton se autoritetet italiane kanë njoftuar familjen e të riut në Shqipëri për vdekjen e tij.\nAi humbi jetën të premten, më 27 nëntor, gjatë një operacioni të Policisë së Shtetit të rajonit të Kampanias, i zhvilluar në zonën e Cavarzeres.\nOperacioni kishte për qëllim lokalizimin dhe arrestimin e 37-vjeçarit shqiptar E.M, ndaj të cilit kishte një urdhër arresti për vepra penale kundër pronës.\nSipas ANSA-s, 30-vjeçari kishte precedentë për vepra kundër pronës, kryesisht vjedhje, si dhe një sinjalizim për hyrje të parregullt në territorin italian.\nAi nuk rezultonte i martuar dhe nuk kishte fëmijë, transmeton Telegrafi.\nNdërkohë, policia italiane po vazhdon kërkimet për E.M, i cili arriti të largohej gjatë ndërhyrjes policore.\nNë operacion janë angazhuar ekipet hetimore të Napolit, Avellinos dhe Venecias, në bashkëpunim me komisariatin e Lauros dhe nën koordinimin e prokurorive përkatëse.\nSipas autoriteteve italiane, E.M ka një të kaluar kriminale që përfshin grabitje me armë.\nHetuesit po punojnë për të zbardhur plotësisht rrethanat e ngjarjes dhe për të lokalizuar shqiptarin që është ende në arrati.\nNdërkohë, Prokuroria e Venecias ka hapur hetim për vdekjen e 30-vjeçarit, ndërsa rrethanat e përdorimit të armës nga policia mbeten objekt verifikimi./Telegrafi/",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Është identifikuar shqiptari që humbi jetën gjatë një operacioni policor në Cavarzere, në provincën e Venecias, në Itali. Bëhet fjalë për 30 vjeçarin S.C, me origjinë shqiptare, identiteti i të cilit është konfirmuar përmes gjurmëve të gishtërinjve dhe verifikimit të të dhënave personale."
-      },
-      {
-        "type": "paragraph",
-        "text": "Lajmi është bërë i ditur nga agjencia italiane e lajmeve ANSA, e cila raporton se autoritetet italiane kanë njoftuar familjen e të riut në Shqipëri për vdekjen e tij."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ai humbi jetën të premten, më 27 nëntor, gjatë një operacioni të Policisë së Shtetit të rajonit të Kampanias, i zhvilluar në zonën e Cavarzeres."
-      },
-      {
-        "type": "paragraph",
-        "text": "Operacioni kishte për qëllim lokalizimin dhe arrestimin e 37-vjeçarit shqiptar E.M, ndaj të cilit kishte një urdhër arresti për vepra penale kundër pronës."
-      },
-      {
-        "type": "paragraph",
-        "text": "Sipas ANSA-s, 30-vjeçari kishte precedentë për vepra kundër pronës, kryesisht vjedhje, si dhe një sinjalizim për hyrje të parregullt në territorin italian."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ai nuk rezultonte i martuar dhe nuk kishte fëmijë, transmeton Telegrafi."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ndërkohë, policia italiane po vazhdon kërkimet për E.M, i cili arriti të largohej gjatë ndërhyrjes policore."
-      },
-      {
-        "type": "paragraph",
-        "text": "Në operacion janë angazhuar ekipet hetimore të Napolit, Avellinos dhe Venecias, në bashkëpunim me komisariatin e Lauros dhe nën koordinimin e prokurorive përkatëse."
-      },
-      {
-        "type": "paragraph",
-        "text": "Sipas autoriteteve italiane, E.M ka një të kaluar kriminale që përfshin grabitje me armë."
-      },
-      {
-        "type": "paragraph",
-        "text": "Hetuesit po punojnë për të zbardhur plotësisht rrethanat e ngjarjes dhe për të lokalizuar shqiptarin që është ende në arrati."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ndërkohë, Prokuroria e Venecias ka hapur hetim për vdekjen e 30-vjeçarit, ndërsa rrethanat e përdorimit të armës nga policia mbeten objekt verifikimi./Telegrafi/"
-      }
-    ],
-    "kategoria": "Lajme",
-    "imazhi": "https://telegrafi.com/media-library/image.png?id=68801295&width=980",
-    "koha": "30/11/2026 09:17",
-    "published_at": "2026-11-30T09:17:27.785812+01:00",
-    "source_published_at": "2026-11-30T08:05:53Z",
-    "link_origjinal": "https://telegrafi.com/identifikohet-shqiptari-qe-humbi-jeten-gjate-operacionit-policor-ne-itali-policia-ne-kerkim-te-37-vjecarit-qe-ishte-cak-i-aksionit/",
-    "slug": "identifikohet-shqiptari-qe-humbi-jeten-gjate-operacionit-policor-ne-itali-policia-ne-kerkim-te-37-vjecarit-qe-ishte-cak-i-aksionit",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/identifikohet-shqiptari-qe-humbi-jeten-gjate-operacionit-policor-ne-itali-policia-ne-kerkim-te-37-vjecarit-qe-ishte-cak-i-aksionit/",
-        "titulli": "Identifikohet shqiptari që humbi jetën gjatë operacionit policor në Itali, policia në kërkim të 37 vjeçarit që ishte cak i aksionit"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Bernabeu kundër Viniciusit, tifozët mendonin se Mourinho duhej ta zëvendësonte brazilianin",
-    "permbajtja": "Humbja nga Alavési ka thelluar edhe më shumë përplasjen mes Vinicius Juniorit dhe një pjese të tifozëve të Real Madridit.\nGjatë ndeshjes në Bernabeu, braziliani u vërshëllye nga tribuna, sidomos pas vendimit të Jose Mourinhos për ta larguar Arda Gülerin nga loja dhe për ta mbajtur Viniciusin në fushë, shkruan mediumi spanjoll “Sport”, përcjell “Gazeta Express”.\nSipas mediave spanjolle, tifozët besonin se ishte Vinicius ai që duhej të zëvendësohej, pasi paraqitja e tij ishte larg pritshmërive. Edhe forma e dobët e brazilianit gjatë këtij sezoni ka shtuar pakënaqësinë në shkallët e stadiumit.\nNdërkohë, Mourinho nuk e pranoi këtë si temë kryesore pas ndeshjes, duke theksuar se përgjegjësia për humbjen është e të gjithë ekipit, përfshirë edhe atë si trajner. /Gazeta Express",
-    "content_blocks": [],
-    "kategoria": "Sport",
-    "imazhi": "https://www.gazetaexpress.com/wp-content/uploads/2026/11/IMG_0886.jpeg",
-    "koha": "30/11/2026 09:17",
-    "published_at": "2026-11-30T09:17:31.898021+01:00",
-    "source_published_at": "2026-11-30T07:56:00Z",
-    "link_origjinal": "https://www.gazetaexpress.com/bernabeu-kunder-viniciusit-tifozet-mendonin-se-mourinho-duhej-ta-zevendesonte-brazilianin/",
-    "slug": "bernabeu-kunder-viniciusit-tifozet-mendonin-se-mourinho-duhej-ta-zevendesonte-brazilianin",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://www.gazetaexpress.com/bernabeu-kunder-viniciusit-tifozet-mendonin-se-mourinho-duhej-ta-zevendesonte-brazilianin/",
-        "titulli": "Bernabeu kundër Viniciusit, tifozët mendonin se Mourinho duhej ta zëvendësonte brazilianin"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Sulmohet fizikisht një grua në Klinë, i dyshuari e lë në rrugë bashkë me djalin 11-vjeçar – Policia jep detaje",
-    "permbajtja": "Një rast i dhunës fizike është raportuar më 29 nëntor, rreth orës 16:00, në Klinë.\nSipas raportit policor, viktima, një grua, dyshohet se ishte duke udhëtuar me veturë së bashku me djalin e saj 11-vjeçar, kur i dashuri i saj, i dyshuari, kishte filluar ta ofendonte verbalisht.\nMë pas, ai dyshohet se e kishte ndalur veturën dhe e kishte sulmuar fizikisht gruan, për ta zbritur më pas nga automjeti dhe për ta lënë në rrugë të fshatit së bashku me djalin e saj.\nSipas deklarimit të viktimës, i dyshuari kishte vazhduar rrugën me veturën e tij në drejtim të Pejës, ndërsa ajo, me dëshirën e saj, kishte kërkuar të kthehej në shtëpinë e saj në Pejë.\nLidhur me rastin është njoftuar prokurori, ndërsa i dyshuari ndodhet në arrati dhe është në kërkim policor.",
-    "content_blocks": [],
-    "kategoria": "Lajme",
-    "imazhi": "https://www.gazetaexpress.com/wp-content/uploads/2026/10/policia-e-kosoces.jpg",
-    "koha": "30/11/2026 09:17",
-    "published_at": "2026-11-30T09:17:36.150652+01:00",
-    "source_published_at": "2026-11-30T07:54:12Z",
-    "link_origjinal": "https://www.gazetaexpress.com/sulmohet-fizikisht-nje-grua-ne-kline-i-dyshuari-e-le-ne-rruge-bashke-me-djalin-11-vjecar-policia-jep-detaje/",
-    "slug": "sulmohet-fizikisht-nje-grua-ne-kline-i-dyshuari-e-le-ne-rruge-bashke-me-djalin-11-vjecar-policia-jep-detaje",
-    "eshte_balline": false,
-    "burime": [
-      {
-        "url": "https://www.gazetaexpress.com/sulmohet-fizikisht-nje-grua-ne-kline-i-dyshuari-e-le-ne-rruge-bashke-me-djalin-11-vjecar-policia-jep-detaje/",
-        "titulli": "Sulmohet fizikisht një grua në Klinë, i dyshuari e lë në rrugë bashkë me djalin 11-vjeçar – Policia jep detaje"
-      }
-    ],
-    "source_count": 1,
-    "komunat": [
-      "Klinë"
     ]
   }
 ]
