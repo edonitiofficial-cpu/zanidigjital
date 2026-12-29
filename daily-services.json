@@ -12,64 +12,15 @@
       "Gjilan"
     ],
     "dates": [
-      "2026-12-28",
       "2026-12-29",
       "2026-12-30",
       "2026-12-31",
-      "2027-01-01"
+      "2027-01-01",
+      "2027-01-02"
     ],
     "notices": [
       {
         "region": "Prishtinë",
-        "date": "2026-12-28",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
-      {
-        "region": "Pejë",
-        "date": "2026-12-28",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
-      {
-        "region": "Prizren",
-        "date": "2026-12-28",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
-      {
-        "region": "Ferizaj",
-        "date": "2026-12-28",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
-      {
-        "region": "Mitrovicë",
-        "date": "2026-12-28",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
-      {
-        "region": "Gjakovë",
-        "date": "2026-12-28",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
-      {
-        "region": "Gjilan",
-        "date": "2026-12-28",
-        "text": "",
-        "outages": [],
-        "status": "none"
-      },
-      {
-        "region": "Prishtinë",
         "date": "2026-12-29",
         "text": "",
         "outages": [],
@@ -260,19 +211,75 @@
       {
         "region": "Gjilan",
         "date": "2027-01-01",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Prishtinë",
+        "date": "2027-01-02",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Pejë",
+        "date": "2027-01-02",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Prizren",
+        "date": "2027-01-02",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Ferizaj",
+        "date": "2027-01-02",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Mitrovicë",
+        "date": "2027-01-02",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Gjakovë",
+        "date": "2027-01-02",
+        "text": "",
+        "outages": [],
+        "status": "none"
+      },
+      {
+        "region": "Gjilan",
+        "date": "2027-01-02",
         "text": "",
         "outages": [],
         "status": "none"
       }
     ],
     "status": "ok",
-    "collected_on": "2026-12-28",
-    "updated_at": "2026-12-28T21:35:13.641637+01:00",
-    "checked_at": "2026-12-28T21:35:13.641637+01:00"
+    "collected_on": "2026-12-29",
+    "updated_at": "2026-12-29T21:34:25.982369+01:00",
+    "checked_at": "2026-12-29T21:34:25.982369+01:00"
   },
   "weather": {
     "source_url": "https://www.meteokosova.com/",
     "forecasts": [
+      {
+        "title": "Parashikimi i motit për të mërkurën, 30.12.2026",
+        "date": "2026-12-30",
+        "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-merkuren-30-12-2026/",
+        "published_at": "2026-12-29T20:18:40+00:00",
+        "excerpt": "Të mërkurën parashikohet mot me diell dhe me vranësira të pakta të shtresave të larta gjatë orëve të pasditës. Mëngjesi do të jetë me acar dhe me mundësi për mjegull të ngrirë nëpër lugina dhe ultësira. Era do të fryjë nga drejtimesh të ndryshme, ndërsa në regjionin e Gjakovës do të fryjë nga jugperëndimi, e cila herë pas here pritet të jetë e fuqishme…"
+      },
       {
         "title": "Parashikimi i motit për të martën, 29.12.2026",
         "date": "2026-12-29",
@@ -300,19 +307,12 @@
         "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-shtunen-26-12-2026/",
         "published_at": "2026-12-25T22:02:58+00:00",
         "excerpt": "Të shtunën parashikohet mot me vranësira dhe intervale me diell, ku vranësirat më shtuara pritet të jenë në Rrafshin e Kosovës. Ka mundësi për reshje të izoluara bore, veçanërisht në zonat malore. Era do të fryjë kryesisht nga drejtimi i veriut, me shpejtësi prej 15-38 km/h."
-      },
-      {
-        "title": "Parashikimi i motit për të premten, 25.12.2026",
-        "date": "2026-12-25",
-        "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-premten-25-12-2026/",
-        "published_at": "2026-12-24T19:58:46+00:00",
-        "excerpt": "Të premten parashikohet mot kryesisht i vranët dhe herë pas here me reshje lokale shiu, bore dhe shqotë, kryesisht në sasi të pakta. Era do të fryjë kryesisht nga drejtimi i veriut, me shpejtësi prej 10-35 km/h. Temperaturat me minimale do të lëvizin prej 0 deri në 2°C, ndërsa maksimalet prej 4 deri në 7°C. /MeteoKosova/"
       }
     ],
     "verified_on": "2026-12-29",
     "status": "ok",
-    "collected_on": null,
-    "updated_at": "2026-12-29T08:05:22.379527+01:00",
-    "checked_at": "2026-12-29T08:05:22.379527+01:00"
+    "collected_on": "2026-12-29",
+    "updated_at": "2026-12-29T21:34:25.982369+01:00",
+    "checked_at": "2026-12-29T21:34:25.982369+01:00"
   }
 }
