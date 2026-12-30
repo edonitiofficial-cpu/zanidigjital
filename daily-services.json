@@ -274,6 +274,13 @@
     "source_url": "https://www.meteokosova.com/",
     "forecasts": [
       {
+        "title": "Parashikimi i motit për të enjten, 31.12.2026",
+        "date": "2026-12-31",
+        "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-enjten-31-12-2026/",
+        "published_at": "2026-12-30T21:59:08+00:00",
+        "excerpt": "Të enjten parashikohet mot me diell dhe me vranësira, të cilat gjatë orëve të pasditës dhe mbrëmjes pritet të dendësohen, dhe të përcillen me ndonjë reshje lokale shiu, kryesisht në Rrafshin e Dukagjinit, veçanërisht në zonën jugperëndimore. Era do të fryjë kryesisht nga drejtimi i jugut dhe jugperëndimit, e cila herë pas here pritet të jetë shumë e fortë,…"
+      },
+      {
         "title": "Parashikimi i motit për të mërkurën, 30.12.2026",
         "date": "2026-12-30",
         "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-merkuren-30-12-2026/",
@@ -300,19 +307,12 @@
         "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-dielen-27-12-2026/",
         "published_at": "2026-12-26T22:00:49+00:00",
         "excerpt": "Të dielën parashikohet mot me vranësira dhe intervale me diell, ku gjatë orëve të pasditës pritet vranësirat të tërhiqen gradualisht në pjesën më të madhe të vendit. Era do të fryjë nga drejtimesh të ndryshme, me shpejtësi prej 5-20 km/h. Temperaturat minimale do të lëvizin prej 0 deri në 2°C, ndërsa maksimalet prej 4 deri në 7°C. /MeteoKosova/"
-      },
-      {
-        "title": "Parashikimi i motit për të shtunën, 26.12.2026",
-        "date": "2026-12-26",
-        "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-shtunen-26-12-2026/",
-        "published_at": "2026-12-25T22:02:58+00:00",
-        "excerpt": "Të shtunën parashikohet mot me vranësira dhe intervale me diell, ku vranësirat më shtuara pritet të jenë në Rrafshin e Kosovës. Ka mundësi për reshje të izoluara bore, veçanërisht në zonat malore. Era do të fryjë kryesisht nga drejtimi i veriut, me shpejtësi prej 15-38 km/h."
       }
     ],
     "verified_on": "2026-12-30",
     "status": "ok",
-    "collected_on": null,
-    "updated_at": "2026-12-30T22:49:14.887102+01:00",
-    "checked_at": "2026-12-30T22:49:14.887102+01:00"
+    "collected_on": "2026-12-30",
+    "updated_at": "2026-12-30T23:05:53.258784+01:00",
+    "checked_at": "2026-12-30T23:05:53.258784+01:00"
   }
 }
