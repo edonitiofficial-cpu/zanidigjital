@@ -274,6 +274,13 @@
     "source_url": "https://www.meteokosova.com/",
     "forecasts": [
       {
+        "title": "Parashikimi i motit për të shtunën, 02.01.2027",
+        "date": "2027-01-02",
+        "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-shtunen-02-01-2027/",
+        "published_at": "2027-01-01T21:05:11+00:00",
+        "excerpt": "Të shtunën parashikohet mot me vranësira dhe intervale me diell. Gjatë orëve të mëngjesit mund të krijohen kushte për mjegull në ultësira dhe lugina të Rrafshit të Kosovës, kurse në Rrafshin e Dukagjinit, kryesisht në zonën jugperëndimore, mund të paraqiten herë pas here reshje të izoluara shiu, sidomos gjatë orëve të mbrëmjes. Era do të fryjë kryesisht nga…"
+      },
+      {
         "title": "Parashikimi i motit për të premten, 01.01.2027",
         "date": "2027-01-01",
         "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-premten-01-01-2027/",
@@ -300,19 +307,12 @@
         "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-marten-29-12-2026/",
         "published_at": "2026-12-28T21:32:00+00:00",
         "excerpt": "Të martën parashikohet mot me diell dhe vranësira, ndërsa në ndonjë rajon mund të ketë ndonjë reshje të izoluar shiu ose bore gjatë orëve të para të 24-orëshit si dhe në pjesën e parë të ditës. Era do të fryjë nga drejtimesh të ndryshme, me shpejtësi prej 10-39 km/h. Temperaturat minimale do të lëvizin prej -1 deri në 1°C, ndërsa maksimalet prej 8 deri në…"
-      },
-      {
-        "title": "Parashikimi i motit për të hënën, 28.12.2026",
-        "date": "2026-12-28",
-        "url": "https://www.meteokosova.com/parashikimi-i-motit-per-te-henen-28-12-2026/",
-        "published_at": "2026-12-27T20:50:56+00:00",
-        "excerpt": "Të hënën parashikohet mot me vranësira dhe intervale me diell, ndërsa gjatë orëve të pasdites pritet të ketë reshje të izoluara dhe kalimtare shiu, kryesisht më të përqëndruara në disa zona të Rrafshit të Kosovës. Në zonat malore do të paraqiten në formë bore. Era do të fryjë nga drejtimesh të ndryshme, me shpejtësi prej 4-19 km/h."
       }
     ],
     "verified_on": "2027-01-01",
     "status": "ok",
-    "collected_on": null,
-    "updated_at": "2027-01-01T22:04:54.810902+01:00",
-    "checked_at": "2027-01-01T22:04:54.810902+01:00"
+    "collected_on": "2027-01-01",
+    "updated_at": "2027-01-01T22:19:37.254969+01:00",
+    "checked_at": "2027-01-01T22:19:37.254969+01:00"
   }
 }
