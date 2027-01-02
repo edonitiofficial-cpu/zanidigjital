@@ -1,5 +1,177 @@
 [
   {
+    "titulli": "EKG-ja normale nuk përjashton problemet e zemrës: Çfarë mund të mos zbulojë ky ekzaminim?",
+    "permbajtja": "Një elektrokardiogram me rezultate normale nuk është gjithmonë garanci se zemra është e shëndetshme. Disa sëmundje kardiovaskulare mund të zhvillohen në heshtje, pa shkaktuar ndryshime të dukshme gjatë ekzaminimit\nShumë pacientë, pasi marrin një rezultat normal të elektrokardiogramit (EKG), krijojnë bindjen se nuk janë të rrezikuar nga sëmundjet e zemrës. Megjithatë, ky ekzaminim, ndonëse ndër më të rëndësishmit në kardiologji, ka kufizimet e veta.\nKardiologu dr. Ayan Kar, nga spitali Narayana RN Tagore në Indi, në një artikull të publikuar më 2 janar 2027 në Hindustan Times, shpjegon se as EKG-ja dhe as ekokardiografia normale nuk përjashtojnë plotësisht bllokimin e arterieve koronare.\nÇfarë tregon në të vërtetë EKG-ja?\nElektrokardiogrami regjistron aktivitetin elektrik të zemrës dhe mund të ndihmojë në identifikimin e:\nÇrregullimeve të ritmit të zemrës;\nÇrregullimeve të përçimit të impulseve elektrike;\nShenjave të furnizimit të pamjaftueshëm të zemrës me gjak;\nShenjave të infarktit akut ose të mëparshëm;\nNdryshimeve që sugjerojnë hipertrofi të muskulit të zemrës.\nMegjithatë, EKG-ja standarde regjistron aktivitetin elektrik vetëm gjatë një intervali të shkurtër kohor dhe nuk mundëson pamjen e drejtpërdrejtë të arterieve koronare.\nArteriet mund të jenë të ngushtuara edhe kur EKG-ja është normale\nAteroskleroza është një proces gradual, gjatë të cilit në muret e arterieve grumbullohen pllaka aterosklerotike, duke shkaktuar ngushtimin e tyre.\nNë gjendje qetësie, furnizimi i muskulit të zemrës me gjak mund të jetë ende i mjaftueshëm, prandaj EKG-ja mund të mos tregojë ndryshime.\nProblemet mund të shfaqen gjatë aktivitetit fizik, kur zemra ka nevojë për më shumë oksigjen.\nNëse një pllakë aterosklerotike çahet, mund të formohet një mpiksje gjaku që bllokon pjesërisht ose plotësisht arterien koronare, duke shkaktuar infarkt të miokardit.\nEdhe aritmitë mund të mbeten të pazbuluara\nDisa çrregullime të ritmit të zemrës shfaqen vetëm herë pas here. Nëse aritmia nuk është e pranishme gjatë ekzaminimit, rezultati i EKG-së mund të jetë plotësisht normal.\nNë raste të tilla, mjeku mund të rekomandojë monitorimin e zemrës për 24–48 orë ose më gjatë, nëpërmjet aparatit Holter, transmeton Telegrafi.\nCilat ekzaminime plotësuese mund të nevojiten?\nNë varësi të simptomave dhe faktorëve të rrezikut, kardiologu mund të rekomandojë:\nEkokardiografinë – për vlerësimin e strukturës, valvulave dhe funksionit të zemrës;\nTestin ushtrimor (ergometrinë) – për vlerësimin e reagimit të zemrës gjatë sforcimit fizik;\nHolterin e EKG-së – për zbulimin e aritmive periodike;\nAnalizën e troponinës – kur dyshohet për dëmtim akut të muskulit të zemrës;\nCT-koronarografinë – për identifikimin e pllakave dhe ngushtimeve të arterieve koronare.\nJo çdo pacient ka nevojë për të gjitha këto ekzaminime. Përzgjedhja e tyre bëhet sipas vlerësimit klinik.\nSimptomat që nuk duhen shpërfillur\nPavarësisht një rezultati normal të EKG-së, kujdes i veçantë duhet treguar ndaj simptomave të mëposhtme:\nDhimbje ose ndjesi shtypjeje në kraharor;\nVështirësi në frymëmarrje;\nDhimbje që përhapet drejt krahëve, nofullës ose shpinës;\nDjersitje të ftohta;\nMarramendje ose humbje të vetëdijes.\nSipas Shoqatës Amerikane të Zemrës, shfaqja e simptomave që sugjerojnë infarkt kërkon ndihmë të menjëhershme mjekësore, edhe nëse një EKG e mëparshme ka rezultuar normale.\nNjë EKG normale është rezultat inkurajues, por jo certifikatë e shëndetit të zemrës. Vlerësimi kardiologjik duhet të mbështetet edhe në simptomat, historinë familjare dhe faktorët e rrezikut, si hipertensioni, diabeti, kolesteroli i lartë dhe duhanpirja. /Telegrafi/",
+    "content_blocks": [
+      {
+        "type": "paragraph",
+        "text": "Një elektrokardiogram me rezultate normale nuk është gjithmonë garanci se zemra është e shëndetshme. Disa sëmundje kardiovaskulare mund të zhvillohen në heshtje, pa shkaktuar ndryshime të dukshme gjatë ekzaminimit"
+      },
+      {
+        "type": "paragraph",
+        "text": "Shumë pacientë, pasi marrin një rezultat normal të elektrokardiogramit (EKG), krijojnë bindjen se nuk janë të rrezikuar nga sëmundjet e zemrës. Megjithatë, ky ekzaminim, ndonëse ndër më të rëndësishmit në kardiologji, ka kufizimet e veta."
+      },
+      {
+        "type": "paragraph",
+        "text": "Kardiologu dr. Ayan Kar, nga spitali Narayana RN Tagore në Indi, në një artikull të publikuar më 2 janar 2027 në Hindustan Times, shpjegon se as EKG-ja dhe as ekokardiografia normale nuk përjashtojnë plotësisht bllokimin e arterieve koronare."
+      },
+      {
+        "type": "paragraph",
+        "text": "Çfarë tregon në të vërtetë EKG-ja?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Elektrokardiogrami regjistron aktivitetin elektrik të zemrës dhe mund të ndihmojë në identifikimin e:"
+      },
+      {
+        "type": "paragraph",
+        "text": "Çrregullimeve të ritmit të zemrës;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Çrregullimeve të përçimit të impulseve elektrike;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Shenjave të furnizimit të pamjaftueshëm të zemrës me gjak;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Shenjave të infarktit akut ose të mëparshëm;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ndryshimeve që sugjerojnë hipertrofi të muskulit të zemrës."
+      },
+      {
+        "type": "paragraph",
+        "text": "Megjithatë, EKG-ja standarde regjistron aktivitetin elektrik vetëm gjatë një intervali të shkurtër kohor dhe nuk mundëson pamjen e drejtpërdrejtë të arterieve koronare."
+      },
+      {
+        "type": "paragraph",
+        "text": "Arteriet mund të jenë të ngushtuara edhe kur EKG-ja është normale"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ateroskleroza është një proces gradual, gjatë të cilit në muret e arterieve grumbullohen pllaka aterosklerotike, duke shkaktuar ngushtimin e tyre."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në gjendje qetësie, furnizimi i muskulit të zemrës me gjak mund të jetë ende i mjaftueshëm, prandaj EKG-ja mund të mos tregojë ndryshime."
+      },
+      {
+        "type": "paragraph",
+        "text": "Problemet mund të shfaqen gjatë aktivitetit fizik, kur zemra ka nevojë për më shumë oksigjen."
+      },
+      {
+        "type": "paragraph",
+        "text": "Nëse një pllakë aterosklerotike çahet, mund të formohet një mpiksje gjaku që bllokon pjesërisht ose plotësisht arterien koronare, duke shkaktuar infarkt të miokardit."
+      },
+      {
+        "type": "paragraph",
+        "text": "Edhe aritmitë mund të mbeten të pazbuluara"
+      },
+      {
+        "type": "paragraph",
+        "text": "Disa çrregullime të ritmit të zemrës shfaqen vetëm herë pas here. Nëse aritmia nuk është e pranishme gjatë ekzaminimit, rezultati i EKG-së mund të jetë plotësisht normal."
+      },
+      {
+        "type": "paragraph",
+        "text": "Në raste të tilla, mjeku mund të rekomandojë monitorimin e zemrës për 24–48 orë ose më gjatë, nëpërmjet aparatit Holter, transmeton Telegrafi."
+      },
+      {
+        "type": "image",
+        "url": "https://telegrafi.com/media-library/image.webp?id=69061998&width=980",
+        "alt": "",
+        "caption": ""
+      },
+      {
+        "type": "paragraph",
+        "text": "Cilat ekzaminime plotësuese mund të nevojiten?"
+      },
+      {
+        "type": "paragraph",
+        "text": "Në varësi të simptomave dhe faktorëve të rrezikut, kardiologu mund të rekomandojë:"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ekokardiografinë – për vlerësimin e strukturës, valvulave dhe funksionit të zemrës;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Testin ushtrimor (ergometrinë) – për vlerësimin e reagimit të zemrës gjatë sforcimit fizik;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Holterin e EKG-së – për zbulimin e aritmive periodike;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Analizën e troponinës – kur dyshohet për dëmtim akut të muskulit të zemrës;"
+      },
+      {
+        "type": "paragraph",
+        "text": "CT-koronarografinë – për identifikimin e pllakave dhe ngushtimeve të arterieve koronare."
+      },
+      {
+        "type": "paragraph",
+        "text": "Jo çdo pacient ka nevojë për të gjitha këto ekzaminime. Përzgjedhja e tyre bëhet sipas vlerësimit klinik."
+      },
+      {
+        "type": "paragraph",
+        "text": "Simptomat që nuk duhen shpërfillur"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pavarësisht një rezultati normal të EKG-së, kujdes i veçantë duhet treguar ndaj simptomave të mëposhtme:"
+      },
+      {
+        "type": "paragraph",
+        "text": "Dhimbje ose ndjesi shtypjeje në kraharor;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Vështirësi në frymëmarrje;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Dhimbje që përhapet drejt krahëve, nofullës ose shpinës;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Djersitje të ftohta;"
+      },
+      {
+        "type": "paragraph",
+        "text": "Marramendje ose humbje të vetëdijes."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sipas Shoqatës Amerikane të Zemrës, shfaqja e simptomave që sugjerojnë infarkt kërkon ndihmë të menjëhershme mjekësore, edhe nëse një EKG e mëparshme ka rezultuar normale."
+      },
+      {
+        "type": "paragraph",
+        "text": "Një EKG normale është rezultat inkurajues, por jo certifikatë e shëndetit të zemrës. Vlerësimi kardiologjik duhet të mbështetet edhe në simptomat, historinë familjare dhe faktorët e rrezikut, si hipertensioni, diabeti, kolesteroli i lartë dhe duhanpirja. /Telegrafi/"
+      }
+    ],
+    "kategoria": "Lajme",
+    "imazhi": "https://telegrafi.com/media-library/image.webp?id=69061991&width=980",
+    "koha": "02/01/2027 16:34",
+    "published_at": "2027-01-02T16:34:01.633101+01:00",
+    "source_published_at": "2027-01-02T15:17:10Z",
+    "link_origjinal": "https://telegrafi.com/ekg-ja-normale-nuk-perjashton-problemet-e-zemres-cfare-mund-te-mos-zbuloje-ky-ekzaminim/",
+    "slug": "ekg-ja-normale-nuk-perjashton-problemet-e-zemres-cfare-mund-te-mos-zbuloje-ky-ekzaminim",
+    "eshte_balline": true,
+    "burime": [
+      {
+        "url": "https://telegrafi.com/ekg-ja-normale-nuk-perjashton-problemet-e-zemres-cfare-mund-te-mos-zbuloje-ky-ekzaminim/",
+        "titulli": "EKG-ja normale nuk përjashton problemet e zemrës: Çfarë mund të mos zbulojë ky ekzaminim?"
+      }
+    ],
+    "source_count": 1,
+    "komunat": []
+  },
+  {
     "titulli": "Vuani nga dhimbjet e muskujve pas një stërvitjeje? Hulumtimet tregojnë se si bajamet mund t'ju ndihmojnë",
     "permbajtja": "Sipas një studimi të shkencëtarëve nga Londra dhe San Diego, të hash bajame çdo ditë mund të ndihmojë në uljen e dhimbjeve të muskujve pas ushtrimeve të lodhshme. Megjithatë, efekti është i kufizuar dhe duhet të jeni të kujdesshëm me sasinë që hani për shkak të kalorive.\nDhimbja që shfaqet një ose dy ditë pas një stërvitjeje më shpesh prek ata që sapo kanë filluar ose kthehen në stërvitje pas një pushimi. Shumë njerëz e anashkalojnë stërvitjen e tyre të radhës për shkak të saj, kështu që shpesh kërkojnë mënyra të thjeshta për ta bërë më të lehtë rikuperimin.\nNjëri prej tyre u ekzaminua nga shkencëtarë nga King's College London dhe San Diego State University. Studimi përfundoi me 25 persona, me një moshë mesatare prej 35 vjeç dhe pak mbipeshë. Ata nuk ishin atletë ose ushtrues të rregullt.\nTetë javë me bajame, pastaj vrapim në zbritje\nPorcioni ditor ishte 57 gramë bajame të plota, të papërpunuara dhe të pakripura, dhe ata i hëngrën ato për tetë javë. Në pjesën e dytë të studimit, të njëjtëve persona iu dhanë pretzel me të njëjtin numër kalorish në vend të bajameve.\nÇdo periudhë pasohej nga një gjysmë ore vrapim në zbritje, i cili është veçanërisht i lodhshëm për muskujt. Rimëkëmbja u monitorua për tre ditët në vijim.\nMe bajamet, dhimbja e përgjithshme gjatë kërcimeve të larta u zvogëlua me 24 përqind. Subjektet ishin gjithashtu më të aftë të ruanin lartësinë e kërcimit dhe ndryshimi ishte i dukshëm 48 orë pas vrapimit.\nCilat bajame nuk kanë ndryshuar\nRezultatet nuk ishin po aq të mira në të gjitha matjet. Nuk kishte ndonjë ndryshim të rëndësishëm në dhimbjen e muskujve të pulpës, as në forcën e muskujve ose në shënuesit e gjakut të dëmtimit dhe inflamacionit të muskujve.\nVetë autorët i përshkruajnë gjetjet si paraprake. Kufizimet përfshijnë numrin e vogël të pjesëmarrësve dhe faktin se pjesa tjetër e dietës së tyre nuk ishte e kontrolluar. Bajamet për studimin u siguruan nga Bordi i Bajameve të Kalifornisë, gjë që duhet të mbahet mend gjithashtu.\nRezultate të ngjashme u raportuan në një studim të mëparshëm, të raportuar nga Healthline . Pjesëmarrësit që hëngrën të njëjtën sasi bajamesh për një muaj raportuan më pak lodhje dhe dëmtime të muskujve, dhe ky studim u financua gjithashtu nga industria.\nSa bajame janë të mjaftueshme?\nNjë porcion prej 57 gramësh është ekuivalent me 40 deri në 50 bajame, ose rreth dy grushte. Ky nuk është një ushqim i vogël: 28 gramë përmbajnë 164 kalori, kështu që porcioni ditor sipas studimit është më shumë se 300.\nPrandaj, është më mirë të hani bajame në vend të një meze të lehtë tjetër sesa si shtesë në vaktet e rregullta. Pesha trupore e pjesëmarrësve nuk ndryshoi gjatë studimit, por si bajamet ashtu edhe pretzelët ishin pjesë e një sasie ditore të paracaktuar.\nBajamet përmbajnë gjithashtu proteina, rreth gjashtë gramë për porcion prej 30 gramësh, kështu që ato përshtaten lehtësisht në kos ose bollgur. Personat me alergji ndaj arrave duhet t'i shmangin ato. /Telegrafi/",
     "content_blocks": [
@@ -82,7 +254,7 @@
     "komunat": [],
     "featured_rank": 3,
     "selection_reasons": [
-      "Freskia: 39.81/40",
+      "Freskia: 39.41/40",
       "Në ballinën e burimit: +12",
       "Tema: Sport",
       "Larmi burimesh dhe temash"
@@ -343,7 +515,7 @@
     "komunat": [],
     "featured_rank": 5,
     "selection_reasons": [
-      "Freskia: 38.58/40",
+      "Freskia: 38.18/40",
       "Në ballinën e burimit: +12",
       "Tema: Teknologji",
       "Plotësim me kandidatët e mbetur"
@@ -3222,7 +3394,7 @@
     "komunat": [],
     "featured_rank": 2,
     "selection_reasons": [
-      "Freskia: 34.34/40",
+      "Freskia: 33.93/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Arsim: +14",
       "Tema: Arsim",
@@ -3691,7 +3863,7 @@
     },
     "featured_rank": 1,
     "selection_reasons": [
-      "Freskia: 33.15/40",
+      "Freskia: 32.75/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Siguri dhe emergjenca: +16",
       "Tema: Siguri dhe emergjenca",
@@ -4901,7 +5073,7 @@
     },
     "featured_rank": 4,
     "selection_reasons": [
-      "Freskia: 30.91/40",
+      "Freskia: 30.51/40",
       "Në ballinën e burimit: +12",
       "Ndikim te qytetarët — Shëndetësi: +14",
       "Tema: Shëndetësi",
@@ -473954,105 +474126,6 @@
       {
         "url": "https://telegrafi.com/ovl-uck-reagon-pas-arrestimit-te-nasim-haradinajt-kerkon-transparence-dhe-respektim-te-te-drejtave-te-tij/",
         "titulli": "OVL-UÇK reagon pas arrestimit të Nasim Haradinajt: Kërkon transparencë dhe respektim të të drejtave të tij"
-      }
-    ],
-    "source_count": 1,
-    "komunat": []
-  },
-  {
-    "titulli": "Dhimbjet në shpinë shërohen më lehtë në Fizio S Plus",
-    "permbajtja": "Dhimbjet në shpinë janë ndër dhimbjet më të shpeshta dhe më së shpeshti vijnë si pasojë e mbajtjes së keqe të trupit, uljes për një kohë të gjatë ose tendosjes muskulore – thotë Dr. Pavlina – specialiste e mjekësisë fizikale dhe rehabilitimit.\nShkaqet më të shpeshta të dhimbjes së shpinës janë:\nLëndime muskulore: tendosje, lëvizje e menjëhershme ose ngritje e objekteve të rënda.\nShprehi të këqija: ulje e gjatë, mbajtje e keqe e trupit ose dobësi muskulore.\nNdryshime në shtyllën kurrizore: herni diskale, ishias, ndryshime degjenerative (spondilozë, artrit) ose skoliozë.\nShkaqe të tjera mund të jenë osteoporoza, lëndimet ose dhimbja që vjen nga organe të tjera (p.sh. veshkat).\nDhimbjet në shpinë në klinikën \"FizioS Plus\"telegrafi.com\nPër lehtësimin e dhimbjes ndihmojnë:\nEcja në shëtitje të shkurtra dhe shmangia e uljes së zgjatur.\nKompresa të ftohta në rast të inflamacionit/ënjtjes ose kompresa të ngrohta për ngurtësimin e muskujve.\nPas konsultimit me mjekun, përdorimi i analgjezikëve ose barnave antiinflamatore.\nZbatimi i terapisë fizikale dhe ushtrimeve.\nNëse ndjeni: mpirje, shpim ose dobësi në këmbë ose shputa, humbje të kontrollit mbi urinimin, dhimbje të fortë pas rrëzimit ose lëndimit ose dhimbje që nuk qetësohet për më shumë se 2–3 javë, menjëherë duhet të kërkoni këshillë dhe konsultim me mjekun – thotë Dr. Pavlina nga Ordinanca për mjekësi fizikale dhe rehabilitim Fizio S Plus.\nHarrojeni dhimbjen dhe rezervoni menjëherë terminin tuaj në numrin e telefonit: 00389 71 678 999.\nFizioS Plus është klinikë për trajtimin dhe rehabilitimin e problemeve fizike, fizioterapike dhe neurofizike që gjendet në rrugën Jordan Mialkov nr.8 | centar@fizios.mk | 003892 2 820 0999 | www.fizios.mk |",
-    "content_blocks": [
-      {
-        "type": "paragraph",
-        "text": "Dhimbjet në shpinë janë ndër dhimbjet më të shpeshta dhe më së shpeshti vijnë si pasojë e mbajtjes së keqe të trupit, uljes për një kohë të gjatë ose tendosjes muskulore – thotë Dr. Pavlina – specialiste e mjekësisë fizikale dhe rehabilitimit."
-      },
-      {
-        "type": "paragraph",
-        "text": "Shkaqet më të shpeshta të dhimbjes së shpinës janë:"
-      },
-      {
-        "type": "paragraph",
-        "text": "Lëndime muskulore: tendosje, lëvizje e menjëhershme ose ngritje e objekteve të rënda."
-      },
-      {
-        "type": "paragraph",
-        "text": "Shprehi të këqija: ulje e gjatë, mbajtje e keqe e trupit ose dobësi muskulore."
-      },
-      {
-        "type": "paragraph",
-        "text": "Ndryshime në shtyllën kurrizore: herni diskale, ishias, ndryshime degjenerative (spondilozë, artrit) ose skoliozë."
-      },
-      {
-        "type": "paragraph",
-        "text": "Shkaqe të tjera mund të jenë osteoporoza, lëndimet ose dhimbja që vjen nga organe të tjera (p.sh. veshkat)."
-      },
-      {
-        "type": "paragraph",
-        "text": "Dhimbjet në shpinë në klinikën \"FizioS Plus\"telegrafi.com"
-      },
-      {
-        "type": "image",
-        "url": "https://telegrafi.com/media-library/dhimbjet-n-u00eb-shpin-u00eb-u00a0n-u00eb-u00a0klinik-u00ebn-fizios-plus.jpg?id=68051950&width=980",
-        "alt": "",
-        "caption": ""
-      },
-      {
-        "type": "paragraph",
-        "text": "Për lehtësimin e dhimbjes ndihmojnë:"
-      },
-      {
-        "type": "paragraph",
-        "text": "Ecja në shëtitje të shkurtra dhe shmangia e uljes së zgjatur."
-      },
-      {
-        "type": "paragraph",
-        "text": "Kompresa të ftohta në rast të inflamacionit/ënjtjes ose kompresa të ngrohta për ngurtësimin e muskujve."
-      },
-      {
-        "type": "paragraph",
-        "text": "Pas konsultimit me mjekun, përdorimi i analgjezikëve ose barnave antiinflamatore."
-      },
-      {
-        "type": "embed",
-        "url": "https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fpermalink.php%3Fstory_fbid%3D122100457491379489%26id%3D61591384687124%26substory_index%3D4382693178669945&show_text=true&width=500",
-        "label": "Shiko videon te burimi"
-      },
-      {
-        "type": "paragraph",
-        "text": "Zbatimi i terapisë fizikale dhe ushtrimeve."
-      },
-      {
-        "type": "paragraph",
-        "text": "Nëse ndjeni: mpirje, shpim ose dobësi në këmbë ose shputa, humbje të kontrollit mbi urinimin, dhimbje të fortë pas rrëzimit ose lëndimit ose dhimbje që nuk qetësohet për më shumë se 2–3 javë, menjëherë duhet të kërkoni këshillë dhe konsultim me mjekun – thotë Dr. Pavlina nga Ordinanca për mjekësi fizikale dhe rehabilitim Fizio S Plus."
-      },
-      {
-        "type": "image",
-        "url": "https://telegrafi.com/media-library/image.webp?id=68821078&width=980",
-        "alt": "",
-        "caption": ""
-      },
-      {
-        "type": "paragraph",
-        "text": "Harrojeni dhimbjen dhe rezervoni menjëherë terminin tuaj në numrin e telefonit: 00389 71 678 999."
-      },
-      {
-        "type": "paragraph",
-        "text": "FizioS Plus është klinikë për trajtimin dhe rehabilitimin e problemeve fizike, fizioterapike dhe neurofizike që gjendet në rrugën Jordan Mialkov nr.8 | centar@fizios.mk | 003892 2 820 0999 | www.fizios.mk |"
-      }
-    ],
-    "kategoria": "Lajme",
-    "imazhi": "https://telegrafi.com/media-library/image.jpg?id=68821118&width=980",
-    "koha": "03/12/2026 11:47",
-    "published_at": "2026-12-03T11:47:37.223152+01:00",
-    "source_published_at": "2026-12-03T10:43:44Z",
-    "link_origjinal": "https://telegrafi.com/dhimbjet-ne-shpine-sherohen-me-lehte-ne-fizio-s-plus/",
-    "slug": "dhimbjet-ne-shpine-sherohen-me-lehte-ne-fizio-s-plus",
-    "eshte_balline": true,
-    "burime": [
-      {
-        "url": "https://telegrafi.com/dhimbjet-ne-shpine-sherohen-me-lehte-ne-fizio-s-plus/",
-        "titulli": "Dhimbjet në shpinë shërohen më lehtë në Fizio S Plus"
       }
     ],
     "source_count": 1,
